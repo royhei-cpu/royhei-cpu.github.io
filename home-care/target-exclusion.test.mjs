@@ -116,3 +116,27 @@ test('28 November queue continuation excludes 18 confirmed brands while unresolv
  assert.equal(audit.remainingQueue.visibleBrandLabels,666);
  assert.equal(audit.remainingQueue.recordsWithoutUsableBrand,1987);
 });
+
+test('29 November queue continuation excludes 16 confirmed brands and preserves unresolved identities',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-11-29.json'));
+ assert.equal(audit.canonicalCount,10279);
+ assert.equal(audit.retailers.length,20);
+ assert.equal(audit.newBrandRules,16);
+ assert.equal(audit.newItemRules,0);
+ assert.equal(audit.newlyExcludedCount,222);
+ assert.equal(audit.visibleAfter,4257);
+ const confirmed=['Concrobium','Great Stuff','Smells Begone',"Tub O' Towels",'Genuine Joe','Dart','Allway','Impact','Star brite','Kitchen Innovations','Refresh Your Car!','Ruffies','DQB','Gloveworks','Carrand','Drillbrush'];
+ const unresolved=['Simple Green','Quickie','Rug Doctor','Gonesh','Spontex','Howard','Venom Steel','Betco'];
+ for(const {retailer} of audit.retailers){
+  for(const brand of confirmed)assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
+  for(const brand of unresolved)assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
+ }
+ for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
+ assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
+ assert.equal(filter.isEligible({retailer:'Walmart',brand:"Mrs. Meyer's",name:'Clean Day soap'}),false);
+ const html=addTargetExclusions('<head></head><script>const ITEMS='+JSON.stringify([{id:'gloveworks-saved',brand:'Gloveworks',name:'Disposable gloves'},{id:'keep',brand:'Simple Green',name:'Cleaner'}])+';\nconst COVERAGE={};const byId=new Map(ITEMS.map(d=>[d.id,d]));const picks=new Set(["gloveworks-saved","keep"].filter(id=>byId.has(id)));window.result={canonical:CANONICAL_ITEMS.length,visible:ITEMS.length,selected:[...picks]};</script><div class="grid" id="product-grid">','home-care/site');
+ const c=vm.createContext({window:{}});for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))vm.runInContext(m[1],c);
+ assert.deepEqual(JSON.parse(JSON.stringify(c.window.result)),{canonical:2,visible:1,selected:['keep']});
+ assert.equal(audit.remainingQueue.visibleBrandLabels,650);
+ assert.equal(audit.remainingQueue.recordsWithoutUsableBrand,1983);
+});
