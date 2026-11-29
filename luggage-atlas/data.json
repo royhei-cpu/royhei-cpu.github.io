@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "brands": [
     {
       "id": "90fun",
@@ -76364,14 +76364,14 @@
     {
       "brand": "Quince",
       "product": "Hybrid Large Check-In Suitcase · Black",
-      "amount": 200,
-      "regular": 240,
+      "amount": 240,
+      "regular": null,
       "currency": "USD",
       "market": "United States",
       "retailer": "Quince",
       "kind": "Displayed product price; listed available",
       "format": "Checked",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "addedDate": "2026-11-28",
       "launchDate": null,
       "listingDate": null,
@@ -76379,7 +76379,29 @@
       "sourcePhoto": "https://images.quince.com/6ohs6hYNbpkTfYl8Oo430m/2f27a6da13e7a03941ac70a4425e54b4/U-OTH-121-BLA-0252_EDITED.jpg?w=200&q=50&h=250&reqOrigin=website-ssr",
       "variant": "Black",
       "size": "Large Check-In",
-      "note": "Exact Black product page checked. Launch and listing dates unknown. Traditional-retail comparison is not a previous Quince price. Page advertises USD 200, originally USD 240, today only with discount applied at checkout; checkout was not tested and promotion timezone/end timestamp are unverified."
+      "note": "Exact Black product page now displays USD 240; the USD 200 observation from 28 November is preserved in priceHistory. The USD 465 traditional-retail comparison is not a former Quince price. Exact promotion ending time, launch date and listing date remain unknown.",
+      "priceHistory": [
+        {
+          "brand": "Quince",
+          "product": "Hybrid Large Check-In Suitcase · Black",
+          "amount": 200,
+          "regular": 240,
+          "currency": "USD",
+          "market": "United States",
+          "retailer": "Quince",
+          "kind": "Displayed product price; listed available",
+          "format": "Checked",
+          "date": "2026-11-28",
+          "addedDate": "2026-11-28",
+          "launchDate": null,
+          "listingDate": null,
+          "source": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
+          "sourcePhoto": "https://images.quince.com/6ohs6hYNbpkTfYl8Oo430m/2f27a6da13e7a03941ac70a4425e54b4/U-OTH-121-BLA-0252_EDITED.jpg?w=200&q=50&h=250&reqOrigin=website-ssr",
+          "variant": "Black",
+          "size": "Large Check-In",
+          "note": "Exact Black product page checked. Launch and listing dates unknown. Traditional-retail comparison is not a previous Quince price. Page advertises USD 200, originally USD 240, today only with discount applied at checkout; checkout was not tested and promotion timezone/end timestamp are unverified."
+        }
+      ]
     }
   ],
   "retailers": [

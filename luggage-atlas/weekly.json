@@ -1,12 +1,42 @@
 {
-  "edition": "2026-11-28",
+  "edition": "2026-11-29",
   "periodStart": "2026-11-13",
-  "periodEnd": "2026-11-28",
+  "periodEnd": "2026-11-29",
   "baseline": false,
   "schedule": "Daily checks at 10:00 a.m. Shenzhen time; full review Mondays",
-  "nextScheduled": "2026-11-29",
+  "nextScheduled": "2026-11-30",
   "coverage": "The 26 November retailer expansion remains the latest broad channel audit; comprehensive Monday review remains scheduled. Today adds four BAGSMART variants and six Sam’s Club offers, with 20 reviewed photographs. One launch and one retailer promotion are verified. Material, repair-parts and full-assortment gaps remain explicit. Dates on unreviewed records are unchanged.",
   "items": [
+    {
+      "id": "quince-hybrid-checkin-price-2026-11-29",
+      "brand": "Quince",
+      "brandId": "quince",
+      "title": "Quince Black Hybrid Large Check-In returns to USD 240",
+      "date": "2026-11-29",
+      "dateType": "Atlas verification date; promotion ending timestamp unknown",
+      "status": "Price observation",
+      "market": "United States",
+      "change": "The exact Black offer displays USD 240 on 29 November, compared with the saved USD 200 promotion observed 28 November. The USD 465 traditional-retail comparison is not a prior Quince price. Launch date and exact promotion expiry remain unknown.",
+      "price": "USD 240; prior USD 200 observation retained",
+      "source": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
+      "theme": "Retailer price change",
+      "photoId": "quince-hybrid-large-black-reference-0"
+    },
+    {
+      "id": "proteca-fullester-ex2-2026-11-26",
+      "brand": "Proteca",
+      "brandId": "proteca",
+      "title": "Proteca adds 54/64 L FULLESTER EX 2 and channel-exclusive colors",
+      "date": "2026-11-26",
+      "dateType": "ACE announcement date; phased rollout underway, exact first-sale date unknown",
+      "status": "Product announcement",
+      "market": "Japan",
+      "change": "ACE announces model 01632 at JPY 92,400 including tax: 64 × 39 × 27 cm exterior, 31 cm depth expanded, 54/64 L and 4.1 kg. Navy Hairline is department-store-exclusive; Dark Silver Hairline is direct-store-exclusive. The collection combines two-direction front opening, expansion and a wheel stopper. Exact retail stock and first-sale dates remain unverified.",
+      "price": "JPY 92,400 tax included; model 01632 announced price",
+      "source": "https://prtimes.jp/main/html/rd/p/000001049.000015319.html",
+      "theme": "Quick access, expansion & wheel stop",
+      "photoId": "proteca-fullester-ex2-01632-announcement"
+    },
     {
       "id": "quince-hybrid-checkin-promotion-2026-11-28",
       "brand": "Quince",
@@ -300,11 +330,11 @@
     "note": "DTA / DTA Nova added; existing price and news brand references reconciled."
   },
   "latestBulletin": {
-    "checked": "2026-11-28",
-    "newsDate": "2026-11-28",
-    "title": "Quince hybrid offers and observed promotion",
-    "text": "Two exact Black Quince offers added. One promotion verified; zero new verified launches. The comprehensive Monday review is retained. BINHAO remains quote-only in the checked official catalog. Dimensions, exact photo matching and launch dates remain gaps.",
+    "checked": "2026-11-29",
+    "newsDate": "2026-11-29",
+    "title": "Quince price recheck and Japan product/repair evidence",
+    "text": "One exact-offer price change, one dated ACE product announcement and one repair-service publication verified. No exact new first-sale date established. Comprehensive Monday assortment review retained; worldwide coverage remains partial.",
     "source": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
-    "records": 2
+    "records": 1
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "scope": "Evidence for individually reviewed offers. Older model records are available in model-features.json.",
   "records": [
     {
@@ -2406,9 +2406,9 @@
       "listingDate": null,
       "firstObserved": "2026-11-28",
       "added": "2026-11-28",
-      "observed": "2026-11-28",
+      "observed": "2026-11-29",
       "source": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
-      "price": 200,
+      "price": 240,
       "currency": "USD",
       "photoIds": [
         "quince-hybrid-large-black-reference-0",
@@ -2419,7 +2419,16 @@
         "Exterior dimensions unavailable in retrieved page: Size & Fit accordion content not returned.",
         "Gallery images retained as source references, not visually verified exterior/interior matches.",
         "Factory, repair tools and compatible spare parts unknown."
-      ]
+      ],
+      "priceHistory": [
+        {
+          "price": 200,
+          "currency": "USD",
+          "observed": "2026-11-28",
+          "source": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black"
+        }
+      ],
+      "priceDate": "2026-11-29"
     }
   ],
   "byBrand": {

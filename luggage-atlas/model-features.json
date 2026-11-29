@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "fields": [
     {
       "id": "opening",
@@ -18183,9 +18183,9 @@
       "aliases": [],
       "recordType": "Priced offer",
       "format": "Checked",
-      "price": 200,
+      "price": 240,
       "currency": "USD",
-      "priceDate": "2026-11-28",
+      "priceDate": "2026-11-29",
       "photoKind": "model-reference",
       "photoSource": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
       "photoScope": "Unreviewed product-page gallery reference.",
@@ -18194,6 +18194,81 @@
         "Exterior dimensions unavailable in retrieved page: Size & Fit accordion content not returned.",
         "Gallery images retained as source references, not visually verified exterior/interior matches.",
         "Factory, repair tools and compatible spare parts unknown."
+      ],
+      "priceHistory": [
+        {
+          "price": 200,
+          "currency": "USD",
+          "priceDate": "2026-11-28",
+          "source": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black"
+        }
+      ]
+    },
+    {
+      "id": "proteca-fullester-ex2-01632",
+      "brandId": "proteca",
+      "brand": "Proteca",
+      "model": "FULLESTER EX 2 · 01632 · 54/64 L",
+      "source": "https://prtimes.jp/main/html/rd/p/000001049.000015319.html",
+      "checked": "2026-11-29",
+      "scope": "Named model 01632 specification row in ACE announcement; features described for FULLESTER EX 2 collection. Exact-color retail stock not checked.",
+      "image": "https://prcdn.freetls.fastly.net/release_image/15319/1049/15319-1049-3e7e26ffa480f782103c82751cc85b99-1654x1102.jpg",
+      "gallery": [
+        "https://prcdn.freetls.fastly.net/release_image/15319/1049/15319-1049-3e7e26ffa480f782103c82751cc85b99-1654x1102.jpg"
+      ],
+      "features": {
+        "dimensions": {
+          "value": "Exterior H × W × D: 64 × 39 × 27 cm; depth 31 cm expanded",
+          "basis": "ACE announcement 26 November 2026; checked 29 November"
+        },
+        "capacity": {
+          "value": "54 L; 64 L expanded",
+          "basis": "ACE announcement 26 November 2026; checked 29 November"
+        },
+        "weight": {
+          "value": "4.1 kg",
+          "basis": "ACE announcement 26 November 2026; checked 29 November"
+        },
+        "material": {
+          "value": "Polycarbonate",
+          "basis": "ACE announcement 26 November 2026; checked 29 November"
+        },
+        "opening": {
+          "value": "Front panel opens vertically or horizontally",
+          "basis": "ACE announcement 26 November 2026; checked 29 November"
+        },
+        "expansion": {
+          "value": "Expandable depth and capacity",
+          "basis": "ACE announcement 26 November 2026; checked 29 November"
+        },
+        "brake": {
+          "value": "Magic Stop wheel stopper operated by a hand-level switch",
+          "basis": "ACE announcement 26 November 2026; checked 29 November"
+        },
+        "wheels": {
+          "value": "Twin Silent Caster assemblies with Bearon bearings; performance claims not independently tested",
+          "basis": "ACE announcement 26 November 2026; checked 29 November"
+        }
+      },
+      "featureCount": 8,
+      "region": "Asia",
+      "market": "Japan",
+      "aliases": [],
+      "recordType": "Named model",
+      "format": "Checked",
+      "price": 92400,
+      "currency": "JPY",
+      "priceDate": "2026-11-26",
+      "photoKind": "collection-reference",
+      "photoSource": "https://prtimes.jp/main/html/rd/p/000001049.000015319.html",
+      "photoScope": "Announcement image shows two channel-exclusive colors together, not an individually matched retail offer.",
+      "announcementDate": "2026-11-26",
+      "launchDate": null,
+      "uncertainty": [
+        "Rollout announced as underway; exact first-sale date unknown.",
+        "Tax-inclusive announced model price, not verified checkout price.",
+        "Owner replacement tools, spare-part SKUs and regional repair eligibility not established.",
+        "ACE identifies Akabira, Hokkaido production in the announcement; this is a company claim, not independently verified factory assignment."
       ]
     }
   ],
