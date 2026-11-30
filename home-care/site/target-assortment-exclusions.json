@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-11-30",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Target assortment review is partial. Visible products are not verified absent from Target; unknown overlap remains unresolved. Preserve all canonical observations and photographs.",
   "brands": [
@@ -1227,6 +1227,29 @@
       "evidence": "Exact Target Plus product page opened 29 November 2026 for a Drillbrush 4-inch medium-bristle metal-handle drill-brush set, supplied by Everyday Goods; a filtered Target page displayed four Drillbrush sets. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical models, current stock, price or first-listing date.",
       "aliases": [],
       "checkedAt": "2026-11-29"
+    },
+    {
+      "brand": "Boardwalk",
+      "sourceUrl": "https://www.target.com/p/-/A-82754510",
+      "evidence": "Exact Target Plus product page opened 30 November 2026 for a Boardwalk 20-inch Tampico utility brush; Target also exposed Boardwalk-filtered cleaning pages with additional Boardwalk dust-mop frames and cleaning tools. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical models, current stock, price or first-listing date.",
+      "aliases": [],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "brand": "Viking",
+      "sourceUrl": "https://www.target.com/p/-/A-1002585036",
+      "evidence": "Exact Target Plus product page opened 30 November 2026 for Viking 16 x 12 inch microfiber auto cleaning cloths, 24 pack, sold and shipped by Everyday Goods; Target also exposed Viking-filtered car-cleaning pages. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical models, current stock, price or first-listing date.",
+      "aliases": [],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "brand": "3M",
+      "sourceUrl": "https://www.target.com/b/3m-company/-/N-5vi55",
+      "evidence": "Target's 3M Company brand page opened 30 November 2026 and displayed 3M-branded household and home-improvement products, including 3M CLAW hangers, duct tape and window-insulator kits. Brand-level exclusion follows the user's all-brand Target-overlap rule across retailers and Target Plus; this does not assert identical cleaning models, current stock, price or first-listing date.",
+      "aliases": [
+        "3M Company"
+      ],
+      "checkedAt": "2026-11-30"
     }
   ],
   "items": [

@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 2,
+  "reviewDate": "2026-11-30",
+  "reviewType": "Comprehensive Monday assortment and source-access review",
+  "baselineRecords": 10279,
+  "publishedRecords": 10279,
+  "actualRetailers": 20,
+  "verifiedAdditions": 0,
+  "verifiedNewLaunches": 0,
+  "verifiedNewNewsEvents": 0,
+  "recordPatches": 1,
+  "summary": "All 20 directory retailers received a current primary-source access check at a category hub, promotion page or exact item page. No candidate met the full exact retailer/seller, model or pack, photo, source and Target-overlap requirements for addition. Category and pagination coverage remains partial; this review does not establish complete retailer inventories.",
+  "productChange": "Quince MPN LB20455 retained its existing ID and photo; the official U.S. page displayed US$10.50 on 30 November versus US$12.90 on 15 November. This is a price snapshot, not a launch or first-listing date.",
+  "newsSourcesChecked": [
+    {
+      "source": "SharkNinja press releases",
+      "url": "https://newsroom.sharkninja.com/news-type/press-releases/",
+      "result": "No distinct Home Care event after the retained 19 November RazorVac announcement."
+    },
+    {
+      "source": "Reckitt news",
+      "url": "https://www.reckitt.com/news/",
+      "result": "No distinct new U.S. Home Care product event in the current feed."
+    },
+    {
+      "source": "SC Johnson news and stories",
+      "url": "https://scjohnson.com/en/news-stories",
+      "result": "No distinct new Home Care product event after the retained material."
+    },
+    {
+      "source": "Unilever Home Care news",
+      "url": "https://www.unilever.com/brands/home-care/",
+      "result": "Latest surfaced product announcement was the 2 November India Surf Excel enzyme news; no new U.S. event for this review."
+    },
+    {
+      "source": "Clorox consumer site",
+      "url": "https://www.clorox.com/",
+      "result": "Current product and promotion hub reviewed; no distinct dated launch announcement established."
+    }
+  ],
+  "retailerChecks": [
+    {
+      "retailer": "Ace Hardware",
+      "retainedUniqueItemIds": 3999,
+      "status": "partial-category-and-pagination",
+      "categoriesChecked": [
+        "Cleaning & Disinfectants",
+        "Cleaning Tools"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants",
+          "type": "category"
+        },
+        {
+          "url": "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants/cleaning-tools",
+          "type": "category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Partial; current indexed category counts varied and deeper startIndex pages remain unreconciled",
+      "remainingGap": "Full category-by-category item-ID reconciliation and exact PDP rechecks remain open."
+    },
+    {
+      "retailer": "Albertsons",
+      "retainedUniqueItemIds": 92,
+      "status": "location-dependent-category",
+      "categoriesChecked": [
+        "Paper, Cleaning & Home"
+      ],
+      "sources": [
+        {
+          "url": "https://www.albertsons.com/shop/mf/aisles/paper-cleaning-home?loc=3202",
+          "type": "location-dependent category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; assortment changes with store location",
+      "remainingGap": "Other locations, subcategories and exact product pages remain open."
+    },
+    {
+      "retailer": "Amazon US",
+      "retainedUniqueItemIds": 737,
+      "status": "blocked-exact-page-and-partial-index",
+      "categoriesChecked": [
+        "Cleaning Appliances"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amazon.com/dp/B0H69KGR4Y",
+          "type": "exact product attempt"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Blocked; no bounded category pagination reconciliation",
+      "remainingGap": "ASIN-level seller, offer, pack, photo and current availability checks remain open across all categories."
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "retainedUniqueItemIds": 37,
+      "status": "partial-category",
+      "categoriesChecked": [
+        "Cleaning & Household Goods",
+        "All-Purpose Cleaners"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bjs.com/category/household-essentials/cleaning-and-household-goods/",
+          "type": "category"
+        },
+        {
+          "url": "https://www.bjs.com/category/household-essentials/cleaning-and-household-goods/all-purpose-cleaners/",
+          "type": "category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Category displayed 54–55 results across current crawls; dynamic/location variance not reconciled",
+      "remainingGap": "Exact item pages, club availability and remaining subcategories remain open."
+    },
+    {
+      "retailer": "CVS",
+      "retainedUniqueItemIds": 350,
+      "status": "partial-category-pagination",
+      "categoriesChecked": [
+        "Household",
+        "Cleaning Supplies",
+        "Cleaning Tools"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies",
+          "type": "category"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=3",
+          "type": "category pagination"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Page 3 remained accessible; end of pagination not established",
+      "remainingGap": "Current full count, all subcategories and exact PDP checks remain open."
+    },
+    {
+      "retailer": "Costco",
+      "retainedUniqueItemIds": 144,
+      "status": "partial-promotion-and-exact-page",
+      "categoriesChecked": [
+        "Cleaning & Laundry Savings",
+        "Cleaning Appliances"
+      ],
+      "sources": [
+        {
+          "url": "https://sameday.costco.com/store/costco/digital-flyer/monthly",
+          "type": "promotion category"
+        },
+        {
+          "url": "https://www.costco.com/p/-/hoto-wand-cordless-spin-scrubber/4000360679",
+          "type": "exact product"
+        }
+      ],
+      "productPagesOpened": 1,
+      "pagination": "Savings scope and exact HOTO page checked; full warehouse, SameDay and online category pagination not reconciled",
+      "remainingGap": "Location/channel-specific packs, member prices, stock and full item-ID coverage remain open."
+    },
+    {
+      "retailer": "Dollar General",
+      "retainedUniqueItemIds": 330,
+      "status": "partial-deep-pagination",
+      "categoriesChecked": [
+        "Household Essentials",
+        "Cleaning Supplies"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dollargeneral.com/c/household-essentials",
+          "type": "category"
+        },
+        {
+          "url": "https://www.dollargeneral.com/c/household-essentials?page=90",
+          "type": "deep category page"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Page 90 was indexed, so pagination was not treated as exhausted",
+      "remainingGap": "Exact PDP checks, store availability and full deduped enumeration remain open."
+    },
+    {
+      "retailer": "Dollar Tree",
+      "retainedUniqueItemIds": 23,
+      "status": "partial-sameday-and-corporate",
+      "categoriesChecked": [
+        "Household Cleaning"
+      ],
+      "sources": [
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/32623534-spic-span-everyday-antibacterial-household-cleaner-28-fl-oz",
+          "type": "exact SameDay product reference"
+        },
+        {
+          "url": "https://corporate.dollartree.com/news-media/articles/detail/10074/a-new-chapter-in-the-dollar-tree-value-story-more-choices",
+          "type": "official announcement"
+        }
+      ],
+      "productPagesOpened": 1,
+      "pagination": "Main assortment pagination not reconciled; SameDay offer is location dependent",
+      "remainingGap": "All Home Care subcategories, local stock and exact pack/photo checks remain open."
+    },
+    {
+      "retailer": "H-E-B",
+      "retainedUniqueItemIds": 40,
+      "status": "partial-category-location",
+      "categoriesChecked": [
+        "Everyday Essentials",
+        "Cleaners",
+        "Cleaning Tools"
+      ],
+      "sources": [
+        {
+          "url": "https://www.heb.com/category/shop/everyday-essentials/2863/490018",
+          "type": "category"
+        },
+        {
+          "url": "https://www.heb.com/category/shop/everyday-essentials/cleaners/490018/490064",
+          "type": "category"
+        },
+        {
+          "url": "https://www.heb.com/category/shop/everyday-essentials/cleaning-tools/490018/490065",
+          "type": "category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; aisle, price and availability depend on selected store",
+      "remainingGap": "Full item IDs, exact PDPs and all locations remain open."
+    },
+    {
+      "retailer": "Home Depot",
+      "retainedUniqueItemIds": 104,
+      "status": "partial-category",
+      "categoriesChecked": [
+        "Cleaning",
+        "Cleaning Products",
+        "All-Purpose Cleaners"
+      ],
+      "sources": [
+        {
+          "url": "https://www.homedepot.com/b/Cleaning/N-5yc1vZbqsi",
+          "type": "category"
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33",
+          "type": "category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Large category/filter scope remained open; not exhaustively enumerated",
+      "remainingGap": "Exact models, packs, marketplace sellers and pagination remain open."
+    },
+    {
+      "retailer": "Kroger",
+      "retainedUniqueItemIds": 195,
+      "status": "partial-category-location",
+      "categoriesChecked": [
+        "Cleaning & Household",
+        "Cleaning Supplies",
+        "Cleaning Tools"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kroger.com/pl/cleaning-and-household/26",
+          "type": "category"
+        },
+        {
+          "url": "https://www.kroger.com/pl/cleaning-supplies/26004",
+          "type": "category"
+        },
+        {
+          "url": "https://www.kroger.com/pl/cleaning-tools/2600400005",
+          "type": "category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; fulfillment and store context affect offers",
+      "remainingGap": "All exact PDPs, location-specific variants and pagination remain open."
+    },
+    {
+      "retailer": "Lowe’s",
+      "retainedUniqueItemIds": 151,
+      "status": "partial-large-category",
+      "categoriesChecked": [
+        "Cleaning Supplies"
+      ],
+      "sources": [
+        {
+          "url": "https://www.lowes.com/c/Cleaning-supplies",
+          "type": "category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Category exposed thousands of results; not exhaustively enumerated",
+      "remainingGap": "All filtered subcategories, exact models, packs and seller/stock checks remain open."
+    },
+    {
+      "retailer": "Meijer",
+      "retainedUniqueItemIds": 1410,
+      "status": "partial-category-location",
+      "categoriesChecked": [
+        "Cleaners",
+        "Cleaning Tools",
+        "Sustainable Cleaning",
+        "Household Products"
+      ],
+      "sources": [
+        {
+          "url": "https://www.meijer.com/shopping/departments/household-essentials/cleaners",
+          "type": "category"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/departments/household-essentials/cleaning-tools",
+          "type": "category"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/departments/household-essentials/sustainable-cleaning",
+          "type": "category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; Meijer states pricing, promotions and availability vary by location",
+      "remainingGap": "Full item-ID reconciliation, remaining subcategories and exact PDPs remain open."
+    },
+    {
+      "retailer": "Publix",
+      "retainedUniqueItemIds": 108,
+      "status": "partial-category-location",
+      "categoriesChecked": [
+        "Cleaning",
+        "Cleaning Tools"
+      ],
+      "sources": [
+        {
+          "url": "https://www.publix.com/c/cleaning/ca9497ce-0bbd-43a5-b086-aafc26b22b50",
+          "type": "category"
+        },
+        {
+          "url": "https://www.publix.com/c/cleaning-tools/82614069-1cf2-4a26-b384-ab339caf7bcf",
+          "type": "category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; store selection and Instacart handoff limit bounded enumeration",
+      "remainingGap": "Exact PDPs, current offers and all subcategories remain open."
+    },
+    {
+      "retailer": "Quince",
+      "retainedUniqueItemIds": 8,
+      "status": "partial-exact-page-and-category",
+      "categoriesChecked": [
+        "Laundry Care",
+        "Storage & Organization"
+      ],
+      "sources": [
+        {
+          "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls",
+          "type": "exact product"
+        },
+        {
+          "url": "https://www.quince.com/shop/home/all-decor/storage-organization",
+          "type": "category"
+        }
+      ],
+      "productPagesOpened": 1,
+      "pagination": "Exact LB20455 page and storage category checked; all Home and adjacent pagination not reconciled",
+      "remainingGap": "Other eligible Home Care products, regional presentation and checkout remain open."
+    },
+    {
+      "retailer": "Safeway",
+      "retainedUniqueItemIds": 55,
+      "status": "location-dependent-category",
+      "categoriesChecked": [
+        "Paper, Cleaning & Home",
+        "Paper Products"
+      ],
+      "sources": [
+        {
+          "url": "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home?loc=3127",
+          "type": "location-dependent category"
+        },
+        {
+          "url": "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home/paper-products?loc=177",
+          "type": "location-dependent subcategory"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; multiple store locations exposed different content",
+      "remainingGap": "All locations, Home Care subcategories and exact PDP checks remain open."
+    },
+    {
+      "retailer": "Sam’s Club",
+      "retainedUniqueItemIds": 568,
+      "status": "partial-category-and-promotion",
+      "categoriesChecked": [
+        "Cleaning Supplies",
+        "Housekeeping & Janitorial",
+        "November Savings"
+      ],
+      "sources": [
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151",
+          "type": "category"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/instant-savings/15660127",
+          "type": "promotion category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; member, club and channel context remain unresolved",
+      "remainingGap": "Exact packs, club stock, member prices and full pagination remain open."
+    },
+    {
+      "retailer": "TikTok Shop",
+      "retainedUniqueItemIds": 950,
+      "status": "partial-readable-category-no-exact-candidate",
+      "categoriesChecked": [
+        "Cleaning Products",
+        "Clean Cleaning Products"
+      ],
+      "sources": [
+        {
+          "url": "https://shop.tiktok.com/us/k/cleaning-products",
+          "type": "marketplace category"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/k/clean-cleaning-products",
+          "type": "marketplace category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Category pages were readable but pagination/load-more and exact seller pages were not reconciled",
+      "remainingGap": "Seller identity, exact PDP URLs, variants, pack/photo scope, reporting periods and Target overlap remain open. Category sales badges are snapshots and were not added as sales facts."
+    },
+    {
+      "retailer": "Walgreens",
+      "retainedUniqueItemIds": 162,
+      "status": "partial-category-location",
+      "categoriesChecked": [
+        "Household Essentials",
+        "Household Cleaners"
+      ],
+      "sources": [
+        {
+          "url": "https://www.walgreens.com/store/store/category/productlist.jsp?N=20003487&Ns=Start_Date&Nso=1",
+          "type": "category"
+        },
+        {
+          "url": "https://www.walgreens.com/q/household%2Bcleaners",
+          "type": "search category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; online versus store price and inventory vary",
+      "remainingGap": "Exact PDP checks, store scope and all subcategories remain open."
+    },
+    {
+      "retailer": "Walmart",
+      "retainedUniqueItemIds": 816,
+      "status": "partial-large-new-arrivals",
+      "categoriesChecked": [
+        "Household Essentials New Arrivals",
+        "Cleaning Tools New Arrivals",
+        "Cleanery Brand"
+      ],
+      "sources": [
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals",
+          "type": "category"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning-tools-new-arrivals",
+          "type": "category"
+        },
+        {
+          "url": "https://www.walmart.com/browse/0?facet=brand%3ACleanery",
+          "type": "brand category"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "New-arrivals pages exposed 1,000+ results; pagination and marketplace sellers were not reconciled",
+      "remainingGap": "Exact seller, pack, variant, photo and Target checks remain open across all categories."
+    }
+  ],
+  "sevenAreaTrendReview": {
+    "completed": true,
+    "reviewedAt": "2026-11-30",
+    "areas": [
+      "Electric cleaning tools",
+      "Refill and reusable cleaning",
+      "Food storage",
+      "Air care and refill systems",
+      "Pet and laundry odor control",
+      "Pest control",
+      "Home organization · adjacent"
+    ],
+    "materialPriorityChanges": 0,
+    "newLaunchesVerified": 0,
+    "materialObservation": "Quince LB20455 page-price snapshot moved to US$10.50; no priority change justified."
+  },
+  "limitations": [
+    "Collected stable IDs count directory observations, not full retailer inventories or demand.",
+    "No retailer category was declared complete unless pagination and bounded scope were reconciled; no new scope met that standard on this review.",
+    "Location-, membership-, sign-in-, seller- and marketplace-dependent availability remains unresolved.",
+    "Search/category pages were not promoted to exact product evidence without item-specific seller, pack, variant and photo verification.",
+    "Target absence was never inferred from a missing search result."
+  ]
+}

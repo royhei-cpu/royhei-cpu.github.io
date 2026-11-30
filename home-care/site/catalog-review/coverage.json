@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-24",
+  "reviewedAt": "2026-11-30",
+  "sourceCheckedAt": "2026-11-30",
   "baseline": 6331,
   "added": 3948,
   "total": 10279,
@@ -4154,25 +4154,25 @@
     "scope": "Targeted gap review; not a completed comprehensive inventory refresh"
   },
   "latestDailyAudit": {
-    "date": "2026-11-24",
+    "date": "2026-11-30",
     "added": 0,
     "byRetailer": {},
-    "audit": "daily-source-check-2026-11-24.json",
-    "scope": "Priority-channel follow-up checked Amazon US, Walmart, Costco, TikTok Shop and Quince plus official news feeds; no qualifying catalog additions or distinct in-scope news event. The 23 November all-retailer audit remains the latest comprehensive review."
+    "audit": "monday-assortment-review-2026-11-30.json",
+    "scope": "Monday primary-source access review covered all 20 directory retailers and all seven insight areas. No qualifying catalog addition or distinct new news event was verified; category and pagination coverage remains partial."
   },
-  "dailyFollowupDate": "2026-11-24",
-  "countBasis": "10,269 canonical records retained after the 24 November 2026 priority-channel follow-up; no new records were added. Counts describe collected public listings, not complete retailer inventories.",
+  "dailyFollowupDate": "2026-11-30",
+  "countBasis": "10,279 canonical records retained after the 30 November 2026 Monday review; no new records were added. Counts describe collected public listings, not complete retailer inventories.",
   "latestMondayAudit": {
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "retailersAttempted": 20,
-    "retailerSourcesRetrievedOrPartial": 14,
-    "retailerSourcesBlockedOrRestricted": 6,
+    "retailerSourcesRetrievedOrPartial": 19,
+    "retailerSourcesBlockedOrRestricted": 1,
     "categoryRowsTracked": 320,
     "verifiedAdditions": 0,
     "officialAnnouncementEvents": 0,
     "coverageComplete": false,
-    "audit": "daily-source-check-2026-11-23.json",
-    "scope": "One retained public source attempted per retailer; only Ace tile cleaner retains a previously bounded 18-of-18 source scope. All other category/pagination coverage remains partial, blocked, location-dependent or not started."
+    "audit": "monday-assortment-review-2026-11-30.json",
+    "scope": "Current official category, promotion or exact-item routes were checked for all 20 retailers. Amazon exact-product access remained blocked; all other retailer scopes remain partial, location-dependent, seller-dependent or not exhaustively paginated. No new scope was declared complete."
   },
   "latestScopedFollowup": "selection-expansion-2026-11-25.json"
 }

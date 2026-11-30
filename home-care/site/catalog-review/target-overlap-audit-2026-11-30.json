@@ -1,0 +1,3218 @@
+{
+  "checkedAt": "2026-11-30",
+  "scope": "Continuation of the remaining visible brand and missing-brand/title Target.com and Target Plus overlap queue; not a complete audit.",
+  "requireClearance": false,
+  "canonicalCount": 10279,
+  "visibleBefore": 4257,
+  "visibleAfter": 4198,
+  "newBrandRules": 3,
+  "newItemRules": 0,
+  "newlyExcludedCount": 59,
+  "confirmedBrands": [
+    {
+      "brand": "Boardwalk",
+      "sourceUrl": "https://www.target.com/p/-/A-82754510",
+      "matchedIdentity": "Exact Target Plus Boardwalk utility-brush page plus Boardwalk-filtered Target cleaning pages",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "brand": "Viking",
+      "sourceUrl": "https://www.target.com/p/-/A-1002585036",
+      "matchedIdentity": "Exact Target Plus Viking microfiber cleaning-cloth page plus Viking-filtered Target car-cleaning pages",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "brand": "3M",
+      "sourceUrl": "https://www.target.com/b/3m-company/-/N-5vi55",
+      "matchedIdentity": "Target 3M Company brand page with 3M-branded home products; alias 3M Company",
+      "checkedAt": "2026-11-30"
+    }
+  ],
+  "confirmedItems": [],
+  "unresolvedChecks": [
+    {
+      "brand": "Simple Green",
+      "result": "Target search page was broad and did not expose a confirmed Simple Green-branded item in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Quickie",
+      "result": "Target search page returned alternative brands and no confirmed Quickie item; retained visible."
+    },
+    {
+      "brand": "Rug Doctor",
+      "result": "Target search results contained compatibility mentions and alternative carpet-cleaner brands, not a confirmed Rug Doctor offer; retained visible."
+    },
+    {
+      "brand": "Gonesh",
+      "result": "Target incense pages did not expose Gonesh in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Howard",
+      "result": "Search returned other wood-care brands without a confirmed Howard offer; retained visible."
+    },
+    {
+      "brand": "Superio Brand",
+      "result": "Retrieved Target results referred to unrelated Unique Wellness Superio Series; no brand match; retained visible."
+    },
+    {
+      "brand": "Venom Steel",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Betco",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    }
+  ],
+  "affectedRecords": [
+    {
+      "id": "HC-78ed6508b2d8",
+      "name": "Viking 24 in. L X 24 in. W Microfiber Car Drying Towel 1 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-24-in-l-x-24-in-w-microfiber-car-drying-towel-1-pk/p/8086674"
+    },
+    {
+      "id": "HC-f69867e90ee5",
+      "name": "Viking 24 in. L X 16 in. W Microfiber Cleaning Towel 3 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-24-in-l-x-16-in-w-microfiber-cleaning-towel-3-pk/p/8086677"
+    },
+    {
+      "id": "HC-d3bfe5912bda",
+      "name": "Viking Drying Towel",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-drying-towel/p/8138311"
+    },
+    {
+      "id": "HC-97b1254e35fe",
+      "name": "Viking Cleaning Towel 2 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-cleaning-towel-2-pk/p/8138808"
+    },
+    {
+      "id": "HC-da6f0e2e7305",
+      "name": "Viking Microfiber Applicator Pads 2 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-microfiber-applicator-pads-2-pk/p/8086684"
+    },
+    {
+      "id": "HC-7adcfba9ef8f",
+      "name": "Boardwalk 24 in. Cut End Cotton Mop Refill 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-24-in-cut-end-cotton-mop-refill-1-pk/p/1001692"
+    },
+    {
+      "id": "HC-fae89bb9cc8b",
+      "name": "Boardwalk Medium Looped Cotton/Synthetic Blend Mop Refill 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-medium-looped-cotton-synthetic-blend-mop-refill-1-pk/p/1021348"
+    },
+    {
+      "id": "HC-75dc310e06a7",
+      "name": "Boardwalk 60 in. Steel/Wood Mop Handle",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-60-in-steel-wood-mop-handle/p/1024172"
+    },
+    {
+      "id": "HC-46e9f9af2908",
+      "name": "Boardwalk Delicate, Light Duty Scouring Pad For All Purpose 9 in. L 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-delicate-light-duty-scouring-pad-for-all-purpose-9-in-l-1-pk/p/1024790"
+    },
+    {
+      "id": "HC-3ba55c869e06",
+      "name": "Boardwalk 36 in. Dust Cotton/Synthetic Blend Mop Refill 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-36-in-dust-cotton-synthetic-blend-mop-refill-1-pk/p/1023241"
+    },
+    {
+      "id": "HC-f1cfb963b782",
+      "name": "Boardwalk 32 oz Trigger Sprayer Replacement",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-32-oz-trigger-sprayer-replacement/p/1024765"
+    },
+    {
+      "id": "HC-e39ef408f63f",
+      "name": "3M Scotch Brite Heavy Duty Scrubbing Screen For Grill 5.5 in. L 20 pk",
+      "brand": "3M",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/3m-scotch-brite-heavy-duty-scrubbing-screen-for-grill-55-in-l-20-pk/p/1036449"
+    },
+    {
+      "id": "HC-8968f229d162",
+      "name": "Viking Foaming Soap Nozzle 1 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-foaming-soap-nozzle-1-pk/p/8086667"
+    },
+    {
+      "id": "HC-ed91687b04c9",
+      "name": "Boardwalk Wet Cotton Mop Refill 12 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-wet-cotton-mop-refill-12-pk/p/1024844"
+    },
+    {
+      "id": "HC-36f66ec61c2e",
+      "name": "Boardwalk 60 in. Aluminum/Plastic Mop Handle",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-60-in-aluminum-plastic-mop-handle/p/1023274"
+    },
+    {
+      "id": "HC-09be83b9929a",
+      "name": "Boardwalk 24 in. Dust Cotton/Synthetic Blend Mop Refill 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-24-in-dust-cotton-synthetic-blend-mop-refill-1-pk/p/1021378"
+    },
+    {
+      "id": "HC-984ca7364cce",
+      "name": "Boardwalk Multi-Fold Towels 250 sheet 1 ply 16 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-multi-fold-towels-250-sheet-1-ply-16-pk/p/1024842"
+    },
+    {
+      "id": "HC-0b2556ca51b4",
+      "name": "Boardwalk Medium Duty Scrubber Sponge For All Purpose 6-1/10 in. L 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-medium-duty-scrubber-sponge-for-all-purpose-6-1-10-in-l-1-pk/p/1024836"
+    },
+    {
+      "id": "HC-be399d5d7009",
+      "name": "Boardwalk Multi-Fold Towels 250 sheet 1 ply 16 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-multi-fold-towels-250-sheet-1-ply-16-pk/p/1024843"
+    },
+    {
+      "id": "HC-9a6407fde811",
+      "name": "Boardwalk Industrial 36 in. Dust Cotton Mop Refill 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-industrial-36-in-dust-cotton-mop-refill-1-pk/p/1021794"
+    },
+    {
+      "id": "HC-2aee2e74655d",
+      "name": "Boardwalk 32 oz Spray Bottle",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-32-oz-spray-bottle/p/1024066"
+    },
+    {
+      "id": "HC-e487ce2a5ad1",
+      "name": "Boardwalk Toilet Paper 12 Rolls 1 sheet 1000 ft.",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-toilet-paper-12-rolls-1-sheet-1000-ft/p/1024789"
+    },
+    {
+      "id": "HC-3c8976c211f8",
+      "name": "Boardwalk Medium Duty Scouring Pad For All Purpose 9 in. L 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-medium-duty-scouring-pad-for-all-purpose-9-in-l-1-pk/p/1024788"
+    },
+    {
+      "id": "HC-4c420508a8d0",
+      "name": "Boardwalk Pine Scent Dust Mop Treatment Liquid 18 oz",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-pine-scent-dust-mop-treatment-liquid-18-oz/p/1024796"
+    },
+    {
+      "id": "HC-361c208fb54a",
+      "name": "Boardwalk Paper Towels 85 sheet 2 ply 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-paper-towels-85-sheet-2-ply-1-pk/p/1017482"
+    },
+    {
+      "id": "HC-b743c6905f5f",
+      "name": "Boardwalk Heavy Duty Scouring Pad For All Purpose 9 in. L 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-heavy-duty-scouring-pad-for-all-purpose-9-in-l-1-pk/p/1024782"
+    },
+    {
+      "id": "HC-5724b94f9367",
+      "name": "Viking Microfiber Wash Mop 1 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-microfiber-wash-mop-1-pk/p/8064883"
+    },
+    {
+      "id": "HC-ca1e09ca5d4f",
+      "name": "Viking 17 in. L X 14 in. W Cotton Terry Towels 3 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-17-in-l-x-14-in-w-cotton-terry-towels-3-pk/p/8065104"
+    },
+    {
+      "id": "HC-70d476d10a1e",
+      "name": "Viking 24 in. L X 24 in. W Microfiber Car Drying Towel 1 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-24-in-l-x-24-in-w-microfiber-car-drying-towel-1-pk/p/8065039"
+    },
+    {
+      "id": "HC-233f6261dcfa",
+      "name": "Viking Leather Chamois 1 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-leather-chamois-1-pk/p/8064909"
+    },
+    {
+      "id": "HC-914ad9a72177",
+      "name": "Boardwalk Multifold 1-Ply Natural Paper Towels 16 pks., 250 towels/pk.",
+      "brand": "",
+      "retailer": "Sam’s Club",
+      "url": "https://www.samsclub.com/ip/Boardwalk-Multifold-1-Ply-Natural-Paper-Towels-16-pks-250-towels-pk/13715971936"
+    },
+    {
+      "id": "HC-59e90dfd7b2c",
+      "name": "Viking 16 in. L X 16 in. W Microfiber Towel 8 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-16-in-l-x-16-in-w-microfiber-towel-8-pk/p/8064941"
+    },
+    {
+      "id": "HC-483e15894c30",
+      "name": "Viking Microfiber Applicator Pads 2 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-microfiber-applicator-pads-2-pk/p/8064818"
+    },
+    {
+      "id": "HC-0c2dc82e64c5",
+      "name": "Viking 16 in. L X 12 in. W Microfiber Auto Cleaning Cloth 24 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-16-in-l-x-12-in-w-microfiber-auto-cleaning-cloth-24-pk/p/8064917"
+    },
+    {
+      "id": "HC-ae632fc40834",
+      "name": "Viking Microfiber Cleaning Cloth 10 in. W X 10 in. L 2 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-microfiber-cleaning-cloth-10-in-w-x-10-in-l-2-pk/p/8094733"
+    },
+    {
+      "id": "HC-94bf30e07979",
+      "name": "3M Scotchgard No Scent Carpet and Rug Cleaner 14 oz Foam",
+      "brand": "3M",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/3m-scotchgard-no-scent-carpet-and-rug-cleaner-14-oz-foam/p/11957"
+    },
+    {
+      "id": "HC-502e9f5b9570",
+      "name": "Viking 16 in. L X 12 in. W Microfiber Auto Cleaning Cloth 12 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-16-in-l-x-12-in-w-microfiber-auto-cleaning-cloth-12-pk/p/8064925"
+    },
+    {
+      "id": "HC-f0fa9e7c58df",
+      "name": "3M Heavy Duty Sponge For Commercial 7.5 in. L 1 pk",
+      "brand": "3M",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/3m-heavy-duty-sponge-for-commercial-75-in-l-1-pk/p/1900026"
+    },
+    {
+      "id": "HC-72935ebb173b",
+      "name": "Boardwalk 60 in. Metal/Wood Broom Handle",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-60-in-metal-wood-broom-handle/p/1024166"
+    },
+    {
+      "id": "HC-065769ba086f",
+      "name": "Boardwalk 60 in. Fiberglass/Nylon Plastic Broom Handle",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-60-in-fiberglass-nylon-plastic-broom-handle/p/1023745"
+    },
+    {
+      "id": "HC-426547979b4c",
+      "name": "Boardwalk Medium Wet Cotton/Synthetic Blend Mop Refill 1 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-medium-wet-cotton-synthetic-blend-mop-refill-1-pk/p/1021577"
+    },
+    {
+      "id": "HC-807fe66cd0f0",
+      "name": "Boardwalk Vinyl Cleaning Gloves L Clear 100 pk",
+      "brand": "Boardwalk",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-vinyl-cleaning-gloves-l-clear-100-pk/p/7013629"
+    },
+    {
+      "id": "HC-6f5e2ab885e2",
+      "name": "Viking 9.5 in. L X 4 in. W Chenille Sponge 1 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-95-in-l-x-4-in-w-chenille-sponge-1-pk/p/8065138"
+    },
+    {
+      "id": "HC-617cb88fecee",
+      "name": "Viking 10 in. L X 8 in. W Microfiber Wash Mitt 1 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-10-in-l-x-8-in-w-microfiber-wash-mitt-1-pk/p/8065518"
+    },
+    {
+      "id": "HC-2a237f12084c",
+      "name": "Viking 16 in. L X 12 in. W Microfiber Towel 2 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-16-in-l-x-12-in-w-microfiber-towel-2-pk/p/8065054"
+    },
+    {
+      "id": "HC-f8841d55db9b",
+      "name": "Viking 8.6 in. L X 4.7 in. W Foam Sponge 1 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-86-in-l-x-47-in-w-foam-sponge-1-pk/p/8065120"
+    },
+    {
+      "id": "HC-f7048e947756",
+      "name": "Viking 16 in. L X 12 in. W Microfiber Auto Cleaning Cloth 3 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-16-in-l-x-12-in-w-microfiber-auto-cleaning-cloth-3-pk/p/8065021"
+    },
+    {
+      "id": "HC-4941bd735def",
+      "name": "3M Synthetic Fibers Medium Duty Scrubbing Pad For Multi-Purpose 9 in. L 20 pk",
+      "brand": "3M",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/3m-synthetic-fibers-medium-duty-scrubbing-pad-for-multi-purpose-9-in-l-20-pk/p/1085067"
+    },
+    {
+      "id": "HC-df1cff05f479",
+      "name": "3M Scotch-Brite Non-Scratch Shower Scrubber Refill For Bath and Tile 1 pk",
+      "brand": "3M",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/3m-scotch-brite-non-scratch-shower-scrubber-refill-for-bath-and-tile-1-pk/p/1002575"
+    },
+    {
+      "id": "HC-436381ec06e9",
+      "name": "3M Scotch-Brite Non-Scratch Scrubber For Bath and Tile 1 pk",
+      "brand": "3M",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/3m-scotch-brite-non-scratch-scrubber-for-bath-and-tile-1-pk/p/1002633"
+    },
+    {
+      "id": "HC-6709995d6d61",
+      "name": "3M Scotch-Brite Non-Scratch Shower Scrubber For Bath and Tile 1 pk",
+      "brand": "3M",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/3m-scotch-brite-non-scratch-shower-scrubber-for-bath-and-tile-1-pk/p/1363621"
+    },
+    {
+      "id": "HC-98e8865741a2",
+      "name": "3M Scotchgard No Scent Water and Sun Shield 10.5 oz Spray",
+      "brand": "3M",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/3m-scotchgard-no-scent-water-and-sun-shield-105-oz-spray/p/8038148"
+    },
+    {
+      "id": "HC-07848d573406",
+      "name": "Viking 10 in. L X 8 in. W Chenille Wash Mitt 1 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-10-in-l-x-8-in-w-chenille-wash-mitt-1-pk/p/8065476"
+    },
+    {
+      "id": "HC-59e0d92ddebd",
+      "name": "3M Scotch-Brite Non-Scratch Sponge Wand For Glass Cooktop 3 pc",
+      "brand": "3M",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/3m-scotch-brite-non-scratch-sponge-wand-for-glass-cooktop-3-pc/p/1003794"
+    },
+    {
+      "id": "HC-5f4cfde6957e",
+      "name": "Viking 36 in. L X 28 in. W Microfiber Drying Towel 1 pk",
+      "brand": "Viking",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/viking-36-in-l-x-28-in-w-microfiber-drying-towel-1-pk/p/8094890"
+    },
+    {
+      "id": "HC-6bd804b65f14",
+      "name": "Boardwalk 2 gal Clear Food Storage Bag 1 pk",
+      "brand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-2-gal-clear-food-storage-bag-1-pk/p/6025320"
+    },
+    {
+      "id": "HC-0d613cf375f8",
+      "name": "Boardwalk 1 gal Clear Food Storage Bag 1 pk",
+      "brand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-1-gal-clear-food-storage-bag-1-pk/p/6025317"
+    },
+    {
+      "id": "HC-c5d925054242",
+      "name": "Boardwalk 1 qt Clear Food Storage Bag 1 pk",
+      "brand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-1-qt-clear-food-storage-bag-1-pk/p/6025327"
+    },
+    {
+      "id": "HC-4781a71d5956",
+      "name": "Boardwalk Clear Food Storage Bag 1 pk",
+      "brand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/boardwalk-clear-food-storage-bag-1-pk/p/6025324"
+    }
+  ],
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1664,
+      "visibleAfter": 1606,
+      "newlyExcluded": 58
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 215,
+      "visibleAfter": 215,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 74,
+      "visibleAfter": 74,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 83,
+      "visibleAfter": 83,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 54,
+      "visibleAfter": 54,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 42,
+      "visibleAfter": 42,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 415,
+      "visibleAfter": 415,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 198,
+      "visibleAfter": 197,
+      "newlyExcluded": 1
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 950,
+      "visibleBefore": 793,
+      "visibleAfter": 793,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 429,
+      "visibleAfter": 429,
+      "newlyExcluded": 0
+    }
+  ],
+  "remainingQueue": {
+    "visibleBrandLabels": 647,
+    "recordsWithoutUsableBrand": 1978,
+    "note": "Visibility is not proof of absence from Target. Search silence was not used as clearance."
+  },
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1978
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Member's Mark",
+      "count": 98
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Ace",
+      "count": 81
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Garden Works",
+      "count": 40
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "Quickie",
+      "count": 20
+    },
+    {
+      "brand": "X3",
+      "count": 17
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Harper",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Contek",
+      "count": 11
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Kirkland Signature",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    },
+    {
+      "brand": "Iron-Hold",
+      "count": 7
+    },
+    {
+      "brand": "KHKFY",
+      "count": 7
+    },
+    {
+      "brand": "Lola",
+      "count": 7
+    },
+    {
+      "brand": "Mean Green",
+      "count": 7
+    },
+    {
+      "brand": "Miele",
+      "count": 7
+    },
+    {
+      "brand": "Multi-Clean",
+      "count": 7
+    },
+    {
+      "brand": "Paint USA",
+      "count": 7
+    },
+    {
+      "brand": "Publix",
+      "count": 7
+    },
+    {
+      "brand": "Schroeder & Tremayne",
+      "count": 7
+    },
+    {
+      "brand": "Seller not verified",
+      "count": 7
+    },
+    {
+      "brand": "Trewax",
+      "count": 7
+    },
+    {
+      "brand": "Universal Candle Company",
+      "count": 7
+    },
+    {
+      "brand": "Vanity Fair",
+      "count": 7
+    },
+    {
+      "brand": "Blowze Tissues",
+      "count": 6
+    },
+    {
+      "brand": "Coghlan's",
+      "count": 6
+    },
+    {
+      "brand": "Diamond Visions",
+      "count": 6
+    },
+    {
+      "brand": "Grease Beast",
+      "count": 6
+    },
+    {
+      "brand": "H-E-B",
+      "count": 6
+    },
+    {
+      "brand": "Home Armor",
+      "count": 6
+    },
+    {
+      "brand": "IronOut",
+      "count": 6
+    },
+    {
+      "brand": "Kay Dee",
+      "count": 6
+    },
+    {
+      "brand": "Minwax",
+      "count": 6
+    },
+    {
+      "brand": "Moldex",
+      "count": 6
+    },
+    {
+      "brand": "Suavitel",
+      "count": 6
+    },
+    {
+      "brand": "Super Clean",
+      "count": 6
+    },
+    {
+      "brand": "SuperTuff",
+      "count": 6
+    },
+    {
+      "brand": "Anqtovp",
+      "count": 5
+    },
+    {
+      "brand": "ATTITUDE",
+      "count": 5
+    },
+    {
+      "brand": "Azuna",
+      "count": 5
+    },
+    {
+      "brand": "Bio-Clean",
+      "count": 5
+    },
+    {
+      "brand": "Bring It On",
+      "count": 5
+    },
+    {
+      "brand": "Clean Shower",
+      "count": 5
+    },
+    {
+      "brand": "Drill Brush",
+      "count": 5
+    },
+    {
+      "brand": "Endust",
+      "count": 5
+    },
+    {
+      "brand": "Gel-Gloss",
+      "count": 5
+    },
+    {
+      "brand": "Joy",
+      "count": 5
+    },
+    {
+      "brand": "Kaboom",
+      "count": 5
+    },
+    {
+      "brand": "KAF Home",
+      "count": 5
+    },
+    {
+      "brand": "Ocean Recycled",
+      "count": 5
+    },
+    {
+      "brand": "Parker & Bailey",
+      "count": 5
+    },
+    {
+      "brand": "Schmutzhaken",
+      "count": 5
+    },
+    {
+      "brand": "Simple Truth",
+      "count": 5
+    },
+    {
+      "brand": "SmartRags",
+      "count": 5
+    },
+    {
+      "brand": "Sof Sole",
+      "count": 5
+    },
+    {
+      "brand": "Spectrum",
+      "count": 5
+    },
+    {
+      "brand": "Walgreens",
+      "count": 5
+    },
+    {
+      "brand": "Whink",
+      "count": 5
+    },
+    {
+      "brand": "365 by Whole Foods Market",
+      "count": 4
+    },
+    {
+      "brand": "Amiluo",
+      "count": 4
+    },
+    {
+      "brand": "Arrow Home Products",
+      "count": 4
+    },
+    {
+      "brand": "Aunt Fannie's",
+      "count": 4
+    },
+    {
+      "brand": "Behrens",
+      "count": 4
+    },
+    {
+      "brand": "Benjamin Moore",
+      "count": 4
+    },
+    {
+      "brand": "Bon Ami",
+      "count": 4
+    },
+    {
+      "brand": "Bowl Fresh",
+      "count": 4
+    },
+    {
+      "brand": "Caboo",
+      "count": 4
+    },
+    {
+      "brand": "Camco",
+      "count": 4
+    },
+    {
+      "brand": "Capture",
+      "count": 4
+    },
+    {
+      "brand": "Carpet Fresh",
+      "count": 4
+    },
+    {
+      "brand": "Core Kitchen",
+      "count": 4
+    },
+    {
+      "brand": "CRC",
+      "count": 4
+    },
+    {
+      "brand": "CVS",
+      "count": 4
+    },
+    {
+      "brand": "DishFish",
+      "count": 4
+    },
+    {
+      "brand": "Dreame",
+      "count": 4
+    },
+    {
+      "brand": "EZ Smart",
+      "count": 4
+    },
+    {
+      "brand": "Formula 409",
+      "count": 4
+    },
+    {
+      "brand": "Handee Pockets",
+      "count": 4
+    },
+    {
+      "brand": "Holloway House",
+      "count": 4
+    },
+    {
+      "brand": "Household Essentials",
+      "count": 4
+    },
+    {
+      "brand": "Kroger",
+      "count": 4
+    },
+    {
+      "brand": "Linzer",
+      "count": 4
+    },
+    {
+      "brand": "Lodge",
+      "count": 4
+    },
+    {
+      "brand": "Marshalltown",
+      "count": 4
+    },
+    {
+      "brand": "Miracle Mist",
+      "count": 4
+    },
+    {
+      "brand": "Pine Glo",
+      "count": 4
+    },
+    {
+      "brand": "Premier",
+      "count": 4
+    },
+    {
+      "brand": "QEP",
+      "count": 4
+    },
+    {
+      "brand": "Rain-X",
+      "count": 4
+    },
+    {
+      "brand": "Safely",
+      "count": 4
+    },
+    {
+      "brand": "Savogran",
+      "count": 4
+    },
+    {
+      "brand": "Sheila Shine",
+      "count": 4
+    },
+    {
+      "brand": "SKILCRAFT",
+      "count": 4
+    },
+    {
+      "brand": "Spic and Span",
+      "count": 4
+    },
+    {
+      "brand": "ToolBox",
+      "count": 4
+    },
+    {
+      "brand": "Trashrac",
+      "count": 4
+    },
+    {
+      "brand": "Tuscany Candle",
+      "count": 4
+    },
+    {
+      "brand": "Unbranded",
+      "count": 4
+    },
+    {
+      "brand": "US Pumice",
+      "count": 4
+    },
+    {
+      "brand": "Web",
+      "count": 4
+    },
+    {
+      "brand": "Weber",
+      "count": 4
+    },
+    {
+      "brand": "A-Maz",
+      "count": 3
+    },
+    {
+      "brand": "AC-Safe",
+      "count": 3
+    },
+    {
+      "brand": "AirWorks",
+      "count": 3
+    },
+    {
+      "brand": "AL-NEW",
+      "count": 3
+    },
+    {
+      "brand": "BALECO INC",
+      "count": 3
+    },
+    {
+      "brand": "BATTEN INDUSTRIES INC",
+      "count": 3
+    },
+    {
+      "brand": "Better Living",
+      "count": 3
+    },
+    {
+      "brand": "BioSafe",
+      "count": 3
+    },
+    {
+      "brand": "Blow Off",
+      "count": 3
+    },
+    {
+      "brand": "Blue Ribbon",
+      "count": 3
+    },
+    {
+      "brand": "BugMD",
+      "count": 3
+    },
+    {
+      "brand": "Capri Essentials",
+      "count": 3
+    },
+    {
+      "brand": "CE Tools",
+      "count": 3
+    },
+    {
+      "brand": "Challenger",
+      "count": 3
+    },
+    {
+      "brand": "Charlie's Soap",
+      "count": 3
+    },
+    {
+      "brand": "Chemical Guys",
+      "count": 3
+    },
+    {
+      "brand": "Citrusafe",
+      "count": 3
+    },
+    {
+      "brand": "Cleancult",
+      "count": 3
+    },
+    {
+      "brand": "Cloralen",
+      "count": 3
+    },
+    {
+      "brand": "Cordova",
+      "count": 3
+    },
+    {
+      "brand": "EdFred",
+      "count": 3
+    },
+    {
+      "brand": "Field & Future",
+      "count": 3
+    },
+    {
+      "brand": "Fluidmaster",
+      "count": 3
+    },
+    {
+      "brand": "Folex",
+      "count": 3
+    },
+    {
+      "brand": "FRESHWARE",
+      "count": 3
+    },
+    {
+      "brand": "Fulton",
+      "count": 3
+    },
+    {
+      "brand": "Fuzzy Wuzzy",
+      "count": 3
+    },
+    {
+      "brand": "Glisten",
+      "count": 3
+    },
+    {
+      "brand": "Good & Clean",
+      "count": 3
+    },
+    {
+      "brand": "Goof Off",
+      "count": 3
+    },
+    {
+      "brand": "Grease Monkey",
+      "count": 3
+    },
+    {
+      "brand": "Highmark",
+      "count": 3
+    },
+    {
+      "brand": "Home Plus",
+      "count": 3
+    },
+    {
+      "brand": "Instant Power",
+      "count": 3
+    },
+    {
+      "brand": "Intex",
+      "count": 3
+    },
+    {
+      "brand": "Joyward",
+      "count": 3
+    },
+    {
+      "brand": "Karat",
+      "count": 3
+    },
+    {
+      "brand": "Kidsjoy",
+      "count": 3
+    },
+    {
+      "brand": "Lexol",
+      "count": 3
+    },
+    {
+      "brand": "Mallory",
+      "count": 3
+    },
+    {
+      "brand": "Modern Monkey",
+      "count": 3
+    },
+    {
+      "brand": "Mu Kitchen",
+      "count": 3
+    },
+    {
+      "brand": "Narwal",
+      "count": 3
+    },
+    {
+      "brand": "NatureZway",
+      "count": 3
+    },
+    {
+      "brand": "Old English",
+      "count": 3
+    },
+    {
+      "brand": "Pinalen",
+      "count": 3
+    },
+    {
+      "brand": "Puracy",
+      "count": 3
+    },
+    {
+      "brand": "Purdy",
+      "count": 3
+    },
+    {
+      "brand": "R&W Co.",
+      "count": 3
+    },
+    {
+      "brand": "Rebel Green",
+      "count": 3
+    },
+    {
+      "brand": "Reynera",
+      "count": 3
+    },
+    {
+      "brand": "Rock Doctor",
+      "count": 3
+    },
+    {
+      "brand": "Scotts",
+      "count": 3
+    },
+    {
+      "brand": "Solo",
+      "count": 3
+    },
+    {
+      "brand": "SP",
+      "count": 3
+    },
+    {
+      "brand": "Stone Care",
+      "count": 3
+    },
+    {
+      "brand": "Sttelli",
+      "count": 3
+    },
+    {
+      "brand": "Superior Wiping Rags",
+      "count": 3
+    },
+    {
+      "brand": "Swag Pacific",
+      "count": 3
+    },
+    {
+      "brand": "Tru Earth",
+      "count": 3
+    },
+    {
+      "brand": "True Blues",
+      "count": 3
+    },
+    {
+      "brand": "Twinkle",
+      "count": 3
+    },
+    {
+      "brand": "Umbra",
+      "count": 3
+    },
+    {
+      "brand": "White Ox",
+      "count": 3
+    },
+    {
+      "brand": "Wright's",
+      "count": 3
+    },
+    {
+      "brand": "2000 Flushes",
+      "count": 2
+    },
+    {
+      "brand": "Adrinfly",
+      "count": 2
+    },
+    {
+      "brand": "Air Innovations",
+      "count": 2
+    },
+    {
+      "brand": "American Hydro Systems",
+      "count": 2
+    },
+    {
+      "brand": "Armstrong",
+      "count": 2
+    },
+    {
+      "brand": "Arocep",
+      "count": 2
+    },
+    {
+      "brand": "Bell + Howell",
+      "count": 2
+    },
+    {
+      "brand": "Beyond",
+      "count": 2
+    },
+    {
+      "brand": "BIMZUC",
+      "count": 2
+    },
+    {
+      "brand": "Black",
+      "count": 2
+    },
+    {
+      "brand": "Blue Monster",
+      "count": 2
+    },
+    {
+      "brand": "Brasso",
+      "count": 2
+    },
+    {
+      "brand": "Brite & Clean",
+      "count": 2
+    },
+    {
+      "brand": "Camp Chef",
+      "count": 2
+    },
+    {
+      "brand": "Cape Cod",
+      "count": 2
+    },
+    {
+      "brand": "Cerama Bryte",
+      "count": 2
+    },
+    {
+      "brand": "Chore Boy",
+      "count": 2
+    },
+    {
+      "brand": "Clipper Mill",
+      "count": 2
+    },
+    {
+      "brand": "CLNEZ",
+      "count": 2
+    },
+    {
+      "brand": "Color Scents",
+      "count": 2
+    },
+    {
+      "brand": "Custom Building Products",
+      "count": 2
+    },
+    {
+      "brand": "d-CON",
+      "count": 2
+    },
+    {
+      "brand": "Dirt Devil",
+      "count": 2
+    },
+    {
+      "brand": "Dirty Labs",
+      "count": 2
+    },
+    {
+      "brand": "DR JACOBS NATURALS LLC",
+      "count": 2
+    },
+    {
+      "brand": "Dripless",
+      "count": 2
+    },
+    {
+      "brand": "Dropps",
+      "count": 2
+    },
+    {
+      "brand": "EarthSential",
+      "count": 2
+    },
+    {
+      "brand": "EBCO",
+      "count": 2
+    },
+    {
+      "brand": "Evapo-Rust",
+      "count": 2
+    },
+    {
+      "brand": "Evri",
+      "count": 2
+    },
+    {
+      "brand": "Fresquito",
+      "count": 2
+    },
+    {
+      "brand": "Furemover",
+      "count": 2
+    },
+    {
+      "brand": "Gear Hugger",
+      "count": 2
+    },
+    {
+      "brand": "General",
+      "count": 2
+    },
+    {
+      "brand": "GoFish",
+      "count": 2
+    },
+    {
+      "brand": "Gonzo",
+      "count": 2
+    },
+    {
+      "brand": "Greased Lightning",
+      "count": 2
+    },
+    {
+      "brand": "Green Ox",
+      "count": 2
+    },
+    {
+      "brand": "Harold Import",
+      "count": 2
+    },
+    {
+      "brand": "Homax",
+      "count": 2
+    },
+    {
+      "brand": "Hoofun",
+      "count": 2
+    },
+    {
+      "brand": "Hurricane",
+      "count": 2
+    },
+    {
+      "brand": "HydraPeak",
+      "count": 2
+    },
+    {
+      "brand": "Imperial",
+      "count": 2
+    },
+    {
+      "brand": "Invisible Shield",
+      "count": 2
+    },
+    {
+      "brand": "Joysuds",
+      "count": 2
+    },
+    {
+      "brand": "Kloc",
+      "count": 2
+    },
+    {
+      "brand": "LAIFUCAM",
+      "count": 2
+    },
+    {
+      "brand": "Leafy",
+      "count": 2
+    },
+    {
+      "brand": "Lime-A-Way",
+      "count": 2
+    },
+    {
+      "brand": "Loctite",
+      "count": 2
+    },
+    {
+      "brand": "Lunchskins",
+      "count": 2
+    },
+    {
+      "brand": "Magic",
+      "count": 2
+    },
+    {
+      "brand": "MicroGold",
+      "count": 2
+    },
+    {
+      "brand": "Miller",
+      "count": 2
+    },
+    {
+      "brand": "Milsek",
+      "count": 2
+    },
+    {
+      "brand": "Mint-X",
+      "count": 2
+    },
+    {
+      "brand": "Miss Mouth's",
+      "count": 2
+    },
+    {
+      "brand": "MomRemedy",
+      "count": 2
+    },
+    {
+      "brand": "Monarch Brands",
+      "count": 2
+    },
+    {
+      "brand": "Mop & Glo",
+      "count": 2
+    },
+    {
+      "brand": "Mr. Leather",
+      "count": 2
+    },
+    {
+      "brand": "Nature's Air Sponge",
+      "count": 2
+    },
+    {
+      "brand": "Noramco",
+      "count": 2
+    },
+    {
+      "brand": "Nouvelle Legende",
+      "count": 2
+    },
+    {
+      "brand": "Nuvera",
+      "count": 2
+    },
+    {
+      "brand": "Ortho",
+      "count": 2
+    },
+    {
+      "brand": "Package Free",
+      "count": 2
+    },
+    {
+      "brand": "Pantry Mate",
+      "count": 2
+    },
+    {
+      "brand": "Party Essentials",
+      "count": 2
+    },
+    {
+      "brand": "Performance Tool",
+      "count": 2
+    },
+    {
+      "brand": "Polder",
+      "count": 2
+    },
+    {
+      "brand": "Protospheric",
+      "count": 2
+    },
+    {
+      "brand": "Purell",
+      "count": 2
+    },
+    {
+      "brand": "Range Kleen",
+      "count": 2
+    },
+    {
+      "brand": "Repurpose",
+      "count": 2
+    },
+    {
+      "brand": "RiteSize",
+      "count": 2
+    },
+    {
+      "brand": "Ritz",
+      "count": 2
+    },
+    {
+      "brand": "Rooto",
+      "count": 2
+    },
+    {
+      "brand": "S.O.S",
+      "count": 2
+    },
+    {
+      "brand": "SANI 360",
+      "count": 2
+    },
+    {
+      "brand": "Santeen",
+      "count": 2
+    },
+    {
+      "brand": "Saran",
+      "count": 2
+    },
+    {
+      "brand": "Scentiment",
+      "count": 2
+    },
+    {
+      "brand": "Screen Magic",
+      "count": 2
+    },
+    {
+      "brand": "Scrubit",
+      "count": 2
+    },
+    {
+      "brand": "Shawshank LEDz",
+      "count": 2
+    },
+    {
+      "brand": "Siege",
+      "count": 2
+    },
+    {
+      "brand": "Skoy",
+      "count": 2
+    },
+    {
+      "brand": "Solutions HOCL",
+      "count": 2
+    },
+    {
+      "brand": "The Absorber",
+      "count": 2
+    },
+    {
+      "brand": "The Flex Pail",
+      "count": 2
+    },
+    {
+      "brand": "THE TURKISH TOWEL COMPANY",
+      "count": 2
+    },
+    {
+      "brand": "Traeger",
+      "count": 2
+    },
+    {
+      "brand": "Ty-D-Bol",
+      "count": 2
+    },
+    {
+      "brand": "UST Brands",
+      "count": 2
+    },
+    {
+      "brand": "WDX Home",
+      "count": 2
+    },
+    {
+      "brand": "WeatherTech",
+      "count": 2
+    },
+    {
+      "brand": "WHIP IT INVENTIONS INC",
+      "count": 2
+    },
+    {
+      "brand": "Windsoft",
+      "count": 2
+    },
+    {
+      "brand": "World Centric",
+      "count": 2
+    },
+    {
+      "brand": "WypAll",
+      "count": 2
+    },
+    {
+      "brand": "Zenna Home",
+      "count": 2
+    },
+    {
+      "brand": "Zwipes",
+      "count": 2
+    },
+    {
+      "brand": "303",
+      "count": 1
+    },
+    {
+      "brand": "9 Elements",
+      "count": 1
+    },
+    {
+      "brand": "A/C Pro",
+      "count": 1
+    },
+    {
+      "brand": "Abracadabra",
+      "count": 1
+    },
+    {
+      "brand": "Acme",
+      "count": 1
+    },
+    {
+      "brand": "Air-Scent",
+      "count": 1
+    },
+    {
+      "brand": "airBoss",
+      "count": 1
+    },
+    {
+      "brand": "AIRROBO",
+      "count": 1
+    },
+    {
+      "brand": "AJM Packaging Corporation",
+      "count": 1
+    },
+    {
+      "brand": "All-Clad",
+      "count": 1
+    },
+    {
+      "brand": "Aoibox",
+      "count": 1
+    },
+    {
+      "brand": "Arenviy",
+      "count": 1
+    },
+    {
+      "brand": "As Seen On Tv",
+      "count": 1
+    },
+    {
+      "brand": "Atsko",
+      "count": 1
+    },
+    {
+      "brand": "AutoShow",
+      "count": 1
+    },
+    {
+      "brand": "AYNUUY",
+      "count": 1
+    },
+    {
+      "brand": "B2Z",
+      "count": 1
+    },
+    {
+      "brand": "Bayer",
+      "count": 1
+    },
+    {
+      "brand": "Bee's Wrap",
+      "count": 1
+    },
+    {
+      "brand": "BEIS BOOM FIVE",
+      "count": 1
+    },
+    {
+      "brand": "BEIS BOOM ONE",
+      "count": 1
+    },
+    {
+      "brand": "BestAir",
+      "count": 1
+    },
+    {
+      "brand": "BESTSTAR",
+      "count": 1
+    },
+    {
+      "brand": "BESTVIP",
+      "count": 1
+    },
+    {
+      "brand": "Better Life",
+      "count": 1
+    },
+    {
+      "brand": "Big Roll",
+      "count": 1
+    },
+    {
+      "brand": "Biokleen",
+      "count": 1
+    },
+    {
+      "brand": "Birchwood Casey",
+      "count": 1
+    },
+    {
+      "brand": "Blade Maid",
+      "count": 1
+    },
+    {
+      "brand": "Blazing LEDz",
+      "count": 1
+    },
+    {
+      "brand": "Blue Bubble",
+      "count": 1
+    },
+    {
+      "brand": "Blue Ox",
+      "count": 1
+    },
+    {
+      "brand": "Boulder Clean",
+      "count": 1
+    },
+    {
+      "brand": "BPAWA",
+      "count": 1
+    },
+    {
+      "brand": "BriteWipes",
+      "count": 1
+    },
+    {
+      "brand": "Bruce",
+      "count": 1
+    },
+    {
+      "brand": "Brute",
+      "count": 1
+    },
+    {
+      "brand": "Bryson",
+      "count": 1
+    },
+    {
+      "brand": "Buffalo",
+      "count": 1
+    },
+    {
+      "brand": "BuggyBands",
+      "count": 1
+    },
+    {
+      "brand": "Cabot",
+      "count": 1
+    },
+    {
+      "brand": "CAF EXIMO",
+      "count": 1
+    },
+    {
+      "brand": "Caro Home",
+      "count": 1
+    },
+    {
+      "brand": "Carpet CPR",
+      "count": 1
+    },
+    {
+      "brand": "Catchmaster",
+      "count": 1
+    },
+    {
+      "brand": "Chronic Wipeout",
+      "count": 1
+    },
+    {
+      "brand": "Chryslara",
+      "count": 1
+    },
+    {
+      "brand": "CLC",
+      "count": 1
+    },
+    {
+      "brand": "Clean Revolution",
+      "count": 1
+    },
+    {
+      "brand": "Clean Works",
+      "count": 1
+    },
+    {
+      "brand": "cleanan",
+      "count": 1
+    },
+    {
+      "brand": "CleanBoss",
+      "count": 1
+    },
+    {
+      "brand": "CLEARWARE",
+      "count": 1
+    },
+    {
+      "brand": "CM SCRUBBER",
+      "count": 1
+    },
+    {
+      "brand": "Cobra",
+      "count": 1
+    },
+    {
+      "brand": "Compostic",
+      "count": 1
+    },
+    {
+      "brand": "Contractor's Choice",
+      "count": 1
+    },
+    {
+      "brand": "Corona",
+      "count": 1
+    },
+    {
+      "brand": "CrossWave",
+      "count": 1
+    },
+    {
+      "brand": "Ctosree",
+      "count": 1
+    },
+    {
+      "brand": "Cuisipro",
+      "count": 1
+    },
+    {
+      "brand": "Curad",
+      "count": 1
+    },
+    {
+      "brand": "CYIKE",
+      "count": 1
+    },
+    {
+      "brand": "D-Lead",
+      "count": 1
+    },
+    {
+      "brand": "Danco",
+      "count": 1
+    },
+    {
+      "brand": "DCT",
+      "count": 1
+    },
+    {
+      "brand": "DeVault Enterprises",
+      "count": 1
+    },
+    {
+      "brand": "Diamond",
+      "count": 1
+    },
+    {
+      "brand": "Drainbo",
+      "count": 1
+    },
+    {
+      "brand": "Dremel",
+      "count": 1
+    },
+    {
+      "brand": "Duro-Cel",
+      "count": 1
+    },
+    {
+      "brand": "Dust Off",
+      "count": 1
+    },
+    {
+      "brand": "Eagle One",
+      "count": 1
+    },
+    {
+      "brand": "EarthStone",
+      "count": 1
+    },
+    {
+      "brand": "Easy Clean",
+      "count": 1
+    },
+    {
+      "brand": "Eccolo",
+      "count": 1
+    },
+    {
+      "brand": "Eco-Products",
+      "count": 1
+    },
+    {
+      "brand": "ECOLipak",
+      "count": 1
+    },
+    {
+      "brand": "EcoVenger",
+      "count": 1
+    },
+    {
+      "brand": "El Arroyo",
+      "count": 1
+    },
+    {
+      "brand": "Eliminate",
+      "count": 1
+    },
+    {
+      "brand": "ESSENDANT CO",
+      "count": 1
+    },
+    {
+      "brand": "Essentials",
+      "count": 1
+    },
+    {
+      "brand": "Etokfoks",
+      "count": 1
+    },
+    {
+      "brand": "ETSUS",
+      "count": 1
+    },
+    {
+      "brand": "Euroscrubby",
+      "count": 1
+    },
+    {
+      "brand": "EUROW AND O REILLY CORP",
+      "count": 1
+    },
+    {
+      "brand": "EVERGRACE HOME INC",
+      "count": 1
+    },
+    {
+      "brand": "Faultless",
+      "count": 1
+    },
+    {
+      "brand": "Fengjie",
+      "count": 1
+    },
+    {
+      "brand": "Fiebing's",
+      "count": 1
+    },
+    {
+      "brand": "Field & Future by H-E-B",
+      "count": 1
+    },
+    {
+      "brand": "Final Touch",
+      "count": 1
+    },
+    {
+      "brand": "Fiora",
+      "count": 1
+    },
+    {
+      "brand": "First Aid Only",
+      "count": 1
+    },
+    {
+      "brand": "Flex Pail",
+      "count": 1
+    },
+    {
+      "brand": "Flood",
+      "count": 1
+    },
+    {
+      "brand": "Fluid Film",
+      "count": 1
+    },
+    {
+      "brand": "FoodSaver",
+      "count": 1
+    },
+    {
+      "brand": "Fourluoo",
+      "count": 1
+    },
+    {
+      "brand": "Frost King",
+      "count": 1
+    },
+    {
+      "brand": "FunkAway",
+      "count": 1
+    },
+    {
+      "brand": "furMe",
+      "count": 1
+    },
+    {
+      "brand": "Fuvuan",
+      "count": 1
+    },
+    {
+      "brand": "Garden Genius",
+      "count": 1
+    },
+    {
+      "brand": "Gardner Bender",
+      "count": 1
+    },
+    {
+      "brand": "Gentle Planet",
+      "count": 1
+    },
+    {
+      "brand": "GEORGIA PACIFIC (.COM)",
+      "count": 1
+    },
+    {
+      "brand": "GEORGIA PACIFIC 01 110",
+      "count": 1
+    },
+    {
+      "brand": "Georgia-Pacific",
+      "count": 1
+    },
+    {
+      "brand": "Glade Format: Grocery",
+      "count": 1
+    },
+    {
+      "brand": "Glass Plus",
+      "count": 1
+    },
+    {
+      "brand": "GLISTEN",
+      "count": 1
+    },
+    {
+      "brand": "Gojo",
+      "count": 1
+    },
+    {
+      "brand": "Gold Medal",
+      "count": 1
+    },
+    {
+      "brand": "Good Natured Brand",
+      "count": 1
+    },
+    {
+      "brand": "Good Old Values",
+      "count": 1
+    },
+    {
+      "brand": "Goodcook",
+      "count": 1
+    },
+    {
+      "brand": "GoodCook",
+      "count": 1
+    },
+    {
+      "brand": "GoodSense",
+      "count": 1
+    },
+    {
+      "brand": "Goop",
+      "count": 1
+    },
+    {
+      "brand": "Grandma's Secret",
+      "count": 1
+    },
+    {
+      "brand": "Grant's",
+      "count": 1
+    },
+    {
+      "brand": "GREAT NORTHERN",
+      "count": 1
+    },
+    {
+      "brand": "Green Gobbler",
+      "count": 1
+    },
+    {
+      "brand": "Green Label",
+      "count": 1
+    },
+    {
+      "brand": "GreenPolly",
+      "count": 1
+    },
+    {
+      "brand": "GreenWise",
+      "count": 1
+    },
+    {
+      "brand": "Gunk",
+      "count": 1
+    },
+    {
+      "brand": "H-E-B Mi Tienda",
+      "count": 1
+    },
+    {
+      "brand": "Hachiman",
+      "count": 1
+    },
+    {
+      "brand": "Haier",
+      "count": 1
+    },
+    {
+      "brand": "Harbor",
+      "count": 1
+    },
+    {
+      "brand": "Havawish",
+      "count": 1
+    },
+    {
+      "brand": "Heigble",
+      "count": 1
+    },
+    {
+      "brand": "Helens Asian Kitchen",
+      "count": 1
+    },
+    {
+      "brand": "Helping Hand",
+      "count": 1
+    },
+    {
+      "brand": "Hero Clean",
+      "count": 1
+    },
+    {
+      "brand": "HHXI",
+      "count": 1
+    },
+    {
+      "brand": "HIC Kitchen",
+      "count": 1
+    },
+    {
+      "brand": "Hitrons Solutions",
+      "count": 1
+    },
+    {
+      "brand": "Hope's",
+      "count": 1
+    },
+    {
+      "brand": "Hot Shot",
+      "count": 1
+    },
+    {
+      "brand": "HOT SHOT",
+      "count": 1
+    },
+    {
+      "brand": "HP Co.",
+      "count": 1
+    },
+    {
+      "brand": "HydraPak",
+      "count": 1
+    },
+    {
+      "brand": "Hyper Wipes",
+      "count": 1
+    },
+    {
+      "brand": "iFLY Smart",
+      "count": 1
+    },
+    {
+      "brand": "Insl-X",
+      "count": 1
+    },
+    {
+      "brand": "JAM Paper",
+      "count": 1
+    },
+    {
+      "brand": "Jubilee",
+      "count": 1
+    },
+    {
+      "brand": "Just The Basics",
+      "count": 1
+    },
+    {
+      "brand": "Juvale",
+      "count": 1
+    },
+    {
+      "brand": "JXDSICH",
+      "count": 1
+    },
+    {
+      "brand": "Kaf-Tan",
+      "count": 1
+    },
+    {
+      "brand": "Keurig",
+      "count": 1
+    },
+    {
+      "brand": "kibhous",
+      "count": 1
+    },
+    {
+      "brand": "KitchenAid",
+      "count": 1
+    },
+    {
+      "brand": "Klean Strip",
+      "count": 1
+    },
+    {
+      "brand": "Kleen King",
+      "count": 1
+    },
+    {
+      "brand": "KOLAGAN",
+      "count": 1
+    },
+    {
+      "brand": "Krumbs Kitchen",
+      "count": 1
+    },
+    {
+      "brand": "Kurly Kate",
+      "count": 1
+    },
+    {
+      "brand": "LA’s Totally Awesome",
+      "count": 1
+    },
+    {
+      "brand": "Leaktite",
+      "count": 1
+    },
+    {
+      "brand": "Leebein",
+      "count": 1
+    },
+    {
+      "brand": "Lerine",
+      "count": 1
+    },
+    {
+      "brand": "LHPY",
+      "count": 1
+    },
+    {
+      "brand": "LifEasy",
+      "count": 1
+    },
+    {
+      "brand": "Lift Off",
+      "count": 1
+    },
+    {
+      "brand": "Lifter-1",
+      "count": 1
+    },
+    {
+      "brand": "LimeOut",
+      "count": 1
+    },
+    {
+      "brand": "Liquid-Plumr",
+      "count": 1
+    },
+    {
+      "brand": "Livi",
+      "count": 1
+    },
+    {
+      "brand": "Loheer",
+      "count": 1
+    },
+    {
+      "brand": "Loofah Art",
+      "count": 1
+    },
+    {
+      "brand": "Love Home & Planet",
+      "count": 1
+    },
+    {
+      "brand": "LOVECO",
+      "count": 1
+    },
+    {
+      "brand": "Lynzavix",
+      "count": 1
+    },
+    {
+      "brand": "Malco",
+      "count": 1
+    },
+    {
+      "brand": "Manna",
+      "count": 1
+    },
+    {
+      "brand": "Mavwicks",
+      "count": 1
+    },
+    {
+      "brand": "Max Pro",
+      "count": 1
+    },
+    {
+      "brand": "Medline",
+      "count": 1
+    },
+    {
+      "brand": "MEDLINE INDUSTRIES INC.",
+      "count": 1
+    },
+    {
+      "brand": "Meguiar's",
+      "count": 1
+    },
+    {
+      "brand": "meonlin",
+      "count": 1
+    },
+    {
+      "brand": "Mer-Maid",
+      "count": 1
+    },
+    {
+      "brand": "MEXERRIS",
+      "count": 1
+    },
+    {
+      "brand": "Mighty Mint",
+      "count": 1
+    },
+    {
+      "brand": "Millrose",
+      "count": 1
+    },
+    {
+      "brand": "Miss Mouth’s",
+      "count": 1
+    },
+    {
+      "brand": "Moku Home",
+      "count": 1
+    },
+    {
+      "brand": "MOMREMEDY LLC",
+      "count": 1
+    },
+    {
+      "brand": "Mop And Glo Multi Surface Floor Cleaner - 32 Oz",
+      "count": 1
+    },
+    {
+      "brand": "MOXIE",
+      "count": 1
+    },
+    {
+      "brand": "Mr. Metal",
+      "count": 1
+    },
+    {
+      "brand": "MTN",
+      "count": 1
+    },
+    {
+      "brand": "Nascar",
+      "count": 1
+    },
+    {
+      "brand": "NCSIFDD",
+      "count": 1
+    },
+    {
+      "brand": "Nellie's",
+      "count": 1
+    },
+    {
+      "brand": "Nellie’s",
+      "count": 1
+    },
+    {
+      "brand": "NEWLONIS",
+      "count": 1
+    },
+    {
+      "brand": "North Pole Plumbing Company",
+      "count": 1
+    },
+    {
+      "brand": "Not verified",
+      "count": 1
+    },
+    {
+      "brand": "NOYATECH",
+      "count": 1
+    },
+    {
+      "brand": "NuvoH2O",
+      "count": 1
+    },
+    {
+      "brand": "O2frepak",
+      "count": 1
+    },
+    {
+      "brand": "Oak Patch Gifts",
+      "count": 1
+    },
+    {
+      "brand": "Oatey",
+      "count": 1
+    },
+    {
+      "brand": "Odor Bully",
+      "count": 1
+    },
+    {
+      "brand": "Odor Genie",
+      "count": 1
+    },
+    {
+      "brand": "Odors Away",
+      "count": 1
+    },
+    {
+      "brand": "Open Nature Bathroom Tissue - 12 Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Orange Glo",
+      "count": 1
+    },
+    {
+      "brand": "OSI",
+      "count": 1
+    },
+    {
+      "brand": "Outset",
+      "count": 1
+    },
+    {
+      "brand": "OXY",
+      "count": 1
+    },
+    {
+      "brand": "Ozium",
+      "count": 1
+    },
+    {
+      "brand": "Paslode",
+      "count": 1
+    },
+    {
+      "brand": "Peak",
+      "count": 1
+    },
+    {
+      "brand": "Penofin",
+      "count": 1
+    },
+    {
+      "brand": "Permatex",
+      "count": 1
+    },
+    {
+      "brand": "Phueut",
+      "count": 1
+    },
+    {
+      "brand": "Pic",
+      "count": 1
+    },
+    {
+      "brand": "Pine-Glo",
+      "count": 1
+    },
+    {
+      "brand": "Plaskolite",
+      "count": 1
+    },
+    {
+      "brand": "Plink",
+      "count": 1
+    },
+    {
+      "brand": "Pourri",
+      "count": 1
+    },
+    {
+      "brand": "Poweart",
+      "count": 1
+    },
+    {
+      "brand": "Preserva Wood",
+      "count": 1
+    },
+    {
+      "brand": "Pro-Lab",
+      "count": 1
+    },
+    {
+      "brand": "Project Pro",
+      "count": 1
+    },
+    {
+      "brand": "ProLine",
+      "count": 1
+    },
+    {
+      "brand": "Purafilter",
+      "count": 1
+    },
+    {
+      "brand": "Purely Organic",
+      "count": 1
+    },
+    {
+      "brand": "PUSCRIENO",
+      "count": 1
+    },
+    {
+      "brand": "Qinyoung",
+      "count": 1
+    },
+    {
+      "brand": "Quick Shine",
+      "count": 1
+    },
+    {
+      "brand": "R&M",
+      "count": 1
+    },
+    {
+      "brand": "R&M International Corp",
+      "count": 1
+    },
+    {
+      "brand": "RAVPUIA",
+      "count": 1
+    },
+    {
+      "brand": "recteq",
+      "count": 1
+    },
+    {
+      "brand": "RectorSeal",
+      "count": 1
+    },
+    {
+      "brand": "Rejoice",
+      "count": 1
+    },
+    {
+      "brand": "RevoClean",
+      "count": 1
+    },
+    {
+      "brand": "Roboebcreck",
+      "count": 1
+    },
+    {
+      "brand": "Rose of Eden Home and Scents",
+      "count": 1
+    },
+    {
+      "brand": "Royal",
+      "count": 1
+    },
+    {
+      "brand": "RSVP International",
+      "count": 1
+    },
+    {
+      "brand": "Rutland",
+      "count": 1
+    },
+    {
+      "brand": "Sanco",
+      "count": 1
+    },
+    {
+      "brand": "Sani-Spritz",
+      "count": 1
+    },
+    {
+      "brand": "SAVE TREES",
+      "count": 1
+    },
+    {
+      "brand": "Scent Bomb",
+      "count": 1
+    },
+    {
+      "brand": "Scootworks",
+      "count": 1
+    },
+    {
+      "brand": "Scotchgard",
+      "count": 1
+    },
+    {
+      "brand": "Scrub Buddies",
+      "count": 1
+    },
+    {
+      "brand": "Sentryse",
+      "count": 1
+    },
+    {
+      "brand": "Signature SELECT Everyday Coated 9 Inch White Paper Plates - 100 Count",
+      "count": 1
+    },
+    {
+      "brand": "Signature SELECT Everyday Heavy Duty Plastic Spoons Box - 48 Count",
+      "count": 1
+    },
+    {
+      "brand": "Signature Select Soft & Strong Bath Tissue - 6 Mega Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Signature Select Soft & Strong Bath Tissue -12 Double Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Signature SELECT Tall Kitchen Bags With Drawstring 13 Gallon - 45 Count",
+      "count": 1
+    },
+    {
+      "brand": "Signature Select Trash Bags Kitchen Flex Value Pack 110 Bags - 110 CT",
+      "count": 1
+    },
+    {
+      "brand": "Signature Select Ultra Soft Bath Tissue - 24 Mega Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Signature Select Ultra Strong Bath Tissue - 12 Mega Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Simpson Strong-Tie",
+      "count": 1
+    },
+    {
+      "brand": "Singer",
+      "count": 1
+    },
+    {
+      "brand": "SmilinFit",
+      "count": 1
+    },
+    {
+      "brand": "Smith's",
+      "count": 1
+    },
+    {
+      "brand": "SmudgeAway",
+      "count": 1
+    },
+    {
+      "brand": "Sonic Power",
+      "count": 1
+    },
+    {
+      "brand": "Soudal",
+      "count": 1
+    },
+    {
+      "brand": "Spongezz",
+      "count": 1
+    },
+    {
+      "brand": "Spot Clean",
+      "count": 1
+    },
+    {
+      "brand": "Spot Shot",
+      "count": 1
+    },
+    {
+      "brand": "SQUEAK",
+      "count": 1
+    },
+    {
+      "brand": "squish",
+      "count": 1
+    },
+    {
+      "brand": "Stansport",
+      "count": 1
+    },
+    {
+      "brand": "STARBIAO",
+      "count": 1
+    },
+    {
+      "brand": "Stay Away",
+      "count": 1
+    },
+    {
+      "brand": "Stoner",
+      "count": 1
+    },
+    {
+      "brand": "Sudstainables",
+      "count": 1
+    },
+    {
+      "brand": "Summit Brands",
+      "count": 1
+    },
+    {
+      "brand": "Sunbrite",
+      "count": 1
+    },
+    {
+      "brand": "SuperMoss",
+      "count": 1
+    },
+    {
+      "brand": "SXT-160",
+      "count": 1
+    },
+    {
+      "brand": "Synoshi",
+      "count": 1
+    },
+    {
+      "brand": "SZRSTH",
+      "count": 1
+    },
+    {
+      "brand": "Tannery",
+      "count": 1
+    },
+    {
+      "brand": "Tarn-X",
+      "count": 1
+    },
+    {
+      "brand": "The Original Bee's Wax",
+      "count": 1
+    },
+    {
+      "brand": "The Original Garden Broom",
+      "count": 1
+    },
+    {
+      "brand": "The Pink Stuff + Scrub Daddy",
+      "count": 1
+    },
+    {
+      "brand": "The Unscented Company",
+      "count": 1
+    },
+    {
+      "brand": "The Works",
+      "count": 1
+    },
+    {
+      "brand": "Thirteen Chefs",
+      "count": 1
+    },
+    {
+      "brand": "Thompson's WaterSeal",
+      "count": 1
+    },
+    {
+      "brand": "TIENBE",
+      "count": 1
+    },
+    {
+      "brand": "Tilex",
+      "count": 1
+    },
+    {
+      "brand": "TINA&TONY",
+      "count": 1
+    },
+    {
+      "brand": "TowelZilla",
+      "count": 1
+    },
+    {
+      "brand": "TOWN AND CNTRY LINEN CORP",
+      "count": 1
+    },
+    {
+      "brand": "Tranquil Touch",
+      "count": 1
+    },
+    {
+      "brand": "Trimaco",
+      "count": 1
+    },
+    {
+      "brand": "Turkish Towel Company",
+      "count": 1
+    },
+    {
+      "brand": "Turtle Wax",
+      "count": 1
+    },
+    {
+      "brand": "Two Left Feet",
+      "count": 1
+    },
+    {
+      "brand": "TY-D-BOL",
+      "count": 1
+    },
+    {
+      "brand": "Uncle Todd's",
+      "count": 1
+    },
+    {
+      "brand": "Unique",
+      "count": 1
+    },
+    {
+      "brand": "Unitex",
+      "count": 1
+    },
+    {
+      "brand": "Vacplus",
+      "count": 1
+    },
+    {
+      "brand": "VAETTLO",
+      "count": 1
+    },
+    {
+      "brand": "Value Corner Bath Tissue - 12 Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Value Corner Bath Tissue 4 Roll - 4 RL",
+      "count": 1
+    },
+    {
+      "brand": "Value Corner Kitchen Bags Drawstring Tall 13 Gallon - 125 Count",
+      "count": 1
+    },
+    {
+      "brand": "Vancace",
+      "count": 1
+    },
+    {
+      "brand": "VerdantGlow",
+      "count": 1
+    },
+    {
+      "brand": "VEYOFLY",
+      "count": 1
+    },
+    {
+      "brand": "Vital Oxide",
+      "count": 1
+    },
+    {
+      "brand": "Warner",
+      "count": 1
+    },
+    {
+      "brand": "Weiler",
+      "count": 1
+    },
+    {
+      "brand": "Welspun",
+      "count": 1
+    },
+    {
+      "brand": "Westinghouse",
+      "count": 1
+    },
+    {
+      "brand": "Whip-It",
+      "count": 1
+    },
+    {
+      "brand": "Whitmor",
+      "count": 1
+    },
+    {
+      "brand": "Wiese",
+      "count": 1
+    },
+    {
+      "brand": "Wippity Wipes",
+      "count": 1
+    },
+    {
+      "brand": "Wohler",
+      "count": 1
+    },
+    {
+      "brand": "Wondercide",
+      "count": 1
+    },
+    {
+      "brand": "Worry Free",
+      "count": 1
+    },
+    {
+      "brand": "Wudkey",
+      "count": 1
+    },
+    {
+      "brand": "X-14",
+      "count": 1
+    },
+    {
+      "brand": "YeahWhee",
+      "count": 1
+    },
+    {
+      "brand": "Yezivo",
+      "count": 1
+    },
+    {
+      "brand": "Zappix",
+      "count": 1
+    },
+    {
+      "brand": "Zenith",
+      "count": 1
+    },
+    {
+      "brand": "Zenport",
+      "count": 1
+    },
+    {
+      "brand": "Zero Odor",
+      "count": 1
+    },
+    {
+      "brand": "Zinsser",
+      "count": 1
+    },
+    {
+      "brand": "Zout",
+      "count": 1
+    },
+    {
+      "brand": "Zud",
+      "count": 1
+    },
+    {
+      "brand": "ZYNOR",
+      "count": 1
+    }
+  ]
+}
