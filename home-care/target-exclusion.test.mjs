@@ -164,3 +164,13 @@ test('30 November queue continuation applies three confirmed brands across every
  assert.equal(audit.remainingQueue.visibleBrandLabels,647);
  assert.equal(audit.remainingQueue.recordsWithoutUsableBrand,1978);
 });
+
+test('fresh trend review UI renders its date and change summary from the current payload',()=>{
+ const review=JSON.parse(fs.readFileSync('home-care/site/trend-review.json'));
+ const ui=fs.readFileSync('home-care/site/trend-review.js','utf8');
+ assert.equal(review.reviewedAt,'2026-11-30');
+ assert.match(review.whatChanged,/seven standing areas/i);
+ assert.match(ui,/d\.reviewedAt/);
+ assert.match(ui,/d\.whatChanged/);
+ assert.doesNotMatch(ui,/25 November 2026/);
+});
