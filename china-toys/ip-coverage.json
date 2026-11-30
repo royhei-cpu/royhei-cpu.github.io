@@ -1,10 +1,10 @@
 {
-  "catalog_date": "2026-11-29",
+  "catalog_date": "2026-11-30",
   "sales_evidence_reviewed": "2026-10-30",
   "requested_brands": [
     {
       "brand": "POP MART",
-      "records": 222,
+      "records": 225,
       "status": "Partial assortment"
     },
     {
@@ -759,7 +759,6 @@
         "cd8c95c39d857835",
         "d9b82a5bfa901940",
         "c77ed55c1bf81891",
-        "7717f41486ded43c",
         "c07f0ad3be6eb6db",
         "33e08d5d2a8e5b93",
         "b36a20a9dc67d64d",
@@ -768,6 +767,7 @@
         "42f6807225482250",
         "d6e954141cc2141f",
         "eaa16f64d688d466",
+        "7717f41486ded43c",
         "93e9b6e0fb89ee0b"
       ],
       "status": "Partial assortment"
@@ -1805,16 +1805,20 @@
     {
       "id": "tiny-tiny",
       "name": "TINY TINY",
-      "records": 0,
-      "product_ids": [],
-      "status": "Not yet captured"
+      "records": 1,
+      "product_ids": [
+        "7edccb6cfe0880ce"
+      ],
+      "status": "Partial assortment"
     },
     {
       "id": "duckoo",
       "name": "DUCKOO",
-      "records": 0,
-      "product_ids": [],
-      "status": "Not yet captured"
+      "records": 1,
+      "product_ids": [
+        "df5bf0796a834308"
+      ],
+      "status": "Partial assortment"
     },
     {
       "id": "merodi",
@@ -1828,9 +1832,11 @@
     {
       "id": "sweet-bean",
       "name": "SWEET BEAN",
-      "records": 0,
-      "product_ids": [],
-      "status": "Not yet captured"
+      "records": 1,
+      "product_ids": [
+        "c52734e8d32f1713"
+      ],
+      "status": "Partial assortment"
     },
     {
       "id": "1001moons",
@@ -2383,18 +2389,6 @@
     {
       "id": "ribodiary",
       "name": "RIBODIARY"
-    },
-    {
-      "id": "tiny-tiny",
-      "name": "TINY TINY"
-    },
-    {
-      "id": "duckoo",
-      "name": "DUCKOO"
-    },
-    {
-      "id": "sweet-bean",
-      "name": "SWEET BEAN"
     },
     {
       "id": "keya",
