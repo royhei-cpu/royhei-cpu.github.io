@@ -1,0 +1,86 @@
+{
+  "checkedAt": "2026-12-01",
+  "scope": "Focused Tuesday source and overlap follow-up after the completed 30 November Monday review. This is not a comprehensive 20-retailer pagination audit.",
+  "canonicalCount": 10279,
+  "verifiedAdditions": 0,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 0,
+  "coverageComplete": false,
+  "targetOverlap": {
+    "confirmedBrands": [
+      "Umbra",
+      "Aunt Fannie's",
+      "Lodge",
+      "Formula 409",
+      "Suavitel",
+      "Rain-X"
+    ],
+    "newlyHidden": 35,
+    "visibleAfter": 4163,
+    "canonicalRecordsPreserved": true,
+    "audit": "target-overlap-audit-2026-12-01.json"
+  },
+  "sources": [
+    {
+      "retailer": "Amazon US",
+      "routes": [
+        "https://www.amazon.com/dp/"
+      ],
+      "status": "blocked",
+      "pagination": "not reviewed",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "Public exact-product access remained robots-blocked; no ASIN, seller, pack, photo or current-offer claim was promoted."
+    },
+    {
+      "retailer": "Walmart",
+      "routes": [
+        "https://www.walmart.com/shop/household-essentials/new-arrivals",
+        "https://www.walmart.com/shop/household-essentials/cleaning-tools-new-arrivals"
+      ],
+      "status": "partial",
+      "pagination": "not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "Current new-arrivals pages exposed large, changing result sets; no candidate completed exact PDP, retailer/seller, pack/photo, dedupe and Target-overlap verification."
+    },
+    {
+      "retailer": "Costco",
+      "routes": [
+        "https://www.costco.com/opt/home-cleaning-essentials",
+        "https://sameday.costco.com/store/costco/digital-flyer/monthly"
+      ],
+      "status": "partial",
+      "pagination": "not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "Current category and December promotional scope were reviewed. Promotions were not treated as launches, permanent prices or universal availability."
+    },
+    {
+      "retailer": "TikTok Shop",
+      "routes": [
+        "https://shop.tiktok.com/us/k/home-care-products",
+        "https://shop.tiktok.com/us/k/household-cleaning-supplies"
+      ],
+      "status": "partial",
+      "pagination": "not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "Category pages exposed current product references, but exact seller, model/pack, item photo, PDP and Target-overlap checks were incomplete; no listing was added."
+    },
+    {
+      "retailer": "Quince",
+      "routes": [
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls"
+      ],
+      "status": "partial",
+      "pagination": "not applicable to exact page",
+      "itemLinksChecked": 1,
+      "verifiedAdditions": 0,
+      "note": "Search-retrieved price evidence conflicted with the 30 November direct-page snapshot, so no price history or availability claim was changed without a fresh unambiguous direct observation."
+    }
+  ],
+  "otherRetailers": "Not re-audited on this Tuesday focused pass; the completed 30 November 20-retailer Monday review remains the latest comprehensive source-access review.",
+  "newsReview": "No distinct new U.S. Home Care product launch or brand/category event met the primary-source, exact-identity and deduplication standard. A current Costco promotion remains a promotion, and category-page products were not recast as launches.",
+  "limitations": "Retailer inventories, seller scopes, checkout availability and pagination remain partial. Amazon exact PDP access was blocked. TikTok and Walmart category results did not establish exact retained identities. Target overlap review remains incomplete."
+}
