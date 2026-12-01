@@ -1,66 +1,103 @@
 [
-{
-  "id": "monday-assortment-review-2026-11-30",
-  "title": "Monday review checks all 20 retailers; zero verified additions or distinct new news",
-  "type": "Directory review",
-  "date": "2026-11-30",
-  "firstObserved": "2026-11-30",
-  "checked": "2026-11-30",
-  "eventDate": null,
-  "dateLabel": "Completed source review · not a launch",
-  "summary": "Current official category, promotion or exact-item routes were checked for every retailer in the directory, including Amazon US, Walmart, Costco, TikTok Shop and Quince. No candidate satisfied the exact retailer or seller, model or pack, photo, source and Target-overlap requirements for addition, and no distinct new external news event was verified. Amazon exact-product access remained blocked; marketplace, location and pagination scopes remain partial. Zero additions does not establish complete inventory coverage.",
-  "sources": [
-    {
-      "label": "Full 20-retailer Monday audit",
-      "url": "https://royhei-cpu.github.io/home-care/catalog-review/monday-assortment-review-2026-11-30.json"
-    },
-    {
-      "label": "Walmart household new arrivals",
-      "url": "https://www.walmart.com/shop/household-essentials/new-arrivals"
-    },
-    {
-      "label": "TikTok Shop cleaning category",
-      "url": "https://shop.tiktok.com/us/k/cleaning-products"
-    },
-    {
-      "label": "Costco SameDay monthly flyer",
-      "url": "https://sameday.costco.com/store/costco/digital-flyer/monthly"
-    }
-  ]
-},
-{
-  "id": "target-overlap-and-quince-price-2026-11-30",
-  "title": "Three more Target-carried brands excluded; Quince dryer-ball page shows US$10.50",
-  "type": "Directory correction and price observation",
-  "date": "2026-11-30",
-  "firstObserved": "2026-11-30",
-  "checked": "2026-11-30",
-  "eventDate": null,
-  "dateLabel": "Exclusion audit and page-price snapshot · not new products",
-  "summary": "Boardwalk, Viking and 3M were confirmed on Target or Target Plus pages and now follow the same exclusion rule across all retailers, Target inspiration, saved comparison and exports. Fifty-nine more listings are hidden while all 10,279 canonical records, stable IDs and photos remain retained; 4,198 listings remain visible. Separately, the retained Quince LB20455 three-ball pack displayed US$10.50 on 30 November versus US$12.90 on 15 November. This is a dated page-price observation, not a launch, permanent-price claim or checkout verification.",
-  "sources": [
-    {
-      "label": "Boardwalk Target Plus product",
-      "url": "https://www.target.com/p/-/A-82754510"
-    },
-    {
-      "label": "Viking Target Plus product",
-      "url": "https://www.target.com/p/-/A-1002585036"
-    },
-    {
-      "label": "3M Company at Target",
-      "url": "https://www.target.com/b/3m-company/-/N-5vi55"
-    },
-    {
-      "label": "Quince 100% New Zealand Wool Dryer Balls",
-      "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls"
-    },
-    {
-      "label": "Target-overlap audit and remaining queue",
-      "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-11-30.json"
-    }
-  ]
-},
+  {
+    "id": "target-overlap-continuation-2026-12-01",
+    "title": "Six more Target-carried brands excluded; daily priority-source scan adds no products",
+    "type": "Directory correction and daily review",
+    "date": "2026-12-01",
+    "firstObserved": "2026-12-01",
+    "checked": "2026-12-01",
+    "eventDate": null,
+    "dateLabel": "Exclusion correction and focused source review · not new products",
+    "summary": "Umbra, Aunt Fannie's, Lodge, Formula 409, Suavitel and Rain-X were confirmed on Target or Target Plus pages and now follow the same exclusion rule across all retailers, Target inspiration, saved comparison and exports. Thirty-five more listings are hidden while all 10,279 canonical records, stable IDs and photos remain retained; 4,163 listings remain visible. Focused Amazon, Walmart, Costco, TikTok Shop and Quince checks produced zero verified additions or distinct new external news events. Coverage and Target overlap review remain incomplete.",
+    "sources": [
+      {
+        "label": "Umbra at Target",
+        "url": "https://www.target.com/b/umbra/-/N-5q74t"
+      },
+      {
+        "label": "Aunt Fannie's at Target",
+        "url": "https://www.target.com/b/aunt-fannie-s/-/N-9pv23"
+      },
+      {
+        "label": "Formula 409 at Target",
+        "url": "https://www.target.com/b/formula-409/-/N-t4001"
+      },
+      {
+        "label": "Suavitel at Target",
+        "url": "https://www.target.com/b/suavitel/-/N-56cay"
+      },
+      {
+        "label": "Full exclusion impact and remaining queue",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-12-01.json"
+      },
+      {
+        "label": "Focused daily source review",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/daily-source-review-2026-12-01.json"
+      }
+    ]
+  },
+  {
+    "id": "monday-assortment-review-2026-11-30",
+    "title": "Monday review checks all 20 retailers; zero verified additions or distinct new news",
+    "type": "Directory review",
+    "date": "2026-11-30",
+    "firstObserved": "2026-11-30",
+    "checked": "2026-11-30",
+    "eventDate": null,
+    "dateLabel": "Completed source review · not a launch",
+    "summary": "Current official category, promotion or exact-item routes were checked for every retailer in the directory, including Amazon US, Walmart, Costco, TikTok Shop and Quince. No candidate satisfied the exact retailer or seller, model or pack, photo, source and Target-overlap requirements for addition, and no distinct new external news event was verified. Amazon exact-product access remained blocked; marketplace, location and pagination scopes remain partial. Zero additions does not establish complete inventory coverage.",
+    "sources": [
+      {
+        "label": "Full 20-retailer Monday audit",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/monday-assortment-review-2026-11-30.json"
+      },
+      {
+        "label": "Walmart household new arrivals",
+        "url": "https://www.walmart.com/shop/household-essentials/new-arrivals"
+      },
+      {
+        "label": "TikTok Shop cleaning category",
+        "url": "https://shop.tiktok.com/us/k/cleaning-products"
+      },
+      {
+        "label": "Costco SameDay monthly flyer",
+        "url": "https://sameday.costco.com/store/costco/digital-flyer/monthly"
+      }
+    ]
+  },
+  {
+    "id": "target-overlap-and-quince-price-2026-11-30",
+    "title": "Three more Target-carried brands excluded; Quince dryer-ball page shows US$10.50",
+    "type": "Directory correction and price observation",
+    "date": "2026-11-30",
+    "firstObserved": "2026-11-30",
+    "checked": "2026-11-30",
+    "eventDate": null,
+    "dateLabel": "Exclusion audit and page-price snapshot · not new products",
+    "summary": "Boardwalk, Viking and 3M were confirmed on Target or Target Plus pages and now follow the same exclusion rule across all retailers, Target inspiration, saved comparison and exports. Fifty-nine more listings are hidden while all 10,279 canonical records, stable IDs and photos remain retained; 4,198 listings remain visible. Separately, the retained Quince LB20455 three-ball pack displayed US$10.50 on 30 November versus US$12.90 on 15 November. This is a dated page-price observation, not a launch, permanent-price claim or checkout verification.",
+    "sources": [
+      {
+        "label": "Boardwalk Target Plus product",
+        "url": "https://www.target.com/p/-/A-82754510"
+      },
+      {
+        "label": "Viking Target Plus product",
+        "url": "https://www.target.com/p/-/A-1002585036"
+      },
+      {
+        "label": "3M Company at Target",
+        "url": "https://www.target.com/b/3m-company/-/N-5vi55"
+      },
+      {
+        "label": "Quince 100% New Zealand Wool Dryer Balls",
+        "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls"
+      },
+      {
+        "label": "Target-overlap audit and remaining queue",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-11-30.json"
+      }
+    ]
+  },
   {
     "id": "target-overlap-continuation-2026-11-29",
     "title": "Target overlap audit removes 222 more visible listings across 16 brands",
