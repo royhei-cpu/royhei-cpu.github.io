@@ -1,0 +1,612 @@
+{
+  "checkedAt": "2026-12-01",
+  "scope": "Daily continuation of the remaining visible brand and missing-brand/title Target.com and Target Plus overlap queue, plus focused priority-retailer source checks; not a complete overlap or inventory audit.",
+  "requireClearance": false,
+  "canonicalCount": 10279,
+  "visibleBefore": 4198,
+  "visibleAfter": 4163,
+  "newBrandRules": 6,
+  "newItemRules": 0,
+  "newlyExcludedCount": 35,
+  "confirmedBrands": [
+    {
+      "brand": "Umbra",
+      "sourceUrl": "https://www.target.com/b/umbra/-/N-5q74t",
+      "matchedIdentity": "Target Umbra brand page opened 1 December 2026 and displayed current Umbra-branded home products across multiple pages",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "brand": "Aunt Fannie's",
+      "sourceUrl": "https://www.target.com/b/aunt-fannie-s/-/N-9pv23",
+      "matchedIdentity": "Target Aunt Fannie's brand page opened 1 December 2026 and displayed two branded 32 fl oz multi-surface floor cleaners",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "brand": "Lodge",
+      "sourceUrl": "https://www.target.com/b/lodge/-/N-5vi2i",
+      "matchedIdentity": "Target Lodge brand page opened 1 December 2026 and displayed current Lodge-branded cookware offers",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "brand": "Formula 409",
+      "sourceUrl": "https://www.target.com/b/formula-409/-/N-t4001",
+      "matchedIdentity": "Target Formula 409 brand page and exact multi-surface-cleaner product page opened 1 December 2026",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "brand": "Suavitel",
+      "sourceUrl": "https://www.target.com/b/suavitel/-/N-56cay",
+      "matchedIdentity": "Target Suavitel brand page and exact fabric-conditioner product page opened 1 December 2026",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "brand": "Rain-X",
+      "sourceUrl": "https://www.target.com/b/rain-x/-/N-4uxnj",
+      "matchedIdentity": "Target Rain-X brand page opened 1 December 2026 and displayed current Rain-X-branded auto-care products",
+      "checkedAt": "2026-12-01"
+    }
+  ],
+  "confirmedItems": [],
+  "unresolvedChecks": [
+    {
+      "brand": "Miele",
+      "result": "Target Miele results retrieved were licensed toy appliances rather than confirmed Miele household-appliance or accessory offers; retained visible to avoid a false brand-scope match."
+    },
+    {
+      "brand": "Puracy",
+      "result": "Retrieved Target search evidence did not expose an exact Puracy-branded offer; retained visible."
+    },
+    {
+      "brand": "Spontex",
+      "result": "Retrieved Target search evidence showed alternatives but no exact Spontex offer; retained visible."
+    },
+    {
+      "brand": "Simple Green",
+      "result": "Target search page remained broad and did not expose a confirmed Simple Green-branded item in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Quickie",
+      "result": "Target search page returned alternative brands and no confirmed Quickie item; retained visible."
+    },
+    {
+      "brand": "Rug Doctor",
+      "result": "Target search results contained compatibility mentions and alternative carpet-cleaner brands, not a confirmed Rug Doctor offer; retained visible."
+    },
+    {
+      "brand": "Gonesh",
+      "result": "Target incense pages did not expose Gonesh in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Howard",
+      "result": "Search returned other wood-care brands without a confirmed Howard offer; retained visible."
+    },
+    {
+      "brand": "Superio Brand",
+      "result": "Retrieved Target results referred to unrelated Unique Wellness Superio Series; no brand match; retained visible."
+    },
+    {
+      "brand": "Venom Steel",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Betco",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    }
+  ],
+  "affectedRecords": [
+    {
+      "id": "US-013",
+      "name": "Suavitel, Fabric Conditioner, 105 fl oz, Morning Sun Scent",
+      "brand": "Suavitel",
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/ip/3262867906"
+    },
+    {
+      "id": "US-061",
+      "name": "(2 pack) Aunt Fannie's Ultra Concentrated Floor Cleaner Vinegar Wash, Multi-Surface Floor Cleaner For Mopping, Lavender Scent, 64 oz. (Refill)",
+      "brand": "Aunt Fannie's",
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/ip/16308673342"
+    },
+    {
+      "id": "HC-a9966778595d",
+      "name": "Umbra Toilet Brush White",
+      "brand": "Umbra",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/umbra-toilet-brush-white/p/6097617"
+    },
+    {
+      "id": "HC-3d97655a4ea1",
+      "name": "Lodge Chainmail Heavy Duty Scrubbing Pad For Cast Iron 8.71 in. L 1 pk",
+      "brand": "Lodge",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/lodge-chainmail-heavy-duty-scrubbing-pad-for-cast-iron-871-in-l-1-pk/p/1939693"
+    },
+    {
+      "id": "HC-7b1b236d1684",
+      "name": "Umbra Toilet Bowl Brush & Holder White",
+      "brand": "Umbra",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/umbra-toilet-bowl-brush--holder-white/p/6085246"
+    },
+    {
+      "id": "HC-8232eb659ec6",
+      "name": "Suavitel Advanced Liquid Fabric Softener, Field Flowers, 280 loads, 160 fl. oz.",
+      "brand": "Suavitel",
+      "retailer": "Sam’s Club",
+      "url": "https://www.samsclub.com/ip/Suavitel-Advanced-Liquid-Fabric-Softener-Field-Flowers-280-loads-160-fl-oz/15446955176"
+    },
+    {
+      "id": "HC-12f8fa376269",
+      "name": "Aunt Fannie's Ultra Concentrated Floor Cleaner Vinegar Wash, Multi-Surface Solution For Mopping, Value Size, Eucalyptus Scent, 64 oz",
+      "brand": "Aunt Fannie's",
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/ip/Aunt-Fannie-s-Ultra-Concentrated-Floor-Cleaner-Vinegar-Wash-Multi-Surface-Solution-For-Mopping-Value-Size-Eucalyptus-Scent-64-oz/18549368375"
+    },
+    {
+      "id": "HC-0e9c09926be0",
+      "name": "Aunt Fannie's Bundle: Hardwood Floor Cleaner & All-Purpose Wood Spray",
+      "brand": "Aunt Fannie's",
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/ip/Aunt-Fannie-s-Bundle-Hardwood-Floor-Cleaner-All-Purpose-Wood-Spray/3796760712"
+    },
+    {
+      "id": "HC-fbe3443d9d9c",
+      "name": "Suavitel Complete Liquid Fabric Softener, Fabric Conditioner, Field Flowers Scent, 100 fl oz Bottle",
+      "brand": "Suavitel",
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/ip/Suavitel-Complete-Liquid-Fabric-Softener-and-Conditioner-Field-Flowers-100-oz-100-Small-Loads/2569184808"
+    },
+    {
+      "id": "HC-672af764f712",
+      "name": "Rain-X 10.7 in. L X 6.8 in. W Microfiber Swiper Drying Mitt 1 pk",
+      "brand": "Rain-X",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/rain-x-107-in-l-x-68-in-w-microfiber-swiper-drying-mitt-1-pk/p/8431405"
+    },
+    {
+      "id": "HC-fc880c762c30",
+      "name": "Rain-X Microfiber Wash Mitt 1 pk",
+      "brand": "Rain-X",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/rain-x-microfiber-wash-mitt-1-pk/p/8587297"
+    },
+    {
+      "id": "HC-541570f91f59",
+      "name": "Umbra Flex Toilet Bowl Brush & Holder White",
+      "brand": "Umbra",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/umbra-flex-toilet-bowl-brush--holder-white/p/6083482"
+    },
+    {
+      "id": "HC-1f003fa9b949",
+      "name": "Formula 409 Multi-Surface Cleaner, Spray Bottle, 22 Ounces",
+      "brand": "",
+      "retailer": "Dollar General",
+      "url": "https://www.dollargeneral.com/p/formula-409-multi-surface-cleaner-spray-bottle-22-ounces/44600006284"
+    },
+    {
+      "id": "HC-b9749fd3e14b",
+      "name": "Aunt Fannie's All Purpose Household Cleaner, Multi-surface Spray, Powered by Vinegar for Kitchen, Bath, Windows and Countertops, Eucalyptus Scent (Refill)",
+      "brand": "Aunt Fannie's",
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/ip/Aunt-Fannie-s-Purpose-Household-Cleaner-Multi-surface-Spray-Powered-Vinegar-Kitchen-Bath-Windows-Countertops-Eucalyptus-Scent-Refill/18506351686"
+    },
+    {
+      "id": "HC-2e69429c7a83",
+      "name": "Aunt Fannie’s Ultra Concentrated Floor Cleaner, Eucalyptus, 32 oz",
+      "brand": "",
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/ip/Aunt-Fannie-s-Ultra-Concentrated-Floor-Cleaner-Eucalyptus-32-oz/800295120"
+    },
+    {
+      "id": "HC-a82506bc09d5",
+      "name": "Formula 409 Multi-Surface Cleaning Kit 32 oz Trigger Spray Bottle + 128 oz Refill Bottle",
+      "brand": "",
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/ip/Formula-409-Multi-Surface-Cleaning-Kit-32-oz-Trigger-Spray-Bottle-128-oz-Refill-Bottle-Packaged-Brand-Voodoux-Sales/20290522826"
+    },
+    {
+      "id": "HC-08b299cf8e6b",
+      "name": "Formula 409 Multi-Surface Cleaner, Refill Bottle, 64 oz",
+      "brand": "",
+      "retailer": "Walmart",
+      "url": "https://www.walmart.com/ip/Formula-409-Multi-Surface-Cleaner-Refill-Bottle-64-oz/14898364"
+    },
+    {
+      "id": "HC-071fba648ffa",
+      "name": "Rain-X Two-Sided Medium Duty Defogger Sponge For Glass and Mirrors 1 pk",
+      "brand": "Rain-X",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/rain-x-two-sided-medium-duty-defogger-sponge-for-glass-and-mirrors-1-pk/p/8586547"
+    },
+    {
+      "id": "HC-18112b7fc9e2",
+      "name": "Lodge 3 in. W Hard Bristle 8 in. Wood Handle Scrub Brush",
+      "brand": "Lodge",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/lodge-3-in-w-hard-bristle-8-in-wood-handle-scrub-brush/p/6339337"
+    },
+    {
+      "id": "HC-0f0c6188875b",
+      "name": "Lodge Non-Scratch Scrubbing Cloths For Cast Iron 6.5 in. L 2 pk",
+      "brand": "Lodge",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/lodge-non-scratch-scrubbing-cloths-for-cast-iron-65-in-l-2-pk/p/6075096"
+    },
+    {
+      "id": "HC-ad64494c0353",
+      "name": "Formula 409 Stone/Steel Cleaner 32 oz Spray",
+      "brand": "Formula 409",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/formula-409-stone-steel-cleaner-32-oz-spray/p/1315852"
+    },
+    {
+      "id": "HC-f9f7f763824a",
+      "name": "Formula 409 Lemon Scent Multi-Surface Cleaner Liquid 32 oz",
+      "brand": "Formula 409",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/formula-409-lemon-scent-multi-surface-cleaner-liquid-32-oz/p/1605443"
+    },
+    {
+      "id": "HC-60214dd8167e",
+      "name": "Rain-X 2-in-1 No Scent Glass Cleaner 23 oz Spray",
+      "brand": "Rain-X",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/rain-x-2-in-1-no-scent-glass-cleaner-23-oz-spray/p/8016596"
+    },
+    {
+      "id": "HC-93bd266bd957",
+      "name": "Formula 409 Original Scent Multi-Surface Cleaner Liquid 32 oz",
+      "brand": "Formula 409",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/formula-409-original-scent-multi-surface-cleaner-liquid-32-oz/p/1003774"
+    },
+    {
+      "id": "HC-38f76a3b1d40",
+      "name": "Formula 409 Original Scent Multi-Surface Cleaner Liquid 64 oz",
+      "brand": "Formula 409",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/formula-409-original-scent-multi-surface-cleaner-liquid-64-oz/p/13249"
+    },
+    {
+      "id": "HC-8676507d29f5",
+      "name": "Lodge 0.6 in. W Plastic Handle Cleaning Brush",
+      "brand": "Lodge",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/lodge-06-in-w-plastic-handle-cleaning-brush/p/6075170"
+    },
+    {
+      "id": "HC-d8531d61ae53",
+      "name": "Suavitel Complete Dryer Sheets, Fabric Conditioner, Field Flowers Scent, 36 Sheets",
+      "brand": "Suavitel",
+      "retailer": "Dollar General",
+      "url": "https://www.dollargeneral.com/p/Suavitel%20Complete%20Dryer%20Sheets,%20Fabric%20Conditioner,%20Field%20Flowers%20Scent,%2036%20Sheets/35000969682"
+    },
+    {
+      "id": "HC-829c9dc4b040",
+      "name": "Suavitel Fabric Conditioner, Fabric Softener, 46 Loads, Field Flowers Scent, 46 fl oz",
+      "brand": "Suavitel",
+      "retailer": "Dollar General",
+      "url": "https://www.dollargeneral.com/p/Suavitel%20Fabric%20Conditioner,%20Fabric%20Softener,%2046%20Loads,%20Field%20Flowers%20Scent,%2046%20fl%20oz/827854009429"
+    },
+    {
+      "id": "HC-28dc87a853f2",
+      "name": "Suavitel Fabric Conditioner, Fabric Softener, 25 Loads, Field Flowers Scent, 25 fl oz",
+      "brand": "Suavitel",
+      "retailer": "Dollar General",
+      "url": "https://www.dollargeneral.com/p/suavitel-fabric-conditioner-fabric-softener-25-loads-field-flowers-scent-25-fl-oz/827854009573"
+    },
+    {
+      "id": "HC-3b5e18758a36",
+      "name": "Suavitel Liquid Fabric Softener, Field Flowers, 46 Loads, 46 oz.",
+      "brand": "",
+      "retailer": "Meijer",
+      "url": "https://www.meijer.com/shopping/product/suavitel-liquid-fabric-softener-field-flowers-46-loads-46-oz-/82785400942"
+    },
+    {
+      "id": "HC-e2bd7efadd6d",
+      "name": "Suavitel Liquid Fabric Softener, Morning Sun, 105 Loads, 105 oz.",
+      "brand": "",
+      "retailer": "Meijer",
+      "url": "https://www.meijer.com/shopping/product/suavitel-liquid-fabric-softener-morning-sun-105-loads-105-oz-/82785400907"
+    },
+    {
+      "id": "HC-ade75341262a",
+      "name": "Formula 409 Multi-Surface Cleaner, Spray Bottle, Lemon, 32 Ounces",
+      "brand": "",
+      "retailer": "Meijer",
+      "url": "https://www.meijer.com/shopping/product/formula-409-multi-surface-cleaner-spray-bottle-lemon-32-ounces/4460000888"
+    },
+    {
+      "id": "HC-8c599ff4e6be",
+      "name": "Formula 409 Carpet Cleaner Aerosol Can, 19 Ounces",
+      "brand": "",
+      "retailer": "Meijer",
+      "url": "https://www.meijer.com/shopping/product/formula-409-carpet-cleaner-aerosol-can-19-ounces/4460060338"
+    },
+    {
+      "id": "HC-26f620c738b2",
+      "name": "Formula 409 Stone and Steel Cleaner, Spray Bottle, 32 Ounces",
+      "brand": "",
+      "retailer": "Meijer",
+      "url": "https://www.meijer.com/shopping/product/formula-409-stone-and-steel-cleaner-spray-bottle-32-ounces/4460030108"
+    },
+    {
+      "id": "HC-5bd067bc4b73",
+      "name": "Suavitel Liquid Fabric Softener, Field Flowers, 105 Loads, 105 oz.",
+      "brand": "",
+      "retailer": "Meijer",
+      "url": "https://www.meijer.com/shopping/product/suavitel-liquid-fabric-softener-field-flowers-105-loads-105-oz-/82785400894"
+    }
+  ],
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1606,
+      "visibleAfter": 1591,
+      "newlyExcluded": 15
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 215,
+      "visibleAfter": 215,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 74,
+      "visibleAfter": 74,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 83,
+      "visibleAfter": 79,
+      "newlyExcluded": 4
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 54,
+      "visibleAfter": 54,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 42,
+      "visibleAfter": 42,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 415,
+      "visibleAfter": 409,
+      "newlyExcluded": 6
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 197,
+      "visibleAfter": 196,
+      "newlyExcluded": 1
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 950,
+      "visibleBefore": 793,
+      "visibleAfter": 793,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 429,
+      "visibleAfter": 420,
+      "newlyExcluded": 9
+    }
+  ],
+  "remainingQueue": {
+    "visibleBrandLabels": 641,
+    "recordsWithoutUsableBrand": 1968,
+    "note": "Visibility is not proof of absence from Target. Search silence was not used as clearance."
+  },
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1968
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Member's Mark",
+      "count": 98
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Ace",
+      "count": 81
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Garden Works",
+      "count": 40
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "Quickie",
+      "count": 20
+    },
+    {
+      "brand": "X3",
+      "count": 17
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Harper",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Contek",
+      "count": 11
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    }
+  ]
+}
