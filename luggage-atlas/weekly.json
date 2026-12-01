@@ -1,11 +1,11 @@
 {
-  "edition": "2026-11-30",
+  "edition": "2026-12-01",
   "periodStart": "2026-11-13",
-  "periodEnd": "2026-11-30",
+  "periodEnd": "2026-12-01",
   "baseline": false,
   "schedule": "Daily checks at 10:00 a.m. Shenzhen time; full review Mondays",
-  "nextScheduled": "2026-12-01",
-  "coverage": "30 November: audited saved offer coverage by retailer and checked access to tracked retailer source pages. This is not a completed worldwide assortment recrawl. Existing exact offers, photos and their observation dates are retained. Added a dated TRAVELIST planned-release bulletin; exact-color availability remains unresolved. Monday source-access failures and remaining assortment work are recorded in coverage notes.",
+  "nextScheduled": "2026-12-02",
+  "coverage": "One exact Samsonite US set added with unresolved dimension conflict and photo gaps. Existing offer observations retained. Monday full-assortment recrawl remains incomplete.",
   "items": [
     {
       "id": "quince-hybrid-checkin-price-2026-11-29",
@@ -330,11 +330,11 @@
     "note": "DTA / DTA Nova added; existing price and news brand references reconciled."
   },
   "latestBulletin": {
-    "checked": "2026-11-30",
-    "newsDate": "2026-11-18",
-    "title": "TRAVELIST VELIO planned release and Monday coverage audit",
-    "text": "Brand announcement schedules VELIO for 3 December. Source-page order availability remains unverified. No new exact offers or confirmed launches added today. Retailer coverage audit and collection failures are recorded separately.",
-    "source": "https://travelist-bag.com/products/76-50070",
-    "records": 0
+    "checked": "2026-12-01",
+    "newsDate": "2026-12-01",
+    "title": "Samsonite Valor X exact-offer addition",
+    "text": "One US Olive Green three-piece set added. Advertised coupon is not checkout-verified. No newly verified launch dates.",
+    "source": "https://shop.samsonite.com/luggage-new-arrivals/valor-x-3-piece-set/161437XXXX.html?cgid=luggage-new-arrivals&dwvar_161437XXXX_color=1614371635",
+    "records": 1
   }
 }

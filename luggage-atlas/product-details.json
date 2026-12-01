@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-29",
+  "checked": "2026-12-01",
   "scope": "Evidence for individually reviewed offers. Older model records are available in model-features.json.",
   "records": [
     {
@@ -2429,6 +2429,21 @@
         }
       ],
       "priceDate": "2026-11-29"
+    },
+    {
+      "offerId": "offer-39ffa65f",
+      "brandId": "samsonite",
+      "model": "Valor X 3 Piece Set · 1614371635",
+      "size": "3-piece set: carry-on, medium, large",
+      "color": "Olive Green",
+      "dimensions": "Unresolved: summary, exterior table and specifications conflict; do not use for airline compliance.",
+      "announcementDate": null,
+      "launchDate": null,
+      "observed": "2026-12-01",
+      "source": "https://shop.samsonite.com/luggage-new-arrivals/valor-x-3-piece-set/161437XXXX.html?cgid=luggage-new-arrivals&dwvar_161437XXXX_color=1614371635",
+      "price": 249.99,
+      "currency": "USD",
+      "photoIds": []
     }
   ],
   "byBrand": {
@@ -2579,7 +2594,8 @@
       "offer-dccc5469",
       "offer-157e7901",
       "offer-44638743",
-      "offer-cd438720"
+      "offer-cd438720",
+      "offer-39ffa65f"
     ],
     "american-tourister": [
       "offer-9306fdda",
