@@ -342,3 +342,13 @@ The ACTIVE omission exposed incomplete brand evidence, not a retailer exception.
 - Continued the Target/Target Plus queue. Boardwalk, Viking and 3M are now confirmed carried brands and are excluded uniformly across every retailer, Target inspiration, saved comparison, CSV and photo-inclusive Excel. Fifty-nine more listings are hidden, moving public visibility from 4,257 to 4,198 while preserving all canonical records. `requireClearance` remains false.
 - The overlap audit is not complete: 647 visible brand-label buckets and 1,978 records without a usable brand remain. Simple Green, Quickie, Rug Doctor, Gonesh, Howard, Superio Brand, Venom Steel and Betco were not confirmed from the retrieved Target evidence and remain visible; search silence was not treated as clearance.
 - See `site/catalog-review/monday-assortment-review-2026-11-30.json`, `site/catalog-review/target-overlap-audit-2026-11-30.json`, `site/trend-review.json` and `site/target-assortment-exclusions.json`.
+
+## 1 December 2026 — daily Target-overlap continuation and priority-source check
+
+- Preserved all **10,279 canonical records**, stable IDs, photographs, dates and source evidence; no catalog record was deleted and no product was added.
+- Confirmed six additional Target-carried brands from public Target or Target Plus pages: Umbra, Aunt Fannie's, Lodge, Formula 409, Suavitel and Rain-X.
+- Applied the existing all-retailer exclusion rule to **35** additional visible listings: Ace Hardware 15, Walmart 9, Meijer 6, Dollar General 4 and Sam’s Club 1. Visible listings changed from 4,198 to 4,163; requireClearance remains false.
+- Kept Miele, Puracy, Spontex and other unresolved identities visible where retrieved evidence did not establish the same Home Care brand scope. Search silence was not treated as clearance.
+- Focused Amazon US, Walmart, Costco, TikTok Shop and Quince routes were checked. Zero exact additions, verified launches or distinct external news events met the retained evidence standard; access, seller, pagination and checkout gaps remain explicit in daily-source-review-2026-12-01.json.
+- The completed 30 November 20-retailer Monday review remains the latest comprehensive assortment review. The seven-area trend review date was not advanced because this Tuesday pass did not reopen the full stated scope.
+
