@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-01",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Target assortment review is partial. Visible products are not verified absent from Target; unknown overlap remains unresolved. Preserve all canonical observations and photographs.",
   "brands": [
@@ -1250,6 +1250,57 @@
         "3M Company"
       ],
       "checkedAt": "2026-11-30"
+    },
+    {
+      "brand": "Umbra",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/umbra/-/N-5q74t",
+      "checkedAt": "2026-12-01",
+      "evidence": "Target Umbra brand page opened 1 December 2026 and displayed current Umbra-branded home products across multiple pages. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical cleaning models, current stock, price or first-listing date."
+    },
+    {
+      "brand": "Aunt Fannie's",
+      "aliases": [
+        "Aunt Fannies",
+        "Aunt Fannie’s"
+      ],
+      "sourceUrl": "https://www.target.com/b/aunt-fannie-s/-/N-9pv23",
+      "checkedAt": "2026-12-01",
+      "evidence": "Target Aunt Fannie's brand page opened 1 December 2026 and displayed two branded 32 fl oz multi-surface floor cleaners. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical scents, packs, current stock, price or first-listing date."
+    },
+    {
+      "brand": "Lodge",
+      "aliases": [
+        "Lodge Cast Iron"
+      ],
+      "sourceUrl": "https://www.target.com/b/lodge/-/N-5vi2i",
+      "checkedAt": "2026-12-01",
+      "evidence": "Target Lodge brand page opened 1 December 2026 and displayed current Lodge-branded cookware offers. Brand-level exclusion follows the user's all-brand Target-overlap rule across retailers and Target Plus; this does not assert identical cleaning accessories, current stock, price or first-listing date."
+    },
+    {
+      "brand": "Formula 409",
+      "aliases": [
+        "409"
+      ],
+      "sourceUrl": "https://www.target.com/b/formula-409/-/N-t4001",
+      "checkedAt": "2026-12-01",
+      "evidence": "Target Formula 409 brand page and exact multi-surface-cleaner product page opened 1 December 2026. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical scents, packs, current stock, price or first-listing date."
+    },
+    {
+      "brand": "Suavitel",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/suavitel/-/N-56cay",
+      "checkedAt": "2026-12-01",
+      "evidence": "Target Suavitel brand page and exact fabric-conditioner product page opened 1 December 2026. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical scents, packs, current stock, price or first-listing date."
+    },
+    {
+      "brand": "Rain-X",
+      "aliases": [
+        "Rain X"
+      ],
+      "sourceUrl": "https://www.target.com/b/rain-x/-/N-4uxnj",
+      "checkedAt": "2026-12-01",
+      "evidence": "Target Rain-X brand page opened 1 December 2026 and displayed current Rain-X-branded auto-care products. Brand-level exclusion follows the user's all-brand Target-overlap rule across retailers and Target Plus; this does not assert identical cleaning tools, current stock, price or first-listing date."
     }
   ],
   "items": [
