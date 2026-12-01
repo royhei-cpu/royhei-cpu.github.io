@@ -174,3 +174,25 @@ test('fresh trend review UI renders its date and change summary from the current
  assert.match(ui,/d\.whatChanged/);
  assert.doesNotMatch(ui,/25 November 2026/);
 });
+
+test('1 December queue continuation applies six confirmed brands across every retailer and preserves ambiguous identities',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-01.json'));
+ assert.equal(audit.canonicalCount,10279);
+ assert.equal(audit.retailers.length,20);
+ assert.equal(audit.newBrandRules,6);
+ assert.equal(audit.newItemRules,0);
+ assert.equal(audit.newlyExcludedCount,35);
+ assert.equal(audit.visibleAfter,4163);
+ for(const {retailer} of audit.retailers){
+  for(const brand of ['Umbra',"Aunt Fannie's",'Lodge','Formula 409','Suavitel','Rain-X'])assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
+  for(const brand of ['Miele','Puracy','Spontex','Simple Green','Quickie','Rug Doctor','Superio Brand','Venom Steel','Betco'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
+ }
+ for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
+ assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
+ assert.equal(filter.isEligible({retailer:'Walmart',brand:"Mrs. Meyer's",name:'Clean Day soap'}),false);
+ const html=addTargetExclusions('<head></head><script>const ITEMS='+JSON.stringify([{id:'suavitel-saved',brand:'Suavitel',name:'Fabric softener'},{id:'keep',brand:'Miele',name:'Appliance accessory'}])+';\\nconst COVERAGE={};const byId=new Map(ITEMS.map(d=>[d.id,d]));const picks=new Set(["suavitel-saved","keep"].filter(id=>byId.has(id)));window.result={canonical:CANONICAL_ITEMS.length,visible:ITEMS.length,selected:[...picks]};</script><div class="grid" id="product-grid">','home-care/site');
+ const c=vm.createContext({window:{}});for(const m of html.matchAll(/<script>([\\s\\S]*?)<\\/script>/g))vm.runInContext(m[1],c);
+ assert.deepEqual(JSON.parse(JSON.stringify(c.window.result)),{canonical:2,visible:1,selected:['keep']});
+ assert.equal(audit.remainingQueue.visibleBrandLabels,641);
+ assert.equal(audit.remainingQueue.recordsWithoutUsableBrand,1968);
+});
