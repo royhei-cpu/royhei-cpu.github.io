@@ -66,7 +66,7 @@ test('26 November queue continuation excludes confirmed brands without false hom
   // Viking remained unresolved on 26 November, then an exact Target Plus
   // cleaning-cloth page confirmed the brand on 30 November.
   assert.equal(filter.isEligible({retailer,brand:'Viking',name:'Viking cleaning tool'}),false,retailer+' Viking confirmed later');
-  assert.equal(filter.isEligible({retailer,brand:'Harper',name:'Harper broom'}),true,retailer+' Harper homonym');
+  assert.equal(filter.isEligible({retailer,brand:'Harper',name:'Harper broom'}),false,retailer+' Harper confirmed later');
  }
  for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
  assert.ok(audit.remainingVisibleBrandQueue.some(x=>x.brand==='(not recorded)'&&x.count===2061));
@@ -83,7 +83,7 @@ test('27 November queue continuation excludes confirmed brands and exact ACTIVE 
  for(const {retailer} of audit.retailers){
   for(const brand of ['30 SECONDS','AMMEX','Earth Breeze','Tork','CLR Brands','Little Giant','Shurhold'])assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
   assert.equal(filter.isEligible({retailer,brand:'Simple Green',name:'Simple Green cleaner'}),true,retailer+' unresolved Simple Green');
-  assert.equal(filter.isEligible({retailer,brand:'Quickie',name:'Quickie mop'}),true,retailer+' unresolved Quickie');
+  assert.equal(filter.isEligible({retailer,brand:'Quickie',name:'Quickie mop'}),false,retailer+' Quickie confirmed later');
  }
  for(const item of evidence.items)assert.equal(filter.isEligible(item),false,item.id);
  assert.equal(filter.isEligible({id:'unrelated-1',brand:'',name:'DadMode cleaner for Active Families'}),true);
@@ -107,7 +107,7 @@ test('28 November queue continuation excludes 18 confirmed brands while unresolv
  assert.equal(audit.visibleAfter,4479);
  for(const {retailer} of audit.retailers){
   for(const brand of ['Angel Soft','Drano','Hoover','iRobot',"Nature's Miracle",'Woolite','Fantastik','Mold Armor','Easy-Off','Combat','iDesign','Little Trees','RMR Solutions','Sterilite',"Dr. Bronner's",'Lemi Shine','Joseph Joseph','Stasher'])assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
-  for(const brand of ['Simple Green','Quickie','NatureZway','Minwax','Dirty Labs','Miele'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
+  for(const brand of ['Simple Green','NatureZway','Minwax','Dirty Labs','Miele'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
  }
  for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
  assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
@@ -128,7 +128,7 @@ test('29 November queue continuation excludes 16 confirmed brands and preserves 
  assert.equal(audit.newlyExcludedCount,222);
  assert.equal(audit.visibleAfter,4257);
  const confirmed=['Concrobium','Great Stuff','Smells Begone',"Tub O' Towels",'Genuine Joe','Dart','Allway','Impact','Star brite','Kitchen Innovations','Refresh Your Car!','Ruffies','DQB','Gloveworks','Carrand','Drillbrush'];
- const unresolved=['Simple Green','Quickie','Rug Doctor','Gonesh','Spontex','Howard','Venom Steel','Betco'];
+ const unresolved=['Simple Green','Rug Doctor','Gonesh','Spontex','Howard','Venom Steel','Betco'];
  for(const {retailer} of audit.retailers){
   for(const brand of confirmed)assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
   for(const brand of unresolved)assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
@@ -153,7 +153,7 @@ test('30 November queue continuation applies three confirmed brands across every
  assert.equal(audit.visibleAfter,4198);
  for(const {retailer} of audit.retailers){
   for(const brand of ['Boardwalk','Viking','3M','3M Company'])assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
-  for(const brand of ['Simple Green','Quickie','Rug Doctor','Gonesh','Howard','Superio Brand','Venom Steel','Betco'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
+  for(const brand of ['Simple Green','Rug Doctor','Gonesh','Howard','Superio Brand','Venom Steel','Betco'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
  }
  for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
  assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
@@ -185,7 +185,7 @@ test('1 December queue continuation applies six confirmed brands across every re
  assert.equal(audit.visibleAfter,4163);
  for(const {retailer} of audit.retailers){
   for(const brand of ['Umbra',"Aunt Fannie's",'Lodge','Formula 409','Suavitel','Rain-X'])assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
-  for(const brand of ['Miele','Puracy','Spontex','Simple Green','Quickie','Rug Doctor','Superio Brand','Venom Steel','Betco'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
+  for(const brand of ['Miele','Puracy','Spontex','Simple Green','Rug Doctor','Superio Brand','Venom Steel','Betco'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
  }
  for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
  assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
@@ -194,5 +194,28 @@ test('1 December queue continuation applies six confirmed brands across every re
  const c=vm.createContext({window:{}});for(const m of html.matchAll(/<script>([\\s\\S]*?)<\\/script>/g))vm.runInContext(m[1],c);
  assert.deepEqual(JSON.parse(JSON.stringify(c.window.result)),{canonical:2,visible:1,selected:['keep']});
  assert.equal(audit.remainingQueue.visibleBrandLabels,641);
+ assert.equal(audit.remainingQueue.recordsWithoutUsableBrand,1968);
+});
+
+
+test('2 December queue continuation excludes Quickie, Harper and Contek across every retailer',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-02.json'));
+ assert.equal(audit.canonicalCount,10279);
+ assert.equal(audit.retailers.length,20);
+ assert.equal(audit.newBrandRules,3);
+ assert.equal(audit.newItemRules,0);
+ assert.equal(audit.newlyExcludedCount,47);
+ assert.equal(audit.visibleAfter,4116);
+ assert.equal(audit.affectedBrandSummaries.reduce((n,x)=>n+x.count,0),47);
+ for(const {retailer} of audit.retailers){
+  for(const brand of ['Quickie','Harper','Contek','Conntek'])assert.equal(filter.isEligible({retailer,brand,name:brand+' cleaning tool'}),false,retailer+' '+brand);
+  for(const brand of ['Simple Green','Spontex','Lundmark','Mr. LongArm',"LA's Totally Awesome",'Venom Steel'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
+ }
+ assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
+ assert.equal(filter.isEligible({retailer:'Walmart',brand:"Mrs. Meyer's",name:'Clean Day soap'}),false);
+ const html=addTargetExclusions('<head></head><script>const ITEMS='+JSON.stringify([{id:'quickie-saved',brand:'Quickie',name:'Push broom'},{id:'keep',brand:'Simple Green',name:'Cleaner'}])+';\\nconst COVERAGE={};const byId=new Map(ITEMS.map(d=>[d.id,d]));const picks=new Set(["quickie-saved","keep"].filter(id=>byId.has(id)));window.result={canonical:CANONICAL_ITEMS.length,visible:ITEMS.length,selected:[...picks]};</script><div class="grid" id="product-grid">','home-care/site');
+ const c=vm.createContext({window:{}});for(const m of html.matchAll(/<script>([\\s\\S]*?)<\\/script>/g))vm.runInContext(m[1],c);
+ assert.deepEqual(JSON.parse(JSON.stringify(c.window.result)),{canonical:2,visible:1,selected:['keep']});
+ assert.equal(audit.remainingQueue.visibleBrandLabels,638);
  assert.equal(audit.remainingQueue.recordsWithoutUsableBrand,1968);
 });
