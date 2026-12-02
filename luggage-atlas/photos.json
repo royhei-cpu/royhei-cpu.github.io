@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-29",
+  "checked": "2026-12-02",
   "photos": [
     {
       "id": "refresh-biaggi-619b84ed11",
@@ -19844,6 +19844,60 @@
       "checked": "2026-11-29",
       "remoteReference": true,
       "scope": "Announcement image of two channel-exclusive colors. Not an exact retail-offer match; no interior photograph verified."
+    },
+    {
+      "id": "samsonite-valor-x-1614371635-exterior",
+      "brandId": "samsonite",
+      "offerId": "offer-39ffa65f",
+      "view": "Exterior",
+      "caption": "Valor X Olive Green set — Exterior",
+      "source": "https://shop.samsonite.com/luggage-new-arrivals/valor-x-3-piece-set/161437XXXX.html?cgid=luggage-new-arrivals&dwvar_161437XXXX_color=1614371635",
+      "imageUrl": "https://shop.samsonite.com/dw/image/v2/BBZB_PRD/on/demandware.static/-/Sites-product-catalog/default/dwb2125c11/collections/_samsonite/Valor-X/500x500/161437-1635-GROUP-16.jpg?sh=912&sw=912",
+      "localPath": "offer-photo-assets/samsonite-valor-x-1614371635-exterior.jpg",
+      "checked": "2026-12-02",
+      "scope": "Exact Olive Green three-piece set exterior; revision not stated.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Valor X",
+        "size": "3-piece set: carry-on, medium, large",
+        "color": "Olive Green",
+        "revision": null,
+        "sku": "1614371635"
+      },
+      "evidence": {
+        "type": "Official product gallery",
+        "visualChecked": true,
+        "imageSha256": "154712c4e348289afa7579f812e9a712c78cd9bcdb8f44f693e08e629e1ea3ec",
+        "identifierSource": "Exact product page, SKU and color selection",
+        "identifierChecked": "2026-12-02"
+      }
+    },
+    {
+      "id": "samsonite-valor-x-1614371635-interior",
+      "brandId": "samsonite",
+      "offerId": "offer-39ffa65f",
+      "view": "Interior / collection reference",
+      "caption": "Valor X Olive Green set — Interior / collection reference",
+      "source": "https://shop.samsonite.com/luggage-new-arrivals/valor-x-3-piece-set/161437XXXX.html?cgid=luggage-new-arrivals&dwvar_161437XXXX_color=1614371635",
+      "imageUrl": "https://shop.samsonite.com/dw/image/v2/BBZB_PRD/on/demandware.static/-/Sites-product-catalog/default/dwfeffa351/collections/_samsonite/Valor-X/500x500/161437-1635-INTERIOR-13.jpg?sh=912&sw=912",
+      "localPath": "offer-photo-assets/samsonite-valor-x-1614371635-interior.jpg",
+      "checked": "2026-12-02",
+      "scope": "Interior from the exact set gallery; individual case size and exterior color cannot be visually established. Not an exact size/color interior match.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Valor X",
+        "size": "3-piece set: carry-on, medium, large",
+        "color": "Olive Green",
+        "revision": null,
+        "sku": "1614371635"
+      },
+      "evidence": {
+        "type": "Official product gallery",
+        "visualChecked": true,
+        "imageSha256": "3e90da511aff83c55503eb2728a1bd1aefcc9cae09637e9f4085b838853c144d",
+        "identifierSource": "Exact product page, SKU and color selection",
+        "identifierChecked": "2026-12-02"
+      }
     }
   ],
   "byBrand": {
@@ -21100,7 +21154,9 @@
       "sams-15890366559-0",
       "sams-19551904735-0",
       "sams-19652617704-0",
-      "sams-19652617704-4"
+      "sams-19652617704-4",
+      "samsonite-valor-x-1614371635-exterior",
+      "samsonite-valor-x-1614371635-interior"
     ],
     "santino": [
       "refresh-santino-8109add4eb",
@@ -24930,7 +24986,36 @@
         "Production revision, factory and repair-parts availability unknown."
       ],
       "note": "Exact source gallery and visual inspection. No factory or production revision inferred."
+    },
+    {
+      "offerId": "offer-39ffa65f",
+      "offerIdentity": {
+        "brand": "Samsonite",
+        "product": "Valor X 3 Piece Set · Olive Green · 1614371635",
+        "currency": "USD",
+        "retailer": "Samsonite US",
+        "source": "https://shop.samsonite.com/luggage-new-arrivals/valor-x-3-piece-set/161437XXXX.html?cgid=luggage-new-arrivals&dwvar_161437XXXX_color=1614371635"
+      },
+      "checked": "2026-12-02",
+      "productPage": "https://shop.samsonite.com/luggage-new-arrivals/valor-x-3-piece-set/161437XXXX.html?cgid=luggage-new-arrivals&dwvar_161437XXXX_color=1614371635",
+      "identity": {
+        "model": "Valor X",
+        "size": "3-piece set: carry-on, medium, large",
+        "color": "Olive Green",
+        "revision": null,
+        "sku": "1614371635"
+      },
+      "photoIds": [
+        "samsonite-valor-x-1614371635-exterior",
+        "samsonite-valor-x-1614371635-interior"
+      ],
+      "gaps": [
+        "Interior is a collection reference: individual case size and exterior color unverified.",
+        "Exterior dimensions conflict across source sections.",
+        "Launch date, production revision and factory unknown."
+      ],
+      "note": "Official gallery retrieved and visually inspected. Exact set exterior; qualified interior reference."
     }
   ],
-  "offerPhotoChecked": "2026-11-27"
+  "offerPhotoChecked": "2026-12-02"
 }
