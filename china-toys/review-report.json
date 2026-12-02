@@ -8,7 +8,7 @@
       "url": "https://www.kikagoods.com",
       "status": "complete",
       "checked": "2026-12-02",
-      "raw_products_read": 948,
+      "raw_products_read": 950,
       "currency": "USD"
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://toybeta.com",
       "status": "complete",
       "checked": "2026-12-02",
-      "raw_products_read": 1277,
+      "raw_products_read": 1276,
       "currency": "USD"
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://didapop.com",
       "status": "complete",
       "checked": "2026-12-02",
-      "raw_products_read": 1878,
+      "raw_products_read": 1879,
       "currency": "USD"
     },
     {
@@ -125,7 +125,7 @@
       "url": "https://anthillshop.com",
       "status": "complete",
       "checked": "2026-12-02",
-      "raw_products_read": 718,
+      "raw_products_read": 719,
       "currency": "USD"
     },
     {
@@ -1517,6 +1517,12 @@
       "type": "brand label"
     },
     {
+      "id": "ef0cae48380377ff",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
       "id": "7e768a95a53d1a02",
       "from": "DidaPop",
       "to": "Brand not disclosed",
@@ -1976,7 +1982,6 @@
     }
   ],
   "new_ids": [
-    "64770d9050612b72",
     "15ad341289c9244d",
     "d1a4683e57a03590"
   ],
@@ -7394,12 +7399,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "b59c9260d0131819",
-      "name": "NONO SOVA-Midnight Of The Dolls Series Figures Blind Box",
-      "source": "https://toybeta.com/products/nono-sova-midnight-of-the-series-figures-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "3209acdd6dee41ed",
       "name": "S105 Ice Cream Cones Series Squishy Plush Blind Box - K22",
       "source": "https://toybeta.com/products/s-ice-cream-cones-series-squishy-plush-blind-box-k22",
@@ -12650,12 +12649,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "64770d9050612b72",
-      "name": "Q.Kid Winter Warm Baby Series PVC Plush Blind Box",
-      "source": "https://jotoys.store/products/q-kid-winter-warm-baby-series-pvc-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "5318f353a2038cbb",
       "name": "Q.Kid Shining Passion Series PVC Plush Blind Box",
       "source": "https://jotoys.store/products/q-kid-shining-passion-series-pvc-plush-blind-box",
@@ -12669,24 +12662,24 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4760,
-  "after_products": 4732,
+  "before_products": 4762,
+  "after_products": 4733,
   "stats": {
-    "products": 4730,
+    "products": 4731,
     "brands": 805,
     "squishy": 515,
-    "with_images": 4730,
+    "with_images": 4731,
     "with_launch_dates": 35,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4721,
+    "with_source_prices": 4722,
     "image_research_queue": 0,
-    "with_trend_signals": 4,
-    "with_specifications": 2577,
+    "with_trend_signals": 3,
+    "with_specifications": 2576,
     "with_dimensions": 1383,
-    "with_variant_options": 4390,
-    "source_linked_images": 4397,
+    "with_variant_options": 4391,
+    "source_linked_images": 4398,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
     "with_shop_descriptions": 3927
