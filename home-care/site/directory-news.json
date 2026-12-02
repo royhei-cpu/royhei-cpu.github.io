@@ -1,5 +1,42 @@
 [
   {
+    "id": "target-overlap-and-costco-promotion-2026-12-02",
+    "title": "Three more Target Plus brands excluded; Costco December cleaning promotion recorded",
+    "type": "Directory correction and promotion",
+    "date": "2026-12-02",
+    "firstObserved": "2026-12-02",
+    "checked": "2026-12-02",
+    "eventDate": null,
+    "dateLabel": "Exclusion correction and current promotion · not new products",
+    "summary": "Quickie, Harper and Contek/Conntek were confirmed on exact Target Plus product pages and now follow the same exclusion rule across all retailers, Target inspiration, saved comparison and exports. Forty-seven Ace Hardware listings are hidden while all 10,279 canonical records, stable IDs and photographs remain retained; 4,116 listings remain visible. Costco SameDay's official monthly flyer currently lists 10+ cleaning and laundry offers ending 20 December 2026; those are channel- and location-dependent promotions, not launches or permanent prices. The focused priority-source scan produced zero verified catalog additions.",
+    "sources": [
+      {
+        "label": "Quickie Target Plus product",
+        "url": "https://www.target.com/p/-/A-1002034458"
+      },
+      {
+        "label": "Harper Target Plus product",
+        "url": "https://www.target.com/p/-/A-93906307"
+      },
+      {
+        "label": "Contek Target Plus product",
+        "url": "https://www.target.com/p/-/A-1002728120"
+      },
+      {
+        "label": "Costco SameDay monthly flyer",
+        "url": "https://sameday.costco.com/store/costco/digital-flyer/monthly"
+      },
+      {
+        "label": "Full exclusion impact and remaining queue",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-12-02.json"
+      },
+      {
+        "label": "Focused daily source review",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/daily-source-review-2026-12-02.json"
+      }
+    ]
+  },
+  {
     "id": "target-overlap-continuation-2026-12-01",
     "title": "Six more Target-carried brands excluded; daily priority-source scan adds no products",
     "type": "Directory correction and daily review",
