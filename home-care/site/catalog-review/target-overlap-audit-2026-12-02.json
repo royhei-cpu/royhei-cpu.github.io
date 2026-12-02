@@ -1,0 +1,428 @@
+{
+  "checkedAt": "2026-12-02",
+  "scope": "Focused continuation of the retained Target/Target Plus overlap queue after the 30 November comprehensive Monday review. Exact public Target product pages were required for confirmation; broad or empty search results were not treated as clearance. Canonical records, IDs, photographs, dates and source observations remain unchanged.",
+  "requireClearance": false,
+  "canonicalCount": 10279,
+  "visibleBefore": 4163,
+  "visibleAfter": 4116,
+  "newBrandRules": 3,
+  "newItemRules": 0,
+  "newlyExcludedCount": 47,
+  "confirmedBrands": [
+    {
+      "brand": "Quickie",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1002034458",
+      "matchedIdentity": "Exact Target Plus product page opened 2 December 2026 for a Quickie Bulldozer rough-surface pushbroom and linked to Shop all Quickie. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical models, current stock, price or first-listing date.",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "brand": "Harper",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93906307",
+      "matchedIdentity": "Exact Target Plus product page opened 2 December 2026 for a Harper 11-inch corn broom and displayed additional Harper cleaning-tool offers. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical models, current stock, price or first-listing date.",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "brand": "Contek",
+      "aliases": [
+        "Conntek"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1002728120",
+      "matchedIdentity": "Exact Target Plus product page opened 2 December 2026 for a Contek 60-inch wood broom handle; Target labels the shop-all brand as Conntek and displayed additional Contek cleaning-tool offers. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical models, current stock, price or first-listing date.",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "confirmedItems": [],
+  "unresolvedChecks": [
+    {
+      "brand": "Miele",
+      "result": "Target Miele results retrieved were licensed toy appliances rather than confirmed Miele household-appliance or accessory offers; retained visible to avoid a false brand-scope match."
+    },
+    {
+      "brand": "Puracy",
+      "result": "Retrieved Target search evidence did not expose an exact Puracy-branded offer; retained visible."
+    },
+    {
+      "brand": "Spontex",
+      "result": "Target search results exposed alternative sponge brands; an unrelated question author named Spontex was not treated as product identity. Retained visible."
+    },
+    {
+      "brand": "Simple Green",
+      "result": "Target search pages remained broad and did not expose a confirmed Simple Green-branded offer in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Rug Doctor",
+      "result": "Target search results contained compatibility mentions and alternative carpet-cleaner brands, not a confirmed Rug Doctor offer; retained visible."
+    },
+    {
+      "brand": "Gonesh",
+      "result": "Target incense pages did not expose a confirmed Gonesh offer in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Howard",
+      "result": "Search returned other wood-care brands without a confirmed Howard offer; retained visible."
+    },
+    {
+      "brand": "Superio Brand",
+      "result": "Retrieved Target results referred to unrelated Unique Wellness Superio Series; no brand match; retained visible."
+    },
+    {
+      "brand": "Venom Steel",
+      "result": "Retrieved Target results concerned Marvel Venom and other unrelated identities; no Venom Steel product match was established."
+    },
+    {
+      "brand": "Betco",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Lundmark",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Mr. LongArm",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "De-Solv-it",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    }
+  ],
+  "affectedBrandSummaries": [
+    {
+      "brand": "Quickie",
+      "retailer": "Ace Hardware",
+      "count": 20,
+      "sourceUrl": "https://www.target.com/p/-/A-1002034458"
+    },
+    {
+      "brand": "Harper",
+      "retailer": "Ace Hardware",
+      "count": 16,
+      "sourceUrl": "https://www.target.com/p/-/A-93906307"
+    },
+    {
+      "brand": "Contek",
+      "aliases": [
+        "Conntek"
+      ],
+      "retailer": "Ace Hardware",
+      "count": 11,
+      "sourceUrl": "https://www.target.com/p/-/A-1002728120"
+    }
+  ],
+  "affectedRecords": [],
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1591,
+      "visibleAfter": 1544,
+      "newlyExcluded": 47
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 215,
+      "visibleAfter": 215,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 74,
+      "visibleAfter": 74,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 79,
+      "visibleAfter": 79,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 54,
+      "visibleAfter": 54,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 42,
+      "visibleAfter": 42,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 409,
+      "visibleAfter": 409,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 196,
+      "visibleAfter": 196,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 950,
+      "visibleBefore": 793,
+      "visibleAfter": 793,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 420,
+      "visibleAfter": 420,
+      "newlyExcluded": 0
+    }
+  ],
+  "remainingQueue": {
+    "visibleBrandLabels": 638,
+    "recordsWithoutUsableBrand": 1968,
+    "note": "Visibility is not proof of absence from Target. Search silence was not used as clearance. The visible-brand count includes the not-recorded bucket."
+  },
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1968
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Member's Mark",
+      "count": 98
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Ace",
+      "count": 81
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Garden Works",
+      "count": 40
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "X3",
+      "count": 17
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Kirkland Signature",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    },
+    {
+      "brand": "Iron-Hold",
+      "count": 7
+    }
+  ]
+}
