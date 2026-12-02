@@ -8,6 +8,14 @@ Files: home-care/site/. Preserve the root tariff dashboard and pawlish/.
 The production workflow copies this committed directory to _site/home-care and deploys GitHub Pages. It does not fetch Home Care from Vercel or ChatGPT.
 The migration importer is historical and is no longer called by publication.
 
+## Target-overlap queue and daily source continuation — 2 December 2026
+
+Continued the retained Target/Target Plus queue using exact current public product pages. Quickie, Harper and Contek (including Target's “Conntek” spelling) are now excluded uniformly from product discovery, Target inspiration reference products, saved comparison and every export across all 20 retailers. The change hides 47 Ace Hardware listings without deleting or changing any of the 10,279 canonical records, stable IDs, photographs, dates or source observations. Visible count moved from 4,163 to 4,116.
+
+The focused Wednesday source pass also checked current Amazon US, Walmart, Costco, TikTok Shop and Quince routes. Costco SameDay's official monthly flyer displayed 10+ Cleaning & Laundry promotional offers ending 20 December 2026; this was recorded as a channel- and location-dependent promotion, not a launch or permanent-price claim. No candidate completed exact seller, model/pack, photo, dedupe and Target-overlap verification for addition, so verified additions and launches are zero. Amazon exact PDP access remained robots-blocked; Walmart and TikTok pagination and seller scope remain partial.
+
+This was not a comprehensive 20-retailer pagination audit and did not repeat the seven-area Monday insights review. The 30 November catalog-review and trend-review dates therefore remain unchanged. Target checking is still incomplete: 638 visible brand-label buckets (including the not-recorded bucket) and 1,968 records without a usable brand remain queued. Search silence was not used as clearance.
+
 ## Target-overlap queue continuation — 29 November 2026
 
 Continued the 28 November retained-brand queue using exact public Target and Target Plus brand or product pages. Sixteen additional Target-carried brands—Concrobium, Great Stuff, Smells Begone, Tub O' Towels, Genuine Joe, Dart, Allway, Impact, Star brite, Kitchen Innovations, Refresh Your Car!, Ruffies, DQB, Gloveworks, Carrand and Drillbrush—are now excluded uniformly from discovery, Target inspiration references, saved comparison and every export across all 20 retailers. The correction removes 222 listings from visibility without deleting or changing any of the 10,279 canonical records, stable IDs, photographs, dates or source observations. Visible count moved from 4,479 to 4,257.
