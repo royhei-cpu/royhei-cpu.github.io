@@ -1,0 +1,5 @@
+retailer,source,checked,status,bytes_sampled,result
+Amazon US,https://www.amazon.com/gp/bestsellers/fashion/15743261/,2026-12-03,Collection failed,0,HTTP Error 503: Service Unavailable
+Loft,https://www.loft.co.jp/store/goods/search.aspx?keyword=%E3%82%B9%E3%83%BC%E3%83%84%E3%82%B1%E3%83%BC%E3%82%B9%E3%80%80%E3%83%AD%E3%83%95%E3%83%88&search=x,2026-12-03,Collection failed,0,HTTP Error 503: Service Unavailable
+David Jones,https://www.davidjones.com/luggage-travel/suitcases,2026-12-03,Collection failed,0,HTTP Error 403: Forbidden
+Mercado Libre Mexico,https://listado.mercadolibre.com.mx/ropa-bolsas-calzado/equipaje-bolsas/equipaje-accesorios-viaje/maletas/,2026-12-03,Collection failed,0,HTTP Error 403: Forbidden
