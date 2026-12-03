@@ -1,5 +1,66 @@
 [
   {
+    "id": "heyone-faya-coverage-gap-20261203",
+    "title": "Character coverage gap: Heyone FAYA blind-box listings",
+    "summary": "The December 3 catalog character audit still reports zero matched FAYA products. The brand's own Heyone storefront identifies Faya as an IP, but that registration is not a collected product. Two retailer product pages provide specific blind-box leads: Kouhigh Toys Time-Picking Land shows USD 16.99 and options for one box or a complete set of nine; ToyBeta US Hide In The Moments shows USD 15.99 and options for one box, a ten-box set, or a separate secret preorder. Exact variant-specific prices were not obtainable from the product feeds; displayed starting prices are not confirmed set prices. Both are US storefront observations, not confirmed mainland sales, stock or new launches. Retain zero-result status until the listings are reconciled to catalog IDs.",
+    "date": "2026-12-03",
+    "eventDate": null,
+    "sourcePublished": null,
+    "checked": "2026-12-03",
+    "added": "2026-12-03",
+    "type": "Historical character coverage gap / retailer listing evidence",
+    "dateLabel": "Retailer listings checked December 3; launch dates unverified",
+    "market": "United States",
+    "currency": "USD",
+    "priceBasis": "Displayed storefront prices, exact variant mapping unverified; no set prices inferred",
+    "packOptions": [
+      {
+        "name": "Time-Picking Land single box",
+        "count": 1,
+        "currency": "USD",
+        "price": null
+      },
+      {
+        "name": "Time-Picking Land complete set",
+        "count": 9,
+        "currency": "USD",
+        "price": null
+      },
+      {
+        "name": "Hide In The Moments single box",
+        "count": 1,
+        "currency": "USD",
+        "price": null
+      },
+      {
+        "name": "Hide In The Moments whole set",
+        "count": 10,
+        "currency": "USD",
+        "price": null
+      },
+      {
+        "name": "Hide In The Moments secret preorder",
+        "count": null,
+        "currency": "USD",
+        "price": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "Official Heyone IP profile",
+        "url": "https://www.heyoneglobal.com/"
+      },
+      {
+        "label": "Kouhigh Toys FAYA Time-Picking Land",
+        "url": "https://kouhightoys.com/products/faya-time-picking-land-series-blind-box"
+      },
+      {
+        "label": "ToyBeta US FAYA Hide In The Moments",
+        "url": "https://us.toybeta.com/products/faya-hide-in-the-moments-series-blind-box"
+      }
+    ]
+  },
+  {
     "id": "giselle-atelier-luyao-exact-offers-20261202",
     "title": "December 2 squishy assortment update: Luyao Studio regular and cosmetic-defect listings",
     "summary": "Giselle Atelier's December 2 dated assortment page identifies 16 brand labels. On December 3 the Luyao Studio brand page showed 40 results (not 40 new launches). Three exact preorder pages displayed $24 for Swiss Roll Round, $23 for Bear Bread Duo, and $22 for Two Marshmallows – Random Designs (Cosmetic Defect). The latter explicitly includes two randomly designed marshmallows with cosmetic defects; do not merge its price with normal-condition listings. Bear Bread Duo is the listing name; separate piece count is not independently confirmed. The prices are per listing, not per piece; ISO currency remains unverified. Estimated shipment is about 30 days after payment, not confirmed mainland stock. Individual listing and manufacturer release dates remain unknown. These are editorial evidence observations, not additional collected products.",
