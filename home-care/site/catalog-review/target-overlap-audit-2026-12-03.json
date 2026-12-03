@@ -1,0 +1,448 @@
+{
+  "checkedAt": "2026-12-03",
+  "scope": "Scoped Thursday continuation of the remaining visible-brand queue. Exact Target and Target Plus evidence was required; broad search results, homonyms and search silence were not treated as brand clearance. This is not a comprehensive 20-retailer assortment or pagination review.",
+  "requireClearance": false,
+  "canonicalCount": 10279,
+  "visibleBefore": 4116,
+  "visibleAfter": 4109,
+  "newBrandRules": 1,
+  "newItemRules": 0,
+  "newlyExcludedCount": 7,
+  "confirmedBrands": [
+    {
+      "brand": "Iron-Hold",
+      "aliases": [
+        "Iron Hold"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1002649371",
+      "matchedIdentity": "Exact Target Plus product page opened 3 December 2026 for Iron-Hold 30 gal twist-tie kitchen trash bags, case of six; the page identifies Shop all Iron-Hold and a Target Plus partner offer. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical packs, current stock, price or first-listing date.",
+      "checkedAt": "2026-12-03"
+    }
+  ],
+  "confirmedItems": [],
+  "unresolvedChecks": [
+    {
+      "brand": "Simple Green",
+      "result": "Target search pages remained broad and did not expose a confirmed Simple Green-branded offer in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Rug Doctor",
+      "result": "Target search results contained compatibility mentions and alternative carpet-cleaner brands, not a confirmed Rug Doctor offer; retained visible."
+    },
+    {
+      "brand": "Howard",
+      "result": "The retrieved Target search page showed other wood-care brands and no confirmed Howard offer; retained visible."
+    },
+    {
+      "brand": "Spontex",
+      "result": "Target search results exposed alternative sponge brands; an unrelated question author named Spontex was not treated as product identity. Retained visible."
+    },
+    {
+      "brand": "Venom Steel",
+      "result": "Target results concerned other nitrile gloves and unrelated Venom identities; no Venom Steel product match was established."
+    },
+    {
+      "brand": "Lundmark",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Mr. LongArm",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "De-Solv-it",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    },
+    {
+      "brand": "Marathon",
+      "result": "Target search results showed alternative paper-towel brands rather than a confirmed Marathon offer; retained visible."
+    },
+    {
+      "brand": "Best Rags",
+      "result": "The retrieved phrase was customer review wording on an up&up product, not the Best Rags brand; retained visible."
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "result": "Target results showed other mop and broom brands rather than the same brand identity; retained visible."
+    },
+    {
+      "brand": "Odor Assassin",
+      "result": "No exact Target product or brand page was established in the retrieved evidence; retained visible."
+    }
+  ],
+  "affectedBrandSummaries": [
+    {
+      "brand": "Iron-Hold",
+      "retailer": "Ace Hardware",
+      "count": 7,
+      "sourceUrl": "https://www.target.com/p/-/A-1002649371"
+    }
+  ],
+  "affectedRecords": [
+    {
+      "id": "HC-4f3a619df1e9",
+      "name": "13 gal No Scent Tall Kitchen Bags Drawstring 30 pk",
+      "brand": "Iron-Hold",
+      "coverageBrand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/iron-hold-13-gal-no-scent-tall-kitchen-bags-drawstring-30-pk/p/6041304"
+    },
+    {
+      "id": "HC-1a86ea58c5c9",
+      "name": "13 gal No Scent Tall Kitchen Bags Twist Tie 30 pk",
+      "brand": "Iron-Hold",
+      "coverageBrand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/iron-hold-13-gal-no-scent-tall-kitchen-bags-twist-tie-30-pk/p/6029079"
+    },
+    {
+      "id": "HC-92e9db0263b5",
+      "name": "30 gal No Scent Trash Bags Drawstring 20 pk",
+      "brand": "Iron-Hold",
+      "coverageBrand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/iron-hold-30-gal-no-scent-trash-bags-drawstring-20-pk/p/6041196"
+    },
+    {
+      "id": "HC-959b0a063fe1",
+      "name": "Right-Fit 13 gal Fresh Tall Kitchen Bags Drawstring 40 pk",
+      "brand": "Iron-Hold",
+      "coverageBrand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/iron-hold-right-fit-13-gal-fresh-tall-kitchen-bags-drawstring-40-pk/p/6041199"
+    },
+    {
+      "id": "HC-6f4744d45477",
+      "name": "Right-Fit 13 gal Lavender Tall Kitchen Bags Drawstring 40 pk",
+      "brand": "Iron-Hold",
+      "coverageBrand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/iron-hold-right-fit-13-gal-lavender-tall-kitchen-bags-drawstring-40-pk/p/6041116"
+    },
+    {
+      "id": "HC-2eda2802594c",
+      "name": "Right-Fit 13 gal No Scent Tall Kitchen Bags Drawstring 150 pk",
+      "brand": "Iron-Hold",
+      "coverageBrand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/iron-hold-right-fit-13-gal-no-scent-tall-kitchen-bags-drawstring-150-pk/p/6041194"
+    },
+    {
+      "id": "HC-4eb2a1c7da3e",
+      "name": "Right-Fit 33 gal No Scent Trash Bags Drawstring 20 pk",
+      "brand": "Iron-Hold",
+      "coverageBrand": "",
+      "retailer": "Ace Hardware",
+      "url": "https://www.acehardware.com/iron-hold-right-fit-33-gal-no-scent-trash-bags-drawstring-20-pk/p/6041064"
+    }
+  ],
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1544,
+      "visibleAfter": 1537,
+      "newlyExcluded": 7
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 215,
+      "visibleAfter": 215,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 74,
+      "visibleAfter": 74,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 79,
+      "visibleAfter": 79,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 54,
+      "visibleAfter": 54,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 42,
+      "visibleAfter": 42,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 409,
+      "visibleAfter": 409,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 196,
+      "visibleAfter": 196,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 950,
+      "visibleBefore": 793,
+      "visibleAfter": 793,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 420,
+      "visibleAfter": 420,
+      "newlyExcluded": 0
+    }
+  ],
+  "remainingQueue": {
+    "visibleBrandLabels": 637,
+    "recordsWithoutUsableBrand": 1968,
+    "note": "Visibility is not proof of absence from Target. Search silence was not used as clearance. The visible-brand count includes the not-recorded bucket."
+  },
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1968
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Member's Mark",
+      "count": 98
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Ace",
+      "count": 81
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Garden Works",
+      "count": 40
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "X3",
+      "count": 17
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Kirkland Signature",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    }
+  ]
+}

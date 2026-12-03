@@ -4,7 +4,7 @@
   "summary": "No priority changes were justified this week. Continue to prioritize refill usability and fragrance-free task-specific odor care; keep generic powered scrubbers and freezer trays at lower priority because confirmed Target overlap weakens differentiation. Quince's wool-dryer-ball offer moved from a US$12.90 to US$10.50 page snapshot, which is a price observation rather than launch or growth evidence.",
   "whatChanged": "All seven standing areas were reopened against current primary sources. No priority changes or verified new launches were justified; the only material product evidence change was the dated Quince wool-dryer-ball page-price observation. Three more Target-carried brands were confirmed and excluded from recommendation references.",
   "newLaunchesVerifiedThisReview": 0,
-  "limitations": "Current formats, prices and promotions do not prove category growth. Historical price and sales charts retain their original snapshot dates. Amazon exact-product access remained blocked and TikTok category pages did not establish exact seller, variant or photo scope. Target overlap remains incomplete: three additional carried brands were confirmed during the 30 November review; a later 2 December overlap correction confirmed Quickie, Harper and Contek/Conntek and removed them from recommendation references without advancing this seven-area review date. Simple Green, Rug Doctor, Gonesh, Spontex, Howard, Venom Steel, Betco and hundreds of other brand or missing-brand buckets remain unresolved. Search silence was not treated as proof of absence.",
+  "limitations": "Current formats, prices and promotions do not prove category growth. Historical price and sales charts retain their original snapshot dates. Amazon exact-product access remained blocked and TikTok category pages did not establish exact seller, variant or photo scope. Target overlap remains incomplete: three additional carried brands were confirmed during the 30 November review; later 2–3 December overlap corrections confirmed Quickie, Harper, Contek/Conntek and Iron-Hold and removed them from recommendation references without advancing this seven-area review date. A 3 December scoped evidence update added the Mozi Aqua Splash launch and Quince price snapshot without reopening all seven areas. Simple Green, Rug Doctor, Gonesh, Spontex, Howard, Venom Steel, Betco and hundreds of other brand or missing-brand buckets remain unresolved. Search silence was not treated as proof of absence.",
   "sources": {
     "barebird-announcement": {
       "label": "BioLargo announcement · 28 October 2026",
@@ -52,8 +52,8 @@
       "label": "Quince · three wool dryer balls + cotton bag",
       "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls",
       "eventDate": null,
-      "checkedAt": "2026-11-30",
-      "scope": "MPN LB20455; US$10.50 displayed on 30 November versus US$12.90 on 15 November; page-price snapshot only, not a launch or growth signal; performance claims not independently tested; care text remains inconsistent"
+      "checkedAt": "2026-12-03",
+      "scope": "MPN LB20455; official U.S. page displayed US$12.90 on 3 December after US$10.50 on 30 November and US$12.90 on 15 November. Page-price snapshots only, not a launch or growth signal; checkout and performance claims were not independently verified; care text remains inconsistent."
     },
     "hoto": {
       "label": "HOTO · Flexi spin scrubber",
@@ -103,6 +103,13 @@
       "eventDate": null,
       "checkedAt": "2026-11-30",
       "scope": "Confirmed brand overlap; not an Azuna match or a new launch. Current checkout availability unverified."
+    },
+    "mozi-aqua-splash": {
+      "label": "MOZI x PANTONE Aqua Splash · 32 fl oz / 50+ loads",
+      "url": "https://www.moziwash.com/products/aqua-splash",
+      "eventDate": "2026-12-01",
+      "checkedAt": "2026-12-03",
+      "scope": "Official U.S. direct offer displayed US$42.99; Pantone states TikTok Shop availability. Exact TikTok PDP/seller/variant and checkout were not verified; refill options are described by Mozi as in development."
     }
   },
   "areas": [
@@ -125,14 +132,16 @@
       "title": "Refill and reusable cleaning",
       "priority": "High",
       "decision": "Focus on refill usability",
-      "finding": "Powder concentrates and reusable fabric-care formats remain useful design references. Sustainability wording alone is not differentiation.",
+      "finding": "Powder concentrates and reusable fabric-care formats remain useful design references. Mozi's 1 December Aqua Splash launch adds a premium recyclable-aluminum laundry example, but its refill program is described as still in development; sustainability wording alone is not differentiation.",
       "concept": "Evaluate a reusable bottle with premeasured refills, unambiguous fill marks and a replaceable trigger; compare a separate reusable laundry-care accessory.",
       "next": "Test dissolution in varied water conditions, dosing errors, trigger life, cost per prepared bottle and measured packaging outcomes.",
       "sources": [
         "cleanery",
         "walmart-cleanery",
-        "quince"
-      ]
+        "quince",
+        "mozi-aqua-splash"
+      ],
+      "lastScopedCheckAt": "2026-12-03"
     },
     {
       "id": "food-storage",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-03",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Target assortment review is partial. Visible products are not verified absent from Target; unknown overlap remains unresolved. Preserve all canonical observations and photographs.",
   "brands": [
@@ -1324,6 +1324,15 @@
       "sourceUrl": "https://www.target.com/p/-/A-1002728120",
       "checkedAt": "2026-12-02",
       "evidence": "Exact Target Plus product page opened 2 December 2026 for a Contek 60-inch wood broom handle; Target labels the shop-all brand as Conntek and displayed additional Contek cleaning-tool offers. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical models, current stock, price or first-listing date."
+    },
+    {
+      "brand": "Iron-Hold",
+      "aliases": [
+        "Iron Hold"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1002649371",
+      "checkedAt": "2026-12-03",
+      "evidence": "Exact Target Plus product page opened 3 December 2026 for Iron-Hold 30 gal twist-tie kitchen trash bags, case of six; the page identifies Shop all Iron-Hold and a Target Plus partner offer. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical packs, current stock, price or first-listing date."
     }
   ],
   "items": [

@@ -360,3 +360,14 @@ The ACTIVE omission exposed incomplete brand evidence, not a retailer exception.
 - Focused Amazon US, Walmart, Costco, TikTok Shop and Quince routes were checked. Zero exact additions, verified launches or distinct external news events met the retained evidence standard; access, seller, pagination and checkout gaps remain explicit in daily-source-review-2026-12-01.json.
 - The completed 30 November 20-retailer Monday review remains the latest comprehensive assortment review. The seven-area trend review date was not advanced because this Tuesday pass did not reopen the full stated scope.
 
+
+
+## 3 December 2026 — daily overlap, news and price-evidence follow-up
+
+- Preserved all **10,279 canonical records**, stable IDs, photographs, original dates and source evidence; no product record was added or deleted.
+- Confirmed **Iron-Hold** on an exact Target Plus product page and applied the existing all-retailer exclusion rule to seven Ace Hardware listings. Public visibility changes from 4,116 to **4,109**; `requireClearance` remains false.
+- Recorded one official launch event: **MOZI x PANTONE Aqua Splash** liquid laundry detergent, announced 1 December. Mozi's official U.S. page displays a 32 fl oz, 50+ load offer at US$42.99; Pantone states TikTok Shop availability. An exact TikTok PDP, seller and variant were not verified, so the launch is news only and not a TikTok catalog addition.
+- Rechecked Quince MPN LB20455 at **US$12.90** on 3 December and extended the dated price history after the 30 November US$10.50 snapshot. This is a product-page observation, not a launch, permanent-price claim or checkout verification.
+- Focused Amazon US, Walmart, Costco, TikTok Shop and Quince routes were checked. Zero catalog additions met the exact retailer/seller, pack, photo and Target-overlap standard. Amazon exact PDP access remained blocked; Walmart and TikTok pagination and seller scopes remain partial.
+- The completed 30 November Monday review remains the latest comprehensive 20-retailer assortment review. The global seven-area trend review date remains 30 November; only the affected laundry/refill evidence received a scoped 3 December update.
+- See `site/catalog-review/target-overlap-audit-2026-12-03.json`, `site/catalog-review/daily-source-review-2026-12-03.json` and `site/catalog-review/record-updates-2026-12-03.json`.

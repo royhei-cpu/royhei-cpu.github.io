@@ -1,0 +1,83 @@
+{
+  "checkedAt": "2026-12-03",
+  "scope": "Focused Thursday priority-source, current-news and Target-overlap follow-up after the completed 30 November Monday review. This is not a comprehensive 20-retailer pagination audit.",
+  "canonicalCount": 10279,
+  "verifiedAdditions": 0,
+  "verifiedLaunches": 1,
+  "distinctNewExternalNewsEvents": 1,
+  "priceObservationsUpdated": 1,
+  "coverageComplete": false,
+  "targetOverlap": {
+    "confirmedBrands": [
+      "Iron-Hold"
+    ],
+    "newlyHidden": 7,
+    "visibleAfter": 4109,
+    "canonicalRecordsPreserved": true,
+    "audit": "target-overlap-audit-2026-12-03.json"
+  },
+  "sources": [
+    {
+      "retailer": "Amazon US",
+      "routes": [
+        "https://www.amazon.com/dp/"
+      ],
+      "status": "blocked",
+      "pagination": "not reviewed",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "Public exact-product access remained robots-restricted. No exact ASIN, seller, pack, photo and Target-overlap candidate cleared the addition threshold."
+    },
+    {
+      "retailer": "Walmart",
+      "routes": [
+        "https://www.walmart.com/shop/household-essentials/new-arrivals",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?cat_id=1115193_1073264_1149388"
+      ],
+      "status": "partial",
+      "pagination": "not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "Current new-arrivals routes exposed 1,000+ mixed household results and a 149-result disposable-tableware slice. Category placement did not establish exact launch date, seller/pack/photo validation or Target overlap, so no candidate was added."
+    },
+    {
+      "retailer": "Costco",
+      "routes": [
+        "https://sameday.costco.com/store/costco/digital-flyer/monthly",
+        "https://www.costco.com/household-cleaning.html?COSTID=hfc_cleaning"
+      ],
+      "status": "partial",
+      "pagination": "not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "The official SameDay monthly flyer still displayed 10+ Cleaning & Laundry promotional offers ending 20 December 2026. The underlying promotion was already recorded on 2 December; today's recheck is not a new event, launch, permanent price or complete assortment count."
+    },
+    {
+      "retailer": "TikTok Shop",
+      "routes": [
+        "https://shop.tiktok.com/us/k/household-cleaning-supplies",
+        "https://www.moziwash.com/products/aqua-splash",
+        "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+      ],
+      "status": "partial",
+      "pagination": "not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "Pantone and Mozi identify a 1 December launch of MOZI x PANTONE Aqua Splash and state TikTok Shop availability, but an exact TikTok PDP, seller identity, variant and item-specific TikTok photo were not established. The launch is recorded as news only; no catalog record or sales badge was created."
+    },
+    {
+      "retailer": "Quince",
+      "routes": [
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls?color=natural"
+      ],
+      "status": "partial",
+      "pagination": "not applicable to exact page",
+      "itemLinksChecked": 1,
+      "verifiedAdditions": 0,
+      "note": "The official U.S. page for MPN LB20455, three dryer balls plus cotton bag, displayed US$12.90 and in-stock page metadata on 3 December. The dated price history was extended without changing the product's catalog-addition or retailer-listing fields; checkout and location-specific availability were not tested."
+    }
+  ],
+  "otherRetailers": "Not re-audited on this Thursday focused pass; the completed 30 November 20-retailer Monday review remains the latest comprehensive source-access review.",
+  "newsReview": "One distinct official launch event was recorded: MOZI x PANTONE Aqua Splash liquid laundry detergent, announced 1 December 2026 by Pantone and available on Mozi's official U.S. product page. Pantone states TikTok Shop availability, but the exact TikTok PDP/seller/variant was not verified, so no TikTok catalog addition was made.",
+  "limitations": "Retailer inventories, marketplace seller scopes, checkout availability and pagination remain partial. Amazon exact PDP access was blocked. Walmart and TikTok category results did not establish exact retained identities. Target overlap review remains incomplete."
+}
