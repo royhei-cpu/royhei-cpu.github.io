@@ -268,4 +268,6 @@ test('4 December queue continuation excludes Member\'s Mark and Kirkland Signatu
  assert.deepEqual(JSON.parse(JSON.stringify(c.window.result)),{canonical:3,visible:1,selected:['keep']});
  assert.equal(audit.remainingQueue.visibleBrandLabels,634);
  assert.equal(audit.remainingQueue.recordsWithoutUsableBrand,1964);
+ assert.equal(audit.remainingVisibleBrandQueue[0].brand,'(not recorded)');
+ assert.equal(audit.remainingVisibleBrandQueue[0].count,1964);
 });
