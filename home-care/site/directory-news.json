@@ -1,5 +1,34 @@
 [
   {
+    "id": "target-overlap-members-mark-kirkland-2026-12-04",
+    "title": "Member’s Mark and Kirkland Signature excluded after Target Plus confirmation",
+    "type": "Directory correction and daily review",
+    "date": "2026-12-04",
+    "firstObserved": "2026-12-04",
+    "checked": "2026-12-04",
+    "eventDate": null,
+    "dateLabel": "Target overlap correction · not new products",
+    "summary": "Exact Target Plus pages confirm Member’s Mark and Kirkland Signature are carried brand identities under the user’s brand-level rule. The directory now hides 98 Member’s Mark Sam’s Club listings and 10 Kirkland Signature Costco listings across product discovery, Target inspiration references, saved comparison and exports. All 10,279 canonical records, stable IDs, photographs, evidence and dates remain preserved; 4,001 all-scope listings and 3,929 U.S. Home Care listings remain visible. No catalog additions or distinct new launch events were verified in this focused Friday pass. The remaining review queue is still incomplete.",
+    "sources": [
+      {
+        "label": "Member’s Mark Target Plus product",
+        "url": "https://www.target.com/p/-/A-1014057851"
+      },
+      {
+        "label": "Kirkland Signature Target Plus product",
+        "url": "https://www.target.com/p/-/A-1006684384"
+      },
+      {
+        "label": "Full exclusion impact and remaining queue",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-12-04.json"
+      },
+      {
+        "label": "Focused daily source review",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/daily-source-review-2026-12-04.json"
+      }
+    ]
+  },
+  {
     "id": "mozi-aqua-splash-and-target-overlap-2026-12-03",
     "title": "Iron-Hold excluded; Mozi launches Aqua Splash laundry detergent",
     "type": "Directory correction and official product launch",
@@ -8,7 +37,7 @@
     "checked": "2026-12-04",
     "eventDate": "2026-12-01",
     "dateLabel": "Official launch announced 1 December · directory correction 3 December",
-    "summary": "An exact Target Plus page confirms Iron-Hold is carried by Target, so seven Ace Hardware Iron-Hold listings are now excluded across product discovery, Target inspiration, saved comparison and exports while all 10,279 canonical records and photographs remain retained; 4,109 listings remain visible. Pantone and Mozi announced MOZI x PANTONE Aqua Splash liquid laundry detergent on 1 December. Mozi's official U.S. page shows a 32 fl oz, 50+ load recyclable-aluminum offer at US$42.99; Pantone states TikTok Shop availability, but an exact TikTok PDP, seller and variant were not verified, so this is news rather than a directory addition. Quince MPN LB20455 was rechecked at US$12.90 on 3 December, extending its price history without changing addition or listing dates. Evidence update, 4 December: an indexed exact TikTok Shop U.S. PDP 1732911161903845940 identifies seller Mozi Wash (business name Mozi Brands LLC), title Aqua Splash 32oz scented liquid detergent and selected variation '2 Pack Pantone Aqua Splash', with a separate four-pack option. This resolves the previously missing exact listing/seller/selected-pack reference, not a new launch date. The cached PDP, reported crawled the preceding day, displays US$85.35 against a US$119 reference and free shipping, while a separate indexed storefront snapshot displays US$71.24 against US$99 without a resolved selected pack. These are conflicting cached representations, not verified current checkout prices or a before/after price change; neither is compared with the direct-store single-bottle price. Coupon eligibility requires login; taxes, delivery geography, stock and final checkout conditions remain unverified. Generic PDP copy includes unrelated fragrance descriptions, so it is not used to verify the Aqua Splash formulation. Seller-reported sold counts are not measured sales and are not reproduced.",
+    "summary": "An exact Target Plus page confirms Iron-Hold is carried by Target, so seven Ace Hardware Iron-Hold listings are now excluded across product discovery, Target inspiration, saved comparison and exports while all 10,279 canonical records and photographs remain retained; 4,109 listings remain visible. Pantone and Mozi announced MOZI x PANTONE Aqua Splash liquid laundry detergent on 1 December. Mozi's official U.S. page shows a 32 fl oz, 50+ load recyclable-aluminum offer at US$42.99; Pantone states TikTok Shop availability, but an exact TikTok PDP, seller and variant were not verified, so this is news rather than a directory addition. Quince MPN LB20455 was rechecked at US$12.90 on 3 December, extending its price history without changing addition or listing dates. Evidence update, 4 December: an indexed exact TikTok Shop U.S. PDP 1732911161903845940 identifies seller Mozi Wash (business name Mozi Brands LLC), title Aqua Splash 32oz scented liquid detergent and selected variation '2 Pack Pantone Aqua Splash', with a separate four-pack option. This resolves the previously missing exact listing/seller/selected-pack reference, not a new launch date. The cached PDP, reported crawled the preceding day, displays US$85.35 against a US$119 reference and free shipping, while a separate indexed storefront snapshot displays US$71.24 against US$99 without a resolved selected pack. These are conflicting cached representations, not verified current checkout prices or a before/after price change; neither is compared with the direct-store single-bottle price. Coupon eligibility requires login; taxes, delivery geography, stock and final checkout conditions remain unverified. Generic PDP copy includes unrelated fragrance descriptions, so it is not used to verify the Aqua Splash formulation. Direct-page check, 4 December: the public PDP displayed US$77.32 against a US$107 reference, free shipping and 63 sold for the selected two-pack. This is a volatile offer snapshot, not a verified before/after price change; the seller-reported sold count is not measured sales and is not used in directory analysis.",
     "sources": [
       {
         "label": "Iron-Hold Target Plus product",

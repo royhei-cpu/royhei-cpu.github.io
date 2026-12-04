@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Focused Friday priority-source, current-news and Target-overlap follow-up after the completed 30 November Monday review. This is not a comprehensive 20-retailer pagination audit.",
+  "canonicalCount": 10279,
+  "verifiedAdditions": 0,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 0,
+  "priceObservationsUpdated": 1,
+  "listingEvidenceUpdated": 1,
+  "coverageComplete": false,
+  "targetOverlap": {
+    "confirmedBrands": [
+      "Member's Mark",
+      "Kirkland Signature"
+    ],
+    "newlyHidden": 108,
+    "visibleAfter": 4001,
+    "visibleHomeCareUSAfter": 3929,
+    "canonicalRecordsPreserved": true,
+    "audit": "target-overlap-audit-2026-12-04.json"
+  },
+  "sources": [
+    {
+      "retailer": "Amazon US",
+      "routes": [
+        "https://www.amazon.com/dp/"
+      ],
+      "status": "partial / later robots-blocked",
+      "pagination": "not reviewed",
+      "itemLinksChecked": 1,
+      "verifiedAdditions": 0,
+      "note": "An exact Shop-Vac Amazon page was checked earlier on 4 December and the dated displayed-price observation was recorded in the existing news entry. A later public exact-product query was robots-restricted. No exact ASIN, seller, pack, photo and Target-overlap candidate cleared the addition threshold."
+    },
+    {
+      "retailer": "Walmart",
+      "routes": [
+        "https://www.walmart.com/shop/household-essentials/new-arrivals"
+      ],
+      "status": "partial",
+      "pagination": "not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "The current new-arrivals route exposed 1,000+ mixed household results. Category placement did not establish exact launch date, seller, pack, photo or Target overlap for a new candidate, so no item was added."
+    },
+    {
+      "retailer": "Costco",
+      "routes": [
+        "https://sameday.costco.com/store/costco/digital-flyer/monthly",
+        "https://www.costco.com/household-cleaning.html?COSTID=hfc_cleaning"
+      ],
+      "status": "partial",
+      "pagination": "not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "The official SameDay monthly flyer still displayed 10+ Cleaning & Laundry promotional offers ending 20 December 2026. The underlying promotion was already recorded on 2 December; today's recheck is not a new event, launch, permanent price or complete assortment count."
+    },
+    {
+      "retailer": "TikTok Shop",
+      "routes": [
+        "https://shop.tiktok.com/us/pdp/1732911161903845940",
+        "https://shop.tiktok.com/us/c/home-care-supplies/852232"
+      ],
+      "status": "partial",
+      "pagination": "not exhausted",
+      "itemLinksChecked": 1,
+      "verifiedAdditions": 0,
+      "note": "The exact public PDP now resolves seller Mozi Wash, brand MOZI WASH, the Aqua Splash 32 oz bundle title, selected two-pack and separate four-pack option. On 4 December the direct page displayed US$77.32 against a US$107 reference, free shipping and 63 sold; these are a volatile offer snapshot and seller-reported count, not a measured sales series. Exact saved-photo scope, checkout conditions and Target-overlap reconciliation were not completed, so the evidence update remains news rather than a directory addition."
+    },
+    {
+      "retailer": "Quince",
+      "routes": [
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls?color=natural"
+      ],
+      "status": "partial",
+      "pagination": "not applicable to exact page",
+      "itemLinksChecked": 1,
+      "verifiedAdditions": 0,
+      "note": "The official U.S. page for MPN LB20455 was rechecked; no distinct product or dated price event beyond the 3 December US$12.90 observation was established. The retained record and its dates were not changed."
+    }
+  ],
+  "otherRetailers": "Not re-audited on this Friday focused pass; the completed 30 November 20-retailer Monday review remains the latest comprehensive source-access review.",
+  "newsReview": "No distinct new external launch or company-news event was verified. The same-day Amazon Shop-Vac price observation and exact TikTok Mozi listing evidence were retained as updates to existing dated news rather than duplicated events.",
+  "limitations": "Retailer inventories, marketplace seller scopes, checkout availability and pagination remain partial. Amazon access became robots-restricted, Walmart and TikTok pagination were not exhausted, and the remaining Target-overlap queue still contains 635 visible brand labels plus 1,968 records without a usable brand. Search silence was not treated as clearance."
+}

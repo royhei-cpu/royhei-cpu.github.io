@@ -371,3 +371,24 @@ The ACTIVE omission exposed incomplete brand evidence, not a retailer exception.
 - Focused Amazon US, Walmart, Costco, TikTok Shop and Quince routes were checked. Zero catalog additions met the exact retailer/seller, pack, photo and Target-overlap standard. Amazon exact PDP access remained blocked; Walmart and TikTok pagination and seller scopes remain partial.
 - The completed 30 November Monday review remains the latest comprehensive 20-retailer assortment review. The global seven-area trend review date remains 30 November; only the affected laundry/refill evidence received a scoped 3 December update.
 - See `site/catalog-review/target-overlap-audit-2026-12-03.json`, `site/catalog-review/daily-source-review-2026-12-03.json` and `site/catalog-review/record-updates-2026-12-03.json`.
+
+
+## 4 December 2026 — scoped Friday Target-overlap and priority-source follow-up
+
+This was a focused continuation after the completed 30 November Monday review, not a comprehensive 20-retailer pagination audit.
+
+- Preserved all **10,279 canonical records**, stable IDs, photographs, observations and dates. No product records were added or deleted.
+- Opened exact Target Plus pages for **Member’s Mark** and **Kirkland Signature**. Under the confirmed-brand rule, the site now hides **108 listings** across discovery, Target inspiration references, saved comparison, CSV and photo-inclusive Excel: **98 Sam’s Club Member’s Mark** records and **10 Costco Kirkland Signature** records.
+- Removed the older store-brand clearance entries for those two brands because current Target Plus evidence supersedes them. requireClearance remains false; unresolved brands stay visible and search silence is not treated as proof of absence.
+- After the correction, **4,001 all-scope listings** and **3,929 U.S. Home Care listings** remain visible; every canonical record remains retained.
+- Reopened the exact TikTok Shop Mozi Aqua Splash PDP. It now resolves seller Mozi Wash, the 32 oz bundle title, selected two-pack and a separate four-pack option. The direct page displayed a dated **US$77.32** offer against **US$107**, free shipping and **63 sold**; the offer is volatile and the seller-reported count is not used as measured sales. Saved-photo scope, checkout conditions and Target overlap were not completed, so this remains a news/evidence update rather than a catalog addition.
+- Walmart’s 1,000+ mixed new-arrivals route and Costco’s existing monthly flyer were partial rechecks; neither yielded a verified new catalog record or distinct new event. Amazon access became robots-restricted after an earlier same-day Shop-Vac price observation; Quince showed no distinct change beyond the 3 December price snapshot.
+- Result: **0 verified additions, 0 distinct new launch/news events, 2 confirmed brand exclusions, 108 newly hidden listings**.
+- Remaining Target-overlap work is explicit: **635 visible brand labels** plus **1,968 records without a usable brand**. The audit is not complete.
+
+Evidence:
+- https://www.target.com/p/-/A-1014057851
+- https://www.target.com/p/-/A-1006684384
+- https://shop.tiktok.com/us/pdp/1732911161903845940
+- home-care/site/catalog-review/target-overlap-audit-2026-12-04.json
+- home-care/site/catalog-review/daily-source-review-2026-12-04.json
