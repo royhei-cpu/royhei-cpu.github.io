@@ -252,10 +252,10 @@ test('4 December queue continuation excludes Member\'s Mark and Kirkland Signatu
  assert.equal(audit.retailers.length,20);
  assert.equal(audit.newBrandRules,2);
  assert.equal(audit.newItemRules,0);
- assert.equal(audit.newlyExcludedCount,108);
- assert.equal(audit.visibleAfter,4001);
- assert.equal(audit.affectedRecords.length,108);
- assert.equal(audit.affectedBrandSummaries.reduce((n,x)=>n+x.count,0),108);
+ assert.equal(audit.newlyExcludedCount,113);
+ assert.equal(audit.visibleAfter,3996);
+ assert.equal(audit.affectedRecords.length,113);
+ assert.equal(audit.affectedBrandSummaries.reduce((n,x)=>n+x.count,0),113);
  for(const {retailer} of audit.retailers){
   for(const brand of ["Member's Mark",'Members Mark','Member’s Mark','Kirkland Signature','Kirkland'])assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
   for(const brand of ['Superio Brand','Simple Green','Spontex','Lundmark','Mr. LongArm',"LA's Totally Awesome",'Venom Steel'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
@@ -266,6 +266,6 @@ test('4 December queue continuation excludes Member\'s Mark and Kirkland Signatu
  const html=addTargetExclusions('<head></head><script>const ITEMS='+JSON.stringify([{id:'member-saved',brand:"Member's Mark",name:'Paper towels'},{id:'kirk-saved',brand:'Kirkland Signature',name:'Trash bags'},{id:'keep',brand:'Simple Green',name:'Cleaner'}])+';\nconst COVERAGE={};const byId=new Map(ITEMS.map(d=>[d.id,d]));const picks=new Set(["member-saved","kirk-saved","keep"].filter(id=>byId.has(id)));window.result={canonical:CANONICAL_ITEMS.length,visible:ITEMS.length,selected:[...picks]};</script><div class="grid" id="product-grid">','home-care/site');
  const c=vm.createContext({window:{}});for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))vm.runInContext(m[1],c);
  assert.deepEqual(JSON.parse(JSON.stringify(c.window.result)),{canonical:3,visible:1,selected:['keep']});
- assert.equal(audit.remainingQueue.visibleBrandLabels,635);
- assert.equal(audit.remainingQueue.recordsWithoutUsableBrand,1968);
+ assert.equal(audit.remainingQueue.visibleBrandLabels,634);
+ assert.equal(audit.remainingQueue.recordsWithoutUsableBrand,1964);
 });

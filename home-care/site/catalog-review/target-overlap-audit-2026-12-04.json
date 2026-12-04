@@ -4,10 +4,10 @@
   "requireClearance": false,
   "canonicalCount": 10279,
   "visibleBefore": 4109,
-  "visibleAfter": 4001,
+  "visibleAfter": 3996,
   "newBrandRules": 2,
   "newItemRules": 0,
-  "newlyExcludedCount": 108,
+  "newlyExcludedCount": 113,
   "confirmedBrands": [
     {
       "brand": "Member's Mark",
@@ -84,13 +84,25 @@
     {
       "brand": "Member's Mark",
       "retailer": "Sam’s Club",
-      "count": 98,
+      "count": 99,
+      "sourceUrl": "https://www.target.com/p/-/A-1014057851"
+    },
+    {
+      "brand": "Member's Mark",
+      "retailer": "TikTok Shop",
+      "count": 1,
       "sourceUrl": "https://www.target.com/p/-/A-1014057851"
     },
     {
       "brand": "Kirkland Signature",
       "retailer": "Costco",
-      "count": 10,
+      "count": 12,
+      "sourceUrl": "https://www.target.com/p/-/A-1006684384"
+    },
+    {
+      "brand": "Kirkland Signature",
+      "retailer": "TikTok Shop",
+      "count": 1,
       "sourceUrl": "https://www.target.com/p/-/A-1006684384"
     }
   ],
@@ -958,6 +970,46 @@
       "coverageBrand": "",
       "retailer": "Costco",
       "url": "https://www.costco.com/p/-/kirkland-signature-ultra-shine-liquid-dish-soap-fresh-90-fl-oz/4000247808"
+    },
+    {
+      "id": "HC-eac571222831",
+      "name": "Member's Mark, Huge Roll 2 ply, White, Paper Towel 15 Rolls, 101 sheets/roll",
+      "brand": "",
+      "coverageBrand": "",
+      "retailer": "Sam’s Club",
+      "url": "https://www.samsclub.com/ip/Member-s-Mark-Huge-Roll-2-ply-White-Paper-Towel-15-Rolls-101-sheets-roll/19396800826"
+    },
+    {
+      "id": "HC-8cf1da3826d4",
+      "name": "Kirkland Signature Paper Towels 2-Ply 160 Sheets 12 Individually Wrapped Rolls",
+      "brand": "GEORGIA PACIFIC 01 110",
+      "coverageBrand": "",
+      "retailer": "Costco",
+      "url": "https://www.costco.com/.product.100234271.html"
+    },
+    {
+      "id": "HC-be4ba582b383",
+      "name": "Kirkland Signature Ultra Clean HE Liquid Laundry Detergent, 146 loads, 194 fl oz",
+      "brand": "",
+      "coverageBrand": "",
+      "retailer": "Costco",
+      "url": "https://www.costco.com/p/-/kirkland-signature-ultra-clean-he-liquid-laundry-detergent-146-loads-194-fl-oz/100525846"
+    },
+    {
+      "id": "HC-0bb8b79a61e3",
+      "name": "Member's Mark Ultra Premium 2-Ply Toilet Paper, 45 Rolls, 235 Sheets Per Roll, Soft Toilet Paper, Bulk Bath Tissue Pack, Disposable Tissues",
+      "brand": "",
+      "coverageBrand": "",
+      "retailer": "TikTok Shop",
+      "url": "https://shop.tiktok.com/us/pdp/members-mark-ultra-premium-2-ply-toilet-paper-45-rolls/1732484762754519057"
+    },
+    {
+      "id": "HC-f0596e445ac5",
+      "name": "Kirkland Signature Bath Tissue Soft and Absorbent 30 Rolls 380 Sheets Per Roll Thicker Than Ever Before Septic Safe Toilet Wipes",
+      "brand": "",
+      "coverageBrand": "",
+      "retailer": "TikTok Shop",
+      "url": "https://shop.tiktok.com/us/pdp/1732790183760073263"
     }
   ],
   "retailers": [
@@ -1000,8 +1052,8 @@
       "retailer": "Costco",
       "canonical": 144,
       "visibleBefore": 74,
-      "visibleAfter": 64,
-      "newlyExcluded": 10
+      "visibleAfter": 62,
+      "newlyExcluded": 12
     },
     {
       "retailer": "Dollar General",
@@ -1077,15 +1129,15 @@
       "retailer": "Sam’s Club",
       "canonical": 568,
       "visibleBefore": 196,
-      "visibleAfter": 98,
-      "newlyExcluded": 98
+      "visibleAfter": 97,
+      "newlyExcluded": 99
     },
     {
       "retailer": "TikTok Shop",
       "canonical": 950,
       "visibleBefore": 793,
-      "visibleAfter": 793,
-      "newlyExcluded": 0
+      "visibleAfter": 791,
+      "newlyExcluded": 2
     },
     {
       "retailer": "Walgreens",
@@ -1103,9 +1155,9 @@
     }
   ],
   "remainingQueue": {
-    "visibleBrandLabels": 635,
-    "recordsWithoutUsableBrand": 1968,
-    "note": "Visibility is not proof of absence from Target. Search silence was not used as clearance. The visible-brand count includes the not-recorded bucket."
+    "visibleBrandLabels": 634,
+    "recordsWithoutUsableBrand": 1964,
+    "note": "Visibility is not proof of absence from Target. Search silence was not used as clearance. The visible-brand count includes the not-recorded bucket. Five title-level matches outside the former store-brand clearance record lists were also removed: one Sam’s Club, two Costco and two TikTok Shop listings."
   },
   "remainingVisibleBrandQueue": [
     {
