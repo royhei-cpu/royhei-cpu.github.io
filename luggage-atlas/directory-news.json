@@ -57,11 +57,11 @@
   },
   {
     "id": "travelist-velio-planned-2026-12-03",
-    "date": "2026-11-18",
-    "dateLabel": "Brand announcement date; scheduled release 3 December; first observed 30 November",
-    "type": "Planned release",
-    "title": "TRAVELIST schedules VELIO soft carry-on for 3 December",
-    "summary": "The brand announces a top-opening polyester soft case with a foot-operated wheel stopper, 27 L capacity and approximately 2.5 kg weight. Announced price is JPY 20,900 including tax; overall dimensions are 550 × 350 × 220 mm. Preorders are announced for 18 November–2 December. The product page contains sold-out text, so exact-color order availability remains unverified. This is a planned release, not evidence of shipment.",
+    "date": "2026-12-03",
+    "dateLabel": "Brand-confirmed launch 3 December; initial announcement 18 November; first observed 30 November; launch verified 4 December",
+    "type": "Dated launch",
+    "title": "TRAVELIST confirms VELIO launch on 3 December",
+    "summary": "Kyowa confirms VELIO launched on 3 December. The polyester soft carry-on combines top access and conventional side opening with a foot-operated wheel stopper. Announced price is JPY 20,900 including tax. Overall size is 550 × 350 × 220 mm, approximately 27 L and 2.5 kg. Four color combinations are announced. Exact-color stock and shipment remain unverified.",
     "sources": [
       {
         "label": "Dated brand announcement",
@@ -70,14 +70,18 @@
       {
         "label": "Model 76-50070 product page",
         "url": "https://travelist-bag.com/products/76-50070"
+      },
+      {
+        "label": "Kyowa release-day announcement, 3 December",
+        "url": "https://prtimes.jp/main/html/rd/p/000000071.000088048.html"
       }
     ],
-    "checked": "2026-12-03",
+    "checked": "2026-12-04",
     "added": "2026-11-30",
     "announcementDate": "2026-11-18",
     "plannedLaunchDate": "2026-12-03",
-    "launchDate": null,
-    "verificationNote": "3 December: preorder wording removed from product title. Page contains sold-out text, add-to-cart text and a low-stock message without a verified selected variant. Planned release date retained; shipment and exact-color availability remain unverified.",
+    "launchDate": "2026-12-03",
+    "verificationNote": "Release-day announcement verifies launch; product-page availability remains ambiguous without a verified selected variant.",
     "verificationHistory": [
       {
         "checked": "2026-11-30",
@@ -86,8 +90,13 @@
       {
         "checked": "2026-12-03",
         "note": "3 December: preorder wording removed from product title. Page contains sold-out text, add-to-cart text and a low-stock message without a verified selected variant. Planned release date retained; shipment and exact-color availability remain unverified."
+      },
+      {
+        "checked": "2026-12-04",
+        "note": "Release-day Kyowa announcement published 3 December confirms launch date. Exact-color stock and shipment remain unverified."
       }
-    ]
+    ],
+    "releaseAnnouncementDate": "2026-12-03"
   },
   {
     "id": "quince-hybrid-checkin-price-2026-11-29",
