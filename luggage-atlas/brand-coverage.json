@@ -3,8 +3,8 @@
   "baselineBrands": 98,
   "addedBrands": 150,
   "totalBrands": 249,
-  "totalPricedOffers": 3351,
-  "totalPhotoReferences": 1549,
+  "totalPricedOffers": 3353,
+  "totalPhotoReferences": 1552,
   "newBrandIds": [
     "dta-nova",
     "briefing",
@@ -2143,14 +2143,14 @@
       "brandId": "thule",
       "brand": "Thule",
       "source": "https://www.thule.com/en-us/luggage/thule-subterra-collection",
-      "checked": "2026-11-26",
-      "pricedOffers": 4,
-      "photoReferences": 4,
-      "interiorReferences": 2,
+      "checked": "2026-12-05",
+      "pricedOffers": 6,
+      "photoReferences": 7,
+      "interiorReferences": 3,
       "factoryVerified": false,
       "launchDateVerified": false,
       "assortmentComplete": false,
-      "status": "Dated retailer/storefront observations; assortment partial. Exact variant and interior audits remain separate.",
+      "status": "Partial coverage; Japan adds one displayed offer and one announced variant price. Exact launch month known; day unknown.",
       "priceEvidence": "https://www.thule.com/en-us/luggage/carry-on-luggage/thule-subterra-carry-on-spinner-_-3205627"
     },
     {
@@ -4104,5 +4104,6 @@
     "November 19: RIMOWA US and Japan launch evidence adds selected exact market offers, not a complete worldwide launch-day stock audit. The EUR observation remains an announced RRP; separate EUR SKU and live storefront stock are unverified.",
     "November 26: all 50 tracked retail channels attempted plus Home Depot; 30 channels gained priced listings. Listing-card photographs are not exact-offer audits. Category ranges, unpriced cards, blocked pages and unresolved brands were excluded; see retailer-coverage.json.",
     "November 27: ten exact-product observations added; worldwide coverage remains partial. Sand Stone full-open gallery image was excluded for a visible color mismatch. BAGSMART material statements conflict. Sam’s Club set dimensions are not assigned to individual components without evidence."
-  ]
+  ],
+  "countRefreshed": "2026-12-05"
 }

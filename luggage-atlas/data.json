@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-05",
   "brands": [
     {
       "id": "90fun",
@@ -76421,6 +76421,48 @@
       "variant": "Olive Green",
       "size": "3-piece set: carry-on, medium, large",
       "note": "Advertised extra 15% with CYBER; checkout and expiration not verified. USD 419.99 is comparison value, not a verified former price. Source dimensions conflict. Photos not visually verified."
+    },
+    {
+      "brand": "Thule",
+      "retailer": "Thule Japan / ZETT",
+      "product": "EnRoute Widebody Carry on 48L · Natural Green · 3205614",
+      "amount": 58850,
+      "currency": "JPY",
+      "market": "Japan",
+      "date": "2026-12-05",
+      "addedDate": "2026-12-05",
+      "announcementDate": "2026-12-04",
+      "launchDate": null,
+      "launchMonth": "2026-11",
+      "listingDate": null,
+      "kind": "Displayed product-page price",
+      "source": "https://zett-bag.jp/thule/thuleproducts/products-detail/3205614",
+      "regular": null,
+      "format": "Carry-on",
+      "note": "Japan tax-inclusive price. November 2026 launch month; exact day and retailer listing date unknown. Stock and checkout not verified. 118 cm three-side total: airline acceptance varies.",
+      "sku": "3205614",
+      "sourcePhoto": "https://prcdn.freetls.fastly.net/release_image/17505/609/17505-609-8b84c30e6dbffac313053c8a8e415f6f-1000x1000.jpg"
+    },
+    {
+      "brand": "Thule",
+      "retailer": "Thule Japan / ZETT",
+      "product": "EnRoute Widebody Carry on 48L · Darkest Blue · 3205615",
+      "amount": 58850,
+      "currency": "JPY",
+      "market": "Japan",
+      "date": "2026-12-05",
+      "addedDate": "2026-12-05",
+      "announcementDate": "2026-12-04",
+      "launchDate": null,
+      "launchMonth": "2026-11",
+      "listingDate": null,
+      "kind": "Distributor announced price; retail availability unverified",
+      "source": "https://prtimes.jp/main/html/rd/p/000000609.000017505.html",
+      "regular": null,
+      "format": "Carry-on",
+      "note": "Japan tax-inclusive price. November 2026 launch month; exact day and retailer listing date unknown. Stock and checkout not verified. 118 cm three-side total: airline acceptance varies. Price and variant verified in distributor announcement; exact product page retrieval failed.",
+      "sku": "3205615",
+      "sourcePhoto": "https://prcdn.freetls.fastly.net/release_image/17505/609/17505-609-b502d30f3dd38238164b4a8d4d0c673a-1000x1000.jpg"
     }
   ],
   "retailers": [
@@ -77564,6 +77606,21 @@
       "scope_note": "Four search pages retrieved; partial assortment, exact interiors and launch dates unverified.",
       "source_url": "https://www.homedepot.com/b/N-5yc1v/Ntt-luggage",
       "checked_date": "2026-11-26",
+      "sku_catalogue_complete": false
+    },
+    {
+      "name": "Thule Japan / ZETT",
+      "market": "Japan",
+      "region": "Asia",
+      "channel": "Authorized distributor / official online store",
+      "url": "https://zett-bag.jp/thule/",
+      "observed_brands": [
+        "Thule"
+      ],
+      "status": "Partial model-level evidence",
+      "scope_note": "One product-page price and one distributor-announced variant price. Blue page collection failed; stock and complete assortment unverified.",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000609.000017505.html",
+      "checked_date": "2026-12-05",
       "sku_catalogue_complete": false
     }
   ],

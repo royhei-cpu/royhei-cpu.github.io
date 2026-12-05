@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01",
+  "checked": "2026-12-05",
   "scope": "Evidence for individually reviewed offers. Older model records are available in model-features.json.",
   "records": [
     {
@@ -2448,6 +2448,47 @@
         "samsonite-valor-x-1614371635-interior"
       ],
       "photoChecked": "2026-12-02"
+    },
+    {
+      "offerId": "offer-31d33bb2",
+      "brandId": "thule",
+      "model": "EnRoute Widebody Carry on 48L · 3205614",
+      "size": "48 L",
+      "color": "Natural Green",
+      "dimensions": "40 × 23 × 55 cm; source uses this size for its 118 cm airline baggage total.",
+      "announcementDate": "2026-12-04",
+      "launchDate": null,
+      "launchMonth": "2026-11",
+      "listingDate": null,
+      "observed": "2026-12-05",
+      "source": "https://zett-bag.jp/thule/thuleproducts/products-detail/3205614",
+      "price": 58850,
+      "currency": "JPY",
+      "photoIds": [
+        "thule-enroute-3205614-exterior",
+        "thule-enroute-3205614-interior"
+      ],
+      "photoChecked": "2026-12-05"
+    },
+    {
+      "offerId": "offer-f9549349",
+      "brandId": "thule",
+      "model": "EnRoute Widebody Carry on 48L · 3205615",
+      "size": "48 L",
+      "color": "Darkest Blue",
+      "dimensions": "40 × 23 × 55 cm; source uses this size for its 118 cm airline baggage total.",
+      "announcementDate": "2026-12-04",
+      "launchDate": null,
+      "launchMonth": "2026-11",
+      "listingDate": null,
+      "observed": "2026-12-05",
+      "source": "https://prtimes.jp/main/html/rd/p/000000609.000017505.html",
+      "price": 58850,
+      "currency": "JPY",
+      "photoIds": [
+        "thule-enroute-3205615-exterior"
+      ],
+      "photoChecked": "2026-12-05"
     }
   ],
   "byBrand": {
@@ -2523,7 +2564,9 @@
     "thule": [
       "offer-33ce18a6",
       "offer-2c344ded",
-      "offer-e36f8c79"
+      "offer-e36f8c79",
+      "offer-31d33bb2",
+      "offer-f9549349"
     ],
     "patagonia": [
       "offer-c96f5db5",

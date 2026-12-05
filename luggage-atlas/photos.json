@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-05",
   "photos": [
     {
       "id": "refresh-biaggi-619b84ed11",
@@ -19898,6 +19898,87 @@
         "identifierSource": "Exact product page, SKU and color selection",
         "identifierChecked": "2026-12-02"
       }
+    },
+    {
+      "id": "thule-enroute-3205614-exterior",
+      "brandId": "thule",
+      "offerId": "offer-31d33bb2",
+      "view": "Exterior",
+      "caption": "EnRoute Widebody 48 L · Natural Green — Exterior",
+      "source": "https://prtimes.jp/main/html/rd/p/000000609.000017505.html",
+      "imageUrl": "https://prcdn.freetls.fastly.net/release_image/17505/609/17505-609-8b84c30e6dbffac313053c8a8e415f6f-1000x1000.jpg",
+      "localPath": "offer-photo-assets/thule-enroute-3205614-exterior.jpg",
+      "checked": "2026-12-05",
+      "scope": "48 L Natural Green model in distributor announcement; production revision unstated.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "EnRoute Widebody Carry on 48L",
+        "size": "48 L",
+        "color": "Natural Green",
+        "revision": null,
+        "sku": "3205614"
+      },
+      "evidence": {
+        "type": "Official distributor release photo",
+        "visualChecked": true,
+        "imageSha256": "98a55f409e1be558bc391b39b02a62174c13741837604005f242684733903993",
+        "identifierSource": "SKU/color captions and 48 L interior caption in distributor release",
+        "identifierChecked": "2026-12-05"
+      }
+    },
+    {
+      "id": "thule-enroute-3205614-interior",
+      "brandId": "thule",
+      "offerId": "offer-31d33bb2",
+      "view": "Interior",
+      "caption": "EnRoute Widebody 48 L · Natural Green — Interior",
+      "source": "https://prtimes.jp/main/html/rd/p/000000609.000017505.html",
+      "imageUrl": "https://prcdn.freetls.fastly.net/release_image/17505/609/17505-609-e0007ad55edb1fe31acc6d2a18c0dfbc-1000x1000.jpg",
+      "localPath": "offer-photo-assets/thule-enroute-3205614-interior.jpg",
+      "checked": "2026-12-05",
+      "scope": "48 L Natural Green model in distributor announcement; production revision unstated.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "EnRoute Widebody Carry on 48L",
+        "size": "48 L",
+        "color": "Natural Green",
+        "revision": null,
+        "sku": "3205614"
+      },
+      "evidence": {
+        "type": "Official distributor release photo",
+        "visualChecked": true,
+        "imageSha256": "413bae9aaf3a85dbc1f31da3c76f388373106bc6b32bfb75621ec999dbbc908a",
+        "identifierSource": "SKU/color captions and 48 L interior caption in distributor release",
+        "identifierChecked": "2026-12-05"
+      }
+    },
+    {
+      "id": "thule-enroute-3205615-exterior",
+      "brandId": "thule",
+      "offerId": "offer-f9549349",
+      "view": "Exterior",
+      "caption": "EnRoute Widebody 48 L · Darkest Blue — Exterior",
+      "source": "https://prtimes.jp/main/html/rd/p/000000609.000017505.html",
+      "imageUrl": "https://prcdn.freetls.fastly.net/release_image/17505/609/17505-609-b502d30f3dd38238164b4a8d4d0c673a-1000x1000.jpg",
+      "localPath": "offer-photo-assets/thule-enroute-3205615-exterior.jpg",
+      "checked": "2026-12-05",
+      "scope": "48 L Darkest Blue model in distributor announcement; production revision unstated.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "EnRoute Widebody Carry on 48L",
+        "size": "48 L",
+        "color": "Darkest Blue",
+        "revision": null,
+        "sku": "3205615"
+      },
+      "evidence": {
+        "type": "Official distributor release photo",
+        "visualChecked": true,
+        "imageSha256": "db2db694283d8ebe855d1352deb55f5a1eeb55f19278ddb624470c6607ba7b3f",
+        "identifierSource": "SKU/color captions and 48 L interior caption in distributor release",
+        "identifierChecked": "2026-12-05"
+      }
     }
   ],
   "byBrand": {
@@ -21311,7 +21392,10 @@
       "p147",
       "p3027",
       "coverage-thule-e7255e85d946c2b9",
-      "coverage-thule-463c2088caff2a1f"
+      "coverage-thule-463c2088caff2a1f",
+      "thule-enroute-3205614-exterior",
+      "thule-enroute-3205614-interior",
+      "thule-enroute-3205615-exterior"
     ],
     "titan": [
       "p149",
@@ -25015,7 +25099,64 @@
         "Launch date, production revision and factory unknown."
       ],
       "note": "Official gallery retrieved and visually inspected. Exact set exterior; qualified interior reference."
+    },
+    {
+      "offerId": "offer-31d33bb2",
+      "offerIdentity": {
+        "brand": "Thule",
+        "product": "EnRoute Widebody Carry on 48L · Natural Green · 3205614",
+        "currency": "JPY",
+        "retailer": "Thule Japan / ZETT",
+        "source": "https://zett-bag.jp/thule/thuleproducts/products-detail/3205614"
+      },
+      "checked": "2026-12-05",
+      "productPage": "https://zett-bag.jp/thule/thuleproducts/products-detail/3205614",
+      "identity": {
+        "model": "EnRoute Widebody Carry on 48L",
+        "size": "48 L",
+        "color": "Natural Green",
+        "revision": null,
+        "sku": "3205614"
+      },
+      "photoIds": [
+        "thule-enroute-3205614-exterior",
+        "thule-enroute-3205614-interior"
+      ],
+      "gaps": [
+        "Exact launch day, listing date, stock, production revision and factory unknown.",
+        "DIY repair tools, compatible spares and service scope not documented."
+      ],
+      "note": "Exterior checked against explicit SKU/color caption; green open interior caption identifies 48 L."
+    },
+    {
+      "offerId": "offer-f9549349",
+      "offerIdentity": {
+        "brand": "Thule",
+        "product": "EnRoute Widebody Carry on 48L · Darkest Blue · 3205615",
+        "currency": "JPY",
+        "retailer": "Thule Japan / ZETT",
+        "source": "https://prtimes.jp/main/html/rd/p/000000609.000017505.html"
+      },
+      "checked": "2026-12-05",
+      "productPage": "https://zett-bag.jp/thule/thuleproducts/products-detail/3205615",
+      "identity": {
+        "model": "EnRoute Widebody Carry on 48L",
+        "size": "48 L",
+        "color": "Darkest Blue",
+        "revision": null,
+        "sku": "3205615"
+      },
+      "photoIds": [
+        "thule-enroute-3205615-exterior"
+      ],
+      "gaps": [
+        "Exact launch day, listing date, stock, production revision and factory unknown.",
+        "DIY repair tools, compatible spares and service scope not documented.",
+        "Matching Darkest Blue interior not verified.",
+        "Exact product page failed; announced price is not a verified purchasable offer."
+      ],
+      "note": "Exterior checked against explicit SKU/color caption; green open interior caption identifies 48 L."
     }
   ],
-  "offerPhotoChecked": "2026-12-02"
+  "offerPhotoChecked": "2026-12-05"
 }
