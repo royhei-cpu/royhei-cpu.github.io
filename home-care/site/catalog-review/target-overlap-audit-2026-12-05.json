@@ -1,0 +1,369 @@
+{
+  "checkedAt": "2026-12-05",
+  "scope": "Scoped Saturday continuation of the remaining visible-brand queue plus priority-source and current-news checks. Exact Target and Target Plus pages were required; broad search results, homonyms and search silence were not treated as clearance. This is not a comprehensive 20-retailer assortment or pagination review.",
+  "requireClearance": false,
+  "canonicalCount": 10279,
+  "visibleBefore": 3996,
+  "visibleAfter": 3956,
+  "visibleHomeCareUSBefore": 3924,
+  "visibleHomeCareUSAfter": 3884,
+  "newBrandRules": 1,
+  "newItemRules": 0,
+  "newlyExcludedCount": 40,
+  "confirmedBrands": [
+    {
+      "brand": "Garden Works",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1006414744",
+      "matchedIdentity": "Exact Target Plus product page opened 5 December 2026 for Garden Works Angle Weeder with Classic Grip, sold and shipped by Lehman's Home and Garden. A second exact page, TCIN 1010862808, titled a Garden Works cultivating/weeding fork. Target's shop facet inconsistently says Green Works; no alias is inferred. The confirmed Garden Works title identity supports the user's brand-level exclusion across retailers without asserting identical Home Care packs, current stock, price or first-listing date.",
+      "checkedAt": "2026-12-05",
+      "additionalSourceUrl": "https://www.target.com/p/-/A-1010862808"
+    }
+  ],
+  "confirmedItems": [],
+  "unresolvedChecks": [
+    {
+      "brand": "Great Value",
+      "result": "Target search returned other brands and unrelated pages; no exact Target or Target Plus Great Value offer was established. Retained visible; search silence was not treated as clearance."
+    },
+    {
+      "brand": "Superio Brand",
+      "result": "An exact Target Plus storage-bin page used Superio in descriptive copy but the title and shop label identified Summit Adventure. Brand identity was ambiguous, so Superio Brand remains visible and unresolved."
+    },
+    {
+      "brand": "Swedish Treasures",
+      "result": "No exact Target or Target Plus Home Care product identity was established from the retrieved primary-source evidence; retained visible."
+    },
+    {
+      "brand": "Signature SELECT",
+      "result": "Target results included an unrelated book title using 'Signature Select'; no grocery/private-label product identity was established. Retained visible."
+    },
+    {
+      "brand": "Amazon Basics",
+      "result": "A Target-hosted document mention did not establish a current Target or Target Plus retail offer. Retained visible."
+    },
+    {
+      "brand": "Simple Green",
+      "result": "Target search exposed alternatives but no confirmed Simple Green-branded Target or Target Plus offer; retained visible."
+    },
+    {
+      "brand": "Rug Doctor",
+      "result": "Results showed compatibility mentions and alternative carpet-cleaner brands, not a confirmed Rug Doctor offer; retained visible."
+    },
+    {
+      "brand": "Howard",
+      "result": "No exact current Target or Target Plus Howard Home Care offer was established; retained visible."
+    },
+    {
+      "brand": "HDX",
+      "result": "No exact Target or Target Plus HDX offer was established; retained visible."
+    },
+    {
+      "brand": "Berkley Jensen",
+      "result": "No exact Target or Target Plus Berkley Jensen offer was established; retained visible."
+    }
+  ],
+  "affectedBrandSummaries": [
+    {
+      "brand": "Garden Works",
+      "retailer": "Ace Hardware",
+      "count": 40,
+      "sourceUrl": "https://www.target.com/p/-/A-1006414744"
+    }
+  ],
+  "affectedRecords": [],
+  "affectedRecordsNote": "Forty canonical Ace Hardware records matched the Garden Works brand in the deployed directory. Their stable IDs, photographs, dates and evidence remain preserved; filtering occurs at build/runtime. This scoped audit records the verified impact without rewriting canonical observations.",
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1537,
+      "visibleAfter": 1497,
+      "newlyExcluded": 40
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 215,
+      "visibleAfter": 215,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 62,
+      "visibleAfter": 62,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 79,
+      "visibleAfter": 79,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 54,
+      "visibleAfter": 54,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 42,
+      "visibleAfter": 42,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 409,
+      "visibleAfter": 409,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 97,
+      "visibleAfter": 97,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 950,
+      "visibleBefore": 791,
+      "visibleAfter": 791,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 420,
+      "visibleAfter": 420,
+      "newlyExcluded": 0
+    }
+  ],
+  "remainingQueue": {
+    "visibleBrandLabels": 633,
+    "recordsWithoutUsableBrand": 1964,
+    "note": "Visibility is not proof of absence from Target. Search silence was not used as clearance. Garden Works was removed from the visible-brand queue; hundreds of brands and the missing-brand bucket remain unresolved."
+  },
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1964
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Ace",
+      "count": 81
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "X3",
+      "count": 17
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    }
+  ]
+}

@@ -271,3 +271,23 @@ test('4 December queue continuation excludes Member\'s Mark and Kirkland Signatu
  assert.equal(audit.remainingVisibleBrandQueue[0].brand,'(not recorded)');
  assert.equal(audit.remainingVisibleBrandQueue[0].count,1964);
 });
+
+test('5 December queue continuation excludes Garden Works across discovery, selection and export registration',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-05.json'));
+ assert.equal(audit.canonicalCount,10279);
+ assert.equal(audit.visibleBefore,3996);
+ assert.equal(audit.visibleAfter,3956);
+ assert.equal(audit.visibleHomeCareUSAfter,3884);
+ assert.equal(audit.newlyExcludedCount,40);
+ assert.equal(audit.requireClearance,false);
+ assert.ok(evidence.brands.some(r=>r.brand==='Garden Works'&&r.sourceUrl.includes('target.com/p/-/A-1006414744')));
+ for(const retailer of ['Ace Hardware','Amazon US','Walmart','Costco','TikTok Shop','Quince']){
+  assert.equal(filter.isEligible({retailer,brand:'Garden Works',name:'Cultivating hand fork'}),false,retailer);
+ }
+ assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
+ assert.equal(filter.isEligible({retailer:'Walmart',brand:"Mrs. Meyer's",name:'Clean Day soap'}),false);
+ assert.equal(filter.isEligible({retailer:'Ace Hardware',brand:'Simple Green',name:'Cleaner'}),true);
+ const html=addTargetExclusions('<head></head><script>const ITEMS='+JSON.stringify([{id:'garden-saved',brand:'Garden Works',name:'Angle weeder'},{id:'keep',brand:'Simple Green',name:'Cleaner'}])+';\\nconst COVERAGE={};const byId=new Map(ITEMS.map(d=>[d.id,d]));const picks=new Set(["garden-saved","keep"].filter(id=>byId.has(id)));window.result={canonical:CANONICAL_ITEMS.length,visible:ITEMS.length,selected:[...picks]};</script><div class="grid" id="product-grid">','home-care/site');
+ const sandbox={window:{},localStorage:{getItem(){return '["garden-saved","keep"]'},setItem(){}},URL,document:{querySelectorAll(){return[]}}};vm.createContext(sandbox);vm.runInContext(html.match(/<script>([\\s\\S]*?)<\\/script>/)[1],sandbox);
+ assert.deepEqual(JSON.parse(JSON.stringify(sandbox.window.result)),{canonical:2,visible:1,selected:['keep']});
+});

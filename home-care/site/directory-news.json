@@ -1,5 +1,34 @@
 [
   {
+    "id": "target-overlap-garden-works-2026-12-05",
+    "title": "Garden Works excluded after exact Target Plus confirmation",
+    "type": "Directory correction and daily review",
+    "date": "2026-12-05",
+    "firstObserved": "2026-12-05",
+    "checked": "2026-12-05",
+    "eventDate": null,
+    "dateLabel": "Target overlap correction · not new products",
+    "summary": "Exact Target Plus titles confirm Garden Works product identity. The directory now hides 40 matching Ace Hardware listings across product discovery, Target inspiration references, saved comparison and exports. Target's page facet inconsistently says Green Works, so no Green Works alias is inferred. All 10,279 canonical records, stable IDs, photographs, evidence and dates remain preserved; 3,956 all-scope listings and 3,884 U.S. Home Care listings remain visible. No catalog additions or distinct new launch events were verified in this focused Saturday pass. The remaining review queue is still incomplete.",
+    "sources": [
+      {
+        "label": "Garden Works angle weeder · Target Plus",
+        "url": "https://www.target.com/p/-/A-1006414744"
+      },
+      {
+        "label": "Garden Works cultivating fork · Target Plus",
+        "url": "https://www.target.com/p/-/A-1010862808"
+      },
+      {
+        "label": "Full exclusion impact and remaining queue",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-12-05.json"
+      },
+      {
+        "label": "Focused daily source review",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/daily-source-review-2026-12-05.json"
+      }
+    ]
+  },
+  {
     "id": "target-overlap-members-mark-kirkland-2026-12-04",
     "title": "Member’s Mark and Kirkland Signature excluded after Target Plus confirmation",
     "type": "Directory correction and daily review",

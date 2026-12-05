@@ -1,0 +1,82 @@
+{
+  "checkedAt": "2026-12-05",
+  "scope": "Focused Saturday priority-source, current-news and Target-overlap follow-up after the completed 30 November Monday review. This is not a comprehensive 20-retailer pagination audit.",
+  "canonicalCount": 10279,
+  "verifiedAdditions": 0,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 0,
+  "priceObservationsUpdated": 0,
+  "listingEvidenceUpdated": 0,
+  "coverageComplete": false,
+  "targetOverlap": {
+    "confirmedBrands": [
+      "Garden Works"
+    ],
+    "newlyHidden": 40,
+    "visibleAfter": 3956,
+    "visibleHomeCareUSAfter": 3884,
+    "canonicalRecordsPreserved": true,
+    "audit": "target-overlap-audit-2026-12-05.json"
+  },
+  "sources": [
+    {
+      "retailer": "Amazon US",
+      "routes": [
+        "https://www.aboutamazon.com/news"
+      ],
+      "status": "partial",
+      "pagination": "not applicable to official news archive",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "The current official-news review did not establish a distinct new Home Care product launch or exact retailer listing. No ASIN, seller, exact pack, matched photo and Target-overlap candidate cleared the addition threshold."
+    },
+    {
+      "retailer": "Walmart",
+      "routes": [
+        "https://corporate.walmart.com/news"
+      ],
+      "status": "partial",
+      "pagination": "archive checked; product-category pagination not reviewed",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "The current official news archive's latest entries did not establish a new exact Home Care item. Retailer category pagination was not exhausted, so this is not inventory coverage."
+    },
+    {
+      "retailer": "Costco",
+      "routes": [
+        "https://sameday.costco.com/store/costco/digital-flyer/monthly",
+        "https://www.costco.com/household-cleaning.html?COSTID=hfc_cleaning"
+      ],
+      "status": "partial",
+      "pagination": "not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "The official SameDay flyer continued previously recorded cleaning and laundry promotions ending 20 December 2026. Rechecking the same promotion did not create a new event, launch, permanent price change or complete assortment count."
+    },
+    {
+      "retailer": "TikTok Shop",
+      "routes": [
+        "https://newsroom.tiktok.com/en-us/"
+      ],
+      "status": "partial",
+      "pagination": "marketplace category pagination not reviewed",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "TikTok's official 2 December Black Friday/Cyber Monday article reported broad platform results, not item-specific Home Care evidence. No product-level sales, popularity, seller, pack, photo or launch claim was inferred."
+    },
+    {
+      "retailer": "Quince",
+      "routes": [
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls?color=natural"
+      ],
+      "status": "partial",
+      "pagination": "not applicable to exact page; broader adjacent assortment not reviewed",
+      "itemLinksChecked": 1,
+      "verifiedAdditions": 0,
+      "note": "The retained adjacent Home Organization/laundry reference was rechecked only for continuity; no distinct launch or catalog addition was established and its prior dated price history remains unchanged."
+    }
+  ],
+  "otherRetailers": "Not re-audited on this Saturday focused pass; the completed 30 November 20-retailer Monday review remains the latest comprehensive source-access review.",
+  "newsReview": "No distinct new external Home Care launch or company-news event was verified after deduplication. Garden Works is a directory overlap correction based on exact Target Plus pages, not a new product or launch.",
+  "limitations": "Retailer inventories, marketplace seller scopes, checkout availability and pagination remain partial. The remaining Target-overlap queue still contains 633 visible brand labels plus 1,964 records without a usable brand. Search silence was not treated as clearance."
+}

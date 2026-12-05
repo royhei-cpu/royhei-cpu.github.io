@@ -392,3 +392,13 @@ Evidence:
 - https://shop.tiktok.com/us/pdp/1732911161903845940
 - home-care/site/catalog-review/target-overlap-audit-2026-12-04.json
 - home-care/site/catalog-review/daily-source-review-2026-12-04.json
+
+## 5 December 2026 — scoped Target overlap and priority-source follow-up
+
+- Preserved all 10,279 canonical records, stable IDs, photographs, dates, retailer/category mappings and source-linked evidence; no item record was deleted or rewritten.
+- Confirmed Garden Works product identity on two exact Target Plus titles. Forty Ace Hardware Garden Works listings are now excluded uniformly from discovery, Target inspiration references, saved comparison and CSV/photo-inclusive Excel exports. Target's inconsistent Green Works facet was not treated as an alias.
+- Visible counts move from 3,996 to 3,956 all-scope listings and from 3,924 to 3,884 U.S. Home Care listings. The remaining overlap review is incomplete: 633 visible brand labels and 1,964 records without a usable brand remain queued or unresolved.
+- Checked current public priority routes for Amazon US, Walmart, Costco, TikTok Shop and Quince. Verified zero catalog additions, zero distinct new Home Care launches and zero distinct new external news events. Costco's existing promotion and TikTok's broad platform article were not relabeled as product news or sales evidence.
+- Kept the 30 November comprehensive Monday assortment and seven-area trend review dates unchanged. This scoped Saturday pass does not claim complete retailer inventory or pagination coverage.
+- See `site/catalog-review/target-overlap-audit-2026-12-05.json` and `site/catalog-review/daily-source-review-2026-12-05.json`.
+
