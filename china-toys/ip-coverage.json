@@ -1,10 +1,10 @@
 {
-  "catalog_date": "2026-12-04",
+  "catalog_date": "2026-12-05",
   "sales_evidence_reviewed": "2026-10-30",
   "requested_brands": [
     {
       "brand": "POP MART",
-      "records": 225,
+      "records": 228,
       "status": "Partial assortment"
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "brand": "TNT SPACE",
-      "records": 94,
+      "records": 96,
       "status": "Partial assortment"
     }
   ],
@@ -181,9 +181,12 @@
     {
       "id": "hirono",
       "name": "HIRONO",
-      "records": 15,
+      "records": 18,
       "product_ids": [
         "07c9e603bca825ac",
+        "a0efa3903723539e",
+        "83723d42acbaf270",
+        "dd41ddbc40bec364",
         "cc516edf86d6a350",
         "0fc084ba59ef267e",
         "9042297eb908d168",
@@ -480,9 +483,12 @@
     {
       "id": "hirono",
       "name": "HIRONO",
-      "records": 15,
+      "records": 18,
       "product_ids": [
         "07c9e603bca825ac",
+        "a0efa3903723539e",
+        "83723d42acbaf270",
+        "dd41ddbc40bec364",
         "cc516edf86d6a350",
         "0fc084ba59ef267e",
         "9042297eb908d168",
@@ -938,15 +944,17 @@
     {
       "id": "zoraa",
       "name": "Zoraa",
-      "records": 30,
+      "records": 32,
       "product_ids": [
         "49c0f251ebf483ad",
+        "e62c1963ee2c7de0",
         "8a29f6222396e971",
         "edd1399776aa92af",
         "49d6252c8674e094",
         "2e14514ddeb6373b",
         "2726afe410019a8c",
         "091c4015a930b337",
+        "29ea073b112eb34b",
         "186aa3649a0d628f",
         "410811af484a29e4",
         "fc26ad87b81c8c60",
@@ -1029,6 +1037,7 @@
         "f238f3328d3a4ef9",
         "168f586e5e99ac40",
         "5c1b96b908b25248",
+        "6093615da04195e5",
         "d8b62f9df57b25cf",
         "f5df2ccf5fb6826d",
         "9d7f97264af17bc9",
@@ -1067,7 +1076,6 @@
         "fa8b33903c3daa53",
         "053e48bc6932f38d",
         "58e955b336367458",
-        "6093615da04195e5",
         "bf9dee12b1515403"
       ],
       "status": "Partial assortment"
@@ -1092,7 +1100,7 @@
     {
       "id": "lulu",
       "name": "LuLu the Piggy",
-      "records": 117,
+      "records": 118,
       "product_ids": [
         "c8e3b1c5c0c907d7",
         "ccd30b3897e21a97",
@@ -1128,6 +1136,7 @@
         "297fb8a726cc7245",
         "8fb4109116bedd7d",
         "bec1e5898981fc70",
+        "91d85df3edf61c96",
         "7e865395dff975ed",
         "96ddb75f1a5454ef",
         "2c65f43bb46bc9f4",
@@ -1146,8 +1155,8 @@
         "013dd029b16c2e7a",
         "2157f9e1aeb5ebb8",
         "fe85fbe5ec4ae137",
-        "2992100c61ce7eda",
         "8388c804d5cdf932",
+        "d60c29cf8a8aa9a4",
         "314b556faf95c10a",
         "095f0bed1e414a9b",
         "68c457cf359b503e",
@@ -1206,8 +1215,8 @@
         "77059d0dae117904",
         "56afbcdc65d4ce18",
         "682ad322c8d33289",
+        "2992100c61ce7eda",
         "85955174e40add61",
-        "d60c29cf8a8aa9a4",
         "ba12dd8ecb11cadf",
         "f4d457a675a31a47",
         "5408dd76b1344f5f"
@@ -2228,7 +2237,7 @@
     },
     {
       "character": "DORA",
-      "records": 10,
+      "records": 11,
       "sample_sources": [
         "https://toybeta.com/products/opps-strangely-cute-series-plush-blind-box",
         "https://didapop.com/products/baby-three-weirdly-adorable-mini-plush-blind-box",

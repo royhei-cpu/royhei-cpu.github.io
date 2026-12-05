@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-04",
+  "reviewed": "2026-12-05",
   "version": "20261030-evidence-1",
   "source_checks": [
     {
@@ -7,8 +7,8 @@
       "name": "KikaGoods",
       "url": "https://www.kikagoods.com",
       "status": "complete",
-      "checked": "2026-12-04",
-      "raw_products_read": 968,
+      "checked": "2026-12-05",
+      "raw_products_read": 971,
       "currency": "USD"
     },
     {
@@ -16,7 +16,7 @@
       "name": "TOP TOY international store",
       "url": "https://gotoptoy.com",
       "status": "complete",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 233,
       "currency": "USD"
     },
@@ -25,7 +25,7 @@
       "name": "52TOYS international store",
       "url": "https://hi52toys.com",
       "status": "complete",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 214,
       "currency": "USD"
     },
@@ -34,7 +34,7 @@
       "name": "Rolife international store",
       "url": "https://www.rolifeonline.com",
       "status": "unavailable",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -43,7 +43,7 @@
       "name": "TOYZEROPLUS",
       "url": "https://toyzeroplus.com",
       "status": "complete",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 331,
       "currency": "HKD"
     },
@@ -52,7 +52,7 @@
       "name": "Hello Molynk",
       "url": "https://www.molynk.shop",
       "status": "unavailable",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -61,7 +61,7 @@
       "name": "Finding Unicorn international store",
       "url": "https://www.findingunicorn.net",
       "status": "unavailable",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -70,7 +70,7 @@
       "name": "Kouhigh Toys",
       "url": "https://kouhightoys.com",
       "status": "complete",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 248,
       "currency": "USD"
     },
@@ -79,8 +79,8 @@
       "name": "ToyBeta",
       "url": "https://toybeta.com",
       "status": "complete",
-      "checked": "2026-12-04",
-      "raw_products_read": 1276,
+      "checked": "2026-12-05",
+      "raw_products_read": 1283,
       "currency": "USD"
     },
     {
@@ -88,8 +88,8 @@
       "name": "DidaPop",
       "url": "https://didapop.com",
       "status": "complete",
-      "checked": "2026-12-04",
-      "raw_products_read": 1885,
+      "checked": "2026-12-05",
+      "raw_products_read": 1890,
       "currency": "USD"
     },
     {
@@ -97,7 +97,7 @@
       "name": "Pawmiga World",
       "url": "https://pawmiga.myshopify.com",
       "status": "complete",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 131,
       "currency": "USD"
     },
@@ -106,8 +106,8 @@
       "name": "Iris Squishy",
       "url": "https://irissquishy.com",
       "status": "complete",
-      "checked": "2026-12-04",
-      "raw_products_read": 113,
+      "checked": "2026-12-05",
+      "raw_products_read": 99,
       "currency": "USD"
     },
     {
@@ -115,7 +115,7 @@
       "name": "RonRon Squishy",
       "url": "https://ronronsquishy.com",
       "status": "complete",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 48,
       "currency": "USD"
     },
@@ -124,7 +124,7 @@
       "name": "ANTHILL shopNplay",
       "url": "https://anthillshop.com",
       "status": "complete",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 719,
       "currency": "USD"
     },
@@ -133,7 +133,7 @@
       "name": "JOTOYS international store",
       "url": "https://jotoys.store",
       "status": "complete",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 57,
       "currency": "USD"
     },
@@ -142,7 +142,7 @@
       "name": "Sonny Angel Japan official store",
       "url": "https://www.sonnyangelstore.com",
       "status": "complete",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "raw_products_read": 111,
       "currency": "JPY"
     }
@@ -216,6 +216,12 @@
     },
     {
       "id": "0a19bb6a8347603f",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "ef2e896850a0af0e",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -342,6 +348,12 @@
     },
     {
       "id": "501937e749ad646e",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "0cbce06a0975be78",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -1193,6 +1205,12 @@
       "type": "brand label"
     },
     {
+      "id": "1ffded0485166603",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
       "id": "e79859f85301f241",
       "from": "DidaPop",
       "to": "Brand not disclosed",
@@ -1566,6 +1584,12 @@
     },
     {
       "id": "926ef81d6da1aef7",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "4acad5127ca6429a",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -2028,6 +2052,12 @@
     "d1a4683e57a03590"
   ],
   "image_repairs": [
+    {
+      "id": "5852838a26bc369e",
+      "name": "Kawaii Azukisan Series Multi Functional Plush Pendant Blind Box【Shipped in Dec. 2026/Jan. 2027】",
+      "source": "https://www.kikagoods.com/products/kawaii-azukisan-series-multi-functional-plush-pendant-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
     {
       "id": "e47ba0f8b312aeab",
       "name": "MoAoo Cat Series Plush Charm Blind Box【Shipped in Dec. 2026/Jan. 2027】",
@@ -2581,8 +2611,8 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "f96d44bfdedee041",
-      "name": "Miorinne Seasons Within Series Plush Blind Box【Shipped in Oct./Nov. 2026】",
+      "id": "32fb53617bc48d93",
+      "name": "Miorinne Seasons Within Series Vinyl Plush Charm Blind Box",
       "source": "https://www.kikagoods.com/products/miorinne-seasons-within-series-plush-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
@@ -6859,15 +6889,57 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "7775a7e45f74c15a",
-      "name": "QOQO Why So Sweet? Series Mini Figures Blind Box",
-      "source": "https://toybeta.com/products/qoqo-why-so-sweet-series-mini-figures-blind-box",
+      "id": "c9f90fd50c023aec",
+      "name": "Bad Kid Kippo-Resonance Series Plush Blind Box",
+      "source": "https://toybeta.com/products/bad-kid-kippo-resonance-series-plush-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "6c0e175b63c12908",
-      "name": "Anne Stress Relief Keycap Charm Series Blind Box: Bonus Inside!",
-      "source": "https://toybeta.com/products/sale-kuji19-anne-stress-relief-keycap-charm-series",
+      "id": "e62c1963ee2c7de0",
+      "name": "D.720 &Zoraa Huggy World Series Plush Blind Box【TNTSpace】",
+      "source": "https://toybeta.com/products/zoraa-huggy-world-series-plush-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "6093615da04195e5",
+      "name": "Nanci Secret Fantasy Series Figures Blind Box【Rolife】",
+      "source": "https://toybeta.com/products/nanci-secret-fantasy-series-figures-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "29ea073b112eb34b",
+      "name": "Zoraa Jelly Frequency Series Figure Blind Box【TNTSpace】",
+      "source": "https://toybeta.com/products/zoraa-jelly-frequency-series-figure-blind-box-tntspace",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "d60c29cf8a8aa9a4",
+      "name": "LANCY LULU-The Spirit Of Youth Series Beans Blind Bag",
+      "source": "https://toybeta.com/products/lancy-lulu-the-spirit-of-youth-series-beans-blind-bag",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "dd41ddbc40bec364",
+      "name": "Hirono Between Places Series – Scented Sachet Blind Box",
+      "source": "https://toybeta.com/products/hirono-between-places-series-scented-sachet-blind-box-1",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "a0efa3903723539e",
+      "name": "Hirono Between Places Series - Mini Bag Blind Box",
+      "source": "https://toybeta.com/products/hirono-between-places-series-scented-sachet-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "83723d42acbaf270",
+      "name": "Hirono Between Places Series Plush Doll Pendant Blind Box",
+      "source": "https://toybeta.com/products/hirono-between-places-series-plush-doll-pendant-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "7775a7e45f74c15a",
+      "name": "QOQO Why So Sweet? Series Mini Figures Blind Box",
+      "source": "https://toybeta.com/products/qoqo-why-so-sweet-series-mini-figures-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -7102,12 +7174,6 @@
       "id": "a8affc8728f6d493",
       "name": "UMI-MBTI Transported To Another World Series Beans Blind Box",
       "source": "https://toybeta.com/products/umi-mbti-transported-to-another-world-series-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "c9f90fd50c023aec",
-      "name": "Bad Kid Kippo-Resonance Series Plush Blind Box",
-      "source": "https://toybeta.com/products/bad-kid-kippo-resonance-series-plush-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -7753,12 +7819,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "06cdef6a130d6229",
-      "name": "MengDana's Little World Series Beans Blind Bag",
-      "source": "https://toybeta.com/products/mengdanas-little-world-series-beans-blind-bag",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "f535e4646ea9ab39",
       "name": "SKULLPANDA × My Little Pony Series Plush Doll Pendant Blind Box",
       "source": "https://toybeta.com/products/skullpanda-my-little-pony-series-plush-doll-pendant",
@@ -7822,12 +7882,6 @@
       "id": "5e6d5598dd8afdd4",
       "name": "Liila's Wardrobe Secrets Series Plush Blind Box",
       "source": "https://toybeta.com/products/liilas-wardrobe-secrets-series-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "2992100c61ce7eda",
-      "name": "LANCY LULU Black Fairy Tales Series Mini Blind Box",
-      "source": "https://toybeta.com/products/lancy-lulu-black-fairy-tales-series-mini-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12649,27 +12703,9 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "3bc908c2827a8bb7",
-      "name": "Yummy | Bird Mochi Stick Shape Slow Rising Stress Relief Toy",
-      "source": "https://irissquishy.com/products/yummy-bird-mochi-stick-shape-slow-rising-stress-relief-toy",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "10849f38a43f6f46",
       "name": "SmileGogo| Little Angel Cube Slow Rising Stress Relief Toy",
       "source": "https://irissquishy.com/products/smilegogo-little-angel-cube-slow-rising-stress-relief-toy",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "e62fc0266de44c8b",
-      "name": "Vava |Piggy Steamed Bun Shape Slow Rising Stress Relief Toy",
-      "source": "https://irissquishy.com/products/vava-piggy-steamed-bun-shape-slow-rising-stress-relief-toy",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "572dce79b45297af",
-      "name": "Full | Guimei's Oat Toast Shape Slow Rising Stress Relief Toy",
-      "source": "https://irissquishy.com/products/full-guimeis-oat-toast-shape-slow-rising-stress-relief-toy",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12739,12 +12775,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "09e37e2c7161ba13",
-      "name": "Yummy | Lucky Persimmon Slow Rising Stress Relief Toy",
-      "source": "https://irissquishy.com/products/yummy-lucky-persimmon-slow-rising-squisy",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "14464c393ed87cea",
       "name": "Yeem | Dog Egg shape slow rising Stress Relief Toy",
       "source": "https://irissquishy.com/products/yeem-dog-egg-shape-slow-rising-squishy",
@@ -12782,27 +12812,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4790,
-  "after_products": 4761,
+  "before_products": 4804,
+  "after_products": 4775,
   "stats": {
-    "products": 4759,
+    "products": 4773,
     "brands": 806,
     "squishy": 519,
-    "with_images": 4759,
+    "with_images": 4773,
     "with_launch_dates": 35,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4750,
+    "with_source_prices": 4764,
     "image_research_queue": 0,
     "with_trend_signals": 3,
-    "with_specifications": 2594,
-    "with_dimensions": 1386,
-    "with_variant_options": 4419,
-    "source_linked_images": 4426,
+    "with_specifications": 2604,
+    "with_dimensions": 1392,
+    "with_variant_options": 4433,
+    "source_linked_images": 4440,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 3948
+    "with_shop_descriptions": 3958
   },
   "checklist": [
     {
@@ -12810,8 +12840,8 @@
       "group": "Core blind-box brands and stores",
       "basis": "Cross-checked editorial and market-reference coverage; no ordinal sales ranking implied.",
       "source": "https://t.cj.sina.com.cn/articles/view/5893582170/15f48ed5a00101b6ec",
-      "records": 225,
-      "with_details": 142,
+      "records": 228,
+      "with_details": 145,
       "with_china_price": 6,
       "with_release": 24,
       "status": "Partial — more series and China evidence needed"
@@ -12854,8 +12884,8 @@
       "group": "Core blind-box brands and stores",
       "basis": "Cross-checked editorial and market-reference coverage; no ordinal sales ranking implied.",
       "source": "https://t.cj.sina.com.cn/articles/view/5893582170/15f48ed5a00101b6ec",
-      "records": 94,
-      "with_details": 85,
+      "records": 96,
+      "with_details": 87,
       "with_china_price": 0,
       "with_release": 0,
       "status": "Partial — more series and China evidence needed"
@@ -12898,8 +12928,8 @@
       "group": "Core blind-box brands and stores",
       "basis": "Cross-checked editorial and market-reference coverage; no ordinal sales ranking implied.",
       "source": "https://t.cj.sina.com.cn/articles/view/5893582170/15f48ed5a00101b6ec",
-      "records": 89,
-      "with_details": 51,
+      "records": 90,
+      "with_details": 52,
       "with_china_price": 0,
       "with_release": 0,
       "status": "Partial — more series and China evidence needed"
