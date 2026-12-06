@@ -1,0 +1,381 @@
+{
+  "checkedAt": "2026-12-06",
+  "scope": "Scoped Sunday continuation of the remaining visible-brand queue, exact TikTok item checks and priority-source review after the completed 30 November Monday review. Exact Target or Target Plus identity evidence was required for exclusions; broad results, homonyms and search silence were not treated as clearance. This is not a comprehensive 20-retailer pagination audit.",
+  "requireClearance": false,
+  "canonicalCount": 10280,
+  "visibleBefore": 3956,
+  "visibleAfter": 3957,
+  "visibleHomeCareUSBefore": 3884,
+  "visibleHomeCareUSAfter": 3885,
+  "newBrandRules": 0,
+  "newItemRules": 0,
+  "newlyExcludedCount": 0,
+  "confirmedBrands": [],
+  "confirmedItems": [],
+  "unresolvedChecks": [
+    {
+      "brand": "Great Value",
+      "result": "Target search returned other brands and no exact Target or Target Plus Great Value Home Care offer. Retained visible under the existing Walmart-brand clearance; search silence was not treated as proof of absence."
+    },
+    {
+      "brand": "Superio Brand",
+      "result": "Target Plus product A-1005313463 is titled Summit Adventure while its copy uses the phrase Superio Storage Bin. The identity is ambiguous and does not support a Superio Brand exclusion."
+    },
+    {
+      "brand": "Swedish Treasures",
+      "result": "No exact same-brand Target Home Care identity was established from the retrieved results; search silence was not treated as clearance."
+    },
+    {
+      "brand": "Signature SELECT",
+      "result": "The retrieved Target result was an unrelated book title, not the grocery/Home Care brand. Retained visible."
+    },
+    {
+      "brand": "Total Home",
+      "result": "Retrieved Target results showed Target-owned lint-roller alternatives rather than the CVS Total Home brand. Retained visible."
+    },
+    {
+      "brand": "Lundmark",
+      "result": "No exact same-brand Target Home Care identity was established from the retrieved results; search silence was not treated as clearance."
+    },
+    {
+      "brand": "Humydry",
+      "result": "No exact same-brand Target Home Care identity was established from the retrieved results; search silence was not treated as clearance."
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "result": "No exact same-brand Target Home Care identity was established from the retrieved results; search silence was not treated as clearance."
+    },
+    {
+      "brand": "Rug Doctor",
+      "result": "Target search returned carpet-cleaning alternatives but did not establish a Rug Doctor offer. Retained visible; search silence was not clearance."
+    },
+    {
+      "brand": "Howard",
+      "result": "Target search returned other wood-care brands but did not establish the same Howard product identity. Retained visible."
+    },
+    {
+      "brand": "HDX",
+      "result": "No exact Home Depot HDX identity was established on Target. Retained visible."
+    },
+    {
+      "brand": "Berkley Jensen",
+      "result": "No exact BJ's Berkley Jensen identity was established on Target. Retained visible."
+    },
+    {
+      "brand": "Spontex",
+      "result": "Target search returned other sponge brands but no exact Spontex identity. Retained visible."
+    },
+    {
+      "brand": "Venom Steel",
+      "result": "Target search returned other glove brands but no exact Venom Steel identity. Retained visible."
+    },
+    {
+      "brand": "Gonesh",
+      "result": "Target incense results did not establish an exact Gonesh offer. Retained visible."
+    },
+    {
+      "brand": "Betco",
+      "result": "No exact same-brand Target Home Care identity was established from the retrieved results; search silence was not treated as clearance."
+    },
+    {
+      "brand": "Kitchen Gem / item 1732312790602650065",
+      "result": "Target search returned mixed other-branded scrubbers and tools. It did not establish this exact TikTok seller or item identity; the new record remains visible but unresolved because search silence is not clearance."
+    }
+  ],
+  "affectedBrandSummaries": [],
+  "affectedRecords": [],
+  "affectedRecordsNote": "No new Target exclusion rule was confirmed in this scoped pass. One exact TikTok Shop listing was added to the retained canonical dataset and remains visible with an unresolved Target check. Existing canonical observations, photographs, dates and evidence remain preserved.",
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1497,
+      "visibleAfter": 1497,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 215,
+      "visibleAfter": 215,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 62,
+      "visibleAfter": 62,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 79,
+      "visibleAfter": 79,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 54,
+      "visibleAfter": 54,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 42,
+      "visibleAfter": 42,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 409,
+      "visibleAfter": 409,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 97,
+      "visibleAfter": 97,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 951,
+      "visibleBefore": 791,
+      "visibleAfter": 792,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 420,
+      "visibleAfter": 420,
+      "newlyExcluded": 0
+    }
+  ],
+  "remainingQueue": {
+    "visibleBrandLabels": 633,
+    "recordsWithoutUsableBrand": 1965,
+    "note": "Visibility is not proof of absence from Target. Search silence was not used as clearance. The new TikTok Shop record has no verified consumer brand, so the missing-brand queue increases by one; hundreds of named brands also remain unresolved."
+  },
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1965
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Ace",
+      "count": 81
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "X3",
+      "count": 17
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    }
+  ]
+}

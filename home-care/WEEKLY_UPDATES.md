@@ -402,3 +402,12 @@ Evidence:
 - Kept the 30 November comprehensive Monday assortment and seven-area trend review dates unchanged. This scoped Saturday pass does not claim complete retailer inventory or pagination coverage.
 - See `site/catalog-review/target-overlap-audit-2026-12-05.json` and `site/catalog-review/daily-source-review-2026-12-05.json`.
 
+## 6 December 2026 — scoped TikTok exact-item and Target-overlap follow-up
+
+- Preserved all **10,279 prior canonical records** and added **one** exact TikTok Shop listing, bringing the retained canonical dataset to **10,280**. The new Kitchen Gem 9-in-1 cordless spin scrubber was matched to product ID 1732312790602650065, its seller, default option, exact item page and primary photo. It is **new to the directory**, not a verified launch; retailer first-available and launch dates remain unknown.
+- Rechecked the existing SOPAMI rotating gap-cleaner record (HC-ce00d94c525a) instead of duplicating it. Its exact TikTok Shop page displayed US$16.99 and 117.2K sold on 6 December; the abbreviated platform count has no stated period and is not treated as independent demand or growth evidence.
+- The new scrubber page displayed US$22.47 and 5.4K sold. TikTok labels the page highlights and introduction as AI generated, so those performance statements were not promoted to verified claims.
+- Continued the Target/Target Plus queue across 17 retained brands or candidates. No new same-brand or exact-item exclusion met the evidence standard. The Kitchen Gem candidate remains visible but unresolved; broad results and search silence were not treated as clearance.
+- Public visibility becomes **3,957 all-scope listings** and **3,885 U.S. Home Care listings**. All canonical IDs, prior photographs, dates and evidence remain preserved. The unresolved missing-brand bucket increases to **1,965** because the new item has no verified consumer brand.
+- Amazon US, Walmart, Costco, TikTok Shop and Quince priority routes were checked. Broader retailer/category pagination remains partial; the completed 30 November Monday review and seven-area trend review dates were not advanced.
+- See `site/catalog-review/daily-source-review-2026-12-06.json`, `site/catalog-review/target-overlap-audit-2026-12-06.json` and the exact TikTok Shop source pages.

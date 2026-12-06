@@ -1,0 +1,106 @@
+{
+  "checkedAt": "2026-12-06",
+  "scope": "Focused Sunday exact-item, priority-source and Target-overlap follow-up after the completed 30 November Monday review. This is not a comprehensive 20-retailer pagination audit.",
+  "canonicalCount": 10280,
+  "verifiedAdditions": 1,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 0,
+  "priceObservationsUpdated": 1,
+  "listingEvidenceUpdated": 2,
+  "coverageComplete": false,
+  "targetOverlap": {
+    "confirmedBrands": [],
+    "newlyHidden": 0,
+    "visibleAfter": 3957,
+    "visibleHomeCareUSAfter": 3885,
+    "canonicalRecordsPreserved": true,
+    "audit": "target-overlap-audit-2026-12-06.json",
+    "note": "Seventeen retained-brand or candidate checks were attempted; none produced sufficiently matched same-brand or exact-item evidence for a new exclusion. Search silence was not used as clearance."
+  },
+  "sources": [
+    {
+      "retailer": "Amazon US",
+      "routes": [
+        "https://www.aboutamazon.com/stores-amazon-shopping-news"
+      ],
+      "status": "partial",
+      "pagination": "official news archive reviewed; exact retail category pagination not completed",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "The current official Amazon retail-news page did not establish a distinct new Home Care launch or exact ASIN/seller/pack/photo candidate. Exact Amazon product-page coverage remains blocked or incomplete."
+    },
+    {
+      "retailer": "Walmart",
+      "routes": [
+        "https://www.walmart.com/shop/household-essentials/new-arrivals"
+      ],
+      "status": "partial",
+      "pagination": "1,000+ mixed new-arrival results; not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "The current new-arrivals route exposed a large mixed assortment. Scrub Daddy was already excluded by confirmed Target overlap; an OdorCare category-card candidate lacked a verified exact PDP/pack/photo match and was not added."
+    },
+    {
+      "retailer": "Costco",
+      "routes": [
+        "https://www.costco.com/opt/home-cleaning-essentials"
+      ],
+      "status": "partial",
+      "pagination": "current category page reviewed; exact item pagination and member/local availability not exhausted",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "The page showed existing collected brands and formats but no dated launch or exact new candidate meeting all identity, photo and Target-screening requirements."
+    },
+    {
+      "retailer": "TikTok Shop",
+      "routes": [
+        "https://shop.tiktok.com/us/pdp/9-in-1-cordless-electric-spin-scrubber-extensible-design/1732312790602650065",
+        "https://shop.tiktok.com/us/pdp/sopami-180deg-rotating-gap-cleaning-tool-no-touch-cleaner/1732433811717395280",
+        "https://shop.tiktok.com/us/k/house-cleaning-supplies"
+      ],
+      "status": "partial",
+      "pagination": "two exact PDPs checked; category and seller-store pagination not exhausted",
+      "itemLinksChecked": 2,
+      "verifiedAdditions": 1,
+      "listingEvidenceUpdated": 1,
+      "note": "Added the exact Kitchen Gem spin-scrubber listing as new to the directory, not a launch. Rechecked the existing SOPAMI gap-cleaner product ID and refreshed its dated platform count and price snapshot without creating a duplicate. Platform AI-generated claims were not treated as verified performance."
+    },
+    {
+      "retailer": "Quince",
+      "routes": [
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls"
+      ],
+      "status": "partial",
+      "pagination": "one exact retained item page rechecked; broader category pagination not exhausted",
+      "itemLinksChecked": 1,
+      "verifiedAdditions": 0,
+      "note": "MPN LB20455 remained at a US$12.90 page snapshot with the retained set-of-three scope; no new price patch, launch or addition was recorded."
+    }
+  ],
+  "retailersNotRecheckedToday": [
+    "Ace Hardware",
+    "Albertsons",
+    "BJ’s Wholesale",
+    "CVS",
+    "Dollar General",
+    "Dollar Tree",
+    "H-E-B",
+    "Home Depot",
+    "Kroger",
+    "Lowe’s",
+    "Meijer",
+    "Publix",
+    "Safeway",
+    "Sam’s Club",
+    "Walgreens"
+  ],
+  "remainingGaps": [
+    "The completed 30 November Monday review remains the latest 20-retailer assortment review; 15 retailers were not re-paginated in this scoped Sunday pass.",
+    "Amazon exact ASIN access and exhaustive category pagination remain incomplete.",
+    "Walmart's 1,000+ new-arrivals result set and Costco category/member/location scopes were not exhausted.",
+    "TikTok Shop seller/category pagination remains partial; one exact new record and one exact existing record were checked.",
+    "Target overlap remains incomplete: 633 visible brand-label buckets and 1,965 records without a usable brand remain unresolved after this addition.",
+    "No retailer first-available or product-launch date was established for either checked TikTok item."
+  ],
+  "outcome": "One exact TikTok Shop listing added as new to the directory; one existing SOPAMI record refreshed; no verified product launch and no distinct new external news event."
+}
