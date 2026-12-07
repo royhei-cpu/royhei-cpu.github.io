@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 2,
+  "reviewDate": "2026-12-07",
+  "reviewType": "Comprehensive Monday assortment, source-access and seven-area insights review",
+  "baselineRecords": 10280,
+  "publishedRecords": 10280,
+  "actualRetailers": 20,
+  "verifiedAdditions": 0,
+  "verifiedNewLaunches": 0,
+  "verifiedNewNewsEvents": 1,
+  "recordPatches": 0,
+  "summary": "All 20 directory retailers received a current public source-access check at a category, promotion, official news or exact-item route. No candidate met the complete exact retailer/seller, model or pack, photo, deduplication and Target-overlap standard for addition. Category and pagination coverage remains partial; this review does not establish complete retailer inventories.",
+  "productChange": "No canonical product record, stable ID, photograph, retailer/category mapping, price history or first-listing date changed in this review.",
+  "newsSourcesChecked": [
+    {
+      "source": "SharkNinja press releases",
+      "url": "https://newsroom.sharkninja.com/news-type/press-releases/",
+      "result": "Latest Home Care release remained the retained 19 November RazorVac announcement; the 1 December Shark Jet item is Beauty, not Home Care."
+    },
+    {
+      "source": "Reckitt news",
+      "url": "https://www.reckitt.com/news/",
+      "result": "No distinct new U.S. Home Care product event after retained material."
+    },
+    {
+      "source": "Costco SameDay monthly flyer",
+      "url": "https://sameday.costco.com/store/costco/digital-flyer/monthly",
+      "result": "Previously retained December cleaning promotion still states savings ending 20 December; no launch inference."
+    },
+    {
+      "source": "Sam’s Club December Instant Savings",
+      "url": "https://www.samsclub.com/browse/instant-savings/15660127",
+      "result": "Current official event states pricing valid 2–29 December 2026; cleaning offers are channel/member promotions, not launches or permanent price changes."
+    },
+    {
+      "source": "BJ’s household offers",
+      "url": "https://www.bjs.com/cg/household-essentials/",
+      "result": "Current coupons were accessible with item-specific expiry dates; no new exact item candidate passed the directory and Target screens."
+    }
+  ],
+  "retailerChecks": [
+    {
+      "retailer": "Ace Hardware",
+      "retainedUniqueItemIds": 3999,
+      "status": "partial-category-and-pagination-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Cleaning & Disinfectants",
+        "Cleaning Tools"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants/cleaning-tools",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Partial; current indexed category counts varied and deeper startIndex pages remain unreconciled",
+      "remainingGap": "Full category-by-category item-ID reconciliation and exact PDP rechecks remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Albertsons",
+      "retainedUniqueItemIds": 92,
+      "status": "location-dependent-category-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Paper, Cleaning & Home"
+      ],
+      "sources": [
+        {
+          "url": "https://www.albertsons.com/shop/mf/aisles/paper-cleaning-home?loc=33",
+          "type": "current category or official route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; assortment changes with store location",
+      "remainingGap": "Other locations, subcategories and exact product pages remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "retainedUniqueItemIds": 737,
+      "status": "robots-blocked-exact-retail-pages-and-partial-official-news",
+      "categoriesChecked": [
+        "Cleaning Appliances"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aboutamazon.com/stores-amazon-shopping-news",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0H69KGR4Y",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Amazon retail pages were robots-blocked; no bounded category enumeration was completed",
+      "remainingGap": "ASIN-level seller, offer, pack, photo and current availability checks remain open across all categories.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "retainedUniqueItemIds": 37,
+      "status": "partial-category-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Cleaning & Household Goods",
+        "All-Purpose Cleaners"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bjs.com/category/household-essentials/cleaning-and-household-goods",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.bjs.com/cg/household-essentials/",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Category displayed 54–55 results across current crawls; dynamic/location variance not reconciled",
+      "remainingGap": "Exact item pages, club availability and remaining subcategories remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "CVS",
+      "retainedUniqueItemIds": 350,
+      "status": "partial-category-pagination-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Household",
+        "Cleaning Supplies",
+        "Cleaning Tools"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies/all-purpose-cleaners",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Page 3 remained accessible; end of pagination not established",
+      "remainingGap": "Current full count, all subcategories and exact PDP checks remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Costco",
+      "retainedUniqueItemIds": 144,
+      "status": "partial-category-and-promotion",
+      "categoriesChecked": [
+        "Cleaning & Laundry Savings",
+        "Cleaning Appliances"
+      ],
+      "sources": [
+        {
+          "url": "https://www.costco.com/opt/home-cleaning-essentials",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://sameday.costco.com/store/costco/digital-flyer/monthly",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Home Cleaning Essentials and December SameDay savings checked; member, warehouse, SameDay and online pagination not reconciled.",
+      "remainingGap": "Location/channel-specific packs, member prices, stock and full item-ID coverage remain open.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "retainedUniqueItemIds": 330,
+      "status": "partial-deep-pagination-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Household Essentials",
+        "Cleaning Supplies"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dollargeneral.com/c/household-essentials/cleaning-supplies",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.dollargeneral.com/c/household-essentials/cleaning-tools-accessories",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Page 90 was indexed, so pagination was not treated as exhausted",
+      "remainingGap": "Exact PDP checks, store availability and full deduped enumeration remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "retainedUniqueItemIds": 23,
+      "status": "partial-sameday-and-corporate-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Household Cleaning"
+      ],
+      "sources": [
+        {
+          "url": "https://www.dollartree.com/",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 1,
+      "pagination": "Main assortment pagination not reconciled; SameDay offer is location dependent",
+      "remainingGap": "All Home Care subcategories, local stock and exact pack/photo checks remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "retainedUniqueItemIds": 40,
+      "status": "partial-category-location-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Everyday Essentials",
+        "Cleaners",
+        "Cleaning Tools"
+      ],
+      "sources": [
+        {
+          "url": "https://www.heb.com/category/shop/everyday-essentials/2863/490018",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.heb.com/category/shop/everyday-essentials/cleaning-tools/490018/490065",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; aisle, price and availability depend on selected store",
+      "remainingGap": "Full item IDs, exact PDPs and all locations remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "retainedUniqueItemIds": 104,
+      "status": "partial-category-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Cleaning",
+        "Cleaning Products",
+        "All-Purpose Cleaners"
+      ],
+      "sources": [
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products-All-Purpose-Cleaners/N-5yc1vZcb2p",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Large category/filter scope remained open; not exhaustively enumerated",
+      "remainingGap": "Exact models, packs, marketplace sellers and pagination remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Kroger",
+      "retainedUniqueItemIds": 195,
+      "status": "partial-category-location-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Cleaning & Household",
+        "Cleaning Supplies",
+        "Cleaning Tools"
+      ],
+      "sources": [
+        {
+          "url": "https://www.kroger.com/pl/cleaning-and-household/26",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.kroger.com/pl/cleaning-supplies/26004",
+          "type": "supporting category, promotion or exact-item route"
+        },
+        {
+          "url": "https://www.kroger.com/pl/cleaning-tools/2600400005",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; fulfillment and store context affect offers",
+      "remainingGap": "All exact PDPs, location-specific variants and pagination remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "retainedUniqueItemIds": 151,
+      "status": "partial-large-category-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Cleaning Supplies"
+      ],
+      "sources": [
+        {
+          "url": "https://www.lowes.com/pl/cleaning-supplies/all/4294599040-1501564859",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.lowes.com/pl/cleaning-supplies/indoor/4294599040-2003401792",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Category exposed thousands of results; not exhaustively enumerated",
+      "remainingGap": "All filtered subcategories, exact models, packs and seller/stock checks remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Meijer",
+      "retainedUniqueItemIds": 1410,
+      "status": "partial-category-location-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Cleaners",
+        "Cleaning Tools",
+        "Sustainable Cleaning",
+        "Household Products"
+      ],
+      "sources": [
+        {
+          "url": "https://www.meijer.com/shopping/departments/household-essentials/cleaners",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/departments/household-essentials/cleaning-tools",
+          "type": "supporting category, promotion or exact-item route"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/departments/household-essentials/sustainable-cleaning",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; Meijer states pricing, promotions and availability vary by location",
+      "remainingGap": "Full item-ID reconciliation, remaining subcategories and exact PDPs remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Publix",
+      "retainedUniqueItemIds": 108,
+      "status": "partial-category-location-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Cleaning",
+        "Cleaning Tools"
+      ],
+      "sources": [
+        {
+          "url": "https://www.publix.com/c/cleaning/ca9497ce-0bbd-43a5-b086-aafc26b22b50",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.publix.com/c/cleaning-tools/82614069-1cf2-4a26-b384-ab339caf7bcf",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; store selection and Instacart handoff limit bounded enumeration",
+      "remainingGap": "Exact PDPs, current offers and all subcategories remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Quince",
+      "retainedUniqueItemIds": 8,
+      "status": "partial-exact-page-and-category",
+      "categoriesChecked": [
+        "Laundry Care",
+        "Storage & Organization"
+      ],
+      "sources": [
+        {
+          "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.quince.com/shop/home/all-decor/storage-organization",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 1,
+      "pagination": "Exact LB20455 page and storage category checked; broader Home and adjacent pagination not reconciled.",
+      "remainingGap": "Other eligible Home Care products, regional presentation and checkout remain open.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Safeway",
+      "retainedUniqueItemIds": 55,
+      "status": "location-dependent-category-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Paper, Cleaning & Home",
+        "Paper Products"
+      ],
+      "sources": [
+        {
+          "url": "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home?loc=3127",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home/paper-products?loc=177",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; multiple store locations exposed different content",
+      "remainingGap": "All locations, Home Care subcategories and exact PDP checks remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "retainedUniqueItemIds": 568,
+      "status": "partial-category-pagination-and-promotion",
+      "categoriesChecked": [
+        "Cleaning Supplies",
+        "Housekeeping & Janitorial",
+        "November Savings"
+      ],
+      "sources": [
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=2",
+          "type": "supporting category, promotion or exact-item route"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/instant-savings/15660127",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Category pages 1 and 2 plus current Instant Savings were checked; member, club, channel and deeper pagination remain unresolved.",
+      "remainingGap": "Exact packs, club stock, member prices and full pagination remain open.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "retainedUniqueItemIds": 951,
+      "status": "partial-category-with-exact-pdp-attempts",
+      "categoriesChecked": [
+        "Cleaning Products",
+        "Clean Cleaning Products"
+      ],
+      "sources": [
+        {
+          "url": "https://shop.tiktok.com/us/k/house-cleaning-supplies",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/electric-rotating-cleaning-brush-5-section-led-display-2-speed/1729480731160057084",
+          "type": "supporting category, promotion or exact-item route"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/39-piece-home-cleaning-set-9-tools-30-cloths-streak-free-squeegee/1732513448918356164",
+          "type": "supporting category, promotion or exact-item route"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/the-pink-stuff-fragrance-soap-25-36-oz-home-bath-cleaner/1732468606978331403",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 1,
+      "pagination": "Current category page reviewed; two candidate exact PDPs returned security checks and one readable exact PDP was already excluded by confirmed Target brand overlap. Load-more and seller-store pagination were not exhausted.",
+      "remainingGap": "Exact PDP access, seller/variant/photo scope, reporting periods and Target checks remain open for blocked candidates.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "retainedUniqueItemIds": 162,
+      "status": "partial-category-location-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Household Essentials",
+        "Household Cleaners"
+      ],
+      "sources": [
+        {
+          "url": "https://www.walgreens.com/store/store/category/productlist.jsp?N=20003487&Ns=Start_Date&Nso=1",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.walgreens.com/q/disinfecting%2Bcleaners",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "Not exhausted; online versus store price and inventory vary",
+      "remainingGap": "Exact PDP checks, store scope and all subcategories remain open. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Walmart",
+      "retainedUniqueItemIds": 816,
+      "status": "partial-large-new-arrivals-rechecked-2026-12-07",
+      "categoriesChecked": [
+        "Household Essentials New Arrivals",
+        "Cleaning Tools New Arrivals",
+        "Cleanery Brand"
+      ],
+      "sources": [
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals",
+          "type": "current category or official route"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning",
+          "type": "supporting category, promotion or exact-item route"
+        }
+      ],
+      "productPagesOpened": 0,
+      "pagination": "New-arrivals pages exposed 1,000+ results; pagination and marketplace sellers were not reconciled",
+      "remainingGap": "Exact seller, pack, variant, photo and Target checks remain open across all categories. Current source access did not establish exhaustive inventory.",
+      "checkedAt": "2026-12-07",
+      "verifiedAdditions": 0
+    }
+  ],
+  "sevenAreaTrendReview": {
+    "completed": true,
+    "reviewedAt": "2026-12-07",
+    "areas": [
+      "Electric cleaning tools",
+      "Refill and reusable cleaning",
+      "Food storage",
+      "Air care and refill systems",
+      "Pet and laundry odor control",
+      "Pest control",
+      "Home organization · adjacent"
+    ],
+    "materialPriorityChanges": 0,
+    "newLaunchesVerified": 0,
+    "materialObservation": "No new primary-source evidence justified a priority change. Current club promotions are channel events rather than launch, demand, growth or permanent-price evidence."
+  },
+  "targetOverlapReview": {
+    "completed": false,
+    "checkedAt": "2026-12-07",
+    "newBrandRules": 0,
+    "newItemRules": 0,
+    "visibleAllScope": 3957,
+    "visibleHomeCareUS": 3885,
+    "remainingVisibleBrandLabels": 633,
+    "recordsWithoutUsableBrand": 1965,
+    "note": "The queue advanced through additional named-brand and candidate checks, but no new exclusion was supported by matched same-brand or exact-item Target/Target Plus evidence. Search silence was not treated as clearance."
+  },
+  "limitations": [
+    "Collected stable IDs count directory observations, not full retailer inventories or demand.",
+    "No retailer category was declared complete because bounded pagination and all item links were not reconciled.",
+    "Location-, membership-, sign-in-, seller- and marketplace-dependent availability remains unresolved.",
+    "Amazon retail pages were robots-blocked; two TikTok exact candidate pages returned security checks.",
+    "Search/category pages were not promoted to exact product evidence without item-specific seller, pack, variant and photo verification.",
+    "Target absence was never inferred from a missing search result."
+  ]
+}

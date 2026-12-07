@@ -1,0 +1,369 @@
+{
+  "checkedAt": "2026-12-07",
+  "scope": "Monday continuation of the remaining visible-brand queue alongside the completed 20-retailer source-access and seven-area review. Exact Target or Target Plus identity evidence was required; broad results, homonyms and search silence were not treated as clearance. Pagination and exact-item coverage remain incomplete.",
+  "requireClearance": false,
+  "canonicalCount": 10280,
+  "visibleBefore": 3957,
+  "visibleAfter": 3957,
+  "visibleHomeCareUSBefore": 3885,
+  "visibleHomeCareUSAfter": 3885,
+  "newBrandRules": 0,
+  "newItemRules": 0,
+  "newlyExcludedCount": 0,
+  "confirmedBrands": [],
+  "confirmedItems": [],
+  "unresolvedChecks": [
+    {
+      "brand": "Simple Green",
+      "result": "Target search returned broad mixed results but did not surface a same-brand offer in the retrieved product set. Retained visible; search silence is not clearance."
+    },
+    {
+      "brand": "Amazon Basics",
+      "result": "No matched Target or Target Plus Home Care offer was established from the retrieved official results. Retained visible; search silence is not clearance."
+    },
+    {
+      "brand": "Superio Brand",
+      "result": "Target Plus item A-1005313463 is titled Summit Adventure while description copy says Superio Storage Bin. This is ambiguous different-brand evidence and does not support a brand-level exclusion."
+    },
+    {
+      "brand": "Ace",
+      "result": "Target cleaning-tool and laundry searches returned other brands, not the Ace Hardware private brand. Retained visible."
+    },
+    {
+      "brand": "Swedish Treasures",
+      "result": "Target showed other Swedish-dishcloth brands but no matched Swedish Treasures identity. Retained visible."
+    },
+    {
+      "brand": "Signature SELECT",
+      "result": "The retrieved exact Target result was an unrelated Signature Select Classics book, not the grocery/Home Care brand. Retained visible."
+    },
+    {
+      "brand": "Marathon",
+      "result": "Target search returned other paper-towel brands and no exact Marathon identity. Retained visible."
+    },
+    {
+      "brand": "Rug Doctor",
+      "result": "Target returned other carpet-cleaning brands and comparison text mentioning Rug Doctor, but no Rug Doctor offer. Retained visible."
+    },
+    {
+      "brand": "Spontex",
+      "result": "A Target Q&A submitter name matched Spontex on an unrelated gym mat; this is not product identity evidence. Retained visible."
+    },
+    {
+      "brand": "Venom Steel",
+      "result": "Target returned other nitrile gloves but no Venom Steel offer. Retained visible."
+    },
+    {
+      "brand": "Kitchen Gem / item 1732312790602650065",
+      "result": "No exact Target or Target Plus seller/item identity was established. Retained visible; search silence is not clearance."
+    },
+    {
+      "brand": "TikTok candidate 1729480731160057084",
+      "result": "Exact TikTok PDP returned a security check, preventing seller, selected variant and photo verification; held out."
+    },
+    {
+      "brand": "TikTok candidate 1732513448918356164",
+      "result": "Exact TikTok PDP returned a security check, preventing seller, selected variant and photo verification; held out."
+    },
+    {
+      "brand": "The Pink Stuff TikTok item 1732468606978331403",
+      "result": "Readable exact TikTok PDP was not eligible because The Pink Stuff is already a confirmed Target-carried brand. No canonical addition created."
+    }
+  ],
+  "affectedBrandSummaries": [],
+  "affectedRecords": [],
+  "affectedRecordsNote": "No new Target exclusion rule was confirmed. All 10,280 canonical observations, stable IDs, photographs, dates and evidence remain preserved.",
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1497,
+      "visibleAfter": 1497,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 215,
+      "visibleAfter": 215,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 62,
+      "visibleAfter": 62,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 79,
+      "visibleAfter": 79,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 54,
+      "visibleAfter": 54,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 42,
+      "visibleAfter": 42,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 409,
+      "visibleAfter": 409,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 97,
+      "visibleAfter": 97,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 951,
+      "visibleBefore": 791,
+      "visibleAfter": 792,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 420,
+      "visibleAfter": 420,
+      "newlyExcluded": 0
+    }
+  ],
+  "remainingQueue": {
+    "visibleBrandLabels": 633,
+    "recordsWithoutUsableBrand": 1965,
+    "note": "Visibility is not proof of absence from Target. Search silence was not used as clearance. The new TikTok Shop record has no verified consumer brand, so the missing-brand queue increases by one; hundreds of named brands also remain unresolved."
+  },
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1965
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Ace",
+      "count": 81
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "X3",
+      "count": 17
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    }
+  ]
+}

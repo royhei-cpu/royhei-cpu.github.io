@@ -411,3 +411,14 @@ Evidence:
 - Public visibility becomes **3,957 all-scope listings** and **3,885 U.S. Home Care listings**. All canonical IDs, prior photographs, dates and evidence remain preserved. The unresolved missing-brand bucket increases to **1,965** because the new item has no verified consumer brand.
 - Amazon US, Walmart, Costco, TikTok Shop and Quince priority routes were checked. Broader retailer/category pagination remains partial; the completed 30 November Monday review and seven-area trend review dates were not advanced.
 - See `site/catalog-review/daily-source-review-2026-12-06.json`, `site/catalog-review/target-overlap-audit-2026-12-06.json` and the exact TikTok Shop source pages.
+
+
+## 7 December 2026 — comprehensive Monday review
+
+- Rechecked public category, promotion, official-news or exact-item routes for all 20 tracked retailers and reopened all seven standing insight areas.
+- Verified additions: **0**. Verified product launches: **0**. No canonical IDs, photographs, retailer/category mappings, source evidence or original price histories were changed.
+- Recorded Sam’s Club’s official 2–29 December Instant Savings period as a channel/member promotion, not a launch, permanent price change or demand signal.
+- TikTok Shop: current category reviewed; exact candidates `1729480731160057084` and `1732513448918356164` were held because their exact PDPs returned security checks. Readable item `1732468606978331403` was not added because The Pink Stuff is already excluded by confirmed Target overlap.
+- Amazon retail pages remained robots-blocked. Category pagination, location/member/checkout scope and Target overlap remain incomplete; search silence was not used as clearance.
+- Canonical baseline remains **10,280** records; visible after confirmed Target exclusions remains **3,957** all-scope / **3,885** U.S. Home Care.
+- Evidence: `site/catalog-review/monday-assortment-review-2026-12-07.json`, `daily-source-review-2026-12-07.json`, `target-overlap-audit-2026-12-07.json`.
