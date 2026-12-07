@@ -1,0 +1,53 @@
+retailer,source,checked,status,bytes_sampled,sha256,result
+Amazon US,https://www.amazon.com/dp/B071VG5N9D,2026-12-07,failed,0,,HTTP Error 503: Service Unavailable
+TikTok Shop US,https://shop.tiktok.com/us/pdp/durable-4-piece-luggage-set-expandable-suitcases-tsa-lock/1732041409039864788,2026-12-07,200,458324,4d0914c4a20b26b418aa05ec0d931249b190c9b9ce4349bbce4165077026cc76,HTTP response retrieved; current exact offers and full assortment not verified
+Macy’s,https://www.macys.com/shop/home/luggage-backpacks/luggage?cm_kws=luggage&id=76877,2026-12-07,200,1897293,467c45dfec3604daaae13fe69becdf5af4d5486f4177ea5faa67eca4833d0669,HTTP response retrieved; current exact offers and full assortment not verified
+Nordstrom,https://www.nordstrom.com/browse/home/luggage-travel?page=1,2026-12-07,200,2000000,59ad1f5a1999dbf195bfb004e2aa7d85cd400e1edaf7eb3b5792c5f0cb5747fa,HTTP response retrieved; current exact offers and full assortment not verified
+Bloomingdale’s,https://www.bloomingdales.com/shop/best-sellers/Product_department/Luggage?id=1093259,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Target,https://www.target.com/c/luggage/-/N-5xtz1,2026-12-07,200,197942,5bd7141535ec56dc84df6cd01ab05afa3a71dff76658aaf010b30f74fc77eee8,HTTP response retrieved; current exact offers and full assortment not verified
+Walmart,https://www.walmart.com/browse/luggage/all-luggage-travel/4044_7333633_3039402,2026-12-07,200,2000000,5c1099821e241fe246b9c07c9761ec3fc3839825b14d6a39b8208e67762114ee,HTTP response retrieved; current exact offers and full assortment not verified
+Costco US,https://sameday.costco.com/store/costco/products/75957930-delsey-2piece-hardside-luggage-set-assorted-colors,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Sam’s Club,https://www.samsclub.com/browse/luggage/2006,2026-12-07,200,1309808,6eee3263bf42dbbaa89b3079704e6e154ebc4a9c4d76c02c101dda79e18f0aa5,HTTP response retrieved; current exact offers and full assortment not verified
+Kohl’s,https://www.kohls.com/catalog/luggage.jsp?CN=Product%3ALuggage,2026-12-07,200,2000000,e40050db266ba192200be1fcbc792190acd27902d24ad1a50a29c2f67bda7a37,HTTP response retrieved; current exact offers and full assortment not verified
+JCPenney,https://www.jcpenney.com/g/home-store/luggage?cm_re=ZA-_-MARKETING-_-IM-_-SHOP-ALL-LUGGAGE&id=cat100210003,2026-12-07,failed,0,,HTTP Error 503: Service Unavailable
+Dillard’s,https://www.dillards.com/c/home-luggage-upright-suitcases/home-luggage-upright-suitcases-spinners,2026-12-07,200,378,90447337cd1857e06a85c9aa62e1bad7f1cfe083f8f0f405ab3d741f15db8a47,HTTP response retrieved; current exact offers and full assortment not verified
+REI Co-op,https://www.rei.com/c/wheeled-luggage,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Nordstrom Rack,https://www.nordstromrack.com/shop/home/luggage-travel?page=1,2026-12-07,200,253353,6faacc63f8b3b57d40d7f2be87d3e167f6c29654a66333ac1599421163a07003,HTTP response retrieved; current exact offers and full assortment not verified
+Marshalls,https://www.marshalls.com/us/store/shop/beauty-accessories-beauty-accessories-luggage-travel-hardside-luggage/_/N-1440849673,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+John Lewis,https://www.johnlewis.com/browse/sport-leisure/suitcases-bags-accessories/suitcases-luggage/_/N-etc,2026-12-07,failed,0,,HTTP Error 503: Service Unavailable
+Selfridges,https://www.selfridges.com/GB/en/cat/bags/luggage/,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Harrods,https://www.harrods.com/en-us/luggage/suitcases,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Galeries Lafayette,https://www.galerieslafayette.com/c/femme/sacs-bagages/bagages/valises,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+El Corte Inglés,https://www.elcorteingles.es/equipaje/maletas/,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Zalando,https://en.zalando.de/suitcases/,2026-12-07,200,1095758,e742a47bc32190d84b132f59ef03fcdb34d2fb695f8778e8260d00106f31cc2c,HTTP response retrieved; current exact offers and full assortment not verified
+WARDOW,https://eu.wardow.com/collections/luggage,2026-12-07,200,920798,c4d4508a306d92856ad3f7857dbedf8a4d05789980862b1d4c275263036c0ccf,HTTP response retrieved; current exact offers and full assortment not verified
+Bagage24,https://www.bagage24.nl/Bagage/,2026-12-07,200,737856,91f94fba7297b26650e7d9b22220695d266ef303095426e4f92e53a2cd2fddbc,HTTP response retrieved; current exact offers and full assortment not verified
+Case Luggage,https://www.caseluggage.com/collections/luggage,2026-12-07,200,1463384,a9d1b0f2096f3d7cfbe88727265db1a9e8ec5e7b6e2f93af41cce20a5150aa51,HTTP response retrieved; current exact offers and full assortment not verified
+JD.com,https://www.jd.com/jiage/16205c9087224c0fd631.html,2026-12-07,200,67891,eabe987a3da972f5e80c746f904c9ea9cdc000b217fbb3ac1589fe29d9d1ae98,HTTP response retrieved; current exact offers and full assortment not verified
+Tmall,https://www.tmall.com/,2026-12-07,200,108760,cc317978fb9e42c7aa80ff2da6fc68e877ebb32162c5d4a417f83695ed80c037,HTTP response retrieved; current exact offers and full assortment not verified
+Rakuten Ichiba,https://www.rakuten.co.jp/category/301577/,2026-12-07,200,1368365,8300268176f0e34ff81e798bac40a77a9a0a084626da7f58ce74934cba732975,HTTP response retrieved; current exact offers and full assortment not verified
+Yodobashi,https://www.yodobashi.com/category/172003/172243/178022/178016/ranking/,2026-12-07,200,275099,0dfaa57152b47d69c5ba0d0c87df6fd31abc847ba7f381ceb800f289194b428d,HTTP response retrieved; current exact offers and full assortment not verified
+Loft,https://www.loft.co.jp/store/goods/search.aspx?keyword=%E3%82%B9%E3%83%BC%E3%83%84%E3%82%B1%E3%83%BC%E3%82%B9%E3%80%80%E3%83%AD%E3%83%95%E3%83%88&search=x,2026-12-07,failed,0,,HTTP Error 503: Service Unavailable
+Hands,https://item.rakuten.co.jp/hands-net/c/0000006620/,2026-12-07,200,112516,b6d9387a953f4fcdcff9244b4f42933a1c407dc9b69af1d6a0ae4a1122c57e31,HTTP response retrieved; current exact offers and full assortment not verified
+Takashimaya Singapore,https://www.takashimaya.com.sg/productlist/category/TRAVEL-LUGGAGE,2026-12-07,200,543429,e1da50d5f1b2128edfe945c5886aed63afba203e125c287354d74c3807f535a2,HTTP response retrieved; current exact offers and full assortment not verified
+Myntra,https://www.myntra.com/trolley-bags?plaEnabled=false,2026-12-07,200,893211,409a376c13d601c1972ac0d94e0fe0b9f5bab1001bf5511caeef26bf1865db0e,HTTP response retrieved; current exact offers and full assortment not verified
+Flipkart,https://www.flipkart.com/bags-wallets-belts/luggage-travel/pr?sid=reh%2Cplk,2026-12-07,200,468554,34b82ef1a73e3c772b77a6f129fdfd703e20f295798e596b14f2d9a9582e7113,HTTP response retrieved; current exact offers and full assortment not verified
+Tata CLiQ Fashion,https://www.tatacliq.com/uppercase-bullet-green-8-wheel-large-hard-trolley-bag--32-cm/p-mp000000021803772,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Lazada Singapore,https://www.lazada.sg/tag/travel-suitcase-sets/,2026-12-07,200,58382,2bca0b94d7c398b4bda129ba85283e9f0ed78515c48429989ad764ff18881551,HTTP response retrieved; current exact offers and full assortment not verified
+Shopee Singapore,https://shopee.sg/list/travel%20luggage,2026-12-07,200,216084,053af019470837ab0794ae3d36ae2533c45fbf1e7bddea5639136784f004a696,HTTP response retrieved; current exact offers and full assortment not verified
+iShopChangi,https://www.ishopchangi.com/en/category/travel-and-services/luggages,2026-12-07,200,62701,d1a27cb472306c0fdee52ea5e5d2f3997643e299d8286b5f7146005f25d6c935,HTTP response retrieved; current exact offers and full assortment not verified
+Strand,https://www.strandbags.com.au/collections/luggage,2026-12-07,200,1169186,a048912f97fc8692fecaae27e85ce4d82fe8cbd995834ae4a56445d4d0557765,HTTP response retrieved; current exact offers and full assortment not verified
+Myer,https://www.myer.com.au/c/travel-tech/suitcases,2026-12-07,200,1474396,b1aaade6c0e68f0966fd93941e8821cef9bb4c65860f87fbcf3d77294391c8dc,HTTP response retrieved; current exact offers and full assortment not verified
+David Jones,https://www.davidjones.com/luggage-travel,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Liverpool,https://www.liverpool.com.mx/tienda/maletas-de-viaje/catst12527071,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Falabella Chile,https://www.falabella.com/falabella-cl/category/cat3143/Maletas,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Mercado Libre Mexico,https://listado.mercadolibre.com.mx/ropa-bolsas-calzado/equipaje-bolsas/equipaje-accesorios-viaje/maletas/,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Noon UAE,https://www.noon.com/uae-en/luggage-18344/,2026-12-07,failed,0,,HTTP Error 503: Service Unavailable
+Namshi Saudi Arabia,https://www.nm.namshi.com/saudi-en/men-bags-trolley_suitcases/,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Takealot,https://www.takealot.com/travelmate-55cm-hard-shell-zipper-8-wheel-xbag-cabin-trolley-tsa/PLID97504604,2026-12-07,failed,0,,HTTP Error 403: Forbidden
+Quince,https://www.quince.com/unisex/carry-on-plus-polycarbonate-suitcase?color=navy,2026-12-07,200,1125687,6f0663270a024b2316792b355ef7da2076ff751efe1351a1b7da8b063788fb26,HTTP response retrieved; current exact offers and full assortment not verified
+Backpacks4Less,https://www.backpacks4less.com/products/mixi-carry-on-luggage-with-cup-phone-holder-hard-shell-rolling-travel-suitcase-with-spinner-wheels-20-inch-smoke-white,2026-12-07,200,652608,e6b9ac6c5c53efcc910e75f7c3478890c91bf66713ce6f44c5256effc906bb5c,HTTP response retrieved; current exact offers and full assortment not verified
+Lamboplace,https://www.lamboplace.com/products/ix-90-fun-20-cabin-travel-business-luggage-xiaomi-youpin-ecosystem,2026-12-07,200,283217,298062b02fdd8fcc3518db5f9bde82ccb2cb6f08f7d89e340a84cc2f8aa386bd,HTTP response retrieved; current exact offers and full assortment not verified
+Peak Design direct,https://www.peakdesign.com/products/roller-lite?Color=Black&Size=Regular,2026-12-07,200,385366,f7e9939f5d6f19dc8080dc7b7885aa7609a1ae4c0149c023e8e6b2bb829ee9aa,HTTP response retrieved; current exact offers and full assortment not verified
+The Home Depot,https://www.homedepot.com/b/N-5yc1v/Ntt-luggage,2026-12-07,200,1255301,7c2daca42992456bf9abeb2307939895ed581f231725c2b82ec57c0c4b408058,HTTP response retrieved; current exact offers and full assortment not verified
+Thule Japan / ZETT,https://prtimes.jp/main/html/rd/p/000000609.000017505.html,2026-12-07,200,282585,f9c3c7176e6694dbf89f9244052cba6761b1dd8ff15c2409e1073d0c4f823c07,HTTP response retrieved; current exact offers and full assortment not verified
