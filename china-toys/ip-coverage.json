@@ -1,10 +1,10 @@
 {
-  "catalog_date": "2026-12-06",
+  "catalog_date": "2026-12-07",
   "sales_evidence_reviewed": "2026-10-30",
   "requested_brands": [
     {
       "brand": "POP MART",
-      "records": 228,
+      "records": 229,
       "status": "Partial assortment"
     },
     {
@@ -1878,9 +1878,11 @@
     {
       "id": "keya",
       "name": "KeyA",
-      "records": 0,
-      "product_ids": [],
-      "status": "Not yet captured"
+      "records": 1,
+      "product_ids": [
+        "5f7a26a6e1517b11"
+      ],
+      "status": "Partial assortment"
     },
     {
       "id": "ukio",
@@ -2408,10 +2410,6 @@
     {
       "id": "ribodiary",
       "name": "RIBODIARY"
-    },
-    {
-      "id": "keya",
-      "name": "KeyA"
     },
     {
       "id": "gate-unopened",
