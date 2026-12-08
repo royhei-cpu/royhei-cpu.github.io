@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-07",
+  "reviewed": "2026-12-08",
   "version": "20261030-evidence-1",
   "source_checks": [
     {
@@ -7,8 +7,8 @@
       "name": "KikaGoods",
       "url": "https://www.kikagoods.com",
       "status": "complete",
-      "checked": "2026-12-07",
-      "raw_products_read": 962,
+      "checked": "2026-12-08",
+      "raw_products_read": 964,
       "currency": "USD"
     },
     {
@@ -16,7 +16,7 @@
       "name": "TOP TOY international store",
       "url": "https://gotoptoy.com",
       "status": "complete",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 235,
       "currency": "USD"
     },
@@ -25,7 +25,7 @@
       "name": "52TOYS international store",
       "url": "https://hi52toys.com",
       "status": "complete",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 214,
       "currency": "USD"
     },
@@ -34,7 +34,7 @@
       "name": "Rolife international store",
       "url": "https://www.rolifeonline.com",
       "status": "unavailable",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -43,7 +43,7 @@
       "name": "TOYZEROPLUS",
       "url": "https://toyzeroplus.com",
       "status": "complete",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 331,
       "currency": "HKD"
     },
@@ -52,7 +52,7 @@
       "name": "Hello Molynk",
       "url": "https://www.molynk.shop",
       "status": "unavailable",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -61,7 +61,7 @@
       "name": "Finding Unicorn international store",
       "url": "https://www.findingunicorn.net",
       "status": "unavailable",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -70,7 +70,7 @@
       "name": "Kouhigh Toys",
       "url": "https://kouhightoys.com",
       "status": "complete",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 248,
       "currency": "USD"
     },
@@ -79,8 +79,8 @@
       "name": "ToyBeta",
       "url": "https://toybeta.com",
       "status": "complete",
-      "checked": "2026-12-07",
-      "raw_products_read": 1276,
+      "checked": "2026-12-08",
+      "raw_products_read": 1278,
       "currency": "USD"
     },
     {
@@ -88,8 +88,8 @@
       "name": "DidaPop",
       "url": "https://didapop.com",
       "status": "complete",
-      "checked": "2026-12-07",
-      "raw_products_read": 1900,
+      "checked": "2026-12-08",
+      "raw_products_read": 1902,
       "currency": "USD"
     },
     {
@@ -97,7 +97,7 @@
       "name": "Pawmiga World",
       "url": "https://pawmiga.myshopify.com",
       "status": "complete",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 131,
       "currency": "USD"
     },
@@ -106,7 +106,7 @@
       "name": "Iris Squishy",
       "url": "https://irissquishy.com",
       "status": "complete",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 116,
       "currency": "USD"
     },
@@ -115,7 +115,7 @@
       "name": "RonRon Squishy",
       "url": "https://ronronsquishy.com",
       "status": "complete",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 50,
       "currency": "USD"
     },
@@ -124,8 +124,8 @@
       "name": "ANTHILL shopNplay",
       "url": "https://anthillshop.com",
       "status": "complete",
-      "checked": "2026-12-07",
-      "raw_products_read": 722,
+      "checked": "2026-12-08",
+      "raw_products_read": 726,
       "currency": "USD"
     },
     {
@@ -133,7 +133,7 @@
       "name": "JOTOYS international store",
       "url": "https://jotoys.store",
       "status": "complete",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 57,
       "currency": "USD"
     },
@@ -142,7 +142,7 @@
       "name": "Sonny Angel Japan official store",
       "url": "https://www.sonnyangelstore.com",
       "status": "complete",
-      "checked": "2026-12-07",
+      "checked": "2026-12-08",
       "raw_products_read": 111,
       "currency": "JPY"
     }
@@ -366,6 +366,12 @@
     },
     {
       "id": "d4e38d91024f6732",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "1977d863a6d8decf",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -1044,6 +1050,12 @@
     },
     {
       "id": "3348992f1a12d17a",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "3ac0a453bd4de047",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -3295,8 +3307,8 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "8201d8eee6264988",
-      "name": "Forgotten City Series 1/8 Action Figure BJD Blind Box【Shipped in Nov./Dec. 2026】",
+      "id": "8480fb18aed991c3",
+      "name": "Forgotten City Series 1/8 Action Figure BJD Blind Box",
       "source": "https://www.kikagoods.com/products/forgotten-city-series-1-8-action-figure-bjd-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
@@ -6904,6 +6916,18 @@
       "id": "cfa39130ed10d864",
       "name": "Sanrio Play With Kittens Vinyl Face Plush Keychain Blind Box",
       "source": "https://kouhightoys.com/products/sanrio-play-with-kittens-vinyl-face-plush-keychain-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "29ea073b112eb34b",
+      "name": "Zoraa Jelly Frequency Series Figure Blind Box【TNTSpace】",
+      "source": "https://toybeta.com/products/zoraa-jelly-frequency-series-figure-blind-box-tntspace",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "eadb1bde92140ed5",
+      "name": "HACIPUPU Adventures In The Woods Series Blind Box",
+      "source": "https://toybeta.com/products/sale-hacipupu-adventures-in-the-woods-series-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12830,27 +12854,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4840,
-  "after_products": 4811,
+  "before_products": 4843,
+  "after_products": 4814,
   "stats": {
-    "products": 4809,
+    "products": 4812,
     "brands": 807,
     "squishy": 538,
-    "with_images": 4809,
+    "with_images": 4812,
     "with_launch_dates": 36,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4799,
+    "with_source_prices": 4802,
     "image_research_queue": 0,
     "with_trend_signals": 3,
     "with_specifications": 2610,
     "with_dimensions": 1396,
-    "with_variant_options": 4468,
-    "source_linked_images": 4475,
+    "with_variant_options": 4471,
+    "source_linked_images": 4478,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 3984
+    "with_shop_descriptions": 3985
   },
   "checklist": [
     {
@@ -12858,7 +12882,7 @@
       "group": "Core blind-box brands and stores",
       "basis": "Cross-checked editorial and market-reference coverage; no ordinal sales ranking implied.",
       "source": "https://t.cj.sina.com.cn/articles/view/5893582170/15f48ed5a00101b6ec",
-      "records": 229,
+      "records": 230,
       "with_details": 145,
       "with_china_price": 6,
       "with_release": 25,
