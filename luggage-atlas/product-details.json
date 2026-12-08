@@ -2476,7 +2476,7 @@
       "model": "EnRoute Widebody Carry on 48L · 3205615",
       "size": "48 L",
       "color": "Darkest Blue",
-      "dimensions": "40 × 23 × 55 cm; source uses this size for its 118 cm airline baggage total.",
+      "dimensions": "40 × 23 × 55 cm; source uses this size for its 118 cm airline baggage total. US page for the same 3205615 SKU instead reports 20.9 × 16.0 × 11.2 in (L × W × H); discrepancy unresolved. Retain Japan figures for this Japan offer pending clarification.",
       "announcementDate": "2026-12-04",
       "launchDate": null,
       "launchMonth": "2026-11",
@@ -2488,7 +2488,17 @@
       "photoIds": [
         "thule-enroute-3205615-exterior"
       ],
-      "photoChecked": "2026-12-05"
+      "photoChecked": "2026-12-05",
+      "supplementalEvidence": [
+        {
+          "source": "https://www.thule.com/en-us/products-_-3205615",
+          "reviewed": "2026-12-08",
+          "market": "United States",
+          "dimensions": "20.9 × 16.0 × 11.2 in (L × W × H)",
+          "weight": "5.8 lb",
+          "note": "Retrieved search copy crawled last week; current US price and stock not verified. Do not substitute these measurements into the Japan offer."
+        }
+      ]
     }
   ],
   "byBrand": {
