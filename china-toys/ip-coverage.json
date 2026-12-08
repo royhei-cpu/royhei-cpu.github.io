@@ -9,7 +9,7 @@
     },
     {
       "brand": "TOP TOY",
-      "records": 316,
+      "records": 319,
       "status": "Partial assortment"
     },
     {
@@ -282,9 +282,7 @@
         "a244a5e1f154c9d3",
         "cb805dc68b52aeb2",
         "772cb15fd4d49410",
-        "f6841cc474ca6abc",
         "00f02a7f273d6bda",
-        "188b6bd8e792ce66",
         "784bc6dd0dc22465",
         "4b5fbe89493b4e3b",
         "cd00b3016f83adab",
@@ -297,6 +295,8 @@
         "e892458a949c0702",
         "70eca319c4ffe2ab",
         "81b21408898ad315",
+        "f6841cc474ca6abc",
+        "188b6bd8e792ce66",
         "19d54dd38d1b2721",
         "abf7f345c02bb4a7"
       ],
@@ -586,9 +586,7 @@
         "a244a5e1f154c9d3",
         "cb805dc68b52aeb2",
         "772cb15fd4d49410",
-        "f6841cc474ca6abc",
         "00f02a7f273d6bda",
-        "188b6bd8e792ce66",
         "784bc6dd0dc22465",
         "4b5fbe89493b4e3b",
         "cd00b3016f83adab",
@@ -601,6 +599,8 @@
         "e892458a949c0702",
         "70eca319c4ffe2ab",
         "81b21408898ad315",
+        "f6841cc474ca6abc",
+        "188b6bd8e792ce66",
         "19d54dd38d1b2721",
         "abf7f345c02bb4a7"
       ],
@@ -1172,7 +1172,6 @@
         "0510f9f3e85144f3",
         "d9e2150de979be89",
         "5de71143308d4df5",
-        "a395fea3970db2c6",
         "749e1b07939947d2",
         "bef62ce8f7f0d594",
         "9cd9a0261abb70f6",
@@ -1226,7 +1225,8 @@
         "ba12dd8ecb11cadf",
         "f4d457a675a31a47",
         "f0c724978d1d9f85",
-        "5408dd76b1344f5f"
+        "5408dd76b1344f5f",
+        "a395fea3970db2c6"
       ],
       "status": "Partial assortment"
     },
@@ -1254,8 +1254,8 @@
       "name": "DUN DUN",
       "records": 2,
       "product_ids": [
-        "75af73fe24c61bc5",
-        "76efc62415b3b69f"
+        "76efc62415b3b69f",
+        "75af73fe24c61bc5"
       ],
       "status": "Partial assortment"
     },
@@ -1402,18 +1402,20 @@
     {
       "id": "hellokitty",
       "name": "Hello Kitty",
-      "records": 33,
+      "records": 35,
       "product_ids": [
         "ff7378fb6c3078db",
         "e64c19f73f5788a0",
         "229bec03c984be22",
         "684634362de49aa9",
         "ed9d76c440878b41",
+        "5fd54339cd12e0a7",
         "54adfd6a354ab68f",
         "f90fa0101ef45f87",
         "98c54dd146d0bc07",
         "e2c3e74f6a30d8f2",
         "4e5bbee40cd94e13",
+        "ac4ffa33bc7981b1",
         "3dd2e44660633b57",
         "2b89e0ba11c99bac",
         "9c5c0a157db7e8d6",
@@ -1517,10 +1519,11 @@
     {
       "id": "zootopia",
       "name": "Zootopia",
-      "records": 20,
+      "records": 21,
       "product_ids": [
         "cd32d7bd10389b6f",
         "6efaec7610a481b2",
+        "9965eda673e484dd",
         "52f6905762f55207",
         "de841ac4dc6c383a",
         "c5602ecfd846803e",
