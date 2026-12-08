@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
-  "coverage": "Target assortment review is partial. Visible products are not verified absent from Target; unknown overlap remains unresolved. Preserve all canonical observations and photographs.",
+  "coverage": "Target assortment review is partial. X3 was confirmed on Target Plus on 8 December 2026; 17 matching Ace Hardware variants are excluded from user-facing views while their canonical records and photographs remain preserved. Visible products are not verified absent from Target; unknown overlap remains unresolved.",
   "brands": [
     {
       "brand": "Mrs. Meyer's Clean Day",
@@ -1359,6 +1359,13 @@
       "sourceUrl": "https://www.target.com/p/-/A-1006414744",
       "checkedAt": "2026-12-05",
       "evidence": "Exact Target Plus product title identifies Garden Works Angle Weeder with Classic Grip, sold and shipped by Lehman's Home and Garden. A second exact Target Plus title (TCIN 1010862808) identifies a Garden Works cultivating/weeding fork. Target's page facet inconsistently says Green Works, so no Green Works alias is inferred. Under the user's confirmed-brand rule, Garden Works is excluded across retailers; this does not assert identical packs, current stock, price or first-listing date."
+    },
+    {
+      "brand": "X3",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1001739899",
+      "checkedAt": "2026-12-08",
+      "evidence": "Exact Target Plus product page identifies X3 Black Nitrile Gloves and a current partner offer sold and shipped by ZOOMGET. Under the user's confirmed-brand rule, X3 is excluded across retailers, discovery, Target inspiration references, saved comparison and exports. This does not assert identical sizes, packs, current stock, price or first-listing date."
     }
   ],
   "items": [
@@ -2357,5 +2364,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-07.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-08.json"
 }

@@ -3263,10 +3263,10 @@
     },
     {
       "retailer": "TikTok Shop",
-      "collected": 951,
-      "added": 838,
-      "reviewStatus": "7 December category and exact-PDP follow-up; comprehensive seller/category pagination incomplete",
-      "limitations": "Current category checked. Two exact candidate PDPs returned security checks; one readable Pink Stuff item was ineligible because the brand is confirmed at Target. No addition was made without exact seller/variant/photo evidence.",
+      "collected": 952,
+      "added": 839,
+      "reviewStatus": "8 December category and exact-PDP follow-up; comprehensive seller/category pagination incomplete",
+      "limitations": "Home Supplies discovery and one exact SETIPS PDP checked. One item added after seller, selected option, photo, price and sold-count display matched. Category load-more, seller-store and full subcategory pagination remain incomplete.",
       "sourcePages": [
         "https://shop.tiktok.com/us/k/air-freshener",
         "https://shop.tiktok.com/us/k/airtight-food-storage",
@@ -3350,7 +3350,8 @@
         "https://shop.tiktok.com/us/pdp/scrubber-sponge-set-scrub-original-6-count-individually-wrapped/1730552677686612707",
         "https://shop.tiktok.com/us/pdp/scrubbie-special-edition-spooky-dual-sided-scrubber-sponge/1731737423898383075",
         "https://shop.tiktok.com/us/pdp/scrubbare-con-forme-di-halloween-2025-zucca-fantasma/1731856932692529891",
-        "https://shop.tiktok.com/us/pdp/reveal-power-scrubber-brush-powerful-versatile-cleaner/1731858172286636717"
+        "https://shop.tiktok.com/us/pdp/reveal-power-scrubber-brush-powerful-versatile-cleaner/1731858172286636717",
+        "https://shop.tiktok.com/us/pdp/stainless-steel-scrubbers-24-12-pack-durable-reusable/1731608918113292430"
       ],
       "categories": [
         {
@@ -3388,18 +3389,18 @@
         },
         {
           "category": "Dishwashing",
-          "collected": 14,
-          "added": 11,
+          "collected": 15,
+          "added": 12,
           "status": "partial",
-          "checkedDate": "2026-11-16",
-          "remainingGap": "Full inventory, meaningful pack/seller variants and checkout evidence remain unverified.",
+          "checkedDate": "2026-12-08",
+          "remainingGap": "Home Supplies and seller-store pagination were not exhausted; other variants, sellers, current checkout terms and full inventory remain unverified.",
           "dailyFollowup": {
-            "checkedDate": "2026-11-16",
+            "checkedDate": "2026-12-08",
             "itemLinksChecked": 1,
             "verifiedAdditions": 1,
             "pagination": "not exhausted",
             "sources": [
-              "https://shop.tiktok.com/us/pdp/mrs-meyers-clean-day-scented-bundle-holiday-gift-set/1732827976383501101"
+              "https://shop.tiktok.com/us/pdp/stainless-steel-scrubbers-24-12-pack-durable-reusable/1731608918113292430"
             ]
           }
         },
@@ -3518,9 +3519,9 @@
           }
         }
       ],
-      "sourceCheckedAt": "2026-11-02",
-      "dailyFollowupDate": "2026-11-12",
-      "dailyFollowup": "12 November targeted follow-up: 943 retained records. One exact Scrub Daddy seller listing for Eraser Daddy sheets 6ct added with matching photo. Price, dated sales and stock remain unknown. Full category pagination and inventory coverage remain incomplete."
+      "sourceCheckedAt": "2026-12-08",
+      "dailyFollowupDate": "2026-12-08",
+      "dailyFollowup": "8 December targeted follow-up: one exact SETIPS/ToolZip dishwashing scrubber value-set listing added with the selected 12 Pack option, primary photo, US$7.99 page offer and displayed 3.3K sold count. No retailer first-available or launch date was established. Full category and seller pagination remain incomplete."
     },
     {
       "retailer": "Walgreens",
@@ -4153,14 +4154,8 @@
     "matrix": "coverage-matrix-2026-11-02.json",
     "scope": "Targeted gap review; not a completed comprehensive inventory refresh"
   },
-  "latestDailyAudit": {
-    "date": "2026-12-05",
-    "added": 0,
-    "byRetailer": {},
-    "audit": "daily-source-review-2026-12-05.json",
-    "scope": "Focused Saturday check of Amazon US, Walmart, Costco, TikTok Shop and Quince routes plus Target/Target Plus overlap continuation. Garden Works was confirmed from exact Target Plus product titles and 40 Ace Hardware listings were hidden while all 10,279 canonical records remain preserved. No catalog additions, distinct new launch events, or price-history changes were made. This was not a comprehensive 20-retailer pagination audit."
-  },
-  "dailyFollowupDate": "2026-12-05",
+  "latestDailyAudit": "catalog-review/daily-source-review-2026-12-08.json",
+  "dailyFollowupDate": "2026-12-08",
   "countBasis": "10,279 canonical records retained after the 30 November 2026 Monday review; no new records were added. Counts describe collected public listings, not complete retailer inventories.",
   "latestMondayAudit": {
     "date": "2026-11-30",
@@ -4174,5 +4169,5 @@
     "audit": "monday-assortment-review-2026-11-30.json",
     "scope": "Current official category, promotion or exact-item routes were checked for all 20 retailers. Amazon exact-product access remained blocked; all other retailer scopes remain partial, location-dependent, seller-dependent or not exhaustively paginated. No new scope was declared complete."
   },
-  "latestScopedFollowup": "target-overlap-audit-2026-12-05.json"
+  "latestScopedFollowup": "catalog-review/daily-source-review-2026-12-08.json"
 }

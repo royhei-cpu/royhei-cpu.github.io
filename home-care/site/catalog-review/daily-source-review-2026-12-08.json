@@ -1,0 +1,110 @@
+{
+  "checkedAt": "2026-12-08",
+  "scope": "Focused Tuesday public-source follow-up after the completed 7 December Monday review. Priority marketplace, club promotion, official retailer/brand news and Target-overlap sources were rechecked. This is not a complete all-retailer or pagination reconciliation.",
+  "canonicalCount": 10281,
+  "verifiedAdditions": 1,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 0,
+  "priceObservationsUpdated": 1,
+  "listingEvidenceUpdated": 0,
+  "coverageComplete": false,
+  "targetOverlap": {
+    "completed": false,
+    "checkedAt": "2026-12-08",
+    "newBrandRules": 1,
+    "newItemRules": 0,
+    "newlyExcluded": 17,
+    "visibleAllScope": 3941,
+    "visibleHomeCareUS": 3869,
+    "remainingVisibleBrandLabels": 632,
+    "recordsWithoutUsableBrand": 1965,
+    "note": "X3 was confirmed through an exact Target Plus page and removed from user-facing views. The wider queue remains incomplete; search silence was not treated as clearance."
+  },
+  "sources": [
+    {
+      "retailer": "TikTok Shop",
+      "routes": [
+        "https://shop.tiktok.com/us/c/home-supplies/600001",
+        "https://shop.tiktok.com/us/pdp/stainless-steel-scrubbers-24-12-pack-durable-reusable/1731608918113292430"
+      ],
+      "status": "partial-category-and-exact-pdp",
+      "pagination": "Home Supplies discovery page and one exact item page checked; category load-more, seller-store and all Home Care subcategories were not exhausted.",
+      "itemLinksChecked": 1,
+      "verifiedAdditions": 1,
+      "note": "SETIPS/ToolZip default 12 Pack option, primary photo, US$7.99 offer and displayed 3.3K sold count verified on the exact item page. New to directory; no launch or retailer first-available date established."
+    },
+    {
+      "retailer": "Costco",
+      "routes": [
+        "https://sameday.costco.com/store/costco/digital-flyer/monthly"
+      ],
+      "status": "current-promotion-rechecked",
+      "pagination": "December monthly cleaning and laundry promotion page checked; warehouse, member, SameDay and online inventory were not reconciled.",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "Savings end 20 December 2026 on the current page. These are channel promotions, not launches, permanent prices or demand evidence."
+    },
+    {
+      "retailer": "Amazon US",
+      "routes": [
+        "https://www.aboutamazon.com/news/retail"
+      ],
+      "status": "official-news-rechecked-retail-pdps-not-enumerated",
+      "pagination": "Official retail news page checked; exact Amazon retail assortment and ASIN pagination were not enumerated.",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "No distinct 8 December Home Care product announcement was established."
+    },
+    {
+      "retailer": "Walmart",
+      "routes": [
+        "https://corporate.walmart.com/news"
+      ],
+      "status": "official-news-rechecked",
+      "pagination": "Corporate news checked; Walmart.com assortment and exact item pagination were not enumerated.",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "No distinct 8 December U.S. Home Care product announcement was established."
+    },
+    {
+      "retailer": "Official brand news",
+      "routes": [
+        "https://us.pg.com/newsroom/news-releases/",
+        "https://www.reckitt.com/news/",
+        "https://ir.sharkninja.com/news/default.aspx"
+      ],
+      "status": "official-announcement-pages-rechecked",
+      "pagination": "Current newsroom landing pages checked; no claim of exhaustive brand-news coverage.",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "No distinct 8 December Home Care launch event was established. Older September–November releases remain dated to their original announcements."
+    },
+    {
+      "retailer": "Target / Target Plus overlap",
+      "routes": [
+        "https://www.target.com/p/-/A-1001739899",
+        "https://www.target.com/p/-/A-1001783778"
+      ],
+      "status": "exact-brand-page-confirmed",
+      "pagination": "Exact X3 Target Plus product pages checked; the broader retained-brand and missing-brand/title queues remain incomplete.",
+      "itemLinksChecked": 2,
+      "verifiedAdditions": 0,
+      "note": "X3 brand identity confirmed; 17 Ace Hardware variants hidden from user-facing surfaces while canonical evidence is preserved."
+    }
+  ],
+  "additions": [
+    {
+      "id": "HC-641012df9620",
+      "retailer": "TikTok Shop",
+      "name": "SETIPS Stainless Steel Dishwashing Rags & Scrubbers Value Set, default 12 Pack option",
+      "status": "New to this directory; not a verified product launch",
+      "source": "https://shop.tiktok.com/us/pdp/stainless-steel-scrubbers-24-12-pack-durable-reusable/1731608918113292430"
+    }
+  ],
+  "blockedOrIncomplete": [
+    "All-retailer category pagination was not repeated one day after the completed Monday review; Monday's partial and location-dependent gaps remain open.",
+    "Amazon exact retail assortment and ASIN checks were not completed in this focused pass.",
+    "TikTok Shop Home Supplies and seller-store load-more pagination were not exhausted.",
+    "Target-overlap review remains incomplete for 632 visible brand labels and 1,965 records without a usable brand."
+  ]
+}
