@@ -1,5 +1,34 @@
 [
   {
+    "id": "miss-mouths-exact-target-overlap-2026-12-09",
+    "title": "Three exact Target matches excluded from Home Care",
+    "type": "Target-overlap correction",
+    "date": "2026-12-09",
+    "firstObserved": "2026-12-09",
+    "checked": "2026-12-09",
+    "eventDate": null,
+    "dateLabel": "Exact product and pack matches",
+    "summary": "Three Amazon US Miss Mouth’s Messy Eater listings matched Target product pages for the 4 fl oz spray bottle, 16 fl oz spray bottle and 16 fl oz refill pouch. The exact records are excluded from discovery, saved comparison and exports. Original records and photographs remain preserved. The TikTok Shop spray-and-wipes bundle stays visible pending an exact Target pack match.",
+    "sources": [
+      {
+        "label": "Miss Mouth’s Messy Eater Stain Treater, 4 fl oz spray bottle",
+        "url": "https://www.target.com/p/-/A-94887117"
+      },
+      {
+        "label": "Miss Mouth’s Messy Eater Stain Treater, 16 fl oz spray bottle",
+        "url": "https://www.target.com/p/-/A-1011384090"
+      },
+      {
+        "label": "Miss Mouth’s Messy Eater Stain Treater, 16 fl oz refill pouch",
+        "url": "https://www.target.com/p/-/A-1011384092"
+      },
+      {
+        "label": "Exact-item audit",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-exact-item-audit-2026-12-09.json"
+      }
+    ]
+  },
+  {
     "id": "ace-target-plus-overlap-correction-2026-12-09",
     "title": "Ace removed after Target Plus confirmation; no verified product additions",
     "type": "Target-overlap correction and daily source review",

@@ -1,7 +1,7 @@
 {
   "checkedAt": "2026-12-09",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
-  "coverage": "Target assortment review is partial. Ace Hardware was confirmed on Target Plus on 9 December 2026; 81 Ace-branded Home Care observations are excluded from user-facing views while their canonical records, stable IDs and photographs remain preserved. Visible products are not verified absent from Target; hundreds of named brands and title-level records without a usable brand remain unresolved.",
+  "coverage": "Target assortment review is partial. Ace Hardware was confirmed on Target Plus on 9 December 2026; 81 Ace-branded Home Care observations are excluded from user-facing views while their canonical records, stable IDs and photographs remain preserved. Visible products are not verified absent from Target; hundreds of named brands and title-level records without a usable brand remain unresolved. A focused exact-item follow-up added three Miss Mouth’s product exclusions by package and size.",
   "brands": [
     {
       "brand": "Mrs. Meyer's Clean Day",
@@ -1398,6 +1398,27 @@
       "sourceUrl": "https://www.target.com/p/active-washing-machine-appliance-cleaners-tablets-6ct/-/A-95292970",
       "evidence": "The retained Amazon offer is the same ACTIVE enzymatic laundry-booster identity as the exact TikTok listing, while its brand field is missing. Target's exact ACTIVE-branded product page confirms the brand is carried; the exclusion is item-specific and does not affect unrelated 'bio active' wording.",
       "checkedAt": "2026-11-27"
+    },
+    {
+      "id": "HC-a2eb63284245",
+      "url": "https://www.amazon.com/dp/B01EIG6A4Q",
+      "sourceUrl": "https://www.target.com/p/-/A-94887117",
+      "checkedAt": "2026-12-09",
+      "evidence": "Matched the retained Amazon US ASIN B01EIG6A4Q and Target TCIN 94887117 by brand, product line and package. One 4 fl oz spray bottle."
+    },
+    {
+      "id": "HC-0709c06a3f85",
+      "url": "https://www.amazon.com/dp/B0BVXQQNBB",
+      "sourceUrl": "https://www.target.com/p/-/A-1011384090",
+      "checkedAt": "2026-12-09",
+      "evidence": "Matched the retained Amazon US ASIN B0BVXQQNBB and Target TCIN 1011384090 by brand, product line and package. One 16 fl oz spray bottle."
+    },
+    {
+      "id": "HC-3c798512b134",
+      "url": "https://www.amazon.com/dp/B0BMF11RVJ",
+      "sourceUrl": "https://www.target.com/p/-/A-1011384092",
+      "checkedAt": "2026-12-09",
+      "evidence": "Matched the retained Amazon US ASIN B0BMF11RVJ and Target TCIN 1011384092 by brand, product line and package. One 16 fl oz refill pouch. Target displayed out of stock when checked."
     }
   ],
   "requireClearance": false,
@@ -2373,5 +2394,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-09.json"
+  "lastAudit": "catalog-review/target-exact-item-audit-2026-12-09.json"
 }

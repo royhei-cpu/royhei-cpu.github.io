@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-09",
+  "scope": "Focused exact-item review of visible Miss Mouth’s listings. The broader Target and Target Plus audit remains open.",
+  "previousAudit": "catalog-review/target-overlap-audit-2026-12-09.json",
+  "newItemRules": 3,
+  "newBrandRules": 0,
+  "canonicalRecords": 10281,
+  "requireClearance": false,
+  "matches": [
+    {
+      "id": "HC-a2eb63284245",
+      "title": "Miss Mouth’s Messy Eater Stain Treater, 4 fl oz spray bottle",
+      "url": "https://www.amazon.com/dp/B01EIG6A4Q",
+      "sourceUrl": "https://www.target.com/p/-/A-94887117",
+      "checkedAt": "2026-12-09",
+      "evidence": "Matched the retained Amazon US ASIN B01EIG6A4Q and Target TCIN 94887117 by brand, product line and package. One 4 fl oz spray bottle."
+    },
+    {
+      "id": "HC-0709c06a3f85",
+      "title": "Miss Mouth’s Messy Eater Stain Treater, 16 fl oz spray bottle",
+      "url": "https://www.amazon.com/dp/B0BVXQQNBB",
+      "sourceUrl": "https://www.target.com/p/-/A-1011384090",
+      "checkedAt": "2026-12-09",
+      "evidence": "Matched the retained Amazon US ASIN B0BVXQQNBB and Target TCIN 1011384090 by brand, product line and package. One 16 fl oz spray bottle."
+    },
+    {
+      "id": "HC-3c798512b134",
+      "title": "Miss Mouth’s Messy Eater Stain Treater, 16 fl oz refill pouch",
+      "url": "https://www.amazon.com/dp/B0BMF11RVJ",
+      "sourceUrl": "https://www.target.com/p/-/A-1011384092",
+      "checkedAt": "2026-12-09",
+      "evidence": "Matched the retained Amazon US ASIN B0BMF11RVJ and Target TCIN 1011384092 by brand, product line and package. One 16 fl oz refill pouch. Target displayed out of stock when checked."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "NEW-462",
+      "retailer": "TikTok Shop",
+      "product": "Miss Mouth’s Messy Eater spray and wipes bundle",
+      "reason": "The same bundle was not confirmed on Target.com. The visible listing was retained."
+    }
+  ],
+  "sourceLimitations": [
+    "Amazon blocked the public page fetch. Competitor identity and packaging were checked against the retained exact ASIN records as displayed in the live directory.",
+    "Target’s refill pouch listing was visible and marked out of stock."
+  ]
+}
