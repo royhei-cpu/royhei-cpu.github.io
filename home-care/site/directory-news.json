@@ -1,5 +1,34 @@
 [
   {
+    "id": "ace-target-plus-overlap-correction-2026-12-09",
+    "title": "Ace removed after Target Plus confirmation; no verified product additions",
+    "type": "Target-overlap correction and daily source review",
+    "date": "2026-12-09",
+    "firstObserved": "2026-12-09",
+    "checked": "2026-12-09",
+    "eventDate": null,
+    "dateLabel": "Target-overlap correction · no new directory item or verified product launch",
+    "summary": "Exact Target Plus product pages and Target’s Ace Hardware brand page confirm the Ace/Ace Hardware brand identity. Under the standing brand-wide rule, 81 Ace-branded Home Care observations are now hidden from discovery, Target inspiration references, saved comparison and exports while all 10,281 canonical records, stable IDs, photos and source evidence remain preserved. No verified product addition, product launch, price-history change or distinct new Home Care news event was established in this focused daily pass. TikTok Shop discovery was reopened, but an attempted exact product page returned a Security Check, so it was not promoted. The directory now shows 3,860 all-scope and 3,788 U.S. Home Care listings after confirmed exclusions. Target-overlap and pagination work remain incomplete.",
+    "sources": [
+      {
+        "label": "Ace High Pressure Fireman’s Nozzle · Target Plus",
+        "url": "https://www.target.com/p/-/A-90927368"
+      },
+      {
+        "label": "Ace Hardware brand page · Target",
+        "url": "https://www.target.com/b/ace-hardware/-/N-q643lezkelq"
+      },
+      {
+        "label": "Focused daily source review",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/daily-source-review-2026-12-09.json"
+      },
+      {
+        "label": "Target-overlap continuation",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-12-09.json"
+      }
+    ]
+  },
+  {
     "id": "tiktok-setips-x3-target-overlap-2026-12-08",
     "title": "TikTok Shop scrubber set added; X3 removed after Target Plus confirmation",
     "type": "Directory addition and Target-overlap correction",

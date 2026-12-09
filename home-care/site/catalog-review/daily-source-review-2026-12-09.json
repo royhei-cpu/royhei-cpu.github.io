@@ -1,0 +1,106 @@
+{
+  "checkedAt": "2026-12-09",
+  "scope": "Focused Wednesday public-source follow-up after the completed 7 December Monday review. Priority marketplace, retailer/brand news, Quince new-arrival and Target-overlap sources were rechecked. This is not a complete all-retailer or pagination reconciliation.",
+  "canonicalCount": 10281,
+  "verifiedAdditions": 0,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 0,
+  "priceObservationsUpdated": 0,
+  "listingEvidenceUpdated": 0,
+  "coverageComplete": false,
+  "targetOverlap": {
+    "completed": false,
+    "checkedAt": "2026-12-09",
+    "newBrandRules": 1,
+    "newItemRules": 0,
+    "newlyExcluded": 81,
+    "visibleAllScope": 3860,
+    "visibleHomeCareUS": 3788,
+    "remainingVisibleBrandLabels": 631,
+    "recordsWithoutUsableBrand": 1965,
+    "note": "Ace Hardware was confirmed through an exact Target Plus product page and official Target brand page, so 81 Ace-branded Home Care observations are hidden from user-facing views. The wider queue remains incomplete; search silence was not treated as clearance."
+  },
+  "sources": [
+    {
+      "retailer": "TikTok Shop",
+      "routes": [
+        "https://shop.tiktok.com/us/k/cleaning-scrubber",
+        "https://shop.tiktok.com/us/pdp/electric-spin-scrubber-upgrade-cordless-design-7-brush-heads-dual-speed-ipx7-waterproof-ideal-for-ba/1732021482392031405"
+      ],
+      "status": "partial-category-exact-pdp-blocked",
+      "pagination": "Current cleaning-scrubber discovery results were reviewed. The attempted exact item page returned TikTok's Security Check; category load-more, seller-store and all Home Care subcategories were not exhausted.",
+      "itemLinksAttempted": 1,
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "The exact candidate's seller, pack/variant, current offer and item-specific photo could not be verified from the blocked page, so it was not added."
+    },
+    {
+      "retailer": "Amazon US",
+      "routes": [
+        "https://www.aboutamazon.com/news/retail"
+      ],
+      "status": "official-news-rechecked-retail-pdps-not-enumerated",
+      "pagination": "Official retail news page checked; exact Amazon retail assortment and ASIN pagination were not enumerated.",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "No distinct 9 December U.S. Home Care product announcement was established."
+    },
+    {
+      "retailer": "Walmart",
+      "routes": [
+        "https://corporate.walmart.com/news",
+        "https://www.walmart.com/shop/deals/home"
+      ],
+      "status": "official-news-and-deals-entry-rechecked",
+      "pagination": "Corporate news and current home-deals entry results were checked; Walmart.com Home Care categories and exact item pagination were not enumerated.",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "No exact new candidate met retailer, pack/variant, photo, source and Target-overlap requirements."
+    },
+    {
+      "retailer": "Quince",
+      "routes": [
+        "https://www.quince.com/home/new-arrivals"
+      ],
+      "status": "current-new-arrivals-rechecked",
+      "pagination": "Current Home new-arrivals page checked; no claim of exhaustive Home Care assortment coverage.",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "No exact new Home Care item was established for addition."
+    },
+    {
+      "retailer": "Official brand news",
+      "routes": [
+        "https://us.pg.com/newsroom/news-releases/",
+        "https://www.thecloroxcompany.com/news/",
+        "https://www.reckitt.com/news/"
+      ],
+      "status": "official-announcement-pages-rechecked",
+      "pagination": "Current newsroom landing pages checked; no claim of exhaustive brand-news coverage.",
+      "itemLinksChecked": 0,
+      "verifiedAdditions": 0,
+      "note": "No distinct 9 December Home Care launch event was established. Older releases retain their original announcement dates."
+    },
+    {
+      "retailer": "Target / Target Plus overlap",
+      "routes": [
+        "https://www.target.com/p/-/A-90927368",
+        "https://www.target.com/p/-/A-90927366",
+        "https://www.target.com/b/ace-hardware/-/N-q643lezkelq"
+      ],
+      "status": "exact-brand-page-confirmed",
+      "pagination": "Two exact Ace Hardware Target Plus product pages and the official Target brand page were checked; the broader retained-brand and missing-brand/title queues remain incomplete.",
+      "itemLinksChecked": 2,
+      "verifiedAdditions": 0,
+      "note": "Ace Hardware brand identity confirmed; 81 Ace-branded Home Care observations hidden from user-facing surfaces while canonical evidence is preserved."
+    }
+  ],
+  "additions": [],
+  "blockedOrIncomplete": [
+    "All-retailer category pagination was not repeated two days after the completed Monday review; Monday's partial, location-dependent and blocked gaps remain open.",
+    "Amazon exact retail assortment and ASIN checks were not completed in this focused pass.",
+    "Costco and the other tracked retailer category trees were not re-enumerated in this focused pass.",
+    "TikTok Shop category load-more and seller-store pagination were not exhausted, and the attempted exact product page was blocked by a Security Check.",
+    "Target-overlap review remains incomplete for 631 visible brand labels and 1,965 records without a usable brand."
+  ]
+}

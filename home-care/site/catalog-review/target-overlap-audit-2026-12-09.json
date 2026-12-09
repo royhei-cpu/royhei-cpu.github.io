@@ -1,0 +1,365 @@
+{
+  "checkedAt": "2026-12-09",
+  "scope": "Focused daily continuation after the completed 7 December Monday review. Ace received exact Target Plus product and brand-page evidence. Additional retained-brand queries were reviewed without using search silence as clearance. TikTok Shop exact-page access was blocked for one candidate. Category pagination and the remaining brand/title queue remain incomplete.",
+  "requireClearance": false,
+  "canonicalCount": 10281,
+  "visibleBefore": 3941,
+  "visibleAfter": 3860,
+  "visibleHomeCareUSBefore": 3869,
+  "visibleHomeCareUSAfter": 3788,
+  "newBrandRules": 1,
+  "newItemRules": 0,
+  "newlyExcludedCount": 81,
+  "confirmedBrands": [
+    {
+      "brand": "Ace",
+      "aliases": [
+        "Ace Hardware"
+      ],
+      "targetSource": "https://www.target.com/p/-/A-90927368",
+      "matchedEvidence": "Exact Target Plus page identifies ACE High Pressure Fireman’s Nozzle and Shop all Ace Hardware; a second exact product page and the official Target Ace Hardware brand page corroborate the identity.",
+      "action": "Hide all 81 canonical Ace-branded Home Care observations from product discovery, Target inspiration reference products, saved selections, comparison, CSV and photo-inclusive Excel. Preserve the underlying records, IDs, photos, dates and retailer evidence."
+    }
+  ],
+  "confirmedItems": [],
+  "unresolvedChecks": [
+    {
+      "brand": "Great Value",
+      "result": "No same-brand Target or Target Plus Home Care offer was established from the retrieved official results; retained visible. Search silence is not clearance."
+    },
+    {
+      "brand": "Superio Brand",
+      "result": "No same-brand Target or Target Plus offer was established from the retrieved official results; retained visible."
+    },
+    {
+      "brand": "Swedish Treasures",
+      "result": "No same-brand Target or Target Plus offer was established from the retrieved official results; retained visible."
+    },
+    {
+      "brand": "Signature SELECT",
+      "result": "No same-brand Target or Target Plus Home Care offer was established from the retrieved official results; retained visible."
+    },
+    {
+      "brand": "Simple Green",
+      "result": "No exact same-brand Target or Target Plus evidence was established from the retrieved official results; retained visible. Similar generic wording was not treated as a brand match."
+    },
+    {
+      "brand": "Amazon Basics",
+      "result": "No same-brand Target or Target Plus Home Care offer was established from the retrieved official results; retained visible."
+    },
+    {
+      "brand": "Rug Doctor / Gonesh / Spontex / Venom Steel / Goddard's / Howard / Betco / Berkley Jensen",
+      "result": "Queries were reviewed, but no exact same-brand Target or Target Plus evidence was established; retained visible. Search silence is not clearance."
+    },
+    {
+      "brand": "TikTok candidate",
+      "result": "The exact product page returned a Security Check, so seller, variant and Target-overlap checks could not be completed; not added."
+    },
+    {
+      "brand": "ACTIVE regression",
+      "result": "Confirmed ACTIVE brand exclusions remain in force; generic uses of the word active do not trigger false positives."
+    },
+    {
+      "brand": "Mrs. Meyer's Clean Day regression",
+      "result": "Confirmed Mrs. Meyer's brand exclusion remains in force across discovery, comparison and exports."
+    }
+  ],
+  "affectedBrandSummaries": [
+    {
+      "brand": "Ace",
+      "retailer": "Ace Hardware",
+      "count": 81,
+      "categories": [
+        "Multiple Home Care categories"
+      ],
+      "basis": "Brand field exactly matched Ace; unrelated text-only uses and other brands were not excluded."
+    }
+  ],
+  "affectedRecords": [],
+  "affectedRecordsNote": "Eighty-one Ace-branded Home Care observations are newly hidden from user-facing discovery, Target inspiration reference products, saved selections, comparison, CSV and photo-inclusive Excel. All 10,281 canonical observations, stable IDs, photographs, dates and retailer evidence remain preserved.",
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1480,
+      "visibleAfter": 1399,
+      "newlyExcluded": 81
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 215,
+      "visibleAfter": 215,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 62,
+      "visibleAfter": 62,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 79,
+      "visibleAfter": 79,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 54,
+      "visibleAfter": 54,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 42,
+      "visibleAfter": 42,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 409,
+      "visibleAfter": 409,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 97,
+      "visibleAfter": 97,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 952,
+      "visibleBefore": 793,
+      "visibleAfter": 793,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 420,
+      "visibleAfter": 420,
+      "newlyExcluded": 0
+    }
+  ],
+  "remainingQueue": {
+    "visibleBrandLabels": 631,
+    "recordsWithoutUsableBrand": 1965,
+    "note": "Visibility is not proof of absence from Target. Search silence was not used as clearance. Ace left the named-brand queue after exact Target Plus confirmation; hundreds of named brands and title-level missing-brand records remain unresolved."
+  },
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1965
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    }
+  ]
+}
