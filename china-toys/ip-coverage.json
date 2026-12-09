@@ -1,10 +1,10 @@
 {
-  "catalog_date": "2026-12-08",
+  "catalog_date": "2026-12-09",
   "sales_evidence_reviewed": "2026-10-30",
   "requested_brands": [
     {
       "brand": "POP MART",
-      "records": 230,
+      "records": 231,
       "status": "Partial assortment"
     },
     {
@@ -1756,9 +1756,11 @@
     {
       "id": "ribodiary",
       "name": "RIBODIARY",
-      "records": 0,
-      "product_ids": [],
-      "status": "Not yet captured"
+      "records": 1,
+      "product_ids": [
+        "97c3372719879dbe"
+      ],
+      "status": "Partial assortment"
     },
     {
       "id": "kubo",
@@ -2414,10 +2416,6 @@
     {
       "id": "faya",
       "name": "FAYA"
-    },
-    {
-      "id": "ribodiary",
-      "name": "RIBODIARY"
     },
     {
       "id": "gate-unopened",
