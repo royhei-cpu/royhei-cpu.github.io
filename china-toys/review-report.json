@@ -8,7 +8,7 @@
       "url": "https://www.kikagoods.com",
       "status": "complete",
       "checked": "2026-12-10",
-      "raw_products_read": 945,
+      "raw_products_read": 949,
       "currency": "USD"
     },
     {
@@ -26,7 +26,7 @@
       "url": "https://hi52toys.com",
       "status": "complete",
       "checked": "2026-12-10",
-      "raw_products_read": 214,
+      "raw_products_read": 215,
       "currency": "USD"
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://toybeta.com",
       "status": "complete",
       "checked": "2026-12-10",
-      "raw_products_read": 1276,
+      "raw_products_read": 1275,
       "currency": "USD"
     },
     {
@@ -98,7 +98,7 @@
       "url": "https://pawmiga.myshopify.com",
       "status": "complete",
       "checked": "2026-12-10",
-      "raw_products_read": 130,
+      "raw_products_read": 134,
       "currency": "USD"
     },
     {
@@ -1913,6 +1913,12 @@
       "type": "brand label"
     },
     {
+      "id": "07283466300f4311",
+      "from": "Lisa Squishy",
+      "to": "Lisa",
+      "type": "brand label"
+    },
+    {
       "id": "be8f6c4406a28556",
       "from": "POP MART (CRYBABY x Care Bears, licensed)",
       "to": "POP MART",
@@ -2167,12 +2173,6 @@
   ],
   "image_repairs": [
     {
-      "id": "26efc48cc946a4e4",
-      "name": "Lovely Emma Weather Pony Series Plush Blind Box",
-      "source": "https://www.kikagoods.com/products/lovely-emma-weather-pony-series-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "e224adf157cfd9b8",
       "name": "Mipaw Flower Dwelling Series Plush Blind Box",
       "source": "https://www.kikagoods.com/products/mipaw-flower-dwelling-series-plush-blind-box",
@@ -2215,8 +2215,8 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "e47ba0f8b312aeab",
-      "name": "MoAoo Cat Series Plush Charm Blind Box【Shipped in Dec. 2026/Jan. 2027】",
+      "id": "9e022cb6fadf2269",
+      "name": "MoAoo Cat Series Plush Charm Blind Box",
       "source": "https://www.kikagoods.com/products/moaoo-cat-series-plush-charm-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
@@ -2290,12 +2290,6 @@
       "id": "f82f4b28d98e42d2",
       "name": "Yooki Hopping Bunny Series Plush Blind Box",
       "source": "https://www.kikagoods.com/products/yooki-hopping-bunny-series-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "92376b8ad54d2b53",
-      "name": "The Mist House Series Special 1/6 Action Figure MJD Blind Box【Shipped in Jan./Feb. 2027】",
-      "source": "https://www.kikagoods.com/products/the-mist-house-series-special-1-6-action-figure-mjd-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -5767,6 +5761,12 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "b3f2fda3c5db7a69",
+      "name": "DISNEY ZOOTOPIA THE PERFECT PARTNER SERIES BLIND BOX",
+      "source": "https://hi52toys.com/products/zootopia-the-perfect-partner-series-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "4521a231bfac7359",
       "name": "Shaun's Sheep Shearing Salon Series (Blind Box)",
       "source": "https://hi52toys.com/products/shauns-sheep-shearing-salon-series-blind-box",
@@ -6151,12 +6151,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "71dd977e754de628",
-      "name": "BOONIE BEARS FASHION WEEK PLUSH BLIND BOX",
-      "source": "https://hi52toys.com/products/boonie-bears-fashion-week-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "3905cf4514b2b8cd",
       "name": "MINIONS MONSTERS SERIES",
       "source": "https://hi52toys.com/products/minions-monsters-series",
@@ -6352,6 +6346,12 @@
       "id": "4d4aea68ae064374",
       "name": "CRAYON SHINCHAN BIG TAILS",
       "source": "https://hi52toys.com/products/crayon-shin-chan-big-tails-series",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "292c63cafc5ea0e2",
+      "name": "CRAYON SHINCHAN DAILY 3RD",
+      "source": "https://hi52toys.com/products/crayon-shin-chan-daily-3rd-series",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -6949,9 +6949,21 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "27ba02a32bcb562d",
-      "name": "BABY DORA Skate into Sunshine Mini Series Figure Blind Box【TNTSpace】",
-      "source": "https://toybeta.com/products/baby-dora-skate-into-sunshine-mini-series-figure-blind-box-tntspace",
+      "id": "d9e2237f4989655d",
+      "name": "ONONO Dark Night Evolution Series Plush Blind Box",
+      "source": "https://toybeta.com/products/onono-dark-night-evolution-series-plush-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "13fede3f73f5f456",
+      "name": "CIMMY Fluffy Tea Time Series Plush Blind Box",
+      "source": "https://toybeta.com/products/cimmy-fluffy-tea-time-series-plush-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "b48f5757a3b94d7c",
+      "name": "UUTOY Letters From Summer Series Mini Blind Box",
+      "source": "https://toybeta.com/products/uutoy-letters-from-summer-series-mini-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -7456,12 +7468,6 @@
       "id": "afd88059f7381dcd",
       "name": "NAIB-Wish Wish Series Beans Blind Bag",
       "source": "https://toybeta.com/products/naib-wish-wish-series-beans-blind-bag",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "410811af484a29e4",
-      "name": "Zoraa My Little Blankie Mili Series Beans Blind Bag【TNTSpace】",
-      "source": "https://toybeta.com/products/zoraa-my-little-blankie-mili-series-beans-blind-bag-tntspace",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -8086,12 +8092,6 @@
       "id": "6c9cbd9083d2b35d",
       "name": "LuLu The Piggy-Animal Party V2 Series Figures Blind Box【TOYZERO】",
       "source": "https://toybeta.com/products/lulu-the-piggy-animal-party-v2-series-figures-blind-box-toyzero",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "68ec2898ad837072",
-      "name": "SOLY-V2 Garden Mini Beans Series Blind Box 【Heyone】",
-      "source": "https://toybeta.com/products/soly-garden-mini-beans-series-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -9346,12 +9346,6 @@
       "id": "e20b7b5d1c13800e",
       "name": "AMLLS Lullaby Series Beans Blind Bag",
       "source": "https://toybeta.com/products/amlls-lullaby-series-beans-blind-bag",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "c84844b36da466d3",
-      "name": "BIG GALLERY \"Curious Baby\" Cute Animal Baby Series Beans Blind Bag",
-      "source": "https://toybeta.com/products/big-gallery-curious-baby-cute-animal-baby-series-beans-blind-bag",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12613,6 +12607,12 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "07283466300f4311",
+      "name": "🐰 Sweet Rabbit (2 color options) [Lisa Squishy]",
+      "source": "https://pawmiga.myshopify.com/products/🐰-sweet-rabbit-2-color-options-lisa-squishy",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "2bdfaac8bf5c657e",
       "name": "🍰 Fruit Layered Cake (Mille Crêpe) (2 color options)  [Lisa Squishy]",
       "source": "https://pawmiga.myshopify.com/products/🍰-fruit-layered-cake-mille-crepe-2-color-options-lisa-squishy",
@@ -12866,27 +12866,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4868,
-  "after_products": 4839,
+  "before_products": 4875,
+  "after_products": 4846,
   "stats": {
-    "products": 4837,
+    "products": 4844,
     "brands": 810,
-    "squishy": 538,
-    "with_images": 4837,
+    "squishy": 539,
+    "with_images": 4844,
     "with_launch_dates": 37,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4827,
+    "with_source_prices": 4834,
     "image_research_queue": 0,
     "with_trend_signals": 3,
-    "with_specifications": 2611,
-    "with_dimensions": 1395,
-    "with_variant_options": 4495,
-    "source_linked_images": 4502,
+    "with_specifications": 2615,
+    "with_dimensions": 1397,
+    "with_variant_options": 4502,
+    "source_linked_images": 4509,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4017
+    "with_shop_descriptions": 4022
   },
   "checklist": [
     {
@@ -12916,8 +12916,8 @@
       "group": "Core blind-box brands and stores",
       "basis": "Cross-checked editorial and market-reference coverage; no ordinal sales ranking implied.",
       "source": "https://t.cj.sina.com.cn/articles/view/5893582170/15f48ed5a00101b6ec",
-      "records": 145,
-      "with_details": 48,
+      "records": 146,
+      "with_details": 49,
       "with_china_price": 4,
       "with_release": 4,
       "status": "Partial — more series and China evidence needed"
@@ -13191,7 +13191,7 @@
       "group": "Squishy specialist watchlist",
       "basis": "Makers named by specialist stockists. Inclusion means assortment coverage to investigate, not proof each maker is nationally popular.",
       "source": "https://heartfeltsquishy.shoplineapp.com/categories/all-chinese-squishies",
-      "records": 10,
+      "records": 11,
       "with_details": 0,
       "with_china_price": 0,
       "with_release": 0,
@@ -13235,7 +13235,7 @@
       "group": "Squishy specialist watchlist",
       "basis": "Makers named by specialist stockists. Inclusion means assortment coverage to investigate, not proof each maker is nationally popular.",
       "source": "https://heartfeltsquishy.shoplineapp.com/categories/all-chinese-squishies",
-      "records": 39,
+      "records": 40,
       "with_details": 0,
       "with_china_price": 0,
       "with_release": 0,
