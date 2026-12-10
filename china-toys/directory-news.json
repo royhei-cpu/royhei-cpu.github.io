@@ -4,7 +4,7 @@
     "added": "2026-12-10",
     "id": "toptoy-international-three-upcoming-blind-boxes-20261211",
     "title": "TOP TOY international store previews three December 11 blind-box series",
-    "summary": "The official new-arrivals page labels three blind-box series as releasing December 11. Individual selected one-box listings show $29.99, $19.99 and $26.99, respectively; six-, nine- and six-box non-repeat set options are separately shown, without verified set prices. All are marked upcoming and the selected options show sold out before release. Product pages give a general Thursday 10 p.m. ET release message; the collection date is retained as displayed, not a mainland launch or actual stock confirmation.",
+    "summary": "The official new-arrivals page labels three blind-box series as releasing December 11. On December 10 selected single boxes show $29.99, $19.99 and $26.99 respectively. The existing December 9 catalog feed captured the six-, nine- and six-box sets at USD 179.93, 179.93 and 161.93, respectively; those exact set prices could not be independently rechecked on December 10. All three are marked upcoming and the selected options show sold out before release. Product pages give a general Thursday 10 p.m. ET release message; the collection date is retained as displayed, not a mainland launch or actual stock confirmation.",
     "date": "2026-12-11",
     "eventDate": "2026-12-11",
     "sourcePublished": null,
@@ -12,7 +12,7 @@
     "dateLabel": "December 11 storefront preview; checked December 10",
     "market": "TOP TOY international storefront",
     "currency": "USD",
-    "priceBasis": "Selected single random box; exact full-set price unknown",
+    "priceBasis": "USD single random box checked December 10; exact non-repeat set price from December 9 catalog observations",
     "packOptions": [
       {
         "name": "Disney Zootopia 2 Judy & Nick Series Action Figure — single random box",
@@ -26,7 +26,11 @@
         "name": "Disney Zootopia 2 Judy & Nick Series Action Figure — non-repeat set",
         "count": 6,
         "currency": "USD",
-        "price": null
+        "price": 179.93,
+        "variant": "67737491308694",
+        "productId": "9965eda673e484dd",
+        "checked": "2026-12-09",
+        "url": "https://gotoptoy.com/products/disney-zootopia-2-judy-nick-series-action-figure-blind-box?variant=67737491308694"
       },
       {
         "name": "Hello Kitty Couple Series Mini Figures — single random box",
@@ -40,7 +44,11 @@
         "name": "Hello Kitty Couple Series Mini Figures — non-repeat set",
         "count": 9,
         "currency": "USD",
-        "price": null
+        "price": 179.93,
+        "variant": "67737351651478",
+        "productId": "ac4ffa33bc7981b1",
+        "checked": "2026-12-09",
+        "url": "https://gotoptoy.com/products/hello-kitty-couple-series-mini-figures-blind-box?variant=67737351651478"
       },
       {
         "name": "Nommi Sleep Tight Tonight Series Plush Doll — single random box",
@@ -54,7 +62,11 @@
         "name": "Nommi Sleep Tight Tonight Series Plush Doll — non-repeat set",
         "count": 6,
         "currency": "USD",
-        "price": null
+        "price": 161.93,
+        "variant": "67732696563862",
+        "productId": "dafccb9924d02f21",
+        "checked": "2026-12-09",
+        "url": "https://gotoptoy.com/products/nommi-sleep-tight-tonight-series-plush-doll-blind-box?variant=67732696563862"
       }
     ],
     "sources": [
@@ -73,6 +85,10 @@
       {
         "label": "Nommi Sleep Tight Tonight Series Plush Doll",
         "url": "https://gotoptoy.com/products/nommi-sleep-tight-tonight-series-plush-doll-blind-box?variant=67732696531094"
+      },
+      {
+        "label": "December 9 retained exact catalog options",
+        "url": "https://github.com/royhei-cpu/royhei-cpu.github.io/blob/b9281ed347064715ef37f73c3dc8ce0f4c2e119a/china-toys/catalog.json"
       }
     ]
   },
