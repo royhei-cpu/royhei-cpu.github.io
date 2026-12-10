@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
-  "coverage": "Target assortment review is partial. Ace Hardware was confirmed on Target Plus on 9 December 2026; 81 Ace-branded Home Care observations are excluded from user-facing views while their canonical records, stable IDs and photographs remain preserved. Visible products are not verified absent from Target; hundreds of named brands and title-level records without a usable brand remain unresolved. A focused exact-item follow-up added three Miss Mouth’s product exclusions by package and size.",
+  "coverage": "Partial Target assortment review. On 10 December, observed Target or Target Plus product pages established BugMD, Mighty Mint, Pinalen and Glisten brand identity. Four brand rules address 14 competitor listings observed in the all-scope catalog before publication. Source and title review continues. Visibility does not establish absence from Target.",
   "brands": [
     {
       "brand": "Mrs. Meyer's Clean Day",
@@ -1375,6 +1375,34 @@
       "sourceUrl": "https://www.target.com/p/-/A-90927368",
       "checkedAt": "2026-12-09",
       "evidence": "Exact Target Plus product page identifies ACE High Pressure Fireman’s Nozzle and Shop all Ace Hardware, with the offer sold and shipped by Target Plus partner My Quick Buy. A second exact Ace Hardware product page and the official Target Ace Hardware brand page corroborate the brand identity. Under the user’s confirmed-brand rule, Ace is excluded across retailers, discovery, Target inspiration references, saved selections, comparison, CSV and photo-inclusive Excel. This does not assert identical Home Care variants, current stock, price or first-listing date."
+    },
+    {
+      "brand": "BugMD",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93516715",
+      "checkedAt": "2026-12-10",
+      "evidence": "Target names BugMD on its Essential Pest Control 16 oz spray page. The brand rule applies to verified BugMD records, including different kits and pack sizes."
+    },
+    {
+      "brand": "Mighty Mint",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-84595732",
+      "checkedAt": "2026-12-10",
+      "evidence": "Target names Mighty Mint on its 15 oz Insect & Pest Control listing. The evidence confirms the brand across retailer records."
+    },
+    {
+      "brand": "Pinalen",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-89741168",
+      "checkedAt": "2026-12-10",
+      "evidence": "Target names Pinalen on its Fresh Pine Multi-Purpose Cleaner, 56 fl oz listing. Competitor pack sizes differ."
+    },
+    {
+      "brand": "Glisten",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1006998941",
+      "checkedAt": "2026-12-10",
+      "evidence": "Target Plus listing identifies Glisten Dishwasher Cleaner & Freshener and third-party seller Versure. Retailer text identifies three tablets. Customer questions flag a photo/pack conflict, so the source supports brand identity without asserting identical offer pack."
     }
   ],
   "items": [
@@ -2394,5 +2422,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-exact-item-audit-2026-12-09.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-10.json"
 }

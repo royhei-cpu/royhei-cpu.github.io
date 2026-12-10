@@ -182,6 +182,43 @@
     ]
   },
   {
+    "id": "four-target-carried-brands-2026-12-10",
+    "title": "Four Target-carried brands excluded from Home Care",
+    "type": "Target overlap correction",
+    "date": "2026-12-10",
+    "firstObserved": "2026-12-10",
+    "checked": "2026-12-10",
+    "eventDate": null,
+    "dateLabel": "Dated Target and Target Plus brand evidence",
+    "summary": "Target product pages confirm BugMD, Mighty Mint and Pinalen. A Target Plus product page confirms Glisten. The brand rules cover 14 previously visible competitor records across 9 retailers. All original IDs, records and photographs are preserved. The Target assortment and retailer pagination reviews remain partial.",
+    "sources": [
+      {
+        "label": "BugMD at Target",
+        "url": "https://www.target.com/p/-/A-93516715"
+      },
+      {
+        "label": "Mighty Mint at Target",
+        "url": "https://www.target.com/p/-/A-84595732"
+      },
+      {
+        "label": "Pinalen at Target",
+        "url": "https://www.target.com/p/-/A-89741168"
+      },
+      {
+        "label": "Glisten at Target Plus",
+        "url": "https://www.target.com/p/-/A-1006998941"
+      },
+      {
+        "label": "Target overlap audit",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-12-10.json"
+      },
+      {
+        "label": "Retailer source review",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/daily-source-review-2026-12-10.json"
+      }
+    ]
+  },
+  {
     "id": "miss-mouths-exact-target-overlap-2026-12-09",
     "title": "Three exact Target matches excluded from Home Care",
     "type": "Target-overlap correction",

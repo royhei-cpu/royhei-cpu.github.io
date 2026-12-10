@@ -1,0 +1,466 @@
+{
+  "checkedAt": "2026-12-10",
+  "scope": "Focused Target and Target Plus assortment continuation. Counts refer to observed all-scope competitor records in the live directory before publication and the corresponding rule delta.",
+  "previousAudit": "catalog-review/target-exact-item-audit-2026-12-09.json",
+  "queueBaseline": "catalog-review/target-overlap-audit-2026-12-09.json",
+  "originalQueue": "catalog-review/target-overlap-audit-2026-11-25.json",
+  "requireClearance": false,
+  "completed": false,
+  "canonicalCount": 10281,
+  "visibleBefore": 3857,
+  "visibleAfter": 3843,
+  "newBrandRules": 4,
+  "newItemRules": 0,
+  "newlyExcludedCount": 14,
+  "confirmedBrands": [
+    {
+      "brand": "BugMD",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93516715",
+      "checkedAt": "2026-12-10",
+      "evidence": "Target names BugMD on its Essential Pest Control 16 oz spray page. The brand rule applies to verified BugMD records, including different kits and pack sizes."
+    },
+    {
+      "brand": "Mighty Mint",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-84595732",
+      "checkedAt": "2026-12-10",
+      "evidence": "Target names Mighty Mint on its 15 oz Insect & Pest Control listing. The evidence confirms the brand across retailer records."
+    },
+    {
+      "brand": "Pinalen",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-89741168",
+      "checkedAt": "2026-12-10",
+      "evidence": "Target names Pinalen on its Fresh Pine Multi-Purpose Cleaner, 56 fl oz listing. Competitor pack sizes differ."
+    },
+    {
+      "brand": "Glisten",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1006998941",
+      "checkedAt": "2026-12-10",
+      "evidence": "Target Plus listing identifies Glisten Dishwasher Cleaner & Freshener and third-party seller Versure. Retailer text identifies three tablets. Customer questions flag a photo/pack conflict, so the source supports brand identity without asserting identical offer pack."
+    }
+  ],
+  "affectedRecords": [
+    {
+      "id": "HC-1f347643ac33",
+      "brand": "BugMD",
+      "retailer": "Amazon US"
+    },
+    {
+      "id": "HC-6c971809a4d5",
+      "brand": "BugMD",
+      "retailer": "Costco"
+    },
+    {
+      "id": "HC-6d5b1e403f6b",
+      "brand": "BugMD",
+      "retailer": "Kroger"
+    },
+    {
+      "id": "HC-40abf255de4e",
+      "brand": "BugMD",
+      "retailer": "TikTok Shop"
+    },
+    {
+      "id": "HC-7a58e5e1d960",
+      "brand": "BugMD",
+      "retailer": "Walmart"
+    },
+    {
+      "id": "HC-6a2bfca6afe3",
+      "brand": "Mighty Mint",
+      "retailer": "Amazon US"
+    },
+    {
+      "id": "HC-e2b7fecf7449",
+      "brand": "Mighty Mint",
+      "retailer": "Walmart"
+    },
+    {
+      "id": "CMP-244",
+      "brand": "Pinalen",
+      "retailer": "Dollar General"
+    },
+    {
+      "id": "CMP-233",
+      "brand": "Pinalen",
+      "retailer": "Dollar General"
+    },
+    {
+      "id": "HC-822e4825333f",
+      "brand": "Pinalen",
+      "retailer": "Sam’s Club"
+    },
+    {
+      "id": "US-010",
+      "brand": "Glisten",
+      "retailer": "Walmart"
+    },
+    {
+      "id": "HC-8cac94db6041",
+      "brand": "Glisten",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-1ccf4a0a793c",
+      "brand": "Glisten",
+      "retailer": "Walmart"
+    },
+    {
+      "id": "HC-da2f9680ac58",
+      "brand": "Glisten",
+      "retailer": "Lowe’s"
+    }
+  ],
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1399,
+      "visibleAfter": 1398,
+      "newlyExcluded": 1
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 212,
+      "visibleAfter": 210,
+      "newlyExcluded": 2
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 62,
+      "visibleAfter": 61,
+      "newlyExcluded": 1
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 79,
+      "visibleAfter": 77,
+      "newlyExcluded": 2
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 54,
+      "visibleAfter": 53,
+      "newlyExcluded": 1
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 42,
+      "visibleAfter": 41,
+      "newlyExcluded": 1
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 409,
+      "visibleAfter": 409,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 97,
+      "visibleAfter": 96,
+      "newlyExcluded": 1
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 952,
+      "visibleBefore": 793,
+      "visibleAfter": 792,
+      "newlyExcluded": 1
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 420,
+      "visibleAfter": 416,
+      "newlyExcluded": 4
+    }
+  ],
+  "unresolvedChecks": [
+    {
+      "brand": "Lundmark",
+      "targetSource": "https://www.target.com/s?searchTerm=Lundmark",
+      "checkedAt": "2026-12-10",
+      "result": "No usable same-brand result was returned in the scoped search."
+    },
+    {
+      "brand": "Humydry",
+      "targetSource": "https://www.target.com/s?searchTerm=Humydry",
+      "checkedAt": "2026-12-10",
+      "result": "No usable same-brand result was returned in the scoped search."
+    },
+    {
+      "brand": "Marathon",
+      "targetSource": "https://www.target.com/s/marathon%2Btrifold%2Bpaper%2Btowels",
+      "checkedAt": "2026-12-10",
+      "result": "Retrieved search results did not identify Georgia-Pacific Marathon paper products. Unrelated products using Marathon in the title do not establish brand identity."
+    },
+    {
+      "brand": "Swedish Treasures",
+      "targetSource": "https://www.target.com/s?searchTerm=Swedish+Treasures",
+      "checkedAt": "2026-12-10",
+      "result": "No usable same-brand result was returned in the scoped search."
+    },
+    {
+      "brand": "Superio Brand",
+      "targetSource": "https://www.target.com/s?searchTerm=Superio",
+      "checkedAt": "2026-12-10",
+      "result": "No usable same-brand result was returned in the scoped search."
+    },
+    {
+      "brand": "Hot Shot",
+      "targetSource": "https://www.target.com/s/hot%2Bshot%2Bbug%2Bspray",
+      "checkedAt": "2026-12-10",
+      "result": "A search page and an indexed safety data sheet do not establish a verified Target offer."
+    },
+    {
+      "brand": "Miss Mouth’s spray-and-wipes bundle",
+      "targetSource": "https://www.target.com/s/miss%2Bmouths",
+      "checkedAt": "2026-12-10",
+      "result": "The exact competitor bundle remains unresolved. The three previously confirmed item-specific exclusions were retained."
+    },
+    {
+      "brand": "HAUSHOF",
+      "targetSource": "https://www.target.com/s?searchTerm=HAUSHOF",
+      "checkedAt": "2026-12-10",
+      "result": "Scoped search did not establish a Target product or brand match. The Amazon offers already appear in directory news."
+    },
+    {
+      "brand": "DIISEA PLUS",
+      "targetSource": "https://www.target.com/s?searchTerm=DIISEA+PLUS",
+      "checkedAt": "2026-12-10",
+      "result": "Scoped search did not establish a Target product or brand match."
+    },
+    {
+      "brand": "Quince LB20455",
+      "targetSource": "https://www.target.com/s?searchTerm=Quince+LB20455",
+      "checkedAt": "2026-12-10",
+      "result": "Scoped search did not establish an exact match."
+    },
+    {
+      "brand": "Scrub Buddies",
+      "targetSource": "https://www.target.com/s/sponge%2Bbuddies",
+      "checkedAt": "2026-12-10",
+      "result": "Retrieved results feature unrelated brands."
+    }
+  ],
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1965
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    }
+  ],
+  "note": "The priority queue excerpt is carried forward from the earlier audit and is not a recalculated full brand/title tally. Search silence does not establish clearance."
+}
