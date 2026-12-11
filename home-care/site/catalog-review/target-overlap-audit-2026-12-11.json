@@ -1,0 +1,507 @@
+{
+  "checkedAt": "2026-12-11",
+  "scope": "Focused Target.com and Target Plus continuation of the retained-brand and missing-brand/title review. Retailer counts describe all catalog scopes.",
+  "previousAudit": "catalog-review/target-overlap-audit-2026-12-10.json",
+  "originalQueue": "catalog-review/target-overlap-audit-2026-11-25.json",
+  "requireClearance": false,
+  "completed": false,
+  "canonicalCount": 10281,
+  "visibleBefore": 3843,
+  "visibleAfter": 3824,
+  "newBrandRules": 4,
+  "newItemRules": 1,
+  "newlyExcludedCount": 19,
+  "confirmedBrands": [
+    {
+      "brand": "Folex",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-87538757",
+      "checkedAt": "2026-12-11",
+      "evidence": "Target identifies Folex Instant Carpet Spot Remover, 32 fl oz, UPC 079738000323. The brand evidence applies to other packs."
+    },
+    {
+      "brand": "Liquid-Plumr",
+      "aliases": [
+        "Liquid Plumr"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-12992352",
+      "checkedAt": "2026-12-11",
+      "evidence": "Target identifies Liquid-Plumr Pro-Strength Full Clog Destroyer Gel, 80 fl oz, UPC 044600002286."
+    },
+    {
+      "brand": "Charlie's Soap",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-79835788",
+      "checkedAt": "2026-12-11",
+      "evidence": "Target identifies Charlie’s Soap Laundry Powder, 3.36 oz (4 loads). The brand evidence also applies to Charlie’s Soap surface cleaners."
+    },
+    {
+      "brand": "FoodSaver",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-87403785",
+      "checkedAt": "2026-12-11",
+      "evidence": "Target identifies FoodSaver on its Space-Saving Vacuum Sealer with Bags and Roll. The brand evidence also applies to its branded bags and rolls."
+    }
+  ],
+  "confirmedExactItems": [
+    {
+      "id": "HC-9145a08fbede",
+      "url": "https://www.meijer.com/shopping/product/liquid-plumr-pro-strength-clog-destroyer-liquid-drain-cleaner-80-fluid-ounces/4460000228",
+      "sourceUrl": "https://www.target.com/p/-/A-12992352",
+      "checkedAt": "2026-12-11",
+      "evidence": "Target and Meijer identify Liquid-Plumr Pro-Strength Clog Destroyer, 80 fl oz. Meijer UPC stem 4460000228 matches Target UPC 044600002286 after restoring the leading zero and calculated check digit. This item is already covered by the brand rule."
+    }
+  ],
+  "affectedRecords": [
+    {
+      "id": "HC-a661a20ab3c5",
+      "brand": "Folex",
+      "retailer": "H-E-B"
+    },
+    {
+      "id": "HC-f409b93e3609",
+      "brand": "Folex",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-bfb2bbe75929",
+      "brand": "Folex",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "US-024",
+      "brand": "Liquid-Plumr",
+      "retailer": "Walmart"
+    },
+    {
+      "id": "HC-1deab4d40537",
+      "brand": "Liquid-Plumr",
+      "retailer": "Meijer"
+    },
+    {
+      "id": "HC-7ac016e904a9",
+      "brand": "Liquid-Plumr",
+      "retailer": "Meijer"
+    },
+    {
+      "id": "HC-d72fa3d58193",
+      "brand": "Liquid-Plumr",
+      "retailer": "Meijer"
+    },
+    {
+      "id": "HC-3b26b4932975",
+      "brand": "Liquid-Plumr",
+      "retailer": "Meijer"
+    },
+    {
+      "id": "HC-9145a08fbede",
+      "brand": "Liquid-Plumr",
+      "retailer": "Meijer"
+    },
+    {
+      "id": "HC-13fef241983e",
+      "brand": "Charlie's Soap",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-d28b3037b11a",
+      "brand": "Charlie's Soap",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-ecf10c97751c",
+      "brand": "Charlie's Soap",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "US-053",
+      "brand": "FoodSaver",
+      "retailer": "Walmart"
+    },
+    {
+      "id": "HC-ca399449315f",
+      "brand": "FoodSaver",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-ec49a7501588",
+      "brand": "FoodSaver",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-92c284950169",
+      "brand": "FoodSaver",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-c917e626f7bc",
+      "brand": "FoodSaver",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-5e7b7a5ec312",
+      "brand": "FoodSaver",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-2211e29c9f43",
+      "brand": "FoodSaver",
+      "retailer": "Ace Hardware"
+    }
+  ],
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1398,
+      "visibleAfter": 1387,
+      "newlyExcluded": 11
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 210,
+      "visibleAfter": 210,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 61,
+      "visibleAfter": 61,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 77,
+      "visibleAfter": 77,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 12,
+      "visibleAfter": 11,
+      "newlyExcluded": 1
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 53,
+      "visibleAfter": 53,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 41,
+      "visibleAfter": 41,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 409,
+      "visibleAfter": 404,
+      "newlyExcluded": 5
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 96,
+      "visibleAfter": 96,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 952,
+      "visibleBefore": 792,
+      "visibleAfter": 792,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 416,
+      "visibleAfter": 414,
+      "newlyExcluded": 2
+    }
+  ],
+  "unresolvedChecks": [
+    {
+      "brand": "Superio Brand",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Superio%20Brand",
+      "result": "Scoped Target-domain and marketplace checks did not yield a usable same-brand product page. Unresolved."
+    },
+    {
+      "brand": "Swedish Treasures",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Swedish%20Treasures",
+      "result": "Scoped Target-domain and marketplace checks did not yield a usable same-brand product page. Unresolved."
+    },
+    {
+      "brand": "Simple Green",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Simple%20Green",
+      "result": "Scoped Target-domain and marketplace checks did not yield a usable same-brand product page. Unresolved."
+    },
+    {
+      "brand": "Rug Doctor",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Rug%20Doctor",
+      "result": "Retrieved pages mentioned Rug Doctor in comparisons without verifying a Rug Doctor offer."
+    },
+    {
+      "brand": "Spontex",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Spontex",
+      "result": "Scoped Target-domain and marketplace checks did not yield a usable same-brand product page. Unresolved."
+    },
+    {
+      "brand": "Howard",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Howard",
+      "result": "Retrieved results did not identify an offer for the same Home Care brand."
+    },
+    {
+      "brand": "Venom Steel",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Venom%20Steel",
+      "result": "Scoped Target-domain and marketplace checks did not yield a usable same-brand product page. Unresolved."
+    },
+    {
+      "brand": "De-Solv-it",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=De-Solv-it",
+      "result": "Scoped Target-domain and marketplace checks did not yield a usable same-brand product page. Unresolved."
+    },
+    {
+      "brand": "Mr. LongArm",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Mr.%20LongArm",
+      "result": "Scoped Target-domain and marketplace checks did not yield a usable same-brand product page. Unresolved."
+    },
+    {
+      "brand": "Gonesh",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Gonesh",
+      "result": "Scoped Target-domain and marketplace checks did not yield a usable same-brand product page. Unresolved."
+    },
+    {
+      "brand": "Goddard's",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Goddard's",
+      "result": "Scoped Target-domain and marketplace checks did not yield a usable same-brand product page. Unresolved."
+    },
+    {
+      "brand": "Dirty Labs",
+      "checkedAt": "2026-12-11",
+      "targetSource": "https://www.target.com/s?searchTerm=Dirty%20Labs",
+      "result": "Scoped Target-domain and marketplace checks did not yield a usable same-brand product page. Unresolved."
+    }
+  ],
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1965
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    }
+  ],
+  "note": "Continuing the 25 November audit through the 10 December queue. Queue counts are carried forward as the working baseline. The missing-brand and title pass progressed via Liquid-Plumr and FoodSaver title-leading matches. The remaining title queue, Target and Target Plus assortment pagination and local availability remain open. Search silence is unresolved."
+}

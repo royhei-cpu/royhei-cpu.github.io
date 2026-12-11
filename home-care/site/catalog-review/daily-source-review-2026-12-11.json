@@ -1,0 +1,231 @@
+{
+  "checkedAt": "2026-12-11",
+  "scope": "Daily entry-route pass across the 20 tracked U.S. retailers, plus exact checks where accessible and a focused Target overlap review.",
+  "canonicalCount": 10281,
+  "verifiedAdditions": 0,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 1,
+  "coverageComplete": false,
+  "sources": [
+    {
+      "retailer": "Ace Hardware",
+      "routes": [
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants",
+        "https://www.acehardware.com/folex-no-scent-instant-carpet-spot-remover-32-oz-liquid/p/1382381"
+      ],
+      "retrievedEntry": "Cleaning Products & Disinfectant Supplies - Ace Hardware (https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Category text was readable. Next-page search did not establish pagination depth. The exact Folex 32 oz page was not retrievable."
+    },
+    {
+      "retailer": "Albertsons",
+      "routes": [
+        "https://www.albertsons.com/shop/mf/aisles/paper-cleaning-home?loc=33"
+      ],
+      "retrievedEntry": "Shop for Paper, Cleaning & Home at your local albertsons Online or In-Store (https://www.albertsons.com/shop/mf/aisles/paper-cleaning-home?loc=33)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Unsupported-browser category response. Store-level coverage remains unresolved."
+    },
+    {
+      "retailer": "Amazon US",
+      "routes": [
+        "https://www.aboutamazon.com/stores-amazon-shopping-news",
+        "https://www.aboutamazon.com/news/retail",
+        "https://www.amazon.com/dp/B0G529R5Q8"
+      ],
+      "retrievedEntry": "Amazon shopping news: Prime, deals, stores, and more (https://www.aboutamazon.com/stores-amazon-shopping-news)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Official retail news was readable. The HAUSHOF exact ASIN checked did not return a fresh offer. Inventory, pagination and seller/price changes remain unresolved."
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "routes": [
+        "https://www.bjs.com/category/household-essentials/cleaning-and-household-goods"
+      ],
+      "retrievedEntry": "Cleaning and Household Supplies | BJ's Wholesale Club (https://www.bjs.com/category/household-essentials/cleaning-and-household-goods)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Indexed public category or entry page. Exact items and category depth were not reconciled."
+    },
+    {
+      "retailer": "CVS",
+      "routes": [
+        "https://www.cvs.com/shop/household/cleaning-supplies"
+      ],
+      "retrievedEntry": "Internal Error ()",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "The direct category page was inaccessible in public retrieval. Indexed discovery did not provide pagination or offers."
+    },
+    {
+      "retailer": "Costco",
+      "routes": [
+        "https://www.costco.com/opt/home-cleaning-essentials",
+        "https://sameday.costco.com/store/costco/digital-flyer/monthly"
+      ],
+      "retrievedEntry": "Home Cleaning Essentials | Costco (https://www.costco.com/opt/home-cleaning-essentials)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "The home-cleaning landing page and SameDay promotions were readable. Warehouse and ZIP-specific inventory, offer pages and pagination remain unreconciled."
+    },
+    {
+      "retailer": "Dollar General",
+      "routes": [
+        "https://www.dollargeneral.com/c/household-essentials/cleaning-supplies"
+      ],
+      "retrievedEntry": "Shop Cleaning Supplies at Dollar General (https://www.dollargeneral.com/c/household-essentials/cleaning-supplies)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Indexed public category or entry page. Exact items and category depth were not reconciled."
+    },
+    {
+      "retailer": "Dollar Tree",
+      "routes": [
+        "https://www.dollartree.com/"
+      ],
+      "retrievedEntry": "www.dollartree.com (https://www.dollartree.com/)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Only the entry route was returned. No category depth or product page coverage established."
+    },
+    {
+      "retailer": "H-E-B",
+      "routes": [
+        "https://www.heb.com/category/shop/everyday-essentials/2863/490018"
+      ],
+      "retrievedEntry": "Everyday Essentials | Laundry, Cleaning, Paper | HEB.com (https://www.heb.com/category/shop/everyday-essentials/2863/490018)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Indexed public category or entry page. Exact items and category depth were not reconciled."
+    },
+    {
+      "retailer": "Home Depot",
+      "routes": [
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33"
+      ],
+      "retrievedEntry": "Internal Error ()",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Category route was inaccessible in direct retrieval. Indexed results do not establish scope."
+    },
+    {
+      "retailer": "Kroger",
+      "routes": [
+        "https://www.kroger.com/pl/cleaning-and-household/26"
+      ],
+      "retrievedEntry": "Kroger (https://www.kroger.com/pl/cleaning-and-household/26)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Location-dependent category. Store assortment and exact offers unreconciled."
+    },
+    {
+      "retailer": "Lowe’s",
+      "routes": [
+        "https://www.lowes.com/pl/cleaning-supplies/all/4294599040-1501564859"
+      ],
+      "retrievedEntry": "all Cleaning Supplies at Lowes.com (https://www.lowes.com/pl/cleaning-supplies/all/4294599040-1501564859)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Indexed public category or entry page. Exact items and category depth were not reconciled."
+    },
+    {
+      "retailer": "Meijer",
+      "routes": [
+        "https://www.meijer.com/shopping/departments/household-essentials/cleaners",
+        "https://www.meijer.com/shopping/product/liquid-plumr-pro-strength-clog-destroyer-liquid-drain-cleaner-80-fluid-ounces/4460000228"
+      ],
+      "retrievedEntry": "www.meijer.com (https://www.meijer.com/shopping/departments/household-essentials/cleaners)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 1,
+      "note": "Opened one 80 fl oz Liquid-Plumr product page and resolved its Target UPC overlap. Store-level assortment and category pagination remain open."
+    },
+    {
+      "retailer": "Publix",
+      "routes": [
+        "https://www.publix.com/c/cleaning/ca9497ce-0bbd-43a5-b086-aafc26b22b50"
+      ],
+      "retrievedEntry": "Cleaning | Publix Super Markets (https://www.publix.com/c/cleaning/ca9497ce-0bbd-43a5-b086-aafc26b22b50)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Partial cleaning category representation. Store-dependent item and pagination scope remain unresolved."
+    },
+    {
+      "retailer": "Quince",
+      "routes": [
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls"
+      ],
+      "retrievedEntry": "100% New Zealand Wool Dryer Balls (https://www.quince.com/home/100-new-zealand-wool-dryer-balls)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 1,
+      "note": "Read the retained U.S. wool dryer-ball page. No verified new product, pricing change or stock change from this check. Other category/product pages remain open."
+    },
+    {
+      "retailer": "Safeway",
+      "routes": [
+        "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home?loc=3127"
+      ],
+      "retrievedEntry": "Shop for Paper, Cleaning & Home at your local safeway Online or In-Store (https://www.safeway.com/shop/mf/aisles/paper-cleaning-home?loc=3127)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Unsupported-browser response and local store coverage unresolved."
+    },
+    {
+      "retailer": "Sam’s Club",
+      "routes": [
+        "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151"
+      ],
+      "retrievedEntry": "Commercial Janitorial Supplies for Sale Near Me & Online - Sam's Club (https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Indexed public category or entry page. Exact items and category depth were not reconciled."
+    },
+    {
+      "retailer": "TikTok Shop",
+      "routes": [
+        "https://shop.tiktok.com/us/k/house-cleaning-supplies",
+        "https://shop.tiktok.com/us/k/brush-electric-cleaner",
+        "https://shop.tiktok.com/us/pdp/stainless-steel-scrubbers-24-12-pack-durable-reusable/1731608918113292430",
+        "https://shop.tiktok.com/us/pdp/9-in-1-cordless-electric-spin-scrubber-extensible-design/1732312790602650065"
+      ],
+      "retrievedEntry": "House Cleaning Supplies | TikTok Shop (https://shop.tiktok.com/us/k/house-cleaning-supplies)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 2,
+      "note": "House-cleaning category and two retained item pages were readable in the public index. Related QUEP scrubber and 52-inch cleaning kit results did not verify an exact variant, seller and photo. No seller stock or category pagination established."
+    },
+    {
+      "retailer": "Walgreens",
+      "routes": [
+        "https://www.walgreens.com/store/store/category/productlist.jsp?N=20003487&Ns=Start_Date&Nso=1"
+      ],
+      "retrievedEntry": "Household Essentials | Walgreens (https://www.walgreens.com/store/store/category/productlist.jsp?N=20003487&Ns=Start_Date&Nso=1)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 0,
+      "note": "Indexed public category or entry page. Exact items and category depth were not reconciled."
+    },
+    {
+      "retailer": "Walmart",
+      "routes": [
+        "https://www.walmart.com/shop/household-essentials/new-arrivals",
+        "https://www.walmart.com/ip/14898382"
+      ],
+      "retrievedEntry": "Shop All Household Essentials New Arrivals - Walmart.com (https://www.walmart.com/shop/household-essentials/new-arrivals)",
+      "pagination": "Unreconciled in this daily review.",
+      "itemLinksReadable": 1,
+      "note": "Household Essentials New Arrivals and an existing Liquid-Plumr product link were readable. A second category page was not established. No exact offer price/availability change was verified."
+    }
+  ],
+  "retainedNews": [
+    "henkel-all-free-clear-preservative-free-rollout-2026-12-02"
+  ],
+  "targetOverlapAudit": "catalog-review/target-overlap-audit-2026-12-11.json",
+  "supplementarySources": [
+    {
+      "url": "https://www.henkel-northamerica.com/press/press-releases-and-kits/2026-02-12-all-free-clear-declares-clear-its-2027-color-of-the-year-2282888",
+      "result": "Confirmed dated manufacturer announcement and expected December rollout; exact retailer switchovers unresolved."
+    }
+  ],
+  "limitations": "Remaining exact product/variant, retailer and seller, category pagination, postcode or club availability and ongoing Target scope are open. The comprehensive Monday review and established seven-area Insights review date are unaffected."
+}
