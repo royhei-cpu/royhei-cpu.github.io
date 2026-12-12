@@ -89,7 +89,7 @@
       "url": "https://didapop.com",
       "status": "complete",
       "checked": "2026-12-12",
-      "raw_products_read": 1919,
+      "raw_products_read": 1922,
       "currency": "USD"
     },
     {
@@ -294,6 +294,12 @@
     },
     {
       "id": "cc8f036e83e51869",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "f10be8c0d5fd70e5",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -12908,27 +12914,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4887,
-  "after_products": 4858,
+  "before_products": 4889,
+  "after_products": 4860,
   "stats": {
-    "products": 4856,
+    "products": 4858,
     "brands": 812,
     "squishy": 539,
-    "with_images": 4856,
+    "with_images": 4858,
     "with_launch_dates": 37,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4846,
+    "with_source_prices": 4848,
     "image_research_queue": 0,
     "with_trend_signals": 3,
     "with_specifications": 2622,
     "with_dimensions": 1399,
-    "with_variant_options": 4514,
-    "source_linked_images": 4521,
+    "with_variant_options": 4516,
+    "source_linked_images": 4523,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4034
+    "with_shop_descriptions": 4037
   },
   "checklist": [
     {
@@ -12980,7 +12986,7 @@
       "group": "Core blind-box brands and stores",
       "basis": "Cross-checked editorial and market-reference coverage; no ordinal sales ranking implied.",
       "source": "https://t.cj.sina.com.cn/articles/view/5893582170/15f48ed5a00101b6ec",
-      "records": 100,
+      "records": 101,
       "with_details": 91,
       "with_china_price": 0,
       "with_release": 0,
