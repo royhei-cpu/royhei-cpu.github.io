@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-12",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
-  "coverage": "Partial Target assortment review. Four new brand rules and one exact-product confirmation affect 19 visible competitor records. The exact item is included in the brand-rule total. Complete Target and Target Plus assortment coverage remains open.",
+  "coverage": "Partial Target and Target Plus review. Two additional confirmed brand identities affect nine formerly visible competitor records. Unresolved checks do not establish absence from Target.",
   "brands": [
     {
       "brand": "Mrs. Meyer's Clean Day",
@@ -1433,6 +1433,22 @@
       "sourceUrl": "https://www.target.com/p/-/A-87403785",
       "checkedAt": "2026-12-11",
       "evidence": "Target identifies FoodSaver on its Space-Saving Vacuum Sealer with Bags and Roll. The brand evidence also applies to its branded bags and rolls."
+    },
+    {
+      "brand": "Nellie's",
+      "aliases": [
+        "Nellies"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1005451427",
+      "checkedAt": "2026-12-12",
+      "evidence": "Indexed primary Target Plus product page TCIN 1005451427 names Nellie's 1.6 lb 50-load Laundry Soda and third-party seller Jupiter Sales. The public index was readable; the direct retrieval failed. Used as evidence of the carried brand and seller, without asserting current stock or matching other packs. Do not treat Batten Industries as a brand alias; verified title-leading Nellie's identifies the affected Costco offers."
+    },
+    {
+      "brand": "Miss Mouth's",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/miss-mouth-s/-/N-q643lee7xak",
+      "checkedAt": "2026-12-12",
+      "evidence": "Target's brand page and 4 fl oz product page explicitly name Miss Mouth's as the brand and show multiple offers. TikTok's seller-branded spray-and-wipes offer is a brand match. Exact bundle equivalence remains unresolved. The three prior exact exclusions are retained."
     }
   ],
   "items": [
@@ -2459,5 +2475,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-11.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-12.json"
 }

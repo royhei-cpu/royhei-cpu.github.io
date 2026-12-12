@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-11",
-  "sourceCheckedAt": "2026-12-11",
+  "reviewedAt": "2026-12-12",
+  "sourceCheckedAt": "2026-12-12",
   "files": [
     "part-001.json",
     "part-002.json",
@@ -53,9 +53,10 @@
     "daily-2026-11-16.json",
     "daily-2026-11-25-expansion.json",
     "daily-2026-12-06.json",
-    "daily-2026-12-08.json"
+    "daily-2026-12-08.json",
+    "daily-2026-12-12.json"
   ],
-  "added": 3950,
+  "added": 3951,
   "photoPacks": [
     "photos-001.json.gz",
     "photos-002.json.gz",
@@ -373,5 +374,5 @@
     "gap-review-20261102-53.json.gz",
     "gap-review-20261102-54.json.gz"
   ],
-  "reviewScope": "Focused 11 December daily source and Target overlap review. Four new brand exclusions affect 19 visible listings, including one exact match. No verified new catalog items. Retailer category and pagination work remains open. See daily-source-review-2026-12-11.json and target-overlap-audit-2026-12-11.json."
+  "reviewScope": "Focused 12 December daily source checks for all 20 entry routes, one exact TikTok Shop two-pack addition, and two Target-carried brand rules affecting nine visible records. Category and Target marketplace pagination remain open. See daily-source-review-2026-12-12.json and target-overlap-audit-2026-12-12.json."
 }

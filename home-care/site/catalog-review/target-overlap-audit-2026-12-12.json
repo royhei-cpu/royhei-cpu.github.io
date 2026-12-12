@@ -1,0 +1,475 @@
+{
+  "checkedAt": "2026-12-12",
+  "scope": "Focused Target.com and Target Plus overlap continuation, including visible missing-brand title-leading matches and a new exact marketplace candidate.",
+  "previousAudit": "catalog-review/target-overlap-audit-2026-12-11.json",
+  "originalQueue": "catalog-review/target-overlap-audit-2026-11-25.json",
+  "requireClearance": false,
+  "completed": false,
+  "canonicalCount": 10282,
+  "visibleBefore": 3824,
+  "visibleAfter": 3816,
+  "newBrandRules": 2,
+  "newItemRules": 0,
+  "newlyExcludedCount": 9,
+  "verifiedAdditions": [
+    "HC-70dc74b6b15a"
+  ],
+  "confirmedBrands": [
+    {
+      "brand": "Nellie's",
+      "aliases": [
+        "Nellies"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1005451427",
+      "checkedAt": "2026-12-12",
+      "evidence": "Indexed primary Target Plus product page TCIN 1005451427 names Nellie's 1.6 lb 50-load Laundry Soda and third-party seller Jupiter Sales. The public index was readable; the direct retrieval failed. Used as evidence of the carried brand and seller, without asserting current stock or matching other packs. Do not treat Batten Industries as a brand alias; verified title-leading Nellie's identifies the affected Costco offers."
+    },
+    {
+      "brand": "Miss Mouth's",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/miss-mouth-s/-/N-q643lee7xak",
+      "checkedAt": "2026-12-12",
+      "evidence": "Target's brand page and 4 fl oz product page explicitly name Miss Mouth's as the brand and show multiple offers. TikTok's seller-branded spray-and-wipes offer is a brand match. Exact bundle equivalence remains unresolved. The three prior exact exclusions are retained."
+    }
+  ],
+  "affectedRecords": [
+    {
+      "id": "HC-6e7a0004288f",
+      "brand": "Nellie's",
+      "retailer": "Costco"
+    },
+    {
+      "id": "HC-19fc708350e3",
+      "brand": "Nellie's",
+      "retailer": "Costco"
+    },
+    {
+      "id": "HC-25053648d415",
+      "brand": "Nellie's",
+      "retailer": "Costco"
+    },
+    {
+      "id": "CMP-358",
+      "brand": "Nellie's",
+      "retailer": "Costco"
+    },
+    {
+      "id": "HC-26d9a0b81796",
+      "brand": "Nellie's",
+      "retailer": "Costco"
+    },
+    {
+      "id": "HC-a641983f16ac",
+      "brand": "Nellie's",
+      "retailer": "Costco"
+    },
+    {
+      "id": "HC-037d55fd0224",
+      "brand": "Nellie's",
+      "retailer": "Costco"
+    },
+    {
+      "id": "HC-55d1815b2d53",
+      "brand": "Nellie's",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "NEW-462",
+      "brand": "Miss Mouth's",
+      "retailer": "TikTok Shop"
+    }
+  ],
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1387,
+      "visibleAfter": 1386,
+      "newlyExcluded": 1,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 210,
+      "visibleAfter": 210,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 61,
+      "visibleAfter": 54,
+      "newlyExcluded": 7,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 77,
+      "visibleAfter": 77,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 11,
+      "visibleAfter": 11,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 53,
+      "visibleAfter": 53,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 41,
+      "visibleAfter": 41,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 404,
+      "visibleAfter": 404,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 96,
+      "visibleAfter": 96,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 953,
+      "visibleBefore": 792,
+      "visibleAfter": 792,
+      "newlyExcluded": 1,
+      "verifiedAdditions": 1
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 414,
+      "visibleAfter": 414,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    }
+  ],
+  "unresolvedChecks": [
+    {
+      "brand": "Lundmark",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Lundmark",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "Humydry",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Humydry",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "Jacent",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Jacent",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=LA's%20Totally%20Awesome",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "Odor Assassin",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Odor%20Assassin",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "Betco",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Betco",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "Goddard's",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Goddard's",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "Simple Green",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Simple%20Green",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "Spontex",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Spontex",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "Rug Doctor",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Rug%20Doctor",
+      "result": "Search landing page and competing carpet-cleaner results were insufficient to identify a same-brand offer."
+    },
+    {
+      "brand": "Quick Shine",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Quick%20Shine",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "FEPPO",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=FEPPO",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "AIR U",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=AIR%20U",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "Mozi Wash",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Mozi%20Wash",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    },
+    {
+      "brand": "Quince",
+      "checkedAt": "2026-12-12",
+      "targetSource": "https://www.target.com/s?searchTerm=Quince",
+      "result": "Target-domain discovery, including marketplace candidates, did not provide a matching primary item. Status remains unresolved."
+    }
+  ],
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1965
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "count": 16
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    }
+  ],
+  "note": "Queue counts are retained as the working baseline. Additional missing-brand records were evaluated via exact Nellie's titles. Unrelated Batten Industries records were not removed via a brand alias. Target assortment, pagination and current Target Plus checkout availability remain incomplete."
+}

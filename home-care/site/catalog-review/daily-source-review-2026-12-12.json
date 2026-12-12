@@ -1,0 +1,240 @@
+{
+  "checkedAt": "2026-12-12",
+  "scope": "Focused daily public source check across all 20 U.S. retail entries, selected exact product pages, and Target overlap continuation.",
+  "coverageComplete": false,
+  "canonicalCount": 10282,
+  "verifiedAdditions": 1,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 1,
+  "sources": [
+    {
+      "retailer": "Ace Hardware",
+      "routes": [
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants"
+      ],
+      "retrieval": "today",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Category content reachable; no next-page link established in retrieved text."
+    },
+    {
+      "retailer": "Albertsons",
+      "routes": [
+        "https://www.albertsons.com/shop/mf/aisles/paper-cleaning-home?loc=33"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Category route returned an unsupported-browser notice. Store and pagination coverage unresolved."
+    },
+    {
+      "retailer": "Amazon US",
+      "routes": [
+        "https://www.aboutamazon.com/stores-amazon-shopping-news",
+        "https://www.amazon.com/dp/B0G529R5Q8"
+      ],
+      "retrieval": "today",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Official shopping news readable; the retained HAUSHOF exact ASIN could not be reopened here. Exact offer and further categories remain unresolved."
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "routes": [
+        "https://www.bjs.com/category/household-essentials/cleaning-and-household-goods"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Indexed category or entry page retrieved. Exact offers and category pagination remain open."
+    },
+    {
+      "retailer": "CVS",
+      "routes": [
+        "https://www.cvs.com/shop/household/cleaning-supplies"
+      ],
+      "retrieval": "Scoped check; exact offers not enumerated",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Category retrieval failed; no price, stock or pagination conclusions."
+    },
+    {
+      "retailer": "Costco",
+      "routes": [
+        "https://www.costco.com/opt/home-cleaning-essentials"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Cleaning category was readable; warehouse and ZIP-level inventory remain unverified. Several prior Nellie's Costco records were identified by exact branded titles."
+    },
+    {
+      "retailer": "Dollar General",
+      "routes": [
+        "https://www.dollargeneral.com/c/household-essentials/cleaning-supplies"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Indexed category or entry page retrieved. Exact offers and category pagination remain open."
+    },
+    {
+      "retailer": "Dollar Tree",
+      "routes": [
+        "https://www.dollartree.com/"
+      ],
+      "retrieval": "today",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Entry route returned no substantive category content."
+    },
+    {
+      "retailer": "H-E-B",
+      "routes": [
+        "https://www.heb.com/category/shop/everyday-essentials/2863/490018"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Indexed category or entry page retrieved. Exact offers and category pagination remain open."
+    },
+    {
+      "retailer": "Home Depot",
+      "routes": [
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33"
+      ],
+      "retrieval": "today",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Cleaning category content was readable. Page 2 was not found in the retrieved representation; pagination remains open."
+    },
+    {
+      "retailer": "Kroger",
+      "routes": [
+        "https://www.kroger.com/pl/cleaning-and-household/26"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Indexed category or entry page retrieved. Exact offers and category pagination remain open."
+    },
+    {
+      "retailer": "Lowe’s",
+      "routes": [
+        "https://www.lowes.com/pl/cleaning-supplies/all/4294599040-1501564859"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Indexed category or entry page retrieved. Exact offers and category pagination remain open."
+    },
+    {
+      "retailer": "Meijer",
+      "routes": [
+        "https://www.meijer.com/shopping/departments/household-essentials/cleaners"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Indexed category or entry page retrieved. Exact offers and category pagination remain open."
+    },
+    {
+      "retailer": "Publix",
+      "routes": [
+        "https://www.publix.com/c/cleaning/ca9497ce-0bbd-43a5-b086-aafc26b22b50"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Indexed category or entry page retrieved. Exact offers and category pagination remain open."
+    },
+    {
+      "retailer": "Quince",
+      "routes": [
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls",
+        "https://www.quince.com/shop/home/new-arrivals",
+        "https://www.quince.com/home/balsam-fir-3-wick-candle"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 2,
+      "note": "Wool dryer-ball PDP and home new-arrivals page were checked. Balsam Fir candle was found, but home-fragrance discovery was unevaluated beyond this page and the candidate was not promoted in this cleaning/organization pass."
+    },
+    {
+      "retailer": "Safeway",
+      "routes": [
+        "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home?loc=3127"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Category route returned an unsupported-browser notice; store and pagination coverage unresolved."
+    },
+    {
+      "retailer": "Sam’s Club",
+      "routes": [
+        "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Indexed category or entry page retrieved. Exact offers and category pagination remain open."
+    },
+    {
+      "retailer": "TikTok Shop",
+      "routes": [
+        "https://shop.tiktok.com/us/k/house-cleaning-supplies",
+        "https://shop.tiktok.com/us/pdp/air-u-3-in-1-floor-scrub-brush-360deg-rotate-long-handle/1729444635572080746",
+        "https://shop.tiktok.com/us/pdp/1732911161903845940"
+      ],
+      "retrieval": "2 days ago",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 2,
+      "note": "Household cleaning category opened. AIR U exact brush was already retained. Mozi exact PDP and selected two-pack photo matched. No current comparable offer or checkout verification."
+    },
+    {
+      "retailer": "Walgreens",
+      "routes": [
+        "https://www.walgreens.com/store/store/category/productlist.jsp?N=20003487&Ns=Start_Date&Nso=1"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Indexed category or entry page retrieved. Exact offers and category pagination remain open."
+    },
+    {
+      "retailer": "Walmart",
+      "routes": [
+        "https://www.walmart.com/shop/household-essentials/new-arrivals"
+      ],
+      "retrieval": "2 weeks ago",
+      "pagination": "Unreconciled",
+      "itemLinksReadable": 0,
+      "note": "Household new-arrivals snapshot read; no Page 2 was established by the retrieval. Cached results cannot verify current stock."
+    }
+  ],
+  "newListings": [
+    {
+      "id": "HC-70dc74b6b15a",
+      "url": "https://shop.tiktok.com/us/pdp/1732911161903845940",
+      "seller": "Mozi Wash",
+      "selectedPack": "2 × 32 fl oz",
+      "photo": "https://royhei-cpu.github.io/home-care/research-photos/mozi-aqua-splash-1732911161903845940-two-pack.webp"
+    }
+  ],
+  "supplementarySources": [
+    {
+      "url": "https://www.prnewswire.com/news-releases/feppo-unveils-2026-holiday-gift-guide-for-home-and-kitchen-comfort-302960258.html",
+      "result": "Dated manufacturer gift-guide coverage; no verified first sale, price change or Amazon pack match."
+    },
+    {
+      "url": "https://www.feppo.com/products/feppo-uv-mattress-vacuum-cleaner-with-heat-and-hepa-filter",
+      "result": "Related direct product page; no cross-channel price equivalence."
+    }
+  ],
+  "targetOverlapAudit": "catalog-review/target-overlap-audit-2026-12-12.json",
+  "retainedNews": [
+    "feppo-mattress-vacuum-holiday-merchandising-2026-12-09"
+  ],
+  "limitations": "Price histories and prior dates are retained. No exhaustive category, retailer or Target marketplace pagination was completed. Monday thorough assortment review and seven-area Insights dates remain separate."
+}
