@@ -1,0 +1,532 @@
+{
+  "checkedAt": "2026-12-13",
+  "scope": "Focused continuation of the retained-brand and missing-brand/title queue, including Target Plus.",
+  "previousAudit": "catalog-review/target-overlap-audit-2026-12-12.json",
+  "originalQueue": "catalog-review/target-overlap-audit-2026-11-25.json",
+  "requireClearance": false,
+  "completed": false,
+  "canonicalCount": 10282,
+  "visibleBefore": 3816,
+  "visibleAfter": 3798,
+  "newBrandRules": 2,
+  "newItemRules": 0,
+  "newlyExcludedCount": 18,
+  "verifiedAdditions": [],
+  "confirmedBrands": [
+    {
+      "brand": "Elite Mops and Brooms",
+      "aliases": [
+        "Elite Mops & Brooms"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1013287404",
+      "checkedAt": "2026-12-13",
+      "evidence": "Exact Target Plus page TCIN 1013287404 names Elite Mops and Brooms #20 Cut End Cotton Mop Refill, pack of six, and third-party seller Everyday Goods. Confirms carried brand and marketplace seller. Ace's matching #20 product title describes a single refill, so the pack is not asserted to be identical."
+    },
+    {
+      "brand": "Chore Boy",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005904122",
+      "checkedAt": "2026-12-13",
+      "evidence": "Exact Target Plus page TCIN 1005904122 identifies Chore Boy Heavy Duty Copper Scrubber 2 pk, retailer-listed UPC 811435002152, and seller Everyday Goods. Target also shows brand identity on its Chore Boy brand page. This is brand-wide evidence. An Ace UPC match was not established from its primary page."
+    }
+  ],
+  "affectedRecords": [
+    {
+      "id": "HC-ff301f89a915",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-0e2b37a01dec",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-d436a8eb7377",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-c664d4e33c4e",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-50160e658ece",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-09b153a10519",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-1a00dbd76063",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-bea47abbdf5c",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-86f52e2c5115",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-57d79c28f3bc",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-3431f0273e54",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-4ffdf073566d",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-2200d3633d77",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-b8a63f7f1273",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-543e4a5ebdeb",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-464a2abbf587",
+      "brand": "Elite Mops and Brooms",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-aeb4d724f807",
+      "brand": "Chore Boy",
+      "retailer": "Ace Hardware"
+    },
+    {
+      "id": "HC-1224ae14d88c",
+      "brand": "Chore Boy",
+      "retailer": "Ace Hardware"
+    }
+  ],
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1386,
+      "visibleAfter": 1368,
+      "newlyExcluded": 18,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 210,
+      "visibleAfter": 210,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 90,
+      "visibleAfter": 90,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 54,
+      "visibleAfter": 54,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 77,
+      "visibleAfter": 77,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 11,
+      "visibleAfter": 11,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 104,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 53,
+      "visibleAfter": 53,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 41,
+      "visibleAfter": 41,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 404,
+      "visibleAfter": 404,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 96,
+      "visibleAfter": 96,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 953,
+      "visibleBefore": 792,
+      "visibleAfter": 792,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 32,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 414,
+      "visibleAfter": 414,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0
+    }
+  ],
+  "unresolvedChecks": [
+    {
+      "brand": "Star Kitchen and Home",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Star%20Kitchen%20and%20Home",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Swedish Treasures",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Swedish%20Treasures",
+      "result": "Different-brand Swedish candy results do not establish the retained Home Care brand."
+    },
+    {
+      "brand": "Kosin Family",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Kosin%20Family",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Odor Assassin",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Odor%20Assassin",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Gonesh",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Gonesh",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Sandler Brothers",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Sandler%20Brothers",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "De-Solv-it",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=De-Solv-it",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Simoniz",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Simoniz",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Quick Shine",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Quick%20Shine",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Mop & Glo",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Mop%20%26%20Glo",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Lundmark",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Lundmark",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Venom Steel",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Venom%20Steel",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Superio Brand",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Superio%20Brand",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Best Rags",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Best%20Rags",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Spontex",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Spontex",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Mr. LongArm",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Mr.%20LongArm",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    },
+    {
+      "brand": "Marathon",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Marathon",
+      "result": "Target's search page was unrelated or generic; a third-party result was insufficient to establish a Target offer for Georgia-Pacific's Marathon line."
+    },
+    {
+      "brand": "Fuugu",
+      "checkedAt": "2026-12-13",
+      "targetSource": "https://www.target.com/s?searchTerm=Fuugu",
+      "result": "Scoped Target-domain discovery did not establish matching primary brand or item evidence. Unresolved."
+    }
+  ],
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1965
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    }
+  ],
+  "note": "The remaining list carries the previous queue's baseline counts, less the resolved Elite Mops and Brooms brand. The underlying 25 November queue and intermediate audits remain preserved. Checks did not exhaust Target category or marketplace pagination or the missing-brand candidates."
+}

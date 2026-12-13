@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-13",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
-  "coverage": "Partial Target and Target Plus review. Two additional confirmed brand identities affect nine formerly visible competitor records. Unresolved checks do not establish absence from Target.",
+  "coverage": "Partial Target.com and Target Plus review. Added two confirmed Target Plus brand identities, affecting 18 visible Ace Hardware records. The outstanding brand/title queue and exact listing checks remain partial.",
   "brands": [
     {
       "brand": "Mrs. Meyer's Clean Day",
@@ -1449,6 +1449,22 @@
       "sourceUrl": "https://www.target.com/b/miss-mouth-s/-/N-q643lee7xak",
       "checkedAt": "2026-12-12",
       "evidence": "Target's brand page and 4 fl oz product page explicitly name Miss Mouth's as the brand and show multiple offers. TikTok's seller-branded spray-and-wipes offer is a brand match. Exact bundle equivalence remains unresolved. The three prior exact exclusions are retained."
+    },
+    {
+      "brand": "Elite Mops and Brooms",
+      "aliases": [
+        "Elite Mops & Brooms"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1013287404",
+      "checkedAt": "2026-12-13",
+      "evidence": "Exact Target Plus page TCIN 1013287404 names Elite Mops and Brooms #20 Cut End Cotton Mop Refill, pack of six, and third-party seller Everyday Goods. Confirms carried brand and marketplace seller. Ace's matching #20 product title describes a single refill, so the pack is not asserted to be identical."
+    },
+    {
+      "brand": "Chore Boy",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005904122",
+      "checkedAt": "2026-12-13",
+      "evidence": "Exact Target Plus page TCIN 1005904122 identifies Chore Boy Heavy Duty Copper Scrubber 2 pk, retailer-listed UPC 811435002152, and seller Everyday Goods. Target also shows brand identity on its Chore Boy brand page. This is brand-wide evidence. An Ace UPC match was not established from its primary page."
     }
   ],
   "items": [
@@ -2475,5 +2491,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-12.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-13.json"
 }

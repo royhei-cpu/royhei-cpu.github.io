@@ -1,0 +1,211 @@
+{
+  "checkedAt": "2026-12-13",
+  "scope": "Daily entry-route source checks across 20 U.S. retailers. Focused Target Plus and exact listing checks. This is separate from the comprehensive Monday assortment and seven-area Insights reviews.",
+  "canonicalCount": 10282,
+  "verifiedAdditions": 0,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 1,
+  "coverageComplete": false,
+  "sources": [
+    {
+      "retailer": "Ace Hardware",
+      "routes": [
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants",
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants/mop-refills/10471"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Readable cleaning entry; exact competitor single-pk #20 mop refill page was indexed. Other category pages remain open."
+    },
+    {
+      "retailer": "Albertsons",
+      "routes": [
+        "https://www.albertsons.com/shop/mf/aisles/paper-cleaning-home?loc=33"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Unsupported-browser notice; store-dependent assortment and pagination unresolved."
+    },
+    {
+      "retailer": "Amazon US",
+      "routes": [
+        "https://www.aboutamazon.com/stores-amazon-shopping-news",
+        "https://www.amazon.com/dp/B0G529R5Q8"
+      ],
+      "retrieval": "today",
+      "pagination": "Unreconciled",
+      "note": "Brand/retailer news opened; exact existing HAUSHOF ASIN could not be retrieved. Unknown stock and exact current offer."
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "routes": [
+        "https://www.bjs.com/category/household-essentials/cleaning-and-household-goods"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Public category or entry source readable in a scoped retrieval. Full category breadth and exact offers remain unverified."
+    },
+    {
+      "retailer": "CVS",
+      "routes": [
+        "https://www.cvs.com/shop/household/cleaning-supplies",
+        "https://www.cvs.com/shop/household/cleaning-supplies/dish-detergents"
+      ],
+      "retrieval": "Scoped retrieval only",
+      "pagination": "Unreconciled",
+      "note": "Cleaning entry and dish detergents exact category access failed. Indexed category and product titles are not live offers."
+    },
+    {
+      "retailer": "Costco",
+      "routes": [
+        "https://www.costco.com/opt/home-cleaning-essentials",
+        "https://sameday.costco.com/store/costco/digital-flyer/monthly"
+      ],
+      "retrieval": "today",
+      "pagination": "Unreconciled",
+      "note": "Home cleaning entry and official SameDay flyer checked. December 20 savings were previously retained. Warehouse, region and category pagination remain open."
+    },
+    {
+      "retailer": "Dollar General",
+      "routes": [
+        "https://www.dollargeneral.com/c/household-essentials/cleaning-supplies"
+      ],
+      "retrieval": "today",
+      "pagination": "Unreconciled",
+      "note": "Public category or entry source readable in a scoped retrieval. Full category breadth and exact offers remain unverified."
+    },
+    {
+      "retailer": "Dollar Tree",
+      "routes": [
+        "https://www.dollartree.com/"
+      ],
+      "retrieval": "today",
+      "pagination": "Unreconciled",
+      "note": "Entry returned no substantive content; product coverage open."
+    },
+    {
+      "retailer": "H-E-B",
+      "routes": [
+        "https://www.heb.com/category/shop/everyday-essentials/2863/490018"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Public category or entry source readable in a scoped retrieval. Full category breadth and exact offers remain unverified."
+    },
+    {
+      "retailer": "Home Depot",
+      "routes": [
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Cleaning entry was readable; next-page lookup did not establish distinct category page coverage."
+    },
+    {
+      "retailer": "Kroger",
+      "routes": [
+        "https://www.kroger.com/pl/cleaning-and-household/26"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Short category shell; location-specific listings and pagination unverified."
+    },
+    {
+      "retailer": "Lowe’s",
+      "routes": [
+        "https://www.lowes.com/pl/cleaning-supplies/all/4294599040-1501564859"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Public category or entry source readable in a scoped retrieval. Full category breadth and exact offers remain unverified."
+    },
+    {
+      "retailer": "Meijer",
+      "routes": [
+        "https://www.meijer.com/shopping/departments/household-essentials/cleaners"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Public category or entry source readable in a scoped retrieval. Full category breadth and exact offers remain unverified."
+    },
+    {
+      "retailer": "Publix",
+      "routes": [
+        "https://www.publix.com/c/cleaning/ca9497ce-0bbd-43a5-b086-aafc26b22b50"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Public category or entry source readable in a scoped retrieval. Full category breadth and exact offers remain unverified."
+    },
+    {
+      "retailer": "Quince",
+      "routes": [
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Retained dryer-ball item page retrieved. No matched new cleaning SKU or comparable checkout change verified."
+    },
+    {
+      "retailer": "Safeway",
+      "routes": [
+        "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home?loc=3127"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Unsupported-browser notice; store-dependent assortment and pagination unresolved."
+    },
+    {
+      "retailer": "Sam’s Club",
+      "routes": [
+        "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Public category or entry source readable in a scoped retrieval. Full category breadth and exact offers remain unverified."
+    },
+    {
+      "retailer": "TikTok Shop",
+      "routes": [
+        "https://shop.tiktok.com/us/k/house-cleaning-supplies",
+        "https://shop.tiktok.com/us/pdp/1732911161903845940"
+      ],
+      "retrieval": "3 days ago",
+      "pagination": "Unreconciled",
+      "note": "Public cleaning category and indexed exact retained Mozi two-pack checked. No new candidate met exact item, seller, pack and photo standard."
+    },
+    {
+      "retailer": "Walgreens",
+      "routes": [
+        "https://www.walgreens.com/store/store/category/productlist.jsp?N=20003487&Ns=Start_Date&Nso=1"
+      ],
+      "retrieval": "yesterday",
+      "pagination": "Unreconciled",
+      "note": "Public category or entry source readable in a scoped retrieval. Full category breadth and exact offers remain unverified."
+    },
+    {
+      "retailer": "Walmart",
+      "routes": [
+        "https://www.walmart.com/shop/household-essentials/new-arrivals"
+      ],
+      "retrieval": "3 weeks ago",
+      "pagination": "Unreconciled",
+      "note": "Cached household new-arrivals route reopened; no Page 2 was established. Current offer and stock unresolved."
+    }
+  ],
+  "retainedNews": [
+    "fuugu-power-foamer-announcement-2026-12-03"
+  ],
+  "targetOverlapAudit": "catalog-review/target-overlap-audit-2026-12-13.json",
+  "supplementarySources": [
+    {
+      "url": "https://www.webdisclosure.com/press-release/fuugu-toilet-cleaner-review-launches-fuugu-power-foamer-toilet-bowl-cleaner-to-simplify-everyday-bathroom-cleaning-kujW5aUDK5X",
+      "result": "Dated promotional release. First sale and comparable U.S. retail offers unverified."
+    },
+    {
+      "url": "https://fuugu.com/",
+      "result": "Official product-marketing page confirms the direct pouch format."
+    }
+  ],
+  "limitations": "No evidence establishes complete category pagination, checkout or Target Plus coverage. No previous item-date, sales, price, or photo fields were changed."
+}
