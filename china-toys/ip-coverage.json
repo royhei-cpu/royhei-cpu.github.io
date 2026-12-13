@@ -1,10 +1,10 @@
 {
-  "catalog_date": "2026-12-12",
+  "catalog_date": "2026-12-13",
   "sales_evidence_reviewed": "2026-10-30",
   "requested_brands": [
     {
       "brand": "POP MART",
-      "records": 232,
+      "records": 233,
       "status": "Partial assortment"
     },
     {
@@ -2183,9 +2183,11 @@
     {
       "id": "loopy",
       "name": "LOOPY",
-      "records": 0,
-      "product_ids": [],
-      "status": "Not yet captured"
+      "records": 1,
+      "product_ids": [
+        "cb88c9dfbcd3e816"
+      ],
+      "status": "Partial assortment"
     },
     {
       "id": "one-piece",
@@ -2452,10 +2454,6 @@
     {
       "id": "bt21",
       "name": "BT21"
-    },
-    {
-      "id": "loopy",
-      "name": "LOOPY"
     }
   ],
   "completeness_verified": false,
