@@ -8,7 +8,7 @@
       "url": "https://www.kikagoods.com",
       "status": "complete",
       "checked": "2026-12-13",
-      "raw_products_read": 959,
+      "raw_products_read": 955,
       "currency": "USD"
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://toybeta.com",
       "status": "complete",
       "checked": "2026-12-13",
-      "raw_products_read": 1286,
+      "raw_products_read": 1285,
       "currency": "USD"
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://didapop.com",
       "status": "complete",
       "checked": "2026-12-13",
-      "raw_products_read": 1927,
+      "raw_products_read": 1928,
       "currency": "USD"
     },
     {
@@ -107,7 +107,7 @@
       "url": "https://irissquishy.com",
       "status": "complete",
       "checked": "2026-12-13",
-      "raw_products_read": 115,
+      "raw_products_read": 114,
       "currency": "USD"
     },
     {
@@ -116,7 +116,7 @@
       "url": "https://ronronsquishy.com",
       "status": "complete",
       "checked": "2026-12-13",
-      "raw_products_read": 50,
+      "raw_products_read": 52,
       "currency": "USD"
     },
     {
@@ -1182,6 +1182,12 @@
     },
     {
       "id": "55dd089aff6c8c51",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "c08cf81fa8e37aeb",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -2569,12 +2575,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "2c54659bc817ee57",
-      "name": "Nagi Cloud Ruins Chronicle Series 1/12 MJD Action Figure Blind Box",
-      "source": "https://www.kikagoods.com/products/nagi-cloud-ruins-chronicle-series-1-12-mjd-action-figure-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "bc333831508cf2dd",
       "name": "Day Zero Series Special 1/6 Action Figure BJD Blind Box",
       "source": "https://www.kikagoods.com/products/day-zero-series-special-1-6-action-figure-bjd-blind-box",
@@ -3199,6 +3199,12 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "c9a62b831ed46cec",
+      "name": "Boboco Night of Elegant Rites 500% Series Plush Blind Box",
+      "source": "https://www.kikagoods.com/products/boboco-night-of-elegant-rites-500-series-plush-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "4c01ed2899f44800",
       "name": "Akashic Records Series Special 1/6 Action Figure BJD Blind Box",
       "source": "https://www.kikagoods.com/products/akashic-records-series-special-1-6-action-figure-bjd-blind-box",
@@ -3382,12 +3388,6 @@
       "id": "fc99077aee7cb46f",
       "name": "Cat PAI Vibrant Life Series Blind Box",
       "source": "https://www.kikagoods.com/products/cat-pai-vibrant-life-series-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "0727abc72608c5c8",
-      "name": "Misya Idol's Band Series Blind Box",
-      "source": "https://www.kikagoods.com/products/misya-idols-band-series-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12950,27 +12950,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4897,
-  "after_products": 4868,
+  "before_products": 4900,
+  "after_products": 4871,
   "stats": {
-    "products": 4866,
+    "products": 4869,
     "brands": 812,
-    "squishy": 539,
-    "with_images": 4866,
+    "squishy": 541,
+    "with_images": 4869,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4855,
+    "with_source_prices": 4858,
     "image_research_queue": 0,
     "with_trend_signals": 3,
     "with_specifications": 2625,
     "with_dimensions": 1402,
-    "with_variant_options": 4523,
-    "source_linked_images": 4530,
+    "with_variant_options": 4526,
+    "source_linked_images": 4533,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4050
+    "with_shop_descriptions": 4052
   },
   "checklist": [
     {
