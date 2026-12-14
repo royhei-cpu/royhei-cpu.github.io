@@ -1,5 +1,48 @@
 [
   {
+    "id": "monday-home-care-2026-12-14",
+    "title": "Monday review confirms eight Target-carried brands",
+    "type": "Monday assortment and Target overlap review",
+    "date": "2026-12-14",
+    "firstObserved": "2026-12-14",
+    "checked": "2026-12-14",
+    "eventDate": null,
+    "dateLabel": "Retailer and Insights sources checked 14 December",
+    "summary": "Reviewed 20 retailer source scopes and all seven Insights areas. Confirmed brands explain 55 additional exclusions. Added no products. All original record IDs and photos are preserved. Retailer and Target assortment pagination remain partial.",
+    "sources": [
+      {
+        "label": "Monday assortment and category coverage",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/monday-assortment-review-2026-12-14.json"
+      },
+      {
+        "label": "Target overlap audit",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-12-14.json"
+      },
+      {
+        "label": "Seven-area Insights evidence",
+        "url": "https://royhei-cpu.github.io/home-care/trend-review.json"
+      }
+    ]
+  },
+  {
+    "id": "shop-vac-pet-grooming-cordless-announcement-2026-12-10",
+    "title": "Shop-Vac spotlights cordless pet grooming vacuum",
+    "type": "Official announcement — adjacent pet care",
+    "date": "2026-12-14",
+    "firstObserved": "2026-12-14",
+    "checked": "2026-12-14",
+    "eventDate": "2026-12-10",
+    "publicationDate": "2026-12-10",
+    "dateLabel": "Manufacturer announcement 10 December · checked 14 December",
+    "summary": "Shop-Vac highlights a cordless brush that collects loose fur into a 130 mL cup. The release also describes a five-gallon wall-mounted wet/dry vacuum with nozzle controls matching previously reported features. The manufacturer names its Amazon Store; exact new ASINs, offers, dates and Target overlap remain unresolved. The next check is exact model identity, fur capture and noise around pets.",
+    "sources": [
+      {
+        "label": "Shop-Vac’s December 10 announcement",
+        "url": "https://www.prnewswire.com/news-releases/shop-vac-introduces-bluetooth-wall-mounted-and-pet-grooming-vacuums-for-holiday-cleanup-302963188.html"
+      }
+    ]
+  },
+  {
     "id": "target-plus-elite-and-chore-boy-2026-12-13",
     "title": "Elite Mops and Brooms and Chore Boy excluded after Target Plus confirmation",
     "type": "Target overlap correction",

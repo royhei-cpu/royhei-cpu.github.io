@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-13",
+  "checkedAt": "2026-12-14",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
-  "coverage": "Partial Target.com and Target Plus review. Added two confirmed Target Plus brand identities, affecting 18 visible Ace Hardware records. The outstanding brand/title queue and exact listing checks remain partial.",
+  "coverage": "Partial Target.com and Target Plus review. Eight carried brands exclude 55 visible listings. Brand/title and pagination checks remain open.",
   "brands": [
     {
       "brand": "Mrs. Meyer's Clean Day",
@@ -1465,6 +1465,66 @@
       "sourceUrl": "https://www.target.com/p/-/A-1005904122",
       "checkedAt": "2026-12-13",
       "evidence": "Exact Target Plus page TCIN 1005904122 identifies Chore Boy Heavy Duty Copper Scrubber 2 pk, retailer-listed UPC 811435002152, and seller Everyday Goods. Target also shows brand identity on its Chore Boy brand page. This is brand-wide evidence. An Ace UPC match was not established from its primary page."
+    },
+    {
+      "brand": "Iron OUT",
+      "aliases": [
+        "IronOut"
+      ],
+      "evidence": "Target Plus lists 4.75 lb powder from Versure. Walmart's six-pack has verified brand identity, with a different offer quantity.",
+      "sourceUrl": "https://www.target.com/p/-/A-1006998275",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "brand": "Vanity Fair",
+      "aliases": [],
+      "evidence": "Target's Entertain 3-Ply 40ct napkins confirm the documented disposable-tabletop brand.",
+      "sourceUrl": "https://www.target.com/p/-/A-50614369",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "brand": "Mean Green",
+      "aliases": [],
+      "evidence": "Exact Target 28.6 fl oz refillable glass cleaner confirms brand identity.",
+      "sourceUrl": "https://www.target.com/p/-/A-93212568",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "brand": "Clean Shower",
+      "aliases": [],
+      "evidence": "Exact Target 32 fl oz daily shower cleaner confirms the brand.",
+      "sourceUrl": "https://www.target.com/p/-/A-12856574",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "brand": "Endust",
+      "aliases": [],
+      "evidence": "Target's 10 oz duster confirms the brand across product forms.",
+      "sourceUrl": "https://www.target.com/p/-/A-13660013",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "brand": "Dreame",
+      "aliases": [],
+      "evidence": "Target's D30 Ultra T confirms the floor-care brand. Costco models and packs are not assumed identical.",
+      "sourceUrl": "https://www.target.com/p/-/A-1011658916",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "brand": "Spic and Span",
+      "aliases": [
+        "Spic & Span"
+      ],
+      "evidence": "Target Plus lists a 1 gal three-unit carton from Everyday Goods; spelling and ampersand forms identify the same brand.",
+      "sourceUrl": "https://www.target.com/p/-/A-91575291",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "brand": "Household Essentials",
+      "aliases": [],
+      "evidence": "Target lists Household Essentials Cedar Fresh balls. Ace uses Household Essentials for its Cedar Fresh listings; incidental category wording is not brand evidence.",
+      "sourceUrl": "https://www.target.com/p/-/A-90481775",
+      "checkedAt": "2026-12-14"
     }
   ],
   "items": [
@@ -2491,5 +2551,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-13.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-14.json"
 }
