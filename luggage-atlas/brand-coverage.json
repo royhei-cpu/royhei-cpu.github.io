@@ -3,8 +3,8 @@
   "baselineBrands": 98,
   "addedBrands": 150,
   "totalBrands": 249,
-  "totalPricedOffers": 3353,
-  "totalPhotoReferences": 1552,
+  "totalPricedOffers": 3365,
+  "totalPhotoReferences": 1576,
   "newBrandIds": [
     "dta-nova",
     "briefing",
@@ -1915,13 +1915,13 @@
       "brand": "Samsonite",
       "source": "https://shop.samsonite.com/luggage-checked-luggage/paralux-medium-spinner/156525XXXX.html?dwvar_156525XXXX_color=1565251633",
       "checked": "2026-12-02",
-      "pricedOffers": 210,
-      "photoReferences": 175,
-      "interiorReferences": 5,
+      "pricedOffers": 218,
+      "photoReferences": 191,
+      "interiorReferences": 13,
       "factoryVerified": false,
       "launchDateVerified": false,
       "assortmentComplete": false,
-      "status": "Dated retailer/storefront observations; assortment partial. Exact variant and interior audits remain separate."
+      "status": "Selected Japan offers/specifications/photos added 14 December; broader assortment remains partial."
     },
     {
       "brandId": "santino",
@@ -2495,13 +2495,13 @@
       "brand": "Peak Design",
       "source": "https://www.peakdesign.com/products/roller-lite?Color=Black&Size=Regular",
       "checked": "2026-11-11",
-      "pricedOffers": 3,
-      "photoReferences": 4,
-      "interiorReferences": 1,
+      "pricedOffers": 7,
+      "photoReferences": 12,
+      "interiorReferences": 5,
       "factoryVerified": false,
       "launchDateVerified": false,
       "assortmentComplete": false,
-      "status": "Three Black sizes priced. Regular interior matched; Plus/Trunk interiors unresolved."
+      "status": "Selected Japan offers/specifications/photos added 14 December; broader assortment remains partial."
     },
     {
       "brandId": "american-dreamliner",
@@ -4105,5 +4105,5 @@
     "November 26: all 50 tracked retail channels attempted plus Home Depot; 30 channels gained priced listings. Listing-card photographs are not exact-offer audits. Category ranges, unpriced cards, blocked pages and unresolved brands were excluded; see retailer-coverage.json.",
     "November 27: ten exact-product observations added; worldwide coverage remains partial. Sand Stone full-open gallery image was excluded for a visible color mismatch. BAGSMART material statements conflict. Sam’s Club set dimensions are not assigned to individual components without evidence."
   ],
-  "countRefreshed": "2026-12-05"
+  "countRefreshed": "2026-12-14"
 }
