@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review. Eight carried brands exclude 55 visible listings. Brand/title and pagination checks remain open.",
   "brands": [
@@ -1525,6 +1525,62 @@
       "evidence": "Target lists Household Essentials Cedar Fresh balls. Ace uses Household Essentials for its Cedar Fresh listings; incidental category wording is not brand evidence.",
       "sourceUrl": "https://www.target.com/p/-/A-90481775",
       "checkedAt": "2026-12-14"
+    },
+    {
+      "brand": "KAF Home",
+      "aliases": [
+        "KAF-Home"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1013432148",
+      "checkedAt": "2026-12-15",
+      "evidence": "Target lists a KAF Home 10-piece cotton kitchen towel set. The Target pack does not identify the exact Ace variants."
+    },
+    {
+      "brand": "Behrens",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003521394",
+      "checkedAt": "2026-12-15",
+      "evidence": "Target lists a Behrens hot-dipped steel pail in the 2-quart size."
+    },
+    {
+      "brand": "Whink",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93287860",
+      "checkedAt": "2026-12-15",
+      "evidence": "Target lists Whink Unscented Liquid Toilet Bowl Rust Stain Remover, 32 fl oz. Walmart and Meijer titles include the brand although their brand fields are empty."
+    },
+    {
+      "brand": "Bowl Fresh",
+      "aliases": [
+        "Bowl-Fresh"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-91321413",
+      "checkedAt": "2026-12-15",
+      "evidence": "Target Plus seller Everyday Goods lists a 24-pack of 1.76 oz Bowl Fresh tablets. The rule does not treat a competitor single unit as the identical pack."
+    },
+    {
+      "brand": "Kay Dee",
+      "aliases": [
+        "Kay Dee Designs",
+        "Kay-Dee"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1004659140",
+      "checkedAt": "2026-12-15",
+      "evidence": "Target Plus seller Everyday Goods lists a Kay Dee flour sack towel case of six. Target also identifies the brand as Kay Dee Designs."
+    },
+    {
+      "brand": "Marshalltown",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1014681060",
+      "checkedAt": "2026-12-15",
+      "evidence": "Target lists a QLT carbide scoring cutter under the Marshalltown brand. Bare QLT and lookalike tools do not trigger the rule."
+    },
+    {
+      "brand": "Camco",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-90749066",
+      "checkedAt": "2026-12-15",
+      "evidence": "Target lists branded Camco TastePURE cleaning product. The Amazon record has Camco at the start of its listing title."
     }
   ],
   "items": [
@@ -2551,5 +2607,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-14.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-15.json"
 }

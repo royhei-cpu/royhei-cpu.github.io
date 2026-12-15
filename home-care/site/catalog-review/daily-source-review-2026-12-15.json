@@ -1,0 +1,245 @@
+{
+  "checkedAt": "2026-12-15",
+  "scope": "Daily public entry-source and material-change check. All 20 tracked retailers were attempted. Category and item pagination remained partial.",
+  "canonicalCount": 10283,
+  "verifiedAdditions": 1,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 1,
+  "coverageComplete": false,
+  "sources": [
+    {
+      "retailer": "Ace Hardware",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Cleaning category entry reopened. Item, variant, and pagination checks remain partial.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Albertsons",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.albertsons.com/shop/mf/aisles/paper-cleaning-home?loc=33"
+      ],
+      "pagination": "Unavailable or limited in public response",
+      "note": "Paper, cleaning and home route returned unsupported-browser notice; location-specific products unavailable.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.aboutamazon.com/stores-amazon-shopping-news",
+        "https://www.amazon.com/dp/B0H69KGR4Y"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Retailer newsroom reopened. Exact Amazon ASIN B0H69KGR4Y was not retrievable. Current US offer data unresolved.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.bjs.com/category/household-essentials/cleaning-and-household-goods"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Household and cleaning category reopened. Club-specific offers remain partial.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "CVS",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.cvs.com/shop/household/cleaning-supplies"
+      ],
+      "pagination": "Unavailable or limited in public response",
+      "note": "Cleaning supplies route unavailable in public retriever. Inventory and pagination unresolved.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Costco",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.costco.com/opt/home-cleaning-essentials"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Home cleaning route reopened. Existing member promotion rechecked. Warehouse and SameDay vary by location.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.dollargeneral.com/c/household-essentials/cleaning-supplies"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Cleaning supplies route reopened. Item variants and locations unreconciled.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.dollartree.com/"
+      ],
+      "pagination": "Unavailable or limited in public response",
+      "note": "Retailer entry opened without substantive product or category evidence.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.heb.com/category/shop/everyday-essentials/2863/490018"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Everyday essentials reopened. Exact local packs and item pages remain partial.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Cleaning grid reopened. Store-specific pages and variants remain partial.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Kroger",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.kroger.com/pl/cleaning-and-household/26"
+      ],
+      "pagination": "Unavailable or limited in public response",
+      "note": "Category returned a limited rendering. Location-specific items and pagination unresolved.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.lowes.com/pl/cleaning-supplies/all/4294599040-1501564859"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Cleaning supplies route reopened. Store availability and variants partial.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Meijer",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.meijer.com/shopping/departments/household-essentials/cleaners"
+      ],
+      "pagination": "Unavailable or limited in public response",
+      "note": "Cleaners route returned a loading shell. Exact store offers and pagination unresolved.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Publix",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.publix.com/c/cleaning/ca9497ce-0bbd-43a5-b086-aafc26b22b50"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Cleaning category entry reopened. Store assortment remains partial.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Quince",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "One exact US dryer-ball page reopened from cached content. Current checkout and remaining products unverified.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Safeway",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home?loc=3127"
+      ],
+      "pagination": "Unavailable or limited in public response",
+      "note": "Paper, cleaning and home route returned unsupported-browser notice; location-specific products unavailable.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Janitorial category reopened. Club-specific packs remain partial.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://shop.tiktok.com/us/k/house-cleaning-supplies",
+        "https://shop.tiktok.com/us/pdp/soap-dispensing-dish-brush-with-refillable-handle-gray/1732804155388302304"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "House cleaning category and exact dishwashing page checked. Cached Gray item and exact photo matched. Full pagination and checkout remain unverified.",
+      "verifiedAdditions": 1,
+      "exactNewProductPages": 1
+    },
+    {
+      "retailer": "Walgreens",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.walgreens.com/store/store/category/productlist.jsp?N=20003487&Ns=Start_Date&Nso=1"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Household category entry reopened; local features and variants remain partial.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    },
+    {
+      "retailer": "Walmart",
+      "checkedAt": "2026-12-15",
+      "routes": [
+        "https://www.walmart.com/shop/household-essentials/new-arrivals"
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Household new arrivals reopened from indexed content. Other categories, exact item pages and current locations remain partial.",
+      "verifiedAdditions": 0,
+      "exactNewProductPages": 0
+    }
+  ],
+  "retainedNews": [
+    {
+      "topic": "FEBU enzyme laundry booster beta",
+      "status": "Brand waitlist/early signal",
+      "firstObserved": "2026-12-15",
+      "eventDate": null,
+      "source": "https://tryfebu.com/products/oxygen-free-enzyme-laundry-booster"
+    }
+  ],
+  "targetOverlapAudit": "catalog-review/target-overlap-audit-2026-12-15.json",
+  "mondayAssortmentReview": "catalog-review/monday-assortment-review-2026-12-14.json",
+  "limitations": "The TikTok product page is cached. Checkout price, purchase signals, stock and first listing dates are unverified. Walmart, Costco, Quince and Amazon were attempted. No distinct new availability, pack or price event was substantiated from those routes."
+}
