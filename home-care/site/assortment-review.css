@@ -1,0 +1,39 @@
+.hc-review { margin-top: 18px; padding-top: 18px; border-top: 1px solid #dbe1d8; }
+.hc-review-fields { display: flex; align-items: end; gap: 14px; flex-wrap: wrap; }
+.hc-review-fields label { flex: 1 1 220px; min-width: 0; font: 600 14px/1.4 Arial, sans-serif; color: #254333; }
+.hc-review-fields select, .hc-review-fields button, .hc-review-actions button, #hc-alerts, .hc-home-alert {
+  box-sizing: border-box; max-width: 100%; min-height: 42px; font: 600 14px/1.35 Arial, sans-serif;
+  padding: 10px 14px; background: white; border: 1px solid #b6c4b8; border-radius: 9px; color: #214837; cursor: pointer;
+}
+.hc-review-fields select { width: 100%; display: block; margin-top: 5px; font-weight: 400; }
+.hc-review-fields button[aria-expanded=true], #hc-alerts, .hc-home-alert { color: white; background: #214837; }
+.hc-home-alert { margin: 12px 0; }
+#hc-alerts { margin-top: 12px; }
+#hc-watch-list { padding: 12px 0; }
+#hc-watch-list > div { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,215px),1fr)); gap: 8px; }
+#hc-watch-list label { display: flex; gap: 8px; align-items: center; min-height: 32px; font-size: 14px; cursor: pointer; }
+#hc-watch-list input { width: 18px; height: 18px; min-height: 0; margin: 0; accent-color: #214837; }
+#hc-focus-note { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; color: #495f51; line-height: 1.45; }
+#hc-focus-note > p, #hc-focus-note > small { flex-basis: 100%; margin: 0; }
+#hc-focus-note .hc-theme { flex: 1 1 245px; background: #f5f5ed; padding: 16px; border-radius: 12px; font-size: 14px; }
+#hc-focus-note .hc-theme p { color: #334538; margin: 6px 0 10px; }
+.hc-theme a { color: #773429; font-size: 13px; text-decoration: underline; }
+.hc-review-actions { display: flex; align-items: center; gap: 8px; margin: 12px 0; padding: 10px 14px; color: #254333; background: #f3f5ec; border-radius: 12px; font-size: 14px; }
+.hc-review-actions.has-picks { position: sticky; top: 5px; z-index: 12; background: #214837; color: white; box-shadow: 0 3px 12px #233a2926; }
+#hc-selection-count { margin-right: auto; font-weight: 600; }
+.hc-review-actions button { min-height: 36px; padding: 8px 12px; }
+.hc-review-actions button:disabled { opacity: .65; cursor: default; }
+.hc-review-actions.has-picks #hc-page-seen { color: #fff; background: transparent; border-color: #91a89a; }
+#product-grid .hc-seen { width: fit-content; background: transparent; font: 500 13px/1.4 Arial,sans-serif; color: #28513b; padding: 8px 0; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+#product-grid .hc-theme-name { color: #235139; font-weight: 600; font-size: 13px; margin: 0 0 6px; }
+.hc-review [hidden], .hc-review-actions [hidden], .hc-home-alert[hidden] { display: none !important; }
+.hc-review :focus-visible, .hc-review-actions :focus-visible, .hc-seen:focus-visible { outline: 3px solid #ba633a; outline-offset: 3px; }
+@media(max-width: 700px) {
+  .hc-review-actions { display: grid; grid-template-columns: 1fr 1fr; padding: 9px; gap: 6px; }
+  #hc-page-seen { grid-row: 1; grid-column: 2; }
+  .hc-review-actions button { font-size: 13px; padding: 7px 5px; }
+  .hc-review-fields label, .hc-review-fields button { flex-basis: 100%; }
+  .hc-review-fields { gap: 10px; }
+  #category-directory { padding: 16px; }
+  .hc-review-fields select { font-size: 16px; }
+}

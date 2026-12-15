@@ -17,7 +17,7 @@ export function addHomecareUpgrade(html,siteDir){
   const opp=inside.match(/<button\b[^>]*id="nav-opportunities"[\s\S]*?<\/button>/)?.[0];assert.ok(opp,'Opportunity navigation anchor changed');
   return open.replace('>',' hidden aria-hidden="true">')+inside.replace(opp,'')+'<button id="nav-global" type="button" aria-pressed="false">Global retailers & items</button>'+opp+close+'<p id="hc-location" class="hc-breadcrumb" hidden><a href="/home-care/" data-homecare-view="home">Home</a> / <span></span></p>'+homeStart()+'<noscript><style>body[data-homecare-view=home] #catalog-view{display:block!important}</style><p>Enable JavaScript for all filters and comparisons. A product preview is available below.</p></noscript>';
  });
- const intro='<p class="hc-context-intro" id="homecare-latest">Browse U.S. products by category and retailer. Use <a href="/home-care/?view=global#homecare-workspace" data-homecare-view="global">Global retailers &amp; items</a> for other countries. Select products to compare, or export your shortlist to Excel.</p>';
+ const intro='<p class="hc-context-intro" id="homecare-latest">Browse U.S. products by category and retailer. Use <a href="/home-care/?view=global#homecare-workspace" data-homecare-view="global">Global retailers &amp; items</a> for other countries. Select products to compare them side by side or export them with photos in Excel.</p>';
  html=html.replace('<section id="catalog-view">','<section id="catalog-view">'+intro);
  // Keep foreign source currencies explicit in the original selected-only export.
  const exportFields = 'const fields=[';

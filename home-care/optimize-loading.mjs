@@ -88,7 +88,7 @@ html=html.replace('</head>','<link rel="stylesheet" href="/home-care/weekly-dash
 const counts=Object.fromEntries([...new Set(items.map(d=>d.retailer))].map(r=>[r,items.filter(d=>d.retailer===r).length]));
 html=html.replace('U.S. HOME CARE · 27 OCTOBER 2026','U.S. HOME CARE · UPDATED '+checkedAt);
 html=html.replace(/6,265 items/g,items.length.toLocaleString('en-US')+' records');
-html=html.replace(/(<script[^>]*id="weekly-data"[^>]*>)([\s\S]*?)(<\/script>)/,(_,a,j,b)=>{const w=JSON.parse(j);w.checkedAt=checkedAt;w.newItemIds=additions.filter(d=>d.datePosted>=since&&d.datePosted<=checkedAt).map(d=>d.id);return a+JSON.stringify(w)+b});
+html=html.replace(/(<script[^>]*id="weekly-data"[^>]*>)([\s\S]*?)(<\/script>)/,(_,a,j,b)=>{const w=JSON.parse(j);w.checkedAt=checkedAt;w.recordedToday=items.filter(d=>d.datePosted===checkedAt).map(d=>d.id);w.newItemIds=additions.filter(d=>d.datePosted>=since&&d.datePosted<=checkedAt).map(d=>d.id);return a+JSON.stringify(w)+b});
 html=html.replace('Checked 27 October 2026.',"Checked '+esc(d.checkedDate||'2026-10-27')+'.");
 html=html.replace('const COVERAGE=', 'const COVERAGE=');
 const covStart=html.indexOf('const COVERAGE=')+15,covEnd=html.indexOf(';\n',covStart);
@@ -107,7 +107,25 @@ html=html.replace(".map(d=>d.category));$('category')",".flatMap(d=>[d.category,
 assert.ok(html.includes('esc(d.categoryLabel)'));
 html=html.replaceAll('esc(d.categoryLabel)', "esc(d.categoryLabel+(d.secondaryCategories?.length?' · Also: '+d.secondaryCategories.join(', '):''))");
 html=html.replace("esc(d.photoVerification)", "esc(d.photoVerification)+(d.categoryEvidenceNote?'<br>Category evidence checked '+esc(d.coverageVerifiedDate)+': '+esc(d.categoryEvidenceNote)+' '+link(d.categoryEvidenceSource,'Category source'):'')");
+// Keep the native sort, retailer filters, paging and selection. Review filters apply
+// before sorting and pagination, including sales ranking. Saved items always show the complete shortlist.
+const filterAnchor=" return rows.sort((a,b)=>";
+assert.ok(html.includes(filterAnchor), 'Review filter integration changed');
+html=html.replace(filterAnchor, " if(window.HCReview&&!savedOnly)rows=rows.filter(window.HCReview.accepts);\n"+filterAnchor);
+html=html.replace("badge.textContent='New this week'", "badge.textContent='Added to catalog this week'");
+html=html.replace("textContent='Export selected CSV'", "textContent='Export Excel or CSV'");
+html=html.replace('Weekly review: Mondays, Shenzhen time · New additions highlighted above',
+  'Weekly assortment review on Mondays, Shenzhen time. Weekly badges use the date we added the item.');
+html=html.replace('Retailer listing dates only; unverified dates appear last in date order.',
+  'Retailer dates show when the retailer first offered an item. Older products can be added this week. Open Details for the catalog date and any launch evidence.');
+html=html.replace("d.evidenceLevel==='Individual item link'?' · availability varies':' · current offer unverified'",
+  "d.evidenceLevel==='Individual item link'?' · check local availability':' · current offer unverified'");
 html=addSalesRanking(html);
+const drawAnchor='window.HomeCareSalesRanking.afterDraw(rows,shown);';
+assert.ok(html.includes(drawAnchor),'Review rendering integration changed');
+html=html.replace(drawAnchor,drawAnchor+'\n window.HCReview?.render(shown);');
+html=html.replace('</head>','<link rel="stylesheet" href="/home-care/assortment-review.css">\n</head>');
+html=html.replace('</body>','<script src="/home-care/review-model.js"></script>\n<script src="/home-care/assortment-review.js"></script>\n</body>');
 assert.equal(html.split("const fields=['salesRankInView'").length-1,1,'Target CSV integration changed');
 html=html.replace("const fields=['salesRankInView'", "const fields=['targetInspirationRole','targetInspirationIdeas','targetFeatureToLearn','targetProposedConcept','targetValidationSteps','targetInspirationSources','salesRankInView'");
 html=html.replace("const headers={salesRankInView:","const headers={targetInspirationRole:'Target inspiration role',targetInspirationIdeas:'Target inspiration ideas',targetFeatureToLearn:'Target baseline or feature to learn',targetProposedConcept:'Proposed Target concept (hypothesis)',targetValidationSteps:'Target validation questions',targetInspirationSources:'Target inspiration source links',salesRankInView:");
@@ -121,7 +139,7 @@ html=html.replace('</head>','<script>window.HCTrendReview='+JSON.stringify(trend
 html=html.replace('<script src="/home-care/opportunities.js"></script>','<script src="/home-care/opportunity-model.js"></script>\n<script src="/home-care/opportunities.js"></script>');
 html=html.replace('</head>','<link rel="stylesheet" href="/home-care/merchant-analytics.css">\n<link rel="stylesheet" href="/home-care/product-compare.css">\n<link rel="stylesheet" href="/home-care/target-inspiration.css">\n</head>');
 html=html.replace('</body>','<script src="/home-care/merchant-analytics-model.js"></script>\n<script src="/home-care/merchant-analytics.js"></script>\n<script src="/home-care/target-inspiration-data.js"></script>\n<script src="/home-care/target-inspiration.js"></script>\n<script src="/home-care/product-compare.js"></script>\n<script>window.HCMerchantAnalytics.mount(ITEMS);window.HCTargetInspiration.mount({items:ITEMS,byId,cached,picks,redraw:draw});window.HCProductCompare.mount({items:ITEMS,byId,cached,picks,redraw:draw,onShow:()=>{showCatalogView(false);document.getElementById("executive-view").hidden=true;document.getElementById("nav-opportunities").setAttribute("aria-pressed","false");},onBrowse:()=>showCatalogView(true)});</script>\n</body>');
-for(const asset of ['trend-review.js','weekly-dashboard.js','weekly-dashboard.css','opportunities.js','opportunities.css','opportunity-model.js','merchant-analytics-model.js','merchant-analytics.js','merchant-analytics.css','product-compare.js','product-compare.css','target-inspiration-data.js','target-inspiration.js','target-inspiration.css','sales-ranking-model.js','sales-ranking.js','sales-ranking.css']){const source=path.join(path.dirname(file),asset);if(fs.existsSync(source)){const version=crypto.createHash('sha256').update(fs.readFileSync(source)).digest('hex').slice(0,12);html=html.replaceAll('/home-care/'+asset,'/home-care/'+asset+'?v='+version)}}
+for(const asset of ['review-model.js','assortment-review.js','assortment-review.css','trend-review.js','weekly-dashboard.js','weekly-dashboard.css','opportunities.js','opportunities.css','opportunity-model.js','merchant-analytics-model.js','merchant-analytics.js','merchant-analytics.css','product-compare.js','product-compare.css','target-inspiration-data.js','target-inspiration.js','target-inspiration.css','sales-ranking-model.js','sales-ranking.js','sales-ranking.css']){const source=path.join(path.dirname(file),asset);if(fs.existsSync(source)){const version=crypto.createHash('sha256').update(fs.readFileSync(source)).digest('hex').slice(0,12);html=html.replaceAll('/home-care/'+asset,'/home-care/'+asset+'?v='+version)}}
 html=html.replace("const fields=['", "const fields=['secondaryCategories','coverageBrand','coverageSize','coverageVerifiedDate','categoryEvidenceSource','categoryEvidenceNote','observedPrice','observedPriceSource','observedPriceNote','priceObservedDate','size','");
 html=html.replace("const headers={", "const headers={secondaryCategories:'Also listed in',coverageBrand:'Verified brand',coverageSize:'Verified size',coverageVerifiedDate:'Coverage verification date',categoryEvidenceSource:'Category evidence URL',categoryEvidenceNote:'Category evidence note',observedPrice:'Observed USD price',observedPriceSource:'Observed price source',observedPriceNote:'Observed price limitations',priceObservedDate:'Price evidence retrieved date',size:'Size / pack',");
 html=addFactoryInterface(html);

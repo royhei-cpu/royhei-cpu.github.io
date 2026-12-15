@@ -62,14 +62,14 @@
     const items = all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
     const exportable = all.filter(entry => entry.item).length;
     const missing = all.length - exportable;
-    const heading = '<div class="hc-compare-heading"><div><p class="hc-compare-eyebrow">SELECTED PRODUCTS</p><h2 id="compare-title" tabindex="-1">Compare side by side</h2><p class="hc-compare-summary" aria-live="polite">' + all.length.toLocaleString() + ' selected' + (all.length > PAGE_SIZE ? ' · showing ' + ((page - 1) * PAGE_SIZE + 1) + '–' + Math.min(page * PAGE_SIZE, all.length) : '') + '. ' + (exportable ? 'CSV export includes all ' + exportable.toLocaleString() + ' available selected products.' : 'Select products to compare and export.') + '</p></div><div class="hc-compare-actions"><button type="button" data-compare-action="browse">Browse more products</button><button type="button" data-compare-action="export" class="hc-compare-primary"' + (exportable ? '' : ' disabled') + '>Export selected CSV' + (exportable ? ' (' + exportable.toLocaleString() + ')' : '') + '</button></div></div>';
-    const exportNote = '<p class="hc-compare-export-note">Photos are shown here. CSV includes photo URLs and product/source links; the CSV format cannot embed image files.</p>';
+    const heading = '<div class="hc-compare-heading"><div><p class="hc-compare-eyebrow">SELECTED PRODUCTS</p><h2 id="compare-title" tabindex="-1">Compare side by side</h2><p class="hc-compare-summary" aria-live="polite">' + all.length.toLocaleString() + ' selected' + (all.length > PAGE_SIZE ? ' · showing ' + ((page - 1) * PAGE_SIZE + 1) + '–' + Math.min(page * PAGE_SIZE, all.length) : '') + '. ' + (exportable ? 'Excel and CSV include all ' + exportable.toLocaleString() + ' available selected products.' : 'Select products to compare and export.') + '</p></div><div class="hc-compare-actions"><button type="button" data-compare-action="browse">Browse more products</button><button type="button" data-compare-action="export" class="hc-compare-primary"' + (exportable ? '' : ' disabled') + '>Export Excel or CSV' + (exportable ? ' (' + exportable.toLocaleString() + ')' : '') + '</button></div></div>';
+    const exportNote = '<p class="hc-compare-export-note">Excel embeds available item photos. Both formats include product and photo links.</p>';
     if (!all.length) {
       panel.innerHTML = heading + '<div class="hc-compare-empty"><h3>Choose products to compare</h3><p>Use <b>Select</b> on product cards in Browse competitors, Sales analysis or Opportunities. Your selections stay together when you change views or filters.</p><button type="button" data-compare-action="browse">Browse competitors</button></div>' + exportNote;
       return;
     }
     const singleNote = all.length === 1 ? '<p class="hc-compare-notice">One product selected. Select one more to compare them side by side.</p>' : '';
-    const missingNote = missing ? '<p class="hc-compare-notice">' + missing + ' saved selection' + (missing === 1 ? ' is' : 's are') + ' unavailable in this catalogue version. They stay selected until you remove them and are not included in CSV.</p>' : '';
+    const missingNote = missing ? '<p class="hc-compare-notice">' + missing + ' saved selection' + (missing === 1 ? ' is' : 's are') + ' unavailable in this catalogue version. They stay selected until you remove them and are excluded from exports.</p>' : '';
     const headers = items.map(({id, item}) => {
       const photo = photoFor(item);
       return '<th scope="col"><div class="hc-compare-product">' + (photo ? '<a href="' + esc(photo) + '" target="_blank" rel="noopener noreferrer" class="hc-compare-photo"><img loading="lazy" decoding="async" src="' + esc(photo) + '" alt="' + esc(item.name) + '"></a>' : '<div class="hc-compare-photo hc-compare-no-photo">Photo not available</div>') + '<span class="hc-compare-retailer">' + esc(item?.retailer || 'Saved selection') + '</span><h3>' + esc(item?.name || id) + '</h3><button type="button" data-compare-remove="' + esc(id) + '" aria-label="Remove ' + esc(item?.name || id) + ' from selection">Remove</button></div></th>';
@@ -87,6 +87,11 @@
         return metric ? esc(metric.groupLabel) + (!metric.eligible ? '<small>Not ranked: ' + esc(metric.reason) + '</small>' : '') : '<span class="hc-compare-muted">Not available</span>';
       }),
       makeRow('Source checked', items, d => esc(dateLabel(d.checkedDate)) + '<small>General source review; not a refreshed price or sales observation.</small>'),
+      makeRow('Catalog date', items, d => esc(dateLabel(d.datePosted)) + (d.datePosted ? '<small>' + (/^Baseline/i.test(d.catalogDateBasis || '') ? 'Import baseline. Original addition unknown.' : 'Added to this catalog.') + '</small>' : '')),
+      makeRow('Product launch', items, d => {
+        const launch = window.HCReview?.launch(d);
+        return launch ? esc(launch.date) + '<small>' + linked(launch.source, 'Launch evidence') + '</small>' : 'Not verified';
+      }),
       makeRow('Retailer first available', items, d => d.retailerListedDate ? esc(dateLabel(d.retailerListedDate)) + '<small>' + linked(d.retailerDateSource, 'Date evidence') + '</small>' : '<span class="hc-compare-muted">Not verified</span>'),
       makeRow('Product link', items, d => linked(itemUrl(d), 'Open product / reference')),
       makeRow('Sales evidence', items, d => linked(metricFor(d)?.sourceUrl || d.metricSource, 'Open sales source')),

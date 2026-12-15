@@ -1,7 +1,7 @@
 {
   "checkedAt": "2026-12-15",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
-  "coverage": "Partial Target.com and Target Plus review. Seven carried brands confirmed on 15 December affect 35 listings across five retailers. The remaining brand, title and pagination checks are still open.",
+  "coverage": "Partial Target.com and Target Plus review. The 15 December follow-up confirmed six more brands across 21 U.S. listings. Many brand, title and item checks remain open.",
   "brands": [
     {
       "brand": "Mrs. Meyer's Clean Day",
@@ -1581,6 +1581,62 @@
       "sourceUrl": "https://www.target.com/p/-/A-90749066",
       "checkedAt": "2026-12-15",
       "evidence": "Target lists branded Camco TastePURE cleaning product. The Amazon record has Camco at the start of its listing title."
+    },
+    {
+      "brand": "9 Elements",
+      "aliases": [
+        "9Elements",
+        "Nine Elements"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-84130807",
+      "evidence": "Target lists 9 Elements Eucalyptus laundry detergent, 92 fl oz. This establishes the brand across categories. Walmart item 719159398 is the 18 oz eucalyptus all-purpose cleaner. Its current availability and an exact Target spray match remain unverified.",
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "brand": "Matter",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-81620439",
+      "evidence": "Target lists Matter 50-count compostable sandwich bags. Target also lists 25-count 3-gallon liners under TCIN 84594689. The Meijer liner is a 20-count pack. Ingredients Matter is a distinct name.",
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "brand": "Color Scents",
+      "aliases": [
+        "ColorScents"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1002649363",
+      "evidence": "Target lists Color Scents 8-gallon vanilla twist-tie bags in a case of eight 45-count packs. The Ace references include different quantities and scents.",
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "brand": "Plasticplace",
+      "aliases": [
+        "Plastic Place"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-88872938",
+      "evidence": "Target Plus seller Plasticplace lists Code Q bags. Code letters and bin compatibility alone do not identify the manufacturer. Three TikTok titles carry the explicit Plasticplace brand after the item description.",
+      "checkedAt": "2026-12-15",
+      "matchingRecordIds": [
+        "HC-43e5bda869d9",
+        "HC-85347dcc9a87",
+        "HC-efd32bd9772f"
+      ]
+    },
+    {
+      "brand": "Unique Bargains",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1001788192",
+      "evidence": "Target Plus lists Unique Bargains resealable foil pouches sold by Unique Bargains. The page showed out of stock. The Walmart sponge is a separate item from this brand.",
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "brand": "Lola",
+      "aliases": [
+        "Lola Products"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1004779685",
+      "evidence": "Target lists a LOLA dish brush wand kit with seven heads sold by Lola Products. The rule covers this brand’s cleaning tools across the directory.",
+      "checkedAt": "2026-12-15"
     }
   ],
   "items": [
@@ -2607,5 +2663,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-15.json"
+  "lastAudit": "catalog-review/target-overlap-follow-up-2026-12-15.json"
 }

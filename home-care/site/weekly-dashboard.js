@@ -12,7 +12,7 @@ const directory=document.createElement('section');
 directory.id='category-directory';
 directory.setAttribute('aria-label','Browse categories');
 const cats=[...new Set(ITEMS.filter(d=>d.merchantScope==='Home Care').map(d=>d.categoryLabel))].sort();
-directory.innerHTML='<h2>Browse categories</h2><p>Choose a competitor below, then narrow the results by category.</p><div class="category-links">'+[...new Set(['All Home Care',...cats,'Cleaning Appliances'])].map(c=>`<button type="button" data-category-jump="${esc(c)}" aria-pressed="false">${esc(c)}${c==='Cleaning Appliances'?' · Home / adjacent':''}</button>`).join('')+'</div>';
+directory.innerHTML='<h2>Browse categories</h2><p>Choose a category, then narrow the results by retailer or product focus.</p><div class="category-links">'+[...new Set(['All Home Care',...cats,'Cleaning Appliances'])].map(c=>`<button type="button" data-category-jump="${esc(c)}" aria-pressed="false">${esc(c)}${c==='Cleaning Appliances'?' · Home / adjacent':''}</button>`).join('')+'</div>';
 section.after(directory);
 
 const historicalCoverage=document.getElementById('coverage');
@@ -32,7 +32,7 @@ directory.addEventListener('click',event=>{
 
 function sync(){
   const selected=$('category').value==='all'?'All Home Care':$('category').value;
-  for(const b of directory.querySelectorAll('button')){
+  for(const b of directory.querySelectorAll('[data-category-jump]')){
     b.setAttribute('aria-pressed',String(b.dataset.categoryJump===selected&&($('scope').value==='Home Care'||b.dataset.categoryJump==='Cleaning Appliances')));
   }
 }

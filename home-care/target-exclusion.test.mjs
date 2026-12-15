@@ -168,8 +168,10 @@ test('30 November queue continuation applies three confirmed brands across every
 test('fresh trend review UI renders its date and change summary from the current payload',()=>{
  const review=JSON.parse(fs.readFileSync('home-care/site/trend-review.json'));
  const ui=fs.readFileSync('home-care/site/trend-review.js','utf8');
- assert.equal(review.reviewedAt,'2026-11-30');
- assert.match(review.whatChanged,/seven standing areas/i);
+ assert.match(review.reviewedAt,/^\d{4}-\d{2}-\d{2}$/);
+ assert.ok(review.reviewedAt>='2026-11-30');
+ assert.equal(review.areas.length,7);
+ assert.ok(review.whatChanged.trim().length);
  assert.match(ui,/d\.reviewedAt/);
  assert.match(ui,/d\.whatChanged/);
  assert.doesNotMatch(ui,/25 November 2026/);
@@ -287,7 +289,23 @@ test('5 December queue continuation excludes Garden Works across discovery, sele
  assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
  assert.equal(filter.isEligible({retailer:'Walmart',brand:"Mrs. Meyer's",name:'Clean Day soap'}),false);
  assert.equal(filter.isEligible({retailer:'Ace Hardware',brand:'Simple Green',name:'Cleaner'}),true);
- const html=addTargetExclusions('<head></head><script>const ITEMS='+JSON.stringify([{id:'garden-saved',brand:'Garden Works',name:'Angle weeder'},{id:'keep',brand:'Simple Green',name:'Cleaner'}])+';\\nconst COVERAGE={};const byId=new Map(ITEMS.map(d=>[d.id,d]));const picks=new Set(["garden-saved","keep"].filter(id=>byId.has(id)));window.result={canonical:CANONICAL_ITEMS.length,visible:ITEMS.length,selected:[...picks]};</script><div class="grid" id="product-grid">','home-care/site');
- const sandbox={window:{},localStorage:{getItem(){return '["garden-saved","keep"]'},setItem(){}},URL,document:{querySelectorAll(){return[]}}};vm.createContext(sandbox);vm.runInContext(html.match(/<script>([\\s\\S]*?)<\\/script>/)[1],sandbox);
+ const html=addTargetExclusions('<head></head><script>const ITEMS='+JSON.stringify([{id:'garden-saved',brand:'Garden Works',name:'Angle weeder'},{id:'keep',brand:'Simple Green',name:'Cleaner'}])+';\nconst COVERAGE={};const byId=new Map(ITEMS.map(d=>[d.id,d]));const picks=new Set(["garden-saved","keep"].filter(id=>byId.has(id)));window.result={canonical:CANONICAL_ITEMS.length,visible:ITEMS.length,selected:[...picks]};</script><div class="grid" id="product-grid">','home-care/site');
+ const sandbox={window:{},localStorage:{getItem(){return '["garden-saved","keep"]'},setItem(){}},URL,document:{querySelectorAll(){return[]}}};vm.createContext(sandbox);for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))vm.runInContext(m[1],sandbox);
  assert.deepEqual(JSON.parse(JSON.stringify(sandbox.window.result)),{canonical:2,visible:1,selected:['keep']});
+});
+
+test('15 December review keeps confirmed aliases and embedded brands out of every retailer',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-follow-up-2026-12-15.json'));
+ assert.equal(audit.requireClearance,false);
+ assert.equal(audit.retailers.length,20);
+ assert.equal(audit.visibleBefore-audit.visibleAfter,audit.affectedRecords.length);
+ assert.equal(audit.retailers.reduce((n,r)=>n+r.visibleAfter,0),audit.visibleAfter);
+ for(const {retailer} of audit.retailers){
+  for(const brand of ['9 Elements','9Elements','Nine Elements','Matter','ColorScents','Plastic Place','Unique Bargains','Lola Products','ACTIVE',"Mrs. Meyer's"])
+   assert.equal(filter.isEligible({retailer,brand,name:'Cleaner'}),false,retailer+' '+brand);
+  assert.equal(filter.isEligible({retailer,brand:'Ingredients Matter',name:'Ingredients Matter Laundry Soap'}),true);
+  assert.equal(filter.isEligible({retailer,brand:'Other',name:'Liner compatible with Plasticplace cans'}),true);
+ }
+ for(const id of ['HC-43e5bda869d9','HC-85347dcc9a87','HC-efd32bd9772f'])assert.equal(filter.isEligible({id}),false);
+ for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
 });
