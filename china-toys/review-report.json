@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "version": "20261030-evidence-1",
   "source_checks": [
     {
@@ -7,8 +7,8 @@
       "name": "KikaGoods",
       "url": "https://www.kikagoods.com",
       "status": "complete",
-      "checked": "2026-12-15",
-      "raw_products_read": 949,
+      "checked": "2026-12-16",
+      "raw_products_read": 952,
       "currency": "USD"
     },
     {
@@ -16,7 +16,7 @@
       "name": "TOP TOY international store",
       "url": "https://gotoptoy.com",
       "status": "complete",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 202,
       "currency": "USD"
     },
@@ -25,7 +25,7 @@
       "name": "52TOYS international store",
       "url": "https://hi52toys.com",
       "status": "complete",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 216,
       "currency": "USD"
     },
@@ -34,7 +34,7 @@
       "name": "Rolife international store",
       "url": "https://www.rolifeonline.com",
       "status": "unavailable",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -43,7 +43,7 @@
       "name": "TOYZEROPLUS",
       "url": "https://toyzeroplus.com",
       "status": "complete",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 334,
       "currency": "HKD"
     },
@@ -52,7 +52,7 @@
       "name": "Hello Molynk",
       "url": "https://www.molynk.shop",
       "status": "unavailable",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -61,7 +61,7 @@
       "name": "Finding Unicorn international store",
       "url": "https://www.findingunicorn.net",
       "status": "unavailable",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -70,7 +70,7 @@
       "name": "Kouhigh Toys",
       "url": "https://kouhightoys.com",
       "status": "complete",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 248,
       "currency": "USD"
     },
@@ -79,8 +79,8 @@
       "name": "ToyBeta",
       "url": "https://toybeta.com",
       "status": "complete",
-      "checked": "2026-12-15",
-      "raw_products_read": 1281,
+      "checked": "2026-12-16",
+      "raw_products_read": 1278,
       "currency": "USD"
     },
     {
@@ -88,8 +88,8 @@
       "name": "DidaPop",
       "url": "https://didapop.com",
       "status": "complete",
-      "checked": "2026-12-15",
-      "raw_products_read": 1933,
+      "checked": "2026-12-16",
+      "raw_products_read": 1936,
       "currency": "USD"
     },
     {
@@ -97,7 +97,7 @@
       "name": "Pawmiga World",
       "url": "https://pawmiga.myshopify.com",
       "status": "complete",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 127,
       "currency": "USD"
     },
@@ -106,7 +106,7 @@
       "name": "Iris Squishy",
       "url": "https://irissquishy.com",
       "status": "complete",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 114,
       "currency": "USD"
     },
@@ -115,7 +115,7 @@
       "name": "RonRon Squishy",
       "url": "https://ronronsquishy.com",
       "status": "complete",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 52,
       "currency": "USD"
     },
@@ -124,7 +124,7 @@
       "name": "ANTHILL shopNplay",
       "url": "https://anthillshop.com",
       "status": "complete",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 847,
       "currency": "USD"
     },
@@ -133,7 +133,7 @@
       "name": "JOTOYS international store",
       "url": "https://jotoys.store",
       "status": "complete",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 57,
       "currency": "USD"
     },
@@ -142,7 +142,7 @@
       "name": "Sonny Angel Japan official store",
       "url": "https://www.sonnyangelstore.com",
       "status": "complete",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "raw_products_read": 111,
       "currency": "JPY"
     }
@@ -858,6 +858,12 @@
     },
     {
       "id": "8c2d04f1d571f88a",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "cd6092b6a026208f",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -2233,6 +2239,24 @@
   ],
   "image_repairs": [
     {
+      "id": "900d7442fd744693",
+      "name": "Alexander The Fat Tiger Tiger Cub Diaries Series Blind Box",
+      "source": "https://www.kikagoods.com/products/alexander-the-fat-tiger-tiger-cub-diary-series-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "8480fb18aed991c3",
+      "name": "Forgotten City Series 1/8 Action Figure BJD Blind Box",
+      "source": "https://www.kikagoods.com/products/forgotten-city-series-1-8-action-figure-bjd-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "436ac50a7fc6eb47",
+      "name": "Momotale The Never-Ending Dream Series 1/8 Action Figure MJD Blind Box",
+      "source": "https://www.kikagoods.com/products/momotale-unending-dream-collection-series-1-8-action-figure-mjd-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "07b8c002bd301c48",
       "name": "Honkai Star Rail Chibi Stack Toy Vol.3 Blind Bag",
       "source": "https://www.kikagoods.com/products/honkai-star-rail-chibi-stack-toy-vol-3-blind-bag",
@@ -2587,6 +2611,12 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "a91efe3328c20bc2",
+      "name": "Maomaolong Dream Notes Series Plush Blind Box",
+      "source": "https://www.kikagoods.com/products/maomaolong-dream-notes-series-plush-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "b6858010421f76b0",
       "name": "Visions Paradise Series 1/8 Action Figure BJD Blind Box",
       "source": "https://www.kikagoods.com/products/ethereal-paradise-series-1-8-action-figure-bjd-blind-box",
@@ -2674,12 +2704,6 @@
       "id": "7f0f65074ad6a9f1",
       "name": "Loloan Weaving Scent Fantasy Series Plush Blind Box",
       "source": "https://www.kikagoods.com/products/loloan-weaving-scent-fantasy-series-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "436ac50a7fc6eb47",
-      "name": "Momotale The Never-Ending Dream Series 1/8 Action Figure MJD Blind Box",
-      "source": "https://www.kikagoods.com/products/momotale-unending-dream-collection-series-1-8-action-figure-mjd-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -6757,15 +6781,15 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "45e3ef0bc5b6ebb1",
-      "name": "θ SKULLPANDA WHO'S ONLINE? Series Plush Mini Bag Blind Box",
-      "source": "https://toybeta.com/products/θ-skullpanda-whos-online-series-plush-mini-bag-blind-box",
+      "id": "b3f6b4c6177eae6b",
+      "name": "Mofusand Animal Cosplay Series Blind Box",
+      "source": "https://toybeta.com/products/mofusand-animal-cosplay-series-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "7878cfba0da96238",
-      "name": "MengDana's Your Companion Series Beans Blind Bag",
-      "source": "https://toybeta.com/products/mengdanas-your-companion-series-beans-blind-bag",
+      "id": "45e3ef0bc5b6ebb1",
+      "name": "θ SKULLPANDA WHO'S ONLINE? Series Plush Mini Bag Blind Box",
+      "source": "https://toybeta.com/products/θ-skullpanda-whos-online-series-plush-mini-bag-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -6856,12 +6880,6 @@
       "id": "13fede3f73f5f456",
       "name": "CIMMY Fluffy Tea Time Series Plush Blind Box",
       "source": "https://toybeta.com/products/cimmy-fluffy-tea-time-series-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "b48f5757a3b94d7c",
-      "name": "UUTOY Letters From Summer Series Mini Blind Box",
-      "source": "https://toybeta.com/products/uutoy-letters-from-summer-series-mini-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -7471,12 +7489,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "d869735c7f73a053",
-      "name": "CIMMY-Confession Day Series Mini Blind Box 2PC",
-      "source": "https://toybeta.com/products/cimmy-confession-day-series-mini-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "8a2abcda4a60f071",
       "name": "Sweetie·Workday Ramblings Series Mini Figures Blind Box 2PC",
       "source": "https://toybeta.com/products/sweetie-workday-ramblings-series-mini-figures-blind-box",
@@ -7954,12 +7966,6 @@
       "id": "42c3f482faf9cade",
       "name": "Moji Midnight War Series Beans Blind Bag",
       "source": "https://toybeta.com/products/moji-midnight-war-series-beans-blind-bag",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "0a9e95460742f6de",
-      "name": "P-Peach. Three-Life Career Dream Journey Series Blind Box",
-      "source": "https://toybeta.com/products/p-peach-three-life-career-dream-journey-series-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12722,27 +12728,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4911,
-  "after_products": 4882,
+  "before_products": 4914,
+  "after_products": 4885,
   "stats": {
-    "products": 4880,
+    "products": 4883,
     "brands": 813,
     "squishy": 541,
-    "with_images": 4880,
+    "with_images": 4883,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4869,
+    "with_source_prices": 4872,
     "image_research_queue": 0,
     "with_trend_signals": 3,
-    "with_specifications": 2627,
-    "with_dimensions": 1403,
-    "with_variant_options": 4537,
-    "source_linked_images": 4544,
+    "with_specifications": 2629,
+    "with_dimensions": 1404,
+    "with_variant_options": 4540,
+    "source_linked_images": 4547,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4061
+    "with_shop_descriptions": 4063
   },
   "checklist": [
     {
