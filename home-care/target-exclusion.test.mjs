@@ -309,3 +309,8 @@ test('15 December review keeps confirmed aliases and embedded brands out of ever
  for(const id of ['HC-43e5bda869d9','HC-85347dcc9a87','HC-efd32bd9772f'])assert.equal(filter.isEligible({id}),false);
  for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
 });
+
+test('pack count prefixes, tableware and unrelated names stay distinct',()=>{
+ for(const name of ['(3 pack) Fabuloso 2X cleaner','( 2 pack) Febreze Plug','(4-pack) ACTIVE Washer Cleaner',"(2 pack) Mrs. Meyer’s Clean Day",'Solo Cups Squared 18oz','Kärcher cordless broom','S&T Inc. microfiber cloth'])assert.ok(filter.reason({name}),name);
+ for(const name of ['SOLO EN IBIZA Resort Collection Room Spray','Solo Stove accessory','(3 pack) Replacement pad for Swiffer','(3 pack) All purpose cloth'])assert.ok(filter.isEligible({name}),name);
+});

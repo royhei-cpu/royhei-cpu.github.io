@@ -9,9 +9,14 @@ export function createTargetFilter(evidence){
  function reason(item){
   if(boundBrands.has(item.id))return boundBrands.get(item.id);
   if(exact.has(item.id)||exact.has(item.url||item.link))return 'Exact item carried by Target';
-  const brands=[item.brand,item.coverageBrand].map(normalize).filter(Boolean),name=normalize(item.name||item.title);
+  // Walmart sometimes puts the multipack count before an otherwise leading brand.
+  const title=String(item.name||item.title||'').replace(/^\s*\(\s*\d+\s*[- ]?pack\s*\)\s*/i,'');
+  const brands=[item.brand,item.coverageBrand].map(normalize).filter(Boolean),name=normalize(title);
   for(const {key,rule} of rules){
    // Match explicit brands or a title-leading brand, not compatibility mentions.
+   // Solo cups and SOLO EN IBIZA fragrance are unrelated. Require tableware
+   // context when Solo appears only in a title.
+   if(key==='solo'&&!brands.includes(key)&&!/^solo (?!en ibiza |stove ).*\b(?:cups?|plates?|bowls?|cutlery|napkins?|straws?|lids?|forks?|knives|spoons?)\b/.test(name))continue;
    if(brands.includes(key)||((key!=='all'&&key.length>2)&&(name===key||name.startsWith(key+' '))))return rule.brand;
    if(key==='all'&&/^all (?:free clear|free and clear|unscented|laundry|stainlifter)\b/.test(name))return rule.brand;
   }

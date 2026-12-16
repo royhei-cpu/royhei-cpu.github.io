@@ -35,7 +35,7 @@ test('approved Home Care records and global references stay intact as the catalo
 
 test('the actual index receives the new content and semantic navigation puts Opportunities last',()=>{
  const input=fs.readFileSync(path.join(site,'index.html'),'utf8');const output=addHomecareUpgrade(input,site);
- assert.ok(output.includes('Your home-care starting point.'));assert.ok(output.includes('White Label Workshop'));assert.ok(output.includes('See China listings'));
+ assert.ok(output.includes('Browse U.S. products by category and retailer.'));assert.ok(!output.includes('id="nav-workshop"'));assert.ok(output.includes('Global retailers & items'));
  assert.equal(output.slice(output.indexOf('const ITEMS='),output.indexOf(';\nconst COVERAGE=')),input.slice(input.indexOf('const ITEMS='),input.indexOf(';\nconst COVERAGE=')));
  const nav=output.match(/<nav class="view-nav"[^>]*>([\s\S]*?)<\/nav>/)[1];assert.match(nav, /id="nav-opportunities"[\s\S]*?<\/button>$/);
  assert.equal((output.match(/id="homecare-upgrade-loader"/g)||[]).length,1);assert.equal(addHomecareUpgrade(output,site),output);
@@ -71,7 +71,7 @@ test('the shipped compiled module matches its authored source and resolves all l
  assert.ok(fs.existsSync(path.join(assetDir,m.entry)));assert.ok(fs.existsSync(path.join(assetDir,m.stylesheet)));
  const pending=[m.entry],seen=new Set();while(pending.length){const file=pending.pop();if(seen.has(file))continue;seen.add(file);const source=fs.readFileSync(path.join(assetDir,file),'utf8');for(const match of source.matchAll(/(?:from|import\()\s*["']\.\/([^"']+)["']/g)){assert.ok(fs.existsSync(path.join(assetDir,match[1])),match[1]);pending.push(match[1]);}}
  const optimizer=fs.readFileSync(path.join(dir,'optimize-loading.mjs'),'utf8');assert.match(optimizer,/addHomecareUpgrade\(html,path.dirname\(file\)\)/);
- const boot=fs.readFileSync(path.join(dir,'ui-src/upgrade.jsx'),'utf8');assert.match(boot,/Weekly brief, additions and coverage notes/);assert.match(boot,/<AudioControls\/>/);assert.match(boot,/hc-merchant-picks/);
+ const boot=fs.readFileSync(path.join(dir,'ui-src/upgrade.jsx'),'utf8');assert.match(boot,/homecare-news-view/);assert.match(boot,/<AudioControls\/>/);assert.match(boot,/hc-merchant-picks/);
 });
 
 test('all 50 national-brand photo references are saved, traceable and dimensioned without changing benchmark pricing',()=>{
@@ -90,16 +90,12 @@ test('all 50 national-brand photo references are saved, traceable and dimensione
 });
 
 
-test('all workshop pages ship their exact national-brand photos in HTML before JavaScript and keep catalog loading separate',()=>{
- const manifest=JSON.parse(fs.readFileSync(path.join(site,'ui-assets/manifest.json')));assert.ok(manifest.workshopEntry);
- for(const p of library.concepts){
-  const html=fs.readFileSync(path.join(site,'workshop',p.id+'.html'),'utf8');
-  assert.ok(html.length<140000);assert.equal((html.match(/data-benchmark-id=/g)||[]).length,2);
-  assert.ok(html.indexOf('id="wl-real-products"')<html.indexOf('id="wl-proposed-design"'));
-  for(const id of p.benchmarks)assert.ok(html.includes('/home-care/workshop-reference-photos/'+id+'.webp'));
-  assert.ok(html.includes(manifest.workshopEntry));assert.ok(!html.includes('const ITEMS='));assert.ok(!html.includes('global-reference-products.json'));
- }
- const boot=fs.readFileSync(path.join(dir,'ui-src/upgrade.jsx'),'utf8');assert.ok(boot.includes("location.replace(workshopPath(params.get('concept'))+'#wl-real-products')"));
+test('the native catalog keeps retired workshop entry points out of navigation',()=>{
+ const manifest=JSON.parse(fs.readFileSync(path.join(site,'ui-assets/manifest.json')));
+ assert.equal(manifest.workshopEntry,undefined);
+ const boot=fs.readFileSync(path.join(dir,'ui-src/upgrade.jsx'),'utf8');
+ assert.doesNotMatch(boot,/location\.replace\(workshopPath|nav-workshop/);
+ assert.match(boot,/target:'nav-opportunities'/);
 });
 
 test('A1 deliverables have intact hashes and all five renders while every A0 development pack remains present',()=>{
