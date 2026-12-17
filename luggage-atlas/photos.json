@@ -20627,6 +20627,654 @@
         "identifierSource": "Exact selected product page, SKU and color gallery; visual review. Brand selected-size Coffee Bean interior; retailer revision unverified.",
         "identifierChecked": "2026-12-14"
       }
+    },
+    {
+      "id": "offer-9a725317-exterior",
+      "brandId": "level8",
+      "offerId": "offer-9a725317",
+      "view": "Exterior",
+      "caption": "Adventure Carry-On · 20 in · Yellow Black — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106200799",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1576-05_1.jpg?v=1744769796",
+      "localPath": "offer-photo-assets/level8-adventure-54f99e6d566362d6.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched. Storefront color name is Yellow Black; first image alt text says orange/black. Variant ID and SKU determine the recorded color label.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Carry-On",
+        "size": "20 in",
+        "color": "Yellow Black",
+        "sku": "LA-1576-05T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "54f99e6d566362d6befc52f22620c12800fbf3b7082309e612f6639c93b03987",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-9a725317-interior",
+      "brandId": "level8",
+      "offerId": "offer-9a725317",
+      "view": "Interior",
+      "caption": "Adventure Carry-On · 20 in · Yellow Black — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106200799",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-yellow.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-5be94fae0f286b8b.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Yellow Black",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "5be94fae0f286b8bf6eb76626344bc3d630a90113ceb6b74874527f7fbb633eb",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-d16bd943-exterior",
+      "brandId": "level8",
+      "offerId": "offer-d16bd943",
+      "view": "Exterior",
+      "caption": "Adventure Carry-On · 20 in · Celadon — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106233567",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1576-07_1.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-095d49a31d40c938.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Carry-On",
+        "size": "20 in",
+        "color": "Celadon",
+        "sku": "LA-1576-07T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "095d49a31d40c9389251b68b0514caea001d79b8a014d518c65f298378c5509b",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-d16bd943-interior",
+      "brandId": "level8",
+      "offerId": "offer-d16bd943",
+      "view": "Interior",
+      "caption": "Adventure Carry-On · 20 in · Celadon — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106233567",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-celadon_cf8375ce-bdaa-4aa9-a2e3-db33e5ae5555.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-c7cb4d92a529ba19.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Celadon",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "c7cb4d92a529ba19a43ccefe2eb75518d4e4bfcecd01d53136afcd1bbfbd609d",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-b5795f20-exterior",
+      "brandId": "level8",
+      "offerId": "offer-b5795f20",
+      "view": "Exterior",
+      "caption": "Adventure Carry-On · 20 in · Brown — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=48362253582559",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/01_ae41f3cc-792d-49c8-ba5b-89d59048d9b9.jpg?v=1773193489",
+      "localPath": "offer-photo-assets/level8-adventure-7b4966483e5a39ee.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Carry-On",
+        "size": "20 in",
+        "color": "Brown",
+        "sku": "LA-1576-03T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "7b4966483e5a39eea635d6f2e4e802a9c600291049fad0024496ece09bbf2b4e",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-b5795f20-interior",
+      "brandId": "level8",
+      "offerId": "offer-b5795f20",
+      "view": "Interior",
+      "caption": "Adventure Carry-On · 20 in · Brown — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=48362253582559",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/01_9.jpg?v=1770863601",
+      "localPath": "offer-photo-assets/level8-adventure-21d6136db7cc8d83.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Brown",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "21d6136db7cc8d83a2cbcaf6f80a6d0a63f2b02cde0efd852b204afd174ef345",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-ad48bc5c-exterior",
+      "brandId": "level8",
+      "offerId": "offer-ad48bc5c",
+      "view": "Exterior",
+      "caption": "Adventure Carry-On · 20 in · Black — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106135263",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1576-02_1.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-42e527a60116964d.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Carry-On",
+        "size": "20 in",
+        "color": "Black",
+        "sku": "LA-1576-02T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "42e527a60116964d7311bc2dfeb33c1d3ce4493cf20e242f2e823010d36776d9",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-ad48bc5c-interior",
+      "brandId": "level8",
+      "offerId": "offer-ad48bc5c",
+      "view": "Interior",
+      "caption": "Adventure Carry-On · 20 in · Black — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106135263",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-black_cf2cfb8d-bb22-4184-a924-5c3880538b45.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-a82231a02ac5deaa.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Black",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "a82231a02ac5deaa6ebc56f59daf29f620bd07be4e6f29f94d077de5eba2a6e9",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-279cae88-exterior",
+      "brandId": "level8",
+      "offerId": "offer-279cae88",
+      "view": "Exterior",
+      "caption": "Adventure Checked · 24 in · Yellow Black — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106397407",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1577-05_1.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-8f420fac3c040a23.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched. Storefront color name is Yellow Black; first image alt text says orange/black. Variant ID and SKU determine the recorded color label.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "24 in",
+        "color": "Yellow Black",
+        "sku": "LA-1577-05T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "8f420fac3c040a235d3b6e2750fa0bfaaf740a6488757ef241e0db89bca48412",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-279cae88-interior",
+      "brandId": "level8",
+      "offerId": "offer-279cae88",
+      "view": "Interior",
+      "caption": "Adventure Checked · 24 in · Yellow Black — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106397407",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-yellow_73aebac2-0703-4178-ac9d-031bd06b5192.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-5be94fae0f286b8b.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Yellow Black",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "5be94fae0f286b8bf6eb76626344bc3d630a90113ceb6b74874527f7fbb633eb",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-39a92331-exterior",
+      "brandId": "level8",
+      "offerId": "offer-39a92331",
+      "view": "Exterior",
+      "caption": "Adventure Checked · 24 in · Celadon — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106430175",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1577-07_1.jpg?v=1776241515",
+      "localPath": "offer-photo-assets/level8-adventure-0d2717c952b5a265.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "24 in",
+        "color": "Celadon",
+        "sku": "LA-1577-07T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "0d2717c952b5a2658180e1d905ebb462eed6cc6020ab7d1568152408b62a0f21",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-39a92331-interior",
+      "brandId": "level8",
+      "offerId": "offer-39a92331",
+      "view": "Interior",
+      "caption": "Adventure Checked · 24 in · Celadon — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106430175",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-celadon.jpg?v=1774317434",
+      "localPath": "offer-photo-assets/level8-adventure-c7cb4d92a529ba19.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Celadon",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "c7cb4d92a529ba19a43ccefe2eb75518d4e4bfcecd01d53136afcd1bbfbd609d",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-66dc17e7-exterior",
+      "brandId": "level8",
+      "offerId": "offer-66dc17e7",
+      "view": "Exterior",
+      "caption": "Adventure Checked · 24 in · Black — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106331871",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1577-02_1.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-487c94661b7f04e2.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "24 in",
+        "color": "Black",
+        "sku": "LA-1577-02T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "487c94661b7f04e27642dd6eedc29b1921e177b23f9ebc61d867b5ae14728841",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-66dc17e7-interior",
+      "brandId": "level8",
+      "offerId": "offer-66dc17e7",
+      "view": "Interior",
+      "caption": "Adventure Checked · 24 in · Black — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106331871",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-black_e1815108-0811-4020-97fa-b2d6c45f91d6.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-a82231a02ac5deaa.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Black",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "a82231a02ac5deaa6ebc56f59daf29f620bd07be4e6f29f94d077de5eba2a6e9",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-52744a4f-exterior",
+      "brandId": "level8",
+      "offerId": "offer-52744a4f",
+      "view": "Exterior",
+      "caption": "Adventure Checked · 28 in · Yellow Black — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106561247",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-05_1.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-f9f860dadf3525f2.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched. Storefront color name is Yellow Black; first image alt text says orange/black. Variant ID and SKU determine the recorded color label.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "28 in",
+        "color": "Yellow Black",
+        "sku": "LA-1578-05T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "f9f860dadf3525f2504fb2546ea03bad34be040fe66f4ed89c15864feff69fb7",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-52744a4f-interior",
+      "brandId": "level8",
+      "offerId": "offer-52744a4f",
+      "view": "Interior",
+      "caption": "Adventure Checked · 28 in · Yellow Black — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106561247",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-yellow_7cd0bfe0-b373-4ffd-bf8c-88660d36b870.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-5be94fae0f286b8b.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Yellow Black",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "5be94fae0f286b8bf6eb76626344bc3d630a90113ceb6b74874527f7fbb633eb",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-d13be7ff-exterior",
+      "brandId": "level8",
+      "offerId": "offer-d13be7ff",
+      "view": "Exterior",
+      "caption": "Adventure Checked · 28 in · Celadon — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106594015",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-07_1.jpg?v=1764118816",
+      "localPath": "offer-photo-assets/level8-adventure-6b6ff166ffc45fe2.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "28 in",
+        "color": "Celadon",
+        "sku": "LA-1578-07T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "6b6ff166ffc45fe2f2c46b2d7931aa5c41c63872a6da132066686556982ed980",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-d13be7ff-interior",
+      "brandId": "level8",
+      "offerId": "offer-d13be7ff",
+      "view": "Interior",
+      "caption": "Adventure Checked · 28 in · Celadon — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106594015",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-celadon_c027c8fa-d8d0-4ebb-892b-9f41f835df34.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-c7cb4d92a529ba19.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Celadon",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "c7cb4d92a529ba19a43ccefe2eb75518d4e4bfcecd01d53136afcd1bbfbd609d",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-967569bd-exterior",
+      "brandId": "level8",
+      "offerId": "offer-967569bd",
+      "view": "Exterior",
+      "caption": "Adventure Checked · 28 in · Black — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106495711",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-02_1.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-da5d4e243c61b7f5.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "28 in",
+        "color": "Black",
+        "sku": "LA-1578-02T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "da5d4e243c61b7f5e61d5d18e9edbf3b189af019dde9dca98edb10f5999395d4",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-967569bd-interior",
+      "brandId": "level8",
+      "offerId": "offer-967569bd",
+      "view": "Interior",
+      "caption": "Adventure Checked · 28 in · Black — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106495711",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/1578-black.jpg?v=1760326511",
+      "localPath": "offer-photo-assets/level8-adventure-a82231a02ac5deaa.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Black",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "a82231a02ac5deaa6ebc56f59daf29f620bd07be4e6f29f94d077de5eba2a6e9",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-d5189859-exterior",
+      "brandId": "level8",
+      "offerId": "offer-d5189859",
+      "view": "Exterior",
+      "caption": "Adventure Checked · 24 in · Brown — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=49129253535967",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/01_7c894da1-0c3c-4694-a480-5d83838ffb2b.jpg?v=1778204237",
+      "localPath": "offer-photo-assets/level8-adventure-827c17b0daef90c2.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "24 in",
+        "color": "Brown",
+        "sku": "LA-1577-03T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "827c17b0daef90c2b3d211ed65e94fa04c4ab28d275b7056cd75c56a5304eaa5",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-d5189859-interior",
+      "brandId": "level8",
+      "offerId": "offer-d5189859",
+      "view": "Interior",
+      "caption": "Adventure Checked · 24 in · Brown — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=49129253535967",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/01_9_a6076deb-0567-456a-8327-d34a8faaa316.jpg?v=1778204237",
+      "localPath": "offer-photo-assets/level8-adventure-21d6136db7cc8d83.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Brown",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "21d6136db7cc8d83a2cbcaf6f80a6d0a63f2b02cde0efd852b204afd174ef345",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-fa163603-exterior",
+      "brandId": "level8",
+      "offerId": "offer-fa163603",
+      "view": "Exterior",
+      "caption": "Adventure Checked · 28 in · Brown — Exterior",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=49129492087007",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/01_efd78bc9-bbbf-47cb-84fa-0035d398f858.jpg?v=1778204677",
+      "localPath": "offer-photo-assets/level8-adventure-02f521dffb3b7cb8.jpg",
+      "checked": "2026-12-17",
+      "scope": "Official SKU-linked exterior; model, selected size and color matched.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "28 in",
+        "color": "Brown",
+        "sku": "LA-1578-03T00",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "02f521dffb3b7cb8abca4a1d6ddfd82b5a017ee0da055be411f72f4b5756a90d",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
+    },
+    {
+      "id": "offer-fa163603-interior",
+      "brandId": "level8",
+      "offerId": "offer-fa163603",
+      "view": "Interior",
+      "caption": "Adventure Checked · 28 in · Brown — Interior (collection alternative)",
+      "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=49129492087007",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0029/3404/6831/files/01_9_9f769529-f88e-4c67-9f2c-68d41ad6d6d8.jpg?v=1778204678",
+      "localPath": "offer-photo-assets/level8-adventure-21d6136db7cc8d83.jpg",
+      "checked": "2026-12-17",
+      "scope": "Collection alternative: identical interior image bytes reused for 20-, 24- and 28-inch variants of this color. Exact pictured size and SKU unverified.",
+      "verificationStatus": "collection-alternative",
+      "identity": {
+        "model": "Adventure",
+        "size": null,
+        "color": "Brown",
+        "sku": null,
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official product variant gallery",
+        "visualChecked": true,
+        "imageSha256": "21d6136db7cc8d83a2cbcaf6f80a6d0a63f2b02cde0efd852b204afd174ef345",
+        "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
+        "identifierChecked": "2026-12-17"
+      }
     }
   ],
   "byBrand": {
@@ -21386,7 +22034,31 @@
       "coverage-level8-e6ab3c9d824a3980",
       "coverage-level8-12d7b91577cd263d",
       "level8-hegent-20-black-exterior",
-      "level8-hegent-20-black-interior"
+      "level8-hegent-20-black-interior",
+      "offer-9a725317-exterior",
+      "offer-9a725317-interior",
+      "offer-d16bd943-exterior",
+      "offer-d16bd943-interior",
+      "offer-b5795f20-exterior",
+      "offer-b5795f20-interior",
+      "offer-ad48bc5c-exterior",
+      "offer-ad48bc5c-interior",
+      "offer-279cae88-exterior",
+      "offer-279cae88-interior",
+      "offer-39a92331-exterior",
+      "offer-39a92331-interior",
+      "offer-66dc17e7-exterior",
+      "offer-66dc17e7-interior",
+      "offer-52744a4f-exterior",
+      "offer-52744a4f-interior",
+      "offer-d13be7ff-exterior",
+      "offer-d13be7ff-interior",
+      "offer-967569bd-exterior",
+      "offer-967569bd-interior",
+      "offer-d5189859-exterior",
+      "offer-d5189859-interior",
+      "offer-fa163603-exterior",
+      "offer-fa163603-interior"
     ],
     "lipault": [
       "p3000",
@@ -26176,7 +26848,367 @@
         "Retailer SKU and store stock unknown; manufacturer photos are model/size/color references for this store notice."
       ],
       "note": "Price source and photograph/specification source are separately recorded."
+    },
+    {
+      "offerId": "offer-9a725317",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Carry-On · 20 in · Yellow Black",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106200799"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106200799",
+      "identity": {
+        "model": "Adventure Carry-On",
+        "size": "20 in",
+        "color": "Yellow Black",
+        "sku": "LA-1576-05T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-9a725317-exterior",
+        "offer-9a725317-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-d16bd943",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Carry-On · 20 in · Celadon",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106233567"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106233567",
+      "identity": {
+        "model": "Adventure Carry-On",
+        "size": "20 in",
+        "color": "Celadon",
+        "sku": "LA-1576-07T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-d16bd943-exterior",
+        "offer-d16bd943-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-b5795f20",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Carry-On · 20 in · Brown",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=48362253582559"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=48362253582559",
+      "identity": {
+        "model": "Adventure Carry-On",
+        "size": "20 in",
+        "color": "Brown",
+        "sku": "LA-1576-03T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-b5795f20-exterior",
+        "offer-b5795f20-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-ad48bc5c",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Carry-On · 20 in · Black",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106135263"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106135263",
+      "identity": {
+        "model": "Adventure Carry-On",
+        "size": "20 in",
+        "color": "Black",
+        "sku": "LA-1576-02T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-ad48bc5c-exterior",
+        "offer-ad48bc5c-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-279cae88",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Checked · 24 in · Yellow Black",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106397407"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106397407",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "24 in",
+        "color": "Yellow Black",
+        "sku": "LA-1577-05T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-279cae88-exterior",
+        "offer-279cae88-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-39a92331",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Checked · 24 in · Celadon",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106430175"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106430175",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "24 in",
+        "color": "Celadon",
+        "sku": "LA-1577-07T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-39a92331-exterior",
+        "offer-39a92331-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-66dc17e7",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Checked · 24 in · Black",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106331871"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106331871",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "24 in",
+        "color": "Black",
+        "sku": "LA-1577-02T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-66dc17e7-exterior",
+        "offer-66dc17e7-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-52744a4f",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Checked · 28 in · Yellow Black",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106561247"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106561247",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "28 in",
+        "color": "Yellow Black",
+        "sku": "LA-1578-05T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-52744a4f-exterior",
+        "offer-52744a4f-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-d13be7ff",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Checked · 28 in · Celadon",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106594015"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106594015",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "28 in",
+        "color": "Celadon",
+        "sku": "LA-1578-07T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-d13be7ff-exterior",
+        "offer-d13be7ff-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-967569bd",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Checked · 28 in · Black",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106495711"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=46573106495711",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "28 in",
+        "color": "Black",
+        "sku": "LA-1578-02T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-967569bd-exterior",
+        "offer-967569bd-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-d5189859",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Checked · 24 in · Brown",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=49129253535967"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=49129253535967",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "24 in",
+        "color": "Brown",
+        "sku": "LA-1577-03T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-d5189859-exterior",
+        "offer-d5189859-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-fa163603",
+      "offerIdentity": {
+        "brand": "LEVEL8",
+        "product": "Adventure Checked · 28 in · Brown",
+        "currency": "USD",
+        "retailer": "level8cases.com",
+        "source": "https://www.level8cases.com/products/adventure-carry-on-20?variant=49129492087007"
+      },
+      "checked": "2026-12-17",
+      "productPage": "https://www.level8cases.com/products/adventure-carry-on-20?variant=49129492087007",
+      "identity": {
+        "model": "Adventure Checked",
+        "size": "28 in",
+        "color": "Brown",
+        "sku": "LA-1578-03T00",
+        "revision": null
+      },
+      "photoIds": [
+        "offer-fa163603-exterior",
+        "offer-fa163603-interior"
+      ],
+      "gaps": [
+        "Exact-size interior unresolved: identical image used across three sizes.",
+        "Displayed size weight conflicts with variant payload 3,700 g.",
+        "Expanded exterior depth, launch date, first listing and production revision unknown.",
+        "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
+      ],
+      "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
     }
   ],
-  "offerPhotoChecked": "2026-12-14"
+  "offerPhotoChecked": "2026-12-17"
 }
