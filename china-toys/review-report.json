@@ -8,7 +8,7 @@
       "url": "https://www.kikagoods.com",
       "status": "complete",
       "checked": "2026-12-17",
-      "raw_products_read": 968,
+      "raw_products_read": 966,
       "currency": "USD"
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://toybeta.com",
       "status": "complete",
       "checked": "2026-12-17",
-      "raw_products_read": 1280,
+      "raw_products_read": 1281,
       "currency": "USD"
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://didapop.com",
       "status": "complete",
       "checked": "2026-12-17",
-      "raw_products_read": 1939,
+      "raw_products_read": 1940,
       "currency": "USD"
     },
     {
@@ -264,6 +264,12 @@
     },
     {
       "id": "b21a78b68168ad0e",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "cdced3eb6e7f60a1",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -2317,12 +2323,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "6766209a5163b153",
-      "name": "INN'S Play Loud Series Plush Blind Box",
-      "source": "https://www.kikagoods.com/products/inns-play-loud-series-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "f626f5f8ac8a606f",
       "name": "EoS Letters from Sleep Isle Series Plush Blind Box【Shipped in Dec. 2026/Jan. 2027】",
       "source": "https://www.kikagoods.com/products/eos-letters-from-sleep-isle-series-plush-blind-box",
@@ -4111,12 +4111,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "1e925f5d7d051cf3",
-      "name": "Goodnight Bunny Series Plush Blind Box",
-      "source": "https://www.kikagoods.com/products/goodnight-bunny-series-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "c525f525cf42eae7",
       "name": "KOKOSA K.O.Girls Series Blind Box",
       "source": "https://www.kikagoods.com/products/kokosa-k-o-girls-series-blind-box",
@@ -4582,6 +4576,12 @@
       "id": "4af5470232f6d04e",
       "name": "Fruit Fairy Series 1 Blind Box",
       "source": "https://www.kikagoods.com/products/fruit-fairy-series-1-blind-box-pre-order-in-september",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "c323a2bd9011f64c",
+      "name": "Nommi Vintage Poetry Series Plush 400% Doll Blind Box",
+      "source": "https://gotoptoy.com/products/nommi-vintage-poetry-series-plush-400-doll-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12619,9 +12619,9 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "b085056afbc11460",
-      "name": "SanSquishy|Melted Soufflé Shape Slow Rising Stress Relief Toy",
-      "source": "https://irissquishy.com/products/sansquishy-melted-souffle-shape-slow-rising-stress-relief-toy",
+      "id": "9e2f7f94fdd6ac36",
+      "name": "SanSquishy| Melted Chocolate Shape Slow Rising Stress Relief Toy",
+      "source": "https://irissquishy.com/products/sansquishy-melted-chocolate-shape-slow-rising-stress-relief-toy",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12764,27 +12764,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4927,
-  "after_products": 4898,
+  "before_products": 4929,
+  "after_products": 4900,
   "stats": {
-    "products": 4896,
+    "products": 4898,
     "brands": 813,
     "squishy": 541,
-    "with_images": 4896,
+    "with_images": 4898,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4885,
+    "with_source_prices": 4887,
     "image_research_queue": 0,
     "with_trend_signals": 3,
-    "with_specifications": 2639,
-    "with_dimensions": 1408,
-    "with_variant_options": 4553,
-    "source_linked_images": 4560,
+    "with_specifications": 2640,
+    "with_dimensions": 1409,
+    "with_variant_options": 4555,
+    "source_linked_images": 4562,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4074
+    "with_shop_descriptions": 4075
   },
   "checklist": [
     {
