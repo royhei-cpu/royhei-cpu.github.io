@@ -117,12 +117,12 @@
     },
     {
       id: 'home-organization', title: 'Home Organization', priority: 'Medium',
-      categories: [C.laundry,C.tools], scope: 'Home / adjacent opportunity; confirm merchant ownership',
+      categories: [C.laundry,C.tools,'Home Organization'], scope: 'Home / adjacent opportunity; confirm merchant ownership',
       seedIds: ['HC-44318cd6f1a6','HC-f9c1834343df'],
       rationale: 'Laundry carriers and cleaning caddies offer small-space handling and storage ideas.',
       concept: 'Evaluate a collapsible laundry carrier or compact cleaning-tool caddy.',
       next: 'Route adjacent storage concepts to the Home merchant; test load strength, drainage, drying, storage footprint and landed cost.',
-      matchRule: 'Laundry baskets/hampers/carriers or cleaning/sponge/tool caddies and organizers in Laundry Care or Cleaning Tools.',
+      matchRule: 'Laundry baskets/hampers/carriers or cleaning/sponge/tool caddies and organizers in Laundry Care or Cleaning Tools, plus hampers in adjacent Home Organization.',
       caveat: 'This is an adjacent research area; merchant ownership and the Target assortment need confirmation.'
     },
     {
@@ -497,7 +497,7 @@
       return /\b(?:pets?|dogs?|cats?|urine)\b/.test(clean) && /\b(?:stains?|odou?rs?|remov\w*|cleaners?|enzym\w*)\b/.test(clean);
     },
     'pest-formats': t => /\b(?:traps?|baits?|capture cards?)\b/.test(t) || /\b(?:insect|flying|mosquito|fly|bug)\b/.test(t) && /\brefills?\b/.test(t),
-    'home-organization': t => /\blaundry\b.*\b(?:basket|hamper|carrier|organizer|organiser)\b/.test(t) || /\b(?:cleaning|sponge|tool)\b.*\b(?:caddy|caddies|organizer|organiser)\b/.test(t),
+    'home-organization': (t,item) => item.category === 'Home Organization' ? /\bhampers?\b/.test(t) : /\blaundry\b.*\b(?:basket|hamper|carrier|organizer|organiser)\b/.test(t) || /\b(?:cleaning|sponge|tool)\b.*\b(?:caddy|caddies|organizer|organiser)\b/.test(t),
     'fragrance-free': t => /\b(?:fragrance[ -]free|unscented|no added fragrance|scent[ -]free)\b|\bfree\s*(?:&|and|\+)\s*clear\b/.test(t),
     'laundry-stains': (t,item) => !/\b(?:rust|mold|mould|washer|washing machine|carpet|concrete|exterior)\b/.test(t) && (!/\bdetergent\b/.test(t) || /\b(?:detergent|laundry)\s+(?:booster|additive)\b/.test(t)) && /\b(?:stain[ -]?(?:remover|removal|treater|treatment)|pretreat\w*|pre[ -]treat\w*)\b/.test(t) && (item.category === C.laundry || /\b(?:laundry|fabric|clothes|clothing|garment|linen|textile)\b/.test(t)),
     'machine-maintenance': t => (!/\bdetergent\b/.test(t) || /\b(?:washing machine|washer|dishwasher)[ -]*(?:cleaner|descaler)\b/.test(t)) && (/\b(?:washing machine|washer|dishwasher)[ -]*(?:cleaner|cleaning(?:\s+(?:tablet|powder|solution))?|descaler)\b/.test(t) || /\b(?:cleaner|cleaning tablets?|descaler)\s+(?:for\s+)(?:the\s+)?(?:washing machine|washer|dishwasher)\b/.test(t)),

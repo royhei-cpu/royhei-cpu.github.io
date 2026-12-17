@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-16",
+  "checkedAt": "2026-12-17",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
-  "coverage": "Partial Target.com and Target Plus review. 16 December added 26 brand rules and checked pack-prefixed titles. Unresolved identities stay visible. Brand and exact-item screening continues.",
+  "coverage": "Partial Target.com and Target Plus review, including missing-brand titles. Unresolved listings remain eligible and may overlap Target.",
   "brands": [
     {
       "brand": "Mrs. Meyer's Clean Day",
@@ -1836,6 +1836,269 @@
       "sourceUrl": "https://www.target.com/p/-/A-1006824722",
       "evidence": "Target lists Earth Friendly bathroom cleaner under Earth Friendly Products, sold by Natural Commerce.",
       "checkedAt": "2026-12-16"
+    },
+    {
+      "brand": "Coghlan's",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1012786768",
+      "evidence": "Target lists Coghlan's Cast Iron Skillet, 10 In sold by Forza Sports. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Sof Sole",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-88303919",
+      "evidence": "Target lists Sof Sole Athletic and Arch Full Length Shoe Insoles - Men's 7-8.5 sold by Forza Sports. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Drillbrush",
+      "aliases": [
+        "Drill Brush"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1013287247",
+      "evidence": "Target lists Drillbrush 4 in. W Medium Bristle Metal Handle Drill Brush Set sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Core Kitchen",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1004012214",
+      "evidence": "Target lists Core Kitchen - Silicone sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Better Living Products",
+      "aliases": [
+        "Better Living"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-79559503",
+      "evidence": "Target lists Looeez Hygienic Toilet Squeegee Brush White/Gray - Better Living Products: Silicone Bowl Cleaner, Shower Squeegee Tool. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Benjamin Moore",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1002812667",
+      "evidence": "Target lists Benjamin Moore Woven 9 in W X 1/4 in Regular Paint Roller Cover 1 pk - Case of 12 sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Cloralen",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94861863",
+      "evidence": "Target lists CLORALEN Unscented Concentrated Liquid Bleach Laundry Sanitizer - 121oz. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Goof Off",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91321414",
+      "evidence": "Target lists Goof Off No Scent Cleaner and Degreaser Liquid 32 oz (Pack of 6) sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Karat",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1012058961",
+      "evidence": "Target lists Karat 16oz Translucent PP Plastic U-Rim Disposable Cups, 95mm for Sealing Films, 2,000 Count (C1011) sold by dj direct inc. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Lexol",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003706895",
+      "evidence": "Target lists Lexol Quick Care Leather Cleaner And Conditioner 30 sheet Wipes sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "MU Kitchen",
+      "aliases": [
+        "MUKitchen"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-52695983",
+      "evidence": "Target lists 2pk Cotton Ridged Dish Cloths - MU Kitchen. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Purdy",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93439388",
+      "evidence": "Target lists Purdy XL Elasco 2-1/2 in. Medium Stiff Flat Trim Paint Brush sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Dropps",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93179632",
+      "evidence": "Target lists Dropps Unscented Free & Clear 4-in-1 Plus Oxi Power Biobased HE Deep Cleaning Concentrated Laundry Detergent Pods 63 Pacs - 35.55oz. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Hydrapeak",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1012952668",
+      "evidence": "Target lists Hydrapeak 32oz Sport Stainless Steel Insulated Water Bottle With Spill Proof Straw Lid And Matching Rubber Sport Boot (Grey Matter) sold by Hydrapeak. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Harold Import",
+      "aliases": [
+        "HIC",
+        "HIC Kitchen"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-93709695",
+      "evidence": "Target lists Harold Import 14 Inch Wooden Spoon sold by eKitchenWorld. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "MomRemedy",
+      "aliases": [
+        "MomRemedy LLC"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-88276299",
+      "evidence": "Target lists MomRemedy Hydrogen Peroxide Based Household Cleaner & Stain Remover - 64oz sold by Smart-Lifestyle Brands. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Range Kleen",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-86409717",
+      "evidence": "Target lists Range Kleen 2pc Broiler Pan Set with 1 BP102X & 1 BP106X & 1 Scrape and Kleen: Steel Grill Pans, Broiler-Safe, Black. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "S.O.S",
+      "aliases": [
+        "SOS"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1005904107",
+      "evidence": "Target lists S.O.S Heavy Duty Steel Wool Pads For Multi-Purpose 10 pk sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "WeatherTech",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-16601295",
+      "evidence": "Target lists WeatherTech 4pk Floor Mat Gray. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Ty-D-Bol",
+      "aliases": [
+        "TyDBol"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-91321412",
+      "evidence": "Target lists Ty-D-Bol Blue Spruce Scent Automatic Toilet Bowl Cleaner 7 oz Tablet (Pack of 10) sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "WypAll",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003706132",
+      "evidence": "Target lists WypAll L40 Task Wipe 9-4/5 X 16-2/5 Inch 100 per Pack sold by Simply Medical. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "World Centric",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1008430472",
+      "evidence": "Target lists World Centric Assorted Flatware - Case of 12/24 ct sold by Natural Commerce. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Tru Earth",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005035026",
+      "evidence": "Target lists Tru Earth - Dryer Balls Wool 4 Balls per Pack - Pack of 4 sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Anchor Hocking",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-89919273",
+      "evidence": "Target lists Anchor Hocking 14pc Glass TrueSeal Food Storage Container Set: Clear Glass Containers with Lids, Dishwasher-Safe. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Bee's Wrap",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93658855",
+      "evidence": "Target lists Bee's Wrap Reusable Beeswax Compostable Food Wraps - 2ct. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Creative Converting",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94761767",
+      "evidence": "Target lists Creative Converting Birthday Confetti Plates and Napkins 48ct. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Zip Top",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-79729991",
+      "evidence": "Target lists Zip Top 32oz Reusable 100% Platinum Silicone Container Large - Clear: Microwave & Freezer Safe Storage. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Progressive",
+      "aliases": [
+        "Progressive International",
+        "Prepworks",
+        "Prepworks by Progressive"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-93182186",
+      "evidence": "Target lists Progressive Prepworks Collapsible Mini Colander, Assorted Colors sold by eKitchenWorld. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "GoodCook",
+      "aliases": [
+        "Good Cook"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-94979659",
+      "evidence": "Target lists GoodCook 1.8qt 2pc Short Rectangle + Lid Food Storage Containers Gray. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Etokfoks",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1012987668",
+      "evidence": "Target lists Etokfoks 2500W Pressurized Handheld Steam Cleaner with 47.3 oz Tank and Adjustable Settings sold by MORITA INC. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "30 Seconds",
+      "aliases": [
+        "30 Seconds Cleaners"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1004055128",
+      "evidence": "Target lists 30 SECONDS Outdoor Mold, Mildew, Algae Cleaner, 1 Gallon Concentrate sold by Esbenshades Garden Center. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Harris",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-95001363",
+      "evidence": "Target lists HARRIS 30% Vinegar All-Purpose Cleaners - Lavender - 32 fl oz. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Kitchen Classics",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005753236",
+      "evidence": "Target lists Kitchen Classics Clear Food Storage Container Set 1 pk (Case of 4) sold by Everyday Goods. Brand evidence only. Matched the Kitchen Classics food storage product line in the title. The Target navigation label Kitchen Basics is not an alias.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Clean People",
+      "aliases": [
+        "The Clean People"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-94922082",
+      "evidence": "Target lists Clean People Laundry Detergent Sheets - Fragrance Free - 48 Loads: Hypoallergenic, Dye-Free, Paraben-Free, Vegan. Brand evidence only.",
+      "checkedAt": "2026-12-17"
     }
   ],
   "items": [
@@ -2862,5 +3125,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-16.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-17.json"
 }

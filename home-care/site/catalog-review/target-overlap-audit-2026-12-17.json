@@ -1,0 +1,7343 @@
+{
+  "checkedAt": "2026-12-17",
+  "previousAudit": "catalog-review/target-overlap-audit-2026-12-16.json",
+  "originalQueue": "catalog-review/target-overlap-audit-2026-11-25.json",
+  "scope": "Daily continuation across all retained brand and title fields. Positive brand matches include Target Plus. Direct item-page titles support the named lines only. No inference of identical packs or stock.",
+  "requireClearance": false,
+  "completed": false,
+  "canonicalCount": 10293,
+  "visibleBefore": 3603,
+  "visibleAfter": 3360,
+  "newBrandRules": 34,
+  "newItemRules": 0,
+  "newlyExcludedCount": 249,
+  "verifiedAdditions": 6,
+  "confirmedBrands": [
+    {
+      "brand": "Coghlan's",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1012786768",
+      "evidence": "Target lists Coghlan's Cast Iron Skillet, 10 In sold by Forza Sports. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Sof Sole",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-88303919",
+      "evidence": "Target lists Sof Sole Athletic and Arch Full Length Shoe Insoles - Men's 7-8.5 sold by Forza Sports. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Drillbrush",
+      "aliases": [
+        "Drill Brush"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1013287247",
+      "evidence": "Target lists Drillbrush 4 in. W Medium Bristle Metal Handle Drill Brush Set sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Core Kitchen",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1004012214",
+      "evidence": "Target lists Core Kitchen - Silicone sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Better Living Products",
+      "aliases": [
+        "Better Living"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-79559503",
+      "evidence": "Target lists Looeez Hygienic Toilet Squeegee Brush White/Gray - Better Living Products: Silicone Bowl Cleaner, Shower Squeegee Tool. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Benjamin Moore",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1002812667",
+      "evidence": "Target lists Benjamin Moore Woven 9 in W X 1/4 in Regular Paint Roller Cover 1 pk - Case of 12 sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Cloralen",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94861863",
+      "evidence": "Target lists CLORALEN Unscented Concentrated Liquid Bleach Laundry Sanitizer - 121oz. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Goof Off",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91321414",
+      "evidence": "Target lists Goof Off No Scent Cleaner and Degreaser Liquid 32 oz (Pack of 6) sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Karat",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1012058961",
+      "evidence": "Target lists Karat 16oz Translucent PP Plastic U-Rim Disposable Cups, 95mm for Sealing Films, 2,000 Count (C1011) sold by dj direct inc. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Lexol",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003706895",
+      "evidence": "Target lists Lexol Quick Care Leather Cleaner And Conditioner 30 sheet Wipes sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "MU Kitchen",
+      "aliases": [
+        "MUKitchen"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-52695983",
+      "evidence": "Target lists 2pk Cotton Ridged Dish Cloths - MU Kitchen. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Purdy",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93439388",
+      "evidence": "Target lists Purdy XL Elasco 2-1/2 in. Medium Stiff Flat Trim Paint Brush sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Dropps",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93179632",
+      "evidence": "Target lists Dropps Unscented Free & Clear 4-in-1 Plus Oxi Power Biobased HE Deep Cleaning Concentrated Laundry Detergent Pods 63 Pacs - 35.55oz. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Hydrapeak",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1012952668",
+      "evidence": "Target lists Hydrapeak 32oz Sport Stainless Steel Insulated Water Bottle With Spill Proof Straw Lid And Matching Rubber Sport Boot (Grey Matter) sold by Hydrapeak. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Harold Import",
+      "aliases": [
+        "HIC",
+        "HIC Kitchen"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-93709695",
+      "evidence": "Target lists Harold Import 14 Inch Wooden Spoon sold by eKitchenWorld. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "MomRemedy",
+      "aliases": [
+        "MomRemedy LLC"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-88276299",
+      "evidence": "Target lists MomRemedy Hydrogen Peroxide Based Household Cleaner & Stain Remover - 64oz sold by Smart-Lifestyle Brands. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Range Kleen",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-86409717",
+      "evidence": "Target lists Range Kleen 2pc Broiler Pan Set with 1 BP102X & 1 BP106X & 1 Scrape and Kleen: Steel Grill Pans, Broiler-Safe, Black. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "S.O.S",
+      "aliases": [
+        "SOS"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1005904107",
+      "evidence": "Target lists S.O.S Heavy Duty Steel Wool Pads For Multi-Purpose 10 pk sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "WeatherTech",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-16601295",
+      "evidence": "Target lists WeatherTech 4pk Floor Mat Gray. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Ty-D-Bol",
+      "aliases": [
+        "TyDBol"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-91321412",
+      "evidence": "Target lists Ty-D-Bol Blue Spruce Scent Automatic Toilet Bowl Cleaner 7 oz Tablet (Pack of 10) sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "WypAll",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003706132",
+      "evidence": "Target lists WypAll L40 Task Wipe 9-4/5 X 16-2/5 Inch 100 per Pack sold by Simply Medical. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "World Centric",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1008430472",
+      "evidence": "Target lists World Centric Assorted Flatware - Case of 12/24 ct sold by Natural Commerce. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Tru Earth",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005035026",
+      "evidence": "Target lists Tru Earth - Dryer Balls Wool 4 Balls per Pack - Pack of 4 sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Anchor Hocking",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-89919273",
+      "evidence": "Target lists Anchor Hocking 14pc Glass TrueSeal Food Storage Container Set: Clear Glass Containers with Lids, Dishwasher-Safe. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Bee's Wrap",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93658855",
+      "evidence": "Target lists Bee's Wrap Reusable Beeswax Compostable Food Wraps - 2ct. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Creative Converting",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94761767",
+      "evidence": "Target lists Creative Converting Birthday Confetti Plates and Napkins 48ct. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Zip Top",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-79729991",
+      "evidence": "Target lists Zip Top 32oz Reusable 100% Platinum Silicone Container Large - Clear: Microwave & Freezer Safe Storage. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Progressive",
+      "aliases": [
+        "Progressive International",
+        "Prepworks",
+        "Prepworks by Progressive"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-93182186",
+      "evidence": "Target lists Progressive Prepworks Collapsible Mini Colander, Assorted Colors sold by eKitchenWorld. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "GoodCook",
+      "aliases": [
+        "Good Cook"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-94979659",
+      "evidence": "Target lists GoodCook 1.8qt 2pc Short Rectangle + Lid Food Storage Containers Gray. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Etokfoks",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1012987668",
+      "evidence": "Target lists Etokfoks 2500W Pressurized Handheld Steam Cleaner with 47.3 oz Tank and Adjustable Settings sold by MORITA INC. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "30 Seconds",
+      "aliases": [
+        "30 Seconds Cleaners"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1004055128",
+      "evidence": "Target lists 30 SECONDS Outdoor Mold, Mildew, Algae Cleaner, 1 Gallon Concentrate sold by Esbenshades Garden Center. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Harris",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-95001363",
+      "evidence": "Target lists HARRIS 30% Vinegar All-Purpose Cleaners - Lavender - 32 fl oz. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Kitchen Classics",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005753236",
+      "evidence": "Target lists Kitchen Classics Clear Food Storage Container Set 1 pk (Case of 4) sold by Everyday Goods. Brand evidence only. Matched the Kitchen Classics food storage product line in the title. The Target navigation label Kitchen Basics is not an alias.",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Clean People",
+      "aliases": [
+        "The Clean People"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-94922082",
+      "evidence": "Target lists Clean People Laundry Detergent Sheets - Fragrance Free - 48 Loads: Hypoallergenic, Dye-Free, Paraben-Free, Vegan. Brand evidence only.",
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "rechecked": [
+    {
+      "brand": "ACTIVE",
+      "sourceUrl": "https://www.target.com/p/-/A-95292970"
+    },
+    {
+      "brand": "Mrs Meyers",
+      "sourceUrl": "https://www.target.com/p/-/A-14230030"
+    }
+  ],
+  "affectedRecords": [
+    {
+      "id": "CMP-071",
+      "retailer": "TikTok Shop",
+      "brand": "World Centric",
+      "name": "World Centric fiber plate — TikTok",
+      "matchedBrand": "World Centric"
+    },
+    {
+      "id": "CMP-234",
+      "retailer": "Dollar General",
+      "brand": "Cloralen",
+      "name": "Platinum Splash free Liquid Gel Bleach, Original, 20 fl oz",
+      "matchedBrand": "Cloralen"
+    },
+    {
+      "id": "NEW-432",
+      "retailer": "TikTok Shop",
+      "brand": "Karat",
+      "name": "[6\"/7\":1000pcs | 9\"/10\":500pcs] Karat Earth PFAS Free Compostable Bagasse Round Plates, Natural",
+      "matchedBrand": "Karat"
+    },
+    {
+      "id": "NEW-433",
+      "retailer": "TikTok Shop",
+      "brand": "Karat",
+      "name": "Karat 12\" x 1000' Standard Aluminum Foil Roll - 1 roll",
+      "matchedBrand": "Karat"
+    },
+    {
+      "id": "US-004",
+      "retailer": "Walmart",
+      "brand": "Tru Earth",
+      "name": "Tru Earth Laundry Detergent Sheets, Unscented, Up to 128 Loads - Powerful Clean, Hypoallergenic",
+      "matchedBrand": "Tru Earth"
+    },
+    {
+      "id": "US-041",
+      "retailer": "Walmart",
+      "brand": "World Centric",
+      "name": "World Centric Wheat Straw and Compostable Bowls, 11.5 oz, 20 Count",
+      "matchedBrand": "World Centric"
+    },
+    {
+      "id": "US-042",
+      "retailer": "Walmart",
+      "brand": "Karat",
+      "name": "[250 sets] Karat PP Plastic Medium-Heavy Weight Cutlery Kits with Salt and Pepper, White",
+      "matchedBrand": "Karat"
+    },
+    {
+      "id": "US-051",
+      "retailer": "Walmart",
+      "brand": "Bee's Wrap",
+      "name": "Bee's Wrap - Assorted 3 Pack - Made in USA - Certified Organic Cotton - Plastic and Silicone Free - Reusable Beeswax Food Wraps - 3 Sizes (S,M,L)",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "US-059",
+      "retailer": "Walmart",
+      "brand": "Dropps",
+      "name": "Dropps Dishwasher UltraWash Detergent Pods, Biobased, Unscented, 48 Ct",
+      "matchedBrand": "Dropps"
+    },
+    {
+      "id": "HC-8cc844c65b0c",
+      "retailer": "Ace Hardware",
+      "brand": "WypAll",
+      "name": "WypAll PowerClean X80 Assorted Wiping Cloth 12.5 in. W X 12 in. L 455 sheet 1 pk",
+      "matchedBrand": "WypAll"
+    },
+    {
+      "id": "HC-a7fcbdd2a496",
+      "retailer": "Ace Hardware",
+      "brand": "WeatherTech",
+      "name": "WeatherTech 2.5 in. L X 14.00 in. W Wash Mitt 1 pk",
+      "matchedBrand": "WeatherTech"
+    },
+    {
+      "id": "HC-d245d419299d",
+      "retailer": "Ace Hardware",
+      "brand": "WeatherTech",
+      "name": "WeatherTech Reach and Clean Tool 1 pk",
+      "matchedBrand": "WeatherTech"
+    },
+    {
+      "id": "HC-57f6a3bc37ad",
+      "retailer": "CVS",
+      "brand": "TY-D-BOL",
+      "name": "Ty‑D‑Bol Toilet Bowl Cleaner Tablets, Lavender, 3 ct",
+      "matchedBrand": "Ty-D-Bol"
+    },
+    {
+      "id": "HC-0fc1531e6fd0",
+      "retailer": "CVS",
+      "brand": "Cloralen",
+      "name": "Cloralen Bathroom Cleaner Spray with Bleach, Fresh, 22 fl oz",
+      "matchedBrand": "Cloralen"
+    },
+    {
+      "id": "HC-02a5eeae0998",
+      "retailer": "Costco",
+      "brand": "MomRemedy",
+      "name": "MomRemedy Hydrogen Peroxide Based Cleaner & Stain Remover Lemon 24 fl oz + 64 fl oz Refill",
+      "matchedBrand": "MomRemedy"
+    },
+    {
+      "id": "HC-164fd9b80f91",
+      "retailer": "Costco",
+      "brand": "MomRemedy",
+      "name": "MomRemedy Sulfate Free Laundry Sheets Plus Laundry Boost and Stain Scrub Bundle",
+      "matchedBrand": "MomRemedy"
+    },
+    {
+      "id": "HC-2c3debc152dd",
+      "retailer": "Ace Hardware",
+      "brand": "S.O.S",
+      "name": "S.O.S Heavy Duty Steel Wool Pads For Multi-Purpose 6.45 in. L 18 pk",
+      "matchedBrand": "S.O.S"
+    },
+    {
+      "id": "HC-f1029cf0b4d3",
+      "retailer": "Ace Hardware",
+      "brand": "Core Kitchen",
+      "name": "Core Kitchen Heavy Duty Scrubber Sponge For All Purpose 5 in. L 2 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-b1edc46c496f",
+      "retailer": "Walmart",
+      "brand": "",
+      "name": "Goof Off - Household Heavy Duty Remover for Spots, Stains, Marks, and Messes – 22 fl. oz. Spray",
+      "matchedBrand": "Goof Off"
+    },
+    {
+      "id": "HC-79c3b30b38d7",
+      "retailer": "Lowe’s",
+      "brand": "Ty-D-Bol",
+      "name": "5 -Count Unscented Tablets All-Purpose Cleaner",
+      "matchedBrand": "Ty-D-Bol"
+    },
+    {
+      "id": "HC-01c4bd340730",
+      "retailer": "Ace Hardware",
+      "brand": "WypAll",
+      "name": "Wypall Dairy Towels 200 sheet 1 ply 12 pk",
+      "matchedBrand": "WypAll"
+    },
+    {
+      "id": "HC-871f370b6f13",
+      "retailer": "Ace Hardware",
+      "brand": "Better Living",
+      "name": "Better Living 10 in. W Rubber Shower Squeegee",
+      "matchedBrand": "Better Living Products"
+    },
+    {
+      "id": "HC-82be642824ae",
+      "retailer": "Ace Hardware",
+      "brand": "Mu Kitchen",
+      "name": "Mu Kitchen Microfiber Cleaning Cloth 14 in. W X 14 in. L 3 pk",
+      "matchedBrand": "MU Kitchen"
+    },
+    {
+      "id": "HC-be5f825a4ac5",
+      "retailer": "Ace Hardware",
+      "brand": "Mu Kitchen",
+      "name": "Mu Kitchen Heavy Duty Scrubber Sponge 6-1/2 in. L 1 pk",
+      "matchedBrand": "MU Kitchen"
+    },
+    {
+      "id": "HC-e5ff52615e91",
+      "retailer": "Ace Hardware",
+      "brand": "Drill Brush",
+      "name": "Drill Brush Medium Bristle Steel Handle Drill Brush Set",
+      "matchedBrand": "Drillbrush"
+    },
+    {
+      "id": "HC-eb16bf873343",
+      "retailer": "Ace Hardware",
+      "brand": "Drill Brush",
+      "name": "Drill Brush Soft Bristle Steel Handle Drill Brush Set",
+      "matchedBrand": "Drillbrush"
+    },
+    {
+      "id": "HC-ab7cecfb3f24",
+      "retailer": "Ace Hardware",
+      "brand": "Drill Brush",
+      "name": "Drill Brush Stiff Bristle Steel Handle Drill Brush Set",
+      "matchedBrand": "Drillbrush"
+    },
+    {
+      "id": "HC-6ba3c87eb786",
+      "retailer": "Ace Hardware",
+      "brand": "Drill Brush",
+      "name": "Drill Brush Ultra Bristle Steel Handle Drill Brush Set",
+      "matchedBrand": "Drillbrush"
+    },
+    {
+      "id": "HC-a40460e67f16",
+      "retailer": "Ace Hardware",
+      "brand": "Drill Brush",
+      "name": "Drill Brush Medium Bristle Steel Handle Drill Brush Set",
+      "matchedBrand": "Drillbrush"
+    },
+    {
+      "id": "HC-f974bbfe23bb",
+      "retailer": "Ace Hardware",
+      "brand": "Benjamin Moore",
+      "name": "Benjamin Moore Desert Storm Cotton Knit Wiping Rags 4 lb 1 pk",
+      "matchedBrand": "Benjamin Moore"
+    },
+    {
+      "id": "HC-e5f47f7ec013",
+      "retailer": "Ace Hardware",
+      "brand": "Coghlan's",
+      "name": "Coghlan's Heavy Duty Scrubber For Cast Iron 5 in. L 1 pk",
+      "matchedBrand": "Coghlan's"
+    },
+    {
+      "id": "HC-b65aafb7bc71",
+      "retailer": "Ace Hardware",
+      "brand": "Core Kitchen",
+      "name": "Core Kitchen Medium Duty Scrubber For All Purpose 4 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-f9201c52e8b3",
+      "retailer": "Kroger",
+      "brand": "Tru Earth",
+      "name": "Tru Earth Laundry Detergent Sheets, Fresh Linen, 32-Sheets 32 Sheets",
+      "matchedBrand": "Tru Earth"
+    },
+    {
+      "id": "HC-eeb54f296377",
+      "retailer": "Ace Hardware",
+      "brand": "Better Living",
+      "name": "Better Living 10 in. W Rubber Squeegee",
+      "matchedBrand": "Better Living Products"
+    },
+    {
+      "id": "HC-fe9997f19a25",
+      "retailer": "Ace Hardware",
+      "brand": "Better Living",
+      "name": "Better Living Looeez Toilet Bowl Brush & Holder White",
+      "matchedBrand": "Better Living Products"
+    },
+    {
+      "id": "HC-6ff09a6fa82d",
+      "retailer": "Ace Hardware",
+      "brand": "Harold Import",
+      "name": "Harold Import Non-Scratch Scouring Pad For Kitchen 3 pk",
+      "matchedBrand": "Harold Import"
+    },
+    {
+      "id": "HC-2c6b082ee46b",
+      "retailer": "Ace Hardware",
+      "brand": "Harold Import",
+      "name": "Harold Import 2.5 in. W Bamboo Handle Bottle Brush",
+      "matchedBrand": "Harold Import"
+    },
+    {
+      "id": "HC-a8d0ed60e10b",
+      "retailer": "Ace Hardware",
+      "brand": "Coghlan's",
+      "name": "Coghlan's 2.64 qt Collapsible Bucket Blue/White",
+      "matchedBrand": "Coghlan's"
+    },
+    {
+      "id": "HC-442413f8d415",
+      "retailer": "Ace Hardware",
+      "brand": "Core Kitchen",
+      "name": "Core Kitchen Non-Scratch Sponge For All Purpose 3 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-6f818d65a766",
+      "retailer": "Ace Hardware",
+      "brand": "Core Kitchen",
+      "name": "Core Kitchen Silicone Cleaning Gloves One Size Fits All Gray 1 pair",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-65e195cef72f",
+      "retailer": "Ace Hardware",
+      "brand": "Coghlan's",
+      "name": "Coghlan's Toilet Paper 2 Rolls 4.5 in.",
+      "matchedBrand": "Coghlan's"
+    },
+    {
+      "id": "HC-d64d2827cf64",
+      "retailer": "Costco",
+      "brand": "MOMREMEDY LLC",
+      "name": "MomRemedy Hydrogen Peroxide All-Surface Cleaner and Stain Remover Wipes Lemon 30-count 5-pack",
+      "matchedBrand": "MomRemedy"
+    },
+    {
+      "id": "HC-05bc73ac078e",
+      "retailer": "Walmart",
+      "brand": "",
+      "name": "LEXOL All Leather Cleaner Damage Resistant Leather Cleaner Wax, 16.9 OZ",
+      "matchedBrand": "Lexol"
+    },
+    {
+      "id": "HC-c16d62ac587e",
+      "retailer": "CVS",
+      "brand": "HydraPeak",
+      "name": "HydraPeak Nomad Stainless Steel Tumbler, Perfectionist Pink, 32 oz",
+      "matchedBrand": "Hydrapeak"
+    },
+    {
+      "id": "HC-8081f58ad811",
+      "retailer": "CVS",
+      "brand": "HydraPeak",
+      "name": "HydraPeak Nomad Stainless Steel Tumbler, Cats, 32 oz",
+      "matchedBrand": "Hydrapeak"
+    },
+    {
+      "id": "HC-f9c67627b2d5",
+      "retailer": "Ace Hardware",
+      "brand": "Coghlan's",
+      "name": "Coghlan's 1.32 qt Collapsible Bucket Blue/White",
+      "matchedBrand": "Coghlan's"
+    },
+    {
+      "id": "HC-345c827992db",
+      "retailer": "Ace Hardware",
+      "brand": "Coghlan's",
+      "name": "Coghlan's 59 in. L X 39 in. W Microfiber Drying Towel 1 pk",
+      "matchedBrand": "Coghlan's"
+    },
+    {
+      "id": "HC-c3f4256c708c",
+      "retailer": "Ace Hardware",
+      "brand": "Coghlan's",
+      "name": "Coghlan's 55.1 in. L X 27.5 in. W Microfiber Drying Towel 1 pk",
+      "matchedBrand": "Coghlan's"
+    },
+    {
+      "id": "HC-dcd93f284e27",
+      "retailer": "Ace Hardware",
+      "brand": "Mu Kitchen",
+      "name": "Mu Kitchen Heavy Duty Sponge 6.5 in. L 1 pk",
+      "matchedBrand": "MU Kitchen"
+    },
+    {
+      "id": "HC-9b4841964d40",
+      "retailer": "Ace Hardware",
+      "brand": "Range Kleen",
+      "name": "Range Kleen Copper Hooded Dust Pan",
+      "matchedBrand": "Range Kleen"
+    },
+    {
+      "id": "HC-0399f6b6dd60",
+      "retailer": "Ace Hardware",
+      "brand": "Goof Off",
+      "name": "Goof Off Citrus Scent Adhesive Gunk Remover Gel 16 oz",
+      "matchedBrand": "Goof Off"
+    },
+    {
+      "id": "HC-ac2928c45af6",
+      "retailer": "Ace Hardware",
+      "brand": "Goof Off",
+      "name": "Goof Off No Scent Cleaner and Degreaser Liquid 32 oz",
+      "matchedBrand": "Goof Off"
+    },
+    {
+      "id": "HC-4dc54a2c1c7f",
+      "retailer": "Ace Hardware",
+      "brand": "S.O.S",
+      "name": "S.O.S Heavy Duty Steel Wool Pads For Multi-Purpose 5.50 in. L 10 pk",
+      "matchedBrand": "S.O.S"
+    },
+    {
+      "id": "HC-5f33a11d2d29",
+      "retailer": "Walgreens",
+      "brand": "",
+      "name": "S.O.S Steel Wool Soap Pads - 10 ea",
+      "matchedBrand": "S.O.S"
+    },
+    {
+      "id": "HC-a87a03e76320",
+      "retailer": "Kroger",
+      "brand": "Tru Earth",
+      "name": "Tru Earth Laundry Detergent Sheets, Fragrance-Free, 32-Sheets 32 Sheets",
+      "matchedBrand": "Tru Earth"
+    },
+    {
+      "id": "HC-0811a9eaec51",
+      "retailer": "Ace Hardware",
+      "brand": "Benjamin Moore",
+      "name": "Benjamin Moore Cotton Knit Wiping Rags 14 in. W X 18 in. L 10 ct",
+      "matchedBrand": "Benjamin Moore"
+    },
+    {
+      "id": "HC-52c53aff39b1",
+      "retailer": "Ace Hardware",
+      "brand": "Sof Sole",
+      "name": "Sof Sole Brown Shine Sponge Shoe Polish",
+      "matchedBrand": "Sof Sole"
+    },
+    {
+      "id": "HC-7d63a06961b1",
+      "retailer": "Ace Hardware",
+      "brand": "Sof Sole",
+      "name": "Sof Sole White Shine Sponge Shoe Polish",
+      "matchedBrand": "Sof Sole"
+    },
+    {
+      "id": "HC-173006c644af",
+      "retailer": "Walmart",
+      "brand": "GoodCook",
+      "name": "GoodCook PROfreshionals 3-Piece BPA-Free Kitchen Dish Brush Set, Teal",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-d0ee2304666f",
+      "retailer": "Ace Hardware",
+      "brand": "Lexol",
+      "name": "Lexol Quick Care Leather Cleaner and Conditioner 30 sheet Wipes",
+      "matchedBrand": "Lexol"
+    },
+    {
+      "id": "HC-58b04d546814",
+      "retailer": "Ace Hardware",
+      "brand": "Goof Off",
+      "name": "Goof Off No Scent Rust Stain Remover 1 gal Spray",
+      "matchedBrand": "Goof Off"
+    },
+    {
+      "id": "HC-29f47b558fd7",
+      "retailer": "Ace Hardware",
+      "brand": "Lexol",
+      "name": "Lexol Step 2 Leather Conditioner 16.9 oz Liquid",
+      "matchedBrand": "Lexol"
+    },
+    {
+      "id": "HC-1ac72ea46507",
+      "retailer": "Ace Hardware",
+      "brand": "Lexol",
+      "name": "Lexol Step 1 Leather Cleaner 16.9 oz Liquid",
+      "matchedBrand": "Lexol"
+    },
+    {
+      "id": "HC-ffd2065b109c",
+      "retailer": "Ace Hardware",
+      "brand": "Purdy",
+      "name": "Purdy Pole+ Telescoping 4-8 ft. L X 1 in. D Fiberglass Extension Pole",
+      "matchedBrand": "Purdy"
+    },
+    {
+      "id": "HC-9a041dad484b",
+      "retailer": "Ace Hardware",
+      "brand": "Range Kleen",
+      "name": "Range Kleen No Scent Glass & Ceramic Cooktop Cleaner 6 oz Liquid",
+      "matchedBrand": "Range Kleen"
+    },
+    {
+      "id": "HC-8f04be5284c3",
+      "retailer": "Ace Hardware",
+      "brand": "Goodcook",
+      "name": "Goodcook Nitrile Disposable Gloves One Size Fits Most White Powder Free 30 pk",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-2c65ecb3cee6",
+      "retailer": "Ace Hardware",
+      "brand": "Sof Sole",
+      "name": "Sof Sole Premium Shine Boot Brush",
+      "matchedBrand": "Sof Sole"
+    },
+    {
+      "id": "HC-94fa24cb684e",
+      "retailer": "Ace Hardware",
+      "brand": "Sof Sole",
+      "name": "Sof Sole Black Shine Sponge Shoe Polish",
+      "matchedBrand": "Sof Sole"
+    },
+    {
+      "id": "HC-4903e626183d",
+      "retailer": "Ace Hardware",
+      "brand": "Sof Sole",
+      "name": "Sof Sole Instant Cleaner Shoe Polish 9 oz",
+      "matchedBrand": "Sof Sole"
+    },
+    {
+      "id": "HC-d3e5a7d85ba8",
+      "retailer": "Ace Hardware",
+      "brand": "Purdy",
+      "name": "Purdy Pole+ Telescoping 2-4 ft. L X 1 in. D Fiberglass Extension Pole",
+      "matchedBrand": "Purdy"
+    },
+    {
+      "id": "HC-fa4dfde611c4",
+      "retailer": "Ace Hardware",
+      "brand": "Purdy",
+      "name": "Purdy Pole+ Telescoping 6-12 ft. L X 1 in. D Fiberglass Extension Pole",
+      "matchedBrand": "Purdy"
+    },
+    {
+      "id": "HC-cb015d6830f8",
+      "retailer": "Ace Hardware",
+      "brand": "Ty-D-Bol",
+      "name": "Ty-D-Bol Blue Spruce Scent Automatic Toilet Bowl Cleaner 7 oz Tablet",
+      "matchedBrand": "Ty-D-Bol"
+    },
+    {
+      "id": "HC-9522097516da",
+      "retailer": "Ace Hardware",
+      "brand": "Benjamin Moore",
+      "name": "Benjamin Moore Cotton Knit Wiping Rags 4 lb 1 pk",
+      "matchedBrand": "Benjamin Moore"
+    },
+    {
+      "id": "HC-aa44dd48689c",
+      "retailer": "Ace Hardware",
+      "brand": "Benjamin Moore",
+      "name": "Benjamin Moore Cotton Knit Wiping Rags 8 lb 1 pk",
+      "matchedBrand": "Benjamin Moore"
+    },
+    {
+      "id": "HC-e5a35348c499",
+      "retailer": "Amazon US",
+      "brand": "",
+      "name": "The Clean People Laundry Detergent Sheets - Laundry Soap - Ultra Concentrated, Recyclable Packaging, Stain Fighting - Fresh Scent, 32 Pack",
+      "matchedBrand": "Clean People"
+    },
+    {
+      "id": "HC-d8980f9a70f0",
+      "retailer": "Amazon US",
+      "brand": "Dropps",
+      "name": "Dropps UltraWash Dishwasher Detergent Pods, Unscented (120 Ct) - Free & Clear | Cuts Grease & Stuck-On Food | Sparkling Dishes & Glasses | Residue-Free | Clean Ingredients | Plastic Free Packaging",
+      "matchedBrand": "Dropps"
+    },
+    {
+      "id": "HC-849ea2950fdd",
+      "retailer": "Amazon US",
+      "brand": "",
+      "name": "Clean People 100% Plastic-Free Dishwasher Detergent Tablets, 60ct, Lemon Verbena",
+      "matchedBrand": "Clean People"
+    },
+    {
+      "id": "HC-6157bb1857f3",
+      "retailer": "Amazon US",
+      "brand": "",
+      "name": "The Clean People Fabric Softener Sheets - Dryer Sheets - Softens & Removes Static Cling - Vegan Laundry Softener With Essential Oils - Fresh Scent, 120 Pack",
+      "matchedBrand": "Clean People"
+    },
+    {
+      "id": "HC-62d50fd41034",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Clean People Laundry Detergent Sheets, Stain Fighting, Fresh & Clean, 48 Loads",
+      "matchedBrand": "Clean People"
+    },
+    {
+      "id": "HC-a75315cbe33a",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "S.O.S® Steel Wool Soap Pads, 10 CT",
+      "matchedBrand": "S.O.S"
+    },
+    {
+      "id": "HC-34d2a9ca7eeb",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Clean People Laundry Detergent Sheets, Stain Fighting, Fragrance Free, 48 Loads",
+      "matchedBrand": "Clean People"
+    },
+    {
+      "id": "HC-27e6225fada6",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Ty-D-Bol Blue in-tank Toilet Bowl Cleaner, 5 pack - Paperboard Seal End Folding Carton",
+      "matchedBrand": "Ty-D-Bol"
+    },
+    {
+      "id": "HC-d9fd11803ba0",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "S.O.S Steel Wool Soap Pads, 18 Count",
+      "matchedBrand": "S.O.S"
+    },
+    {
+      "id": "HC-9f68266027de",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "WORLD CENTRIC - World Centric Bowl Fiber - 11.5 Oz, Case of 12",
+      "matchedBrand": "World Centric"
+    },
+    {
+      "id": "HC-38d8f6f6a8b8",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Unicorn Sparkle Stadium Cups, 1 ct",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-874b6a1e31e1",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Detroit Lions Plastic Cups, 8ct",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-e34f1d669146",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "World Centric - Compostable Hot Paper Cups - 20 PC, Case of 12",
+      "matchedBrand": "World Centric"
+    },
+    {
+      "id": "HC-4deaf01d1221",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "WORLD CENTRIC - World Centric Cup Clear Cold Compost - 16 Oz, Case of 12",
+      "matchedBrand": "World Centric"
+    },
+    {
+      "id": "HC-1e98f6f1c672",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Chicago Bears Stadium Cups",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-c8cc11d4cd41",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Cleveland Browns 20oz Plastic Cups, 8 Ct.",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-ef3d297ea8db",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Unicorn Sparkle Beverage Napkins, 16 ct",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-870ab9d9b25f",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Detroit Lions Lunch Napkins, 16ct",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-663d33630d13",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Unicorn Sparkle Lunch Napkins, 16 ct",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-178f2da841ec",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Indiana University Lunch Napkin, 20 Ct.",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-3ea9bc703351",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Chicago Bear Luncheon Napkins",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-6beda55f1eaa",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Cleveland Browns Lunch Napkin, 16Ct.",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-4eeadfe77972",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Unicorn Sparkle Dinner Plates, 8 ct",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-ea8405a0ad47",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Unicorn Sparkle Lunch Plates, 8 ct",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-419a0e2d3251",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Detroit Lions Lunch Plates, 8ct",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-0110863e3da8",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Creative Converting Clear Pebble Banquet Plate, 10ct.",
+      "matchedBrand": "Creative Converting"
+    },
+    {
+      "id": "HC-b0a18284346a",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "World Centric - Corn Starch Fork - 24 PC, Case of 12",
+      "matchedBrand": "World Centric"
+    },
+    {
+      "id": "HC-4f31f86e696b",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "WORLD CENTRIC - World Centric Utensil Corn Starch Astd - 24 PC, Case of 12",
+      "matchedBrand": "World Centric"
+    },
+    {
+      "id": "HC-2191635a951f",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Clean People Laundry Detergent Pods, Stain Fighting, Fresh & Clean, 42 Loads",
+      "matchedBrand": "Clean People"
+    },
+    {
+      "id": "HC-999aaa264766",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Tru Earth - Unscented Laundry Detergent Sheets Eco-Friendly Gentle Cleaning Formula - 32 CT,Case of 12",
+      "matchedBrand": "Tru Earth"
+    },
+    {
+      "id": "HC-856d67d75520",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Tru Earth - Fresh Linen Laundry Detergent Sheets Fresh Scent Cleaning Formula - 32 CT,Case of 12",
+      "matchedBrand": "Tru Earth"
+    },
+    {
+      "id": "HC-8210e64cf649",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Tru Earth - Eco Friendly Laundry Detergent Sheets - 32 Ct, Case of 12",
+      "matchedBrand": "Tru Earth"
+    },
+    {
+      "id": "HC-81f810568541",
+      "retailer": "Meijer",
+      "brand": "",
+      "name": "Tru Earth - Eco Friendly Fabric Softener Sheets for Gentle Laundry Care - 50 Pc, Case of 6",
+      "matchedBrand": "Tru Earth"
+    },
+    {
+      "id": "HC-bf4c391b2fe5",
+      "retailer": "Kroger",
+      "brand": "",
+      "name": "GoodCook® Meal Prep Food Storage Containers With Lids - Clear/Black",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-dc4f4afb5cfd",
+      "retailer": "Kroger",
+      "brand": "",
+      "name": "GoodCook® Meal Prep Two-Compartment Food Storage Containers - Teal",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-57008f5889ec",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 4 cups Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-a1d4393d97e5",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive Prepworks 3 quart qt Clear Food Storage Container 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-084aa86a95e5",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Clear Food Storage Container Set 12 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-63de2d948c2a",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 11 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-acc52fada3ec",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 1 cups Clear Food Storage Container 2 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-5620d19e83f0",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Good Cook EveryWare 8 cups Clear Food Storage Container Set 2 pk",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-3e63b3dffca5",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive ProKeeper 1.5 cups Clear Food Storage Bag 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-6234770d8682",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive ProKeeper 3 cups Clear Food Storage Bag 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-114722677343",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive Prepworks 2.5 quart qt Clear Food Storage Container 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-899f606fda40",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Good Cook EveryWare 2.1 cups Clear Food Storage Container Set 5 pk",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-769f4c64793d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Good Cook EveryWare 3.2 cups Clear Food Storage Container Set 4 pk",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-db84596df7ad",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive ProKeeper 3 cups Turquoise Food Storage Bag 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-4053980fbe15",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive ProKeeper 1.5 cups Turquoise Food Storage Bag 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-1b7a87f4e5cc",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive Prepworks 3 cups Clear Sandwich Bag 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-35f04d804a1e",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 4 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-b15a65dd6a95",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal Clear Food Storage Container Set 15 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-f0b67186500b",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 6 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-185eae33b95e",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive Prepworks 0.5 cups Assorted Snack Bag 2 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-3780867bd837",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top 24 oz Peach Sandwich Bag 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-ec262eb505f0",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top 4 oz Gray Snack Bag 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-3a46738b6240",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top Gray Food Storage Container Set 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-2d893983814a",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top 24 oz Gray Sandwich Bag 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-2a28c5bcd1f4",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive SnapLock 5.8 cups Blue/Clear Food Storage Container Set 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-9473c5997527",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive SnapLock 5.8 cups Clear/Mint Food Storage Container Set 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-b3c2daf414dc",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive SnapLock 5.8 cups Clear/White Food Storage Container Set 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-8b1c9721d61a",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 1 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-d068155470d9",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Food Storage Container Set 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-5afe18fbc584",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Food Storage Container Set 5 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-c0e433d09f1e",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Clear Food Storage Container Set 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-bdd4a351eab7",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Good Cook EveryWare Clear Food Storage Container Set 10 pk",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-dd7f572e6bd3",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal Clear Food Storage Container Set 4 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-b337b4ef87bd",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Good Cook EveryWare 2.9 cups Clear Food Storage Container Set 4 pk",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-6120974b4898",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 7 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-b600d909c89d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Classic 11 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-27b3bd65fa9d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 6 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-15c09315910b",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal Clear Food Storage Container Set 5 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-21359de638b6",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 2 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-4db2a94a7d5a",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top 4 oz Peach Snack Bag 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-c240e2c74ac4",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive ProKeeper 2 cups Clear Reusable Food Storage Bag 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-af93799dc291",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive ProKeeper 6 cups Clear Reusable Food Storage Bag 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-1bd360071f93",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive ProKeeper 4 cups Clear Reusable Food Storage Bag 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-198d76a4886e",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Clear Food Storage Container Set 4 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-9737c448d974",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 4 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-adf24906a591",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 6 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-952e922374d0",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 7 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-7689decf9468",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 2 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-ed51ecc51a04",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Good Cook EveryWare Clear Food Storage Container Set 20 pk",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-13ad40816874",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal Clear Food Storage Container Set 2 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-40c3c5324f23",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Clear an Red Food Storage Container Set 7 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-5aca90f65710",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 3 cups Clear Food Storage Container Set 2 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-61967d8b383b",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "HIC Kitchen 4.5 oz Green Storage Bag 1 pk",
+      "matchedBrand": "Harold Import"
+    },
+    {
+      "id": "HC-424e83ffba5a",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 7 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-f28bec754f25",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "HIC Kitchen Mama Fresco Clear Food Storage Bag 1 pk",
+      "matchedBrand": "Harold Import"
+    },
+    {
+      "id": "HC-74aaa0de0cd8",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Good Cook EveryWare 5 cups Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-22e60767c689",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Core Kitchen Storage Container Set 1 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-c8b3ca95750c",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Core Kitchen Food Storage Container Set 1 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-78d13d0b2c19",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Core Kitchen White Food Storage Container 1 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-04d1b0b5dd8b",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Core Kitchen Clear Food Storage Container 1 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-4a08a861aa6e",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Good Cook EveryWare Clear Food Storage Container Set 10 pk",
+      "matchedBrand": "GoodCook"
+    },
+    {
+      "id": "HC-f53f1043053e",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Clear Food Storage Container Set 12 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-e8a48af9e820",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Core Kitchen Storage Container Set 1 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-0f9cb5a663d2",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Core Kitchen Assorted Food Storage Container Set 1 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-1c7adf4fdbdb",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-ffe7c214711c",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 6 cups Clear Food Storage Container Set 2 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-9ef9887e0350",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Core Kitchen Assorted Food Storage Bag 1 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-96133aefe4c4",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-5d88fd66b24f",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 4 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-9969e5a6007d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap 1 each Golden, yellow, natural Food Wrap 3 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-d71f929e941b",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap 1 each Navy Blue, Red, White, Natural Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-bf7cf2a18b4d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap 1 each Golden, yellow, natural Food Wrap 3 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-758e10491850",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap 1 each Multi Colored Pattern, Rainbow Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-6dbaad385252",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap 1 each Multi Colored Pattern, Rainbow Food Wrap 3 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-f93cc944d9ba",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap Navy Blue, Red, White, Natural Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-03ce0cfe4b83",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap 1 each Navy Blue, Red, White, Natural Food Wrap 3 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-2033ef53c735",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap 1 each Navy Blue, White, Natural Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-d75b802fbb37",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap 1 each Deep Teal, Blue, Tan, White Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-a25ca117997b",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 7 cups Clear Food Storage Container Set 2 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-20afefd57a69",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 4 cups Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-fb5edf5282f0",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 1 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-8f4b62f4962b",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 4 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-7edffddc2a11",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-d95e7ea6b7a8",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 11 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-79af75b27e1e",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 7 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-9a570de3e09d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 2 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-85ec2321c089",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Core Kitchen White Food Wrap 1 pk",
+      "matchedBrand": "Core Kitchen"
+    },
+    {
+      "id": "HC-05eb62fee218",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 6 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-11613005cf18",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Assorted Food Storage Container Set 2 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-fe98328908d8",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics 4 cups Clear Food Storage Container Set 1 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-72822ca3c64a",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics 2 cups Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-9a2b68c21985",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics Clear Food Storage Container Set 4 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-e2e67b6ac1b6",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics Clear Food Storage Container Set 1 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-c18619b1c4aa",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics 1 cups Clear Food Storage Container Set 4 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-709a1699066d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top Frost Food Storage Container Set 3 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-a79dbef53146",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 4 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-c89e59d08488",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Clear Food Storage Container Set 10 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-7937ef7c4984",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking Asssorted Food Storage Container Set 5 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-14293f15b8c0",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 2 cups Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-17f1c7718178",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 1 cups Clear Food Storage Container Set 4 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-5a293193465b",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 6 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-046d50dd021d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 7 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-629578c40595",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 2 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-d4c7492decd6",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking 7 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-d22c9057f4d3",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 4 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-a3936f464b01",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top Frost Food Storage Container Set 3 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-f55c5e531a98",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top 4 Frost Snack Bag 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-4b3eb9912f96",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top 4 oz Teal Snack Bag 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-dc04ee4588d5",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap Beige Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-323adab50c5a",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top Frost Food Storage Container Set 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-ef03951cc773",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top Teal Food Storage Container Set 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-095f30abe2ad",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics 7 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-77cd134dd9a3",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics 2 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-a5c0d95a7c2d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics 6 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-186832176a44",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics 11 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-a51e2225fc9c",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap Beige Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-bbce87eb3948",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top Teal Food Storage Container Set 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-4a59e7f594ac",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top Gray Food Storage Container Set 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-24f3098998c0",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Zip Top Frost Food Storage Container Set 1 pk",
+      "matchedBrand": "Zip Top"
+    },
+    {
+      "id": "HC-8771750a96c7",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap Beige Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-addace8d4cbc",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap Beige Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-26b8a5a2297d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap Beige Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-f90305ed7579",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Bee's Wrap Blue/White Food Wrap 1 pk",
+      "matchedBrand": "Bee's Wrap"
+    },
+    {
+      "id": "HC-e55402cf96e6",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal 2 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-e018fddeb022",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive Prepworks Clear Food Storage Container Set 6 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-bf06c286e2c3",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive Prepworks 1.5 qt Black Food Storage Container 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-87b6ff705dcb",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Anchor Hocking TrueSeal Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "Anchor Hocking"
+    },
+    {
+      "id": "HC-1c30bdc94b71",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive Prepworks 4.5 qt Clear Food Storage Container 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-445eb62d7f99",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive Prepworks 3 cups Teal Sandwich Bag 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-7b4c9d642fc5",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive Prepworks Assorted Food Storage Container Set 3 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-2df5756b08a2",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics 4.75 cups Clear Food Storage Container Set 2 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-394875156413",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics Clear Food Storage Container Set 5 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-42c0407337c4",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-f10407e07a2b",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive Prepworks Assorted Food Storage Container Set 3 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-67242b641301",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics 0 pk Clear Food Storage Container Set 12 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-80bfd2dae383",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics 4 cups Clear Food Storage Container 1 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-9a04811df27d",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Kitchen Classics Clear Food Storage Container Set 3 pk",
+      "matchedBrand": "Kitchen Classics"
+    },
+    {
+      "id": "HC-bd8a5c5ca73a",
+      "retailer": "Ace Hardware",
+      "brand": "",
+      "name": "Progressive ProKeeper Black/Clear Storage Container Set 1 pk",
+      "matchedBrand": "Progressive"
+    },
+    {
+      "id": "HC-1792b43bfa21",
+      "retailer": "TikTok Shop",
+      "brand": "",
+      "name": "KARAT Jumbo Toilet Tissue Rolls, 12-Pack 9\" 2-Ply, Extra Absorbency Eases Bathroom Needs, Designed for Busy Restrooms",
+      "matchedBrand": "Karat"
+    },
+    {
+      "id": "HC-648022b3f7fb",
+      "retailer": "Ace Hardware",
+      "brand": "HIC Kitchen",
+      "name": "HIC Kitchen 3.5 gal Compost Bags Open 1 pk",
+      "matchedBrand": "Harold Import"
+    },
+    {
+      "id": "HC-ad4cfd8266e5",
+      "retailer": "Lowe’s",
+      "brand": "Etokfoks",
+      "name": "Etokfoks  100 Pieces Resealable Foil Food Storage Bags with Clear Window Coffee Beans Candy Packaging Pouch for Food Small Business",
+      "matchedBrand": "Etokfoks"
+    },
+    {
+      "id": "HC-d4531f297882",
+      "retailer": "Costco",
+      "brand": "Cloralen",
+      "name": "Cloralen Disinfectant Bleach, Concentrated, 121 fl oz, 3 ct",
+      "matchedBrand": "Cloralen"
+    }
+  ],
+  "retailers": [
+    {
+      "retailer": "Ace Hardware",
+      "canonical": 3999,
+      "visibleBefore": 1268,
+      "visibleAfter": 1080,
+      "newlyExcluded": 188,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 117
+    },
+    {
+      "retailer": "Albertsons",
+      "canonical": 92,
+      "visibleBefore": 39,
+      "visibleAfter": 39,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "canonical": 737,
+      "visibleBefore": 206,
+      "visibleAfter": 202,
+      "newlyExcluded": 4,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 97
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "canonical": 37,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 0
+    },
+    {
+      "retailer": "CVS",
+      "canonical": 350,
+      "visibleBefore": 88,
+      "visibleAfter": 84,
+      "newlyExcluded": 4,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 17
+    },
+    {
+      "retailer": "Costco",
+      "canonical": 144,
+      "visibleBefore": 49,
+      "visibleAfter": 45,
+      "newlyExcluded": 4,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 1
+    },
+    {
+      "retailer": "Dollar General",
+      "canonical": 330,
+      "visibleBefore": 73,
+      "visibleAfter": 72,
+      "newlyExcluded": 1,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 50
+    },
+    {
+      "retailer": "Dollar Tree",
+      "canonical": 23,
+      "visibleBefore": 12,
+      "visibleAfter": 12,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 1
+    },
+    {
+      "retailer": "H-E-B",
+      "canonical": 40,
+      "visibleBefore": 11,
+      "visibleAfter": 11,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "canonical": 107,
+      "visibleBefore": 39,
+      "visibleAfter": 42,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 3,
+      "unbrandedVisible": 0
+    },
+    {
+      "retailer": "Kroger",
+      "canonical": 195,
+      "visibleBefore": 52,
+      "visibleAfter": 48,
+      "newlyExcluded": 4,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 39
+    },
+    {
+      "retailer": "Lowe’s",
+      "canonical": 151,
+      "visibleBefore": 40,
+      "visibleAfter": 38,
+      "newlyExcluded": 2,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 18
+    },
+    {
+      "retailer": "Meijer",
+      "canonical": 1410,
+      "visibleBefore": 389,
+      "visibleAfter": 360,
+      "newlyExcluded": 29,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 360
+    },
+    {
+      "retailer": "Publix",
+      "canonical": 108,
+      "visibleBefore": 10,
+      "visibleAfter": 10,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 1
+    },
+    {
+      "retailer": "Quince",
+      "canonical": 8,
+      "visibleBefore": 8,
+      "visibleAfter": 8,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 0
+    },
+    {
+      "retailer": "Safeway",
+      "canonical": 55,
+      "visibleBefore": 38,
+      "visibleAfter": 38,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "canonical": 568,
+      "visibleBefore": 83,
+      "visibleAfter": 83,
+      "newlyExcluded": 0,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 70
+    },
+    {
+      "retailer": "TikTok Shop",
+      "canonical": 961,
+      "visibleBefore": 790,
+      "visibleAfter": 789,
+      "newlyExcluded": 4,
+      "verifiedAdditions": 3,
+      "unbrandedVisible": 751
+    },
+    {
+      "retailer": "Walgreens",
+      "canonical": 162,
+      "visibleBefore": 32,
+      "visibleAfter": 31,
+      "newlyExcluded": 1,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 24
+    },
+    {
+      "retailer": "Walmart",
+      "canonical": 816,
+      "visibleBefore": 368,
+      "visibleAfter": 360,
+      "newlyExcluded": 8,
+      "verifiedAdditions": 0,
+      "unbrandedVisible": 163
+    }
+  ],
+  "remainingVisibleBrandQueue": [
+    {
+      "brand": "(not recorded)",
+      "count": 1709
+    },
+    {
+      "brand": "Great Value",
+      "count": 120
+    },
+    {
+      "brand": "Superio Brand",
+      "count": 88
+    },
+    {
+      "brand": "Swedish Treasures",
+      "count": 72
+    },
+    {
+      "brand": "Signature SELECT",
+      "count": 54
+    },
+    {
+      "brand": "Simple Green",
+      "count": 39
+    },
+    {
+      "brand": "Amazon Basics",
+      "count": 37
+    },
+    {
+      "brand": "Total Home",
+      "count": 27
+    },
+    {
+      "brand": "Lundmark",
+      "count": 22
+    },
+    {
+      "brand": "Humydry",
+      "count": 16
+    },
+    {
+      "brand": "Mr. LongArm",
+      "count": 15
+    },
+    {
+      "brand": "Marathon",
+      "count": 15
+    },
+    {
+      "brand": "Sandler Brothers",
+      "count": 14
+    },
+    {
+      "brand": "LA's Totally Awesome",
+      "count": 13
+    },
+    {
+      "brand": "Odor Assassin",
+      "count": 13
+    },
+    {
+      "brand": "Spontex",
+      "count": 12
+    },
+    {
+      "brand": "De-Solv-it",
+      "count": 12
+    },
+    {
+      "brand": "Kosin Family",
+      "count": 12
+    },
+    {
+      "brand": "True Living",
+      "count": 11
+    },
+    {
+      "brand": "Jacent",
+      "count": 11
+    },
+    {
+      "brand": "Venom Steel",
+      "count": 11
+    },
+    {
+      "brand": "Rug Doctor",
+      "count": 10
+    },
+    {
+      "brand": "Gonesh",
+      "count": 10
+    },
+    {
+      "brand": "Bon",
+      "count": 9
+    },
+    {
+      "brand": "Howard",
+      "count": 9
+    },
+    {
+      "brand": "Betco",
+      "count": 8
+    },
+    {
+      "brand": "Star Kitchen and Home",
+      "count": 8
+    },
+    {
+      "brand": "Best Rags",
+      "count": 8
+    },
+    {
+      "brand": "Open Nature",
+      "count": 8
+    },
+    {
+      "brand": "Berkley Jensen",
+      "count": 8
+    },
+    {
+      "brand": "HDX",
+      "count": 8
+    },
+    {
+      "brand": "Quince",
+      "count": 8
+    },
+    {
+      "brand": "Seller not verified",
+      "count": 7
+    },
+    {
+      "brand": "Miele",
+      "count": 7
+    },
+    {
+      "brand": "Multi-Clean",
+      "count": 7
+    },
+    {
+      "brand": "Universal Candle Company",
+      "count": 7
+    },
+    {
+      "brand": "Goddard's",
+      "count": 7
+    },
+    {
+      "brand": "Paint USA",
+      "count": 7
+    },
+    {
+      "brand": "Trewax",
+      "count": 7
+    },
+    {
+      "brand": "Publix",
+      "count": 7
+    },
+    {
+      "brand": "KHKFY",
+      "count": 7
+    },
+    {
+      "brand": "Blowze Tissues",
+      "count": 6
+    },
+    {
+      "brand": "Home Armor",
+      "count": 6
+    },
+    {
+      "brand": "Moldex",
+      "count": 6
+    },
+    {
+      "brand": "SuperTuff",
+      "count": 6
+    },
+    {
+      "brand": "Grease Beast",
+      "count": 6
+    },
+    {
+      "brand": "Diamond Visions",
+      "count": 6
+    },
+    {
+      "brand": "Super Clean",
+      "count": 6
+    },
+    {
+      "brand": "Minwax",
+      "count": 6
+    },
+    {
+      "brand": "H-E-B",
+      "count": 6
+    },
+    {
+      "brand": "Simple Truth",
+      "count": 5
+    },
+    {
+      "brand": "Azuna",
+      "count": 5
+    },
+    {
+      "brand": "Bio-Clean",
+      "count": 5
+    },
+    {
+      "brand": "ATTITUDE",
+      "count": 5
+    },
+    {
+      "brand": "Joy",
+      "count": 5
+    },
+    {
+      "brand": "Bring It On",
+      "count": 5
+    },
+    {
+      "brand": "SmartRags",
+      "count": 5
+    },
+    {
+      "brand": "Gel-Gloss",
+      "count": 5
+    },
+    {
+      "brand": "Instant Power",
+      "count": 5
+    },
+    {
+      "brand": "Kaboom",
+      "count": 5
+    },
+    {
+      "brand": "Ocean Recycled",
+      "count": 5
+    },
+    {
+      "brand": "Schmutzhaken",
+      "count": 5
+    },
+    {
+      "brand": "Spectrum",
+      "count": 5
+    },
+    {
+      "brand": "Parker & Bailey",
+      "count": 5
+    },
+    {
+      "brand": "Walgreens",
+      "count": 5
+    },
+    {
+      "brand": "Anqtovp",
+      "count": 5
+    },
+    {
+      "brand": "Caboo",
+      "count": 4
+    },
+    {
+      "brand": "Kroger",
+      "count": 4
+    },
+    {
+      "brand": "Bon Ami",
+      "count": 4
+    },
+    {
+      "brand": "Sheila Shine",
+      "count": 4
+    },
+    {
+      "brand": "ToolBox",
+      "count": 4
+    },
+    {
+      "brand": "Capture",
+      "count": 4
+    },
+    {
+      "brand": "Holloway House",
+      "count": 4
+    },
+    {
+      "brand": "Miracle Mist",
+      "count": 4
+    },
+    {
+      "brand": "DishFish",
+      "count": 4
+    },
+    {
+      "brand": "Premier",
+      "count": 4
+    },
+    {
+      "brand": "Linzer",
+      "count": 4
+    },
+    {
+      "brand": "QEP",
+      "count": 4
+    },
+    {
+      "brand": "Tuscany Candle",
+      "count": 4
+    },
+    {
+      "brand": "CRC",
+      "count": 4
+    },
+    {
+      "brand": "Carpet Fresh",
+      "count": 4
+    },
+    {
+      "brand": "Pine Glo",
+      "count": 4
+    },
+    {
+      "brand": "EZ Smart",
+      "count": 4
+    },
+    {
+      "brand": "Arrow Home Products",
+      "count": 4
+    },
+    {
+      "brand": "Savogran",
+      "count": 4
+    },
+    {
+      "brand": "Handee Pockets",
+      "count": 4
+    },
+    {
+      "brand": "US Pumice",
+      "count": 4
+    },
+    {
+      "brand": "Web",
+      "count": 4
+    },
+    {
+      "brand": "365 by Whole Foods Market",
+      "count": 4
+    },
+    {
+      "brand": "Trashrac",
+      "count": 4
+    },
+    {
+      "brand": "Unbranded",
+      "count": 4
+    },
+    {
+      "brand": "SKILCRAFT",
+      "count": 4
+    },
+    {
+      "brand": "Amiluo",
+      "count": 4
+    },
+    {
+      "brand": "Safely",
+      "count": 4
+    },
+    {
+      "brand": "Field & Future",
+      "count": 3
+    },
+    {
+      "brand": "Reynera",
+      "count": 3
+    },
+    {
+      "brand": "FRESHWARE",
+      "count": 3
+    },
+    {
+      "brand": "R&W Co.",
+      "count": 3
+    },
+    {
+      "brand": "Puracy",
+      "count": 3
+    },
+    {
+      "brand": "AL-NEW",
+      "count": 3
+    },
+    {
+      "brand": "Blow Off",
+      "count": 3
+    },
+    {
+      "brand": "Fuzzy Wuzzy",
+      "count": 3
+    },
+    {
+      "brand": "EdFred",
+      "count": 3
+    },
+    {
+      "brand": "Challenger",
+      "count": 3
+    },
+    {
+      "brand": "AirWorks",
+      "count": 3
+    },
+    {
+      "brand": "Superior Wiping Rags",
+      "count": 3
+    },
+    {
+      "brand": "Stone Care",
+      "count": 3
+    },
+    {
+      "brand": "Narwal",
+      "count": 3
+    },
+    {
+      "brand": "True Blues",
+      "count": 3
+    },
+    {
+      "brand": "BALECO INC",
+      "count": 3
+    },
+    {
+      "brand": "Blue Ribbon",
+      "count": 3
+    },
+    {
+      "brand": "White Ox",
+      "count": 3
+    },
+    {
+      "brand": "Fulton",
+      "count": 3
+    },
+    {
+      "brand": "Old English",
+      "count": 3
+    },
+    {
+      "brand": "CE Tools",
+      "count": 3
+    },
+    {
+      "brand": "Mallory",
+      "count": 3
+    },
+    {
+      "brand": "Home Plus",
+      "count": 3
+    },
+    {
+      "brand": "A-Maz",
+      "count": 3
+    },
+    {
+      "brand": "BioSafe",
+      "count": 3
+    },
+    {
+      "brand": "Highmark",
+      "count": 3
+    },
+    {
+      "brand": "Cordova",
+      "count": 3
+    },
+    {
+      "brand": "Joyward",
+      "count": 3
+    },
+    {
+      "brand": "Capri Essentials",
+      "count": 3
+    },
+    {
+      "brand": "Twinkle",
+      "count": 3
+    },
+    {
+      "brand": "Good & Clean",
+      "count": 3
+    },
+    {
+      "brand": "CVS",
+      "count": 3
+    },
+    {
+      "brand": "Grease Monkey",
+      "count": 3
+    },
+    {
+      "brand": "Modern Monkey",
+      "count": 3
+    },
+    {
+      "brand": "Rebel Green",
+      "count": 3
+    },
+    {
+      "brand": "Swag Pacific",
+      "count": 3
+    },
+    {
+      "brand": "Rock Doctor",
+      "count": 3
+    },
+    {
+      "brand": "SP",
+      "count": 3
+    },
+    {
+      "brand": "Sttelli",
+      "count": 3
+    },
+    {
+      "brand": "Wright's",
+      "count": 3
+    },
+    {
+      "brand": "Intex",
+      "count": 3
+    },
+    {
+      "brand": "NatureZway",
+      "count": 3
+    },
+    {
+      "brand": "Citrusafe",
+      "count": 3
+    },
+    {
+      "brand": "AC-Safe",
+      "count": 3
+    },
+    {
+      "brand": "Scotts",
+      "count": 3
+    },
+    {
+      "brand": "Fluidmaster",
+      "count": 3
+    },
+    {
+      "brand": "Kidsjoy",
+      "count": 3
+    },
+    {
+      "brand": "Package Free",
+      "count": 2
+    },
+    {
+      "brand": "Scentiment",
+      "count": 2
+    },
+    {
+      "brand": "Dirty Labs",
+      "count": 2
+    },
+    {
+      "brand": "Gear Hugger",
+      "count": 2
+    },
+    {
+      "brand": "American Hydro Systems",
+      "count": 2
+    },
+    {
+      "brand": "Magic",
+      "count": 2
+    },
+    {
+      "brand": "EBCO",
+      "count": 2
+    },
+    {
+      "brand": "Rooto",
+      "count": 2
+    },
+    {
+      "brand": "Nouvelle Legende",
+      "count": 2
+    },
+    {
+      "brand": "Blue Monster",
+      "count": 2
+    },
+    {
+      "brand": "WHIP IT INVENTIONS INC",
+      "count": 2
+    },
+    {
+      "brand": "DR JACOBS NATURALS LLC",
+      "count": 2
+    },
+    {
+      "brand": "Screen Magic",
+      "count": 2
+    },
+    {
+      "brand": "Dirt Devil",
+      "count": 2
+    },
+    {
+      "brand": "Imperial",
+      "count": 2
+    },
+    {
+      "brand": "Arocep",
+      "count": 2
+    },
+    {
+      "brand": "Hurricane",
+      "count": 2
+    },
+    {
+      "brand": "2000 Flushes",
+      "count": 2
+    },
+    {
+      "brand": "Cape Cod",
+      "count": 2
+    },
+    {
+      "brand": "Gonzo",
+      "count": 2
+    },
+    {
+      "brand": "Pantry Mate",
+      "count": 2
+    },
+    {
+      "brand": "Fresquito",
+      "count": 2
+    },
+    {
+      "brand": "Invisible Shield",
+      "count": 2
+    },
+    {
+      "brand": "Performance Tool",
+      "count": 2
+    },
+    {
+      "brand": "Ritz",
+      "count": 2
+    },
+    {
+      "brand": "Dripless",
+      "count": 2
+    },
+    {
+      "brand": "Green Ox",
+      "count": 2
+    },
+    {
+      "brand": "MicroGold",
+      "count": 2
+    },
+    {
+      "brand": "Clipper Mill",
+      "count": 2
+    },
+    {
+      "brand": "Joysuds",
+      "count": 2
+    },
+    {
+      "brand": "Windsoft",
+      "count": 2
+    },
+    {
+      "brand": "Beyond",
+      "count": 2
+    },
+    {
+      "brand": "Mr. Leather",
+      "count": 2
+    },
+    {
+      "brand": "Evri",
+      "count": 2
+    },
+    {
+      "brand": "RiteSize",
+      "count": 2
+    },
+    {
+      "brand": "Brite & Clean",
+      "count": 2
+    },
+    {
+      "brand": "Santeen",
+      "count": 2
+    },
+    {
+      "brand": "Siege",
+      "count": 2
+    },
+    {
+      "brand": "WDX Home",
+      "count": 2
+    },
+    {
+      "brand": "GoFish",
+      "count": 2
+    },
+    {
+      "brand": "Skoy",
+      "count": 2
+    },
+    {
+      "brand": "Milsek",
+      "count": 2
+    },
+    {
+      "brand": "Shawshank LEDz",
+      "count": 2
+    },
+    {
+      "brand": "UST Brands",
+      "count": 2
+    },
+    {
+      "brand": "Zwipes",
+      "count": 2
+    },
+    {
+      "brand": "Leafy",
+      "count": 2
+    },
+    {
+      "brand": "Monarch Brands",
+      "count": 2
+    },
+    {
+      "brand": "Black",
+      "count": 2
+    },
+    {
+      "brand": "Nuvera",
+      "count": 2
+    },
+    {
+      "brand": "Evapo-Rust",
+      "count": 2
+    },
+    {
+      "brand": "Armstrong",
+      "count": 2
+    },
+    {
+      "brand": "Greased Lightning",
+      "count": 2
+    },
+    {
+      "brand": "SANI 360",
+      "count": 2
+    },
+    {
+      "brand": "Kloc",
+      "count": 2
+    },
+    {
+      "brand": "Miller",
+      "count": 2
+    },
+    {
+      "brand": "The Absorber",
+      "count": 2
+    },
+    {
+      "brand": "Furemover",
+      "count": 2
+    },
+    {
+      "brand": "Nature's Air Sponge",
+      "count": 2
+    },
+    {
+      "brand": "Brasso",
+      "count": 2
+    },
+    {
+      "brand": "Protospheric",
+      "count": 2
+    },
+    {
+      "brand": "Air Innovations",
+      "count": 2
+    },
+    {
+      "brand": "The Flex Pail",
+      "count": 2
+    },
+    {
+      "brand": "Solutions HOCL",
+      "count": 2
+    },
+    {
+      "brand": "Homax",
+      "count": 2
+    },
+    {
+      "brand": "THE TURKISH TOWEL COMPANY",
+      "count": 2
+    },
+    {
+      "brand": "Custom Building Products",
+      "count": 2
+    },
+    {
+      "brand": "Mop & Glo",
+      "count": 2
+    },
+    {
+      "brand": "Party Essentials",
+      "count": 2
+    },
+    {
+      "brand": "Noramco",
+      "count": 2
+    },
+    {
+      "brand": "Mint-X",
+      "count": 2
+    },
+    {
+      "brand": "EarthSential",
+      "count": 2
+    },
+    {
+      "brand": "Adrinfly",
+      "count": 2
+    },
+    {
+      "brand": "LAIFUCAM",
+      "count": 2
+    },
+    {
+      "brand": "Bell + Howell",
+      "count": 2
+    },
+    {
+      "brand": "Hoofun",
+      "count": 2
+    },
+    {
+      "brand": "BIMZUC",
+      "count": 2
+    },
+    {
+      "brand": "CLNEZ",
+      "count": 2
+    },
+    {
+      "brand": "d-CON",
+      "count": 2
+    },
+    {
+      "brand": "General",
+      "count": 2
+    },
+    {
+      "brand": "Scrubit",
+      "count": 2
+    },
+    {
+      "brand": "The Pink Stuff + Scrub Daddy",
+      "count": 1
+    },
+    {
+      "brand": "Pourri",
+      "count": 1
+    },
+    {
+      "brand": "Chronic Wipeout",
+      "count": 1
+    },
+    {
+      "brand": "Scent Bomb",
+      "count": 1
+    },
+    {
+      "brand": "Scrub Buddies",
+      "count": 1
+    },
+    {
+      "brand": "Wohler",
+      "count": 1
+    },
+    {
+      "brand": "Pine-Glo",
+      "count": 1
+    },
+    {
+      "brand": "Whip-It",
+      "count": 1
+    },
+    {
+      "brand": "Unitex",
+      "count": 1
+    },
+    {
+      "brand": "Mavwicks",
+      "count": 1
+    },
+    {
+      "brand": "Better Life",
+      "count": 1
+    },
+    {
+      "brand": "Eco-Products",
+      "count": 1
+    },
+    {
+      "brand": "Zero Odor",
+      "count": 1
+    },
+    {
+      "brand": "Ozium",
+      "count": 1
+    },
+    {
+      "brand": "CrossWave",
+      "count": 1
+    },
+    {
+      "brand": "Worry Free",
+      "count": 1
+    },
+    {
+      "brand": "Abracadabra",
+      "count": 1
+    },
+    {
+      "brand": "Preserva Wood",
+      "count": 1
+    },
+    {
+      "brand": "303",
+      "count": 1
+    },
+    {
+      "brand": "ProLine",
+      "count": 1
+    },
+    {
+      "brand": "Contractor's Choice",
+      "count": 1
+    },
+    {
+      "brand": "Brute",
+      "count": 1
+    },
+    {
+      "brand": "MEDLINE INDUSTRIES INC.",
+      "count": 1
+    },
+    {
+      "brand": "Medline",
+      "count": 1
+    },
+    {
+      "brand": "R&M",
+      "count": 1
+    },
+    {
+      "brand": "Soudal",
+      "count": 1
+    },
+    {
+      "brand": "Summit Brands",
+      "count": 1
+    },
+    {
+      "brand": "Outset",
+      "count": 1
+    },
+    {
+      "brand": "SuperMoss",
+      "count": 1
+    },
+    {
+      "brand": "EVERGRACE HOME INC",
+      "count": 1
+    },
+    {
+      "brand": "Haier",
+      "count": 1
+    },
+    {
+      "brand": "X-14",
+      "count": 1
+    },
+    {
+      "brand": "Fiebing's",
+      "count": 1
+    },
+    {
+      "brand": "Harbor",
+      "count": 1
+    },
+    {
+      "brand": "Jubilee",
+      "count": 1
+    },
+    {
+      "brand": "RectorSeal",
+      "count": 1
+    },
+    {
+      "brand": "The Original Bee's Wax",
+      "count": 1
+    },
+    {
+      "brand": "Tarn-X",
+      "count": 1
+    },
+    {
+      "brand": "Eagle One",
+      "count": 1
+    },
+    {
+      "brand": "Orange Glo",
+      "count": 1
+    },
+    {
+      "brand": "Odor Genie",
+      "count": 1
+    },
+    {
+      "brand": "Glass Plus",
+      "count": 1
+    },
+    {
+      "brand": "Quick Shine",
+      "count": 1
+    },
+    {
+      "brand": "R&M International Corp",
+      "count": 1
+    },
+    {
+      "brand": "Warner",
+      "count": 1
+    },
+    {
+      "brand": "OSI",
+      "count": 1
+    },
+    {
+      "brand": "Stansport",
+      "count": 1
+    },
+    {
+      "brand": "D-Lead",
+      "count": 1
+    },
+    {
+      "brand": "Nascar",
+      "count": 1
+    },
+    {
+      "brand": "Helens Asian Kitchen",
+      "count": 1
+    },
+    {
+      "brand": "Vital Oxide",
+      "count": 1
+    },
+    {
+      "brand": "Wiese",
+      "count": 1
+    },
+    {
+      "brand": "Trimaco",
+      "count": 1
+    },
+    {
+      "brand": "NuvoH2O",
+      "count": 1
+    },
+    {
+      "brand": "Cobra",
+      "count": 1
+    },
+    {
+      "brand": "Simpson Strong-Tie",
+      "count": 1
+    },
+    {
+      "brand": "Kaf-Tan",
+      "count": 1
+    },
+    {
+      "brand": "Peak",
+      "count": 1
+    },
+    {
+      "brand": "Carpet CPR",
+      "count": 1
+    },
+    {
+      "brand": "Georgia-Pacific",
+      "count": 1
+    },
+    {
+      "brand": "Blue Ox",
+      "count": 1
+    },
+    {
+      "brand": "Plink",
+      "count": 1
+    },
+    {
+      "brand": "Wippity Wipes",
+      "count": 1
+    },
+    {
+      "brand": "Bryson",
+      "count": 1
+    },
+    {
+      "brand": "Sanco",
+      "count": 1
+    },
+    {
+      "brand": "Cuisipro",
+      "count": 1
+    },
+    {
+      "brand": "Project Pro",
+      "count": 1
+    },
+    {
+      "brand": "Hitrons Solutions",
+      "count": 1
+    },
+    {
+      "brand": "CLC",
+      "count": 1
+    },
+    {
+      "brand": "DeVault Enterprises",
+      "count": 1
+    },
+    {
+      "brand": "Insl-X",
+      "count": 1
+    },
+    {
+      "brand": "Eliminate",
+      "count": 1
+    },
+    {
+      "brand": "Final Touch",
+      "count": 1
+    },
+    {
+      "brand": "Easy Clean",
+      "count": 1
+    },
+    {
+      "brand": "EUROW AND O REILLY CORP",
+      "count": 1
+    },
+    {
+      "brand": "ESSENDANT CO",
+      "count": 1
+    },
+    {
+      "brand": "furMe",
+      "count": 1
+    },
+    {
+      "brand": "Helping Hand",
+      "count": 1
+    },
+    {
+      "brand": "BEIS BOOM ONE",
+      "count": 1
+    },
+    {
+      "brand": "BEIS BOOM FIVE",
+      "count": 1
+    },
+    {
+      "brand": "Dust Off",
+      "count": 1
+    },
+    {
+      "brand": "Royal",
+      "count": 1
+    },
+    {
+      "brand": "Just The Basics",
+      "count": 1
+    },
+    {
+      "brand": "GEORGIA PACIFIC (.COM)",
+      "count": 1
+    },
+    {
+      "brand": "EarthStone",
+      "count": 1
+    },
+    {
+      "brand": "Loofah Art",
+      "count": 1
+    },
+    {
+      "brand": "The Original Garden Broom",
+      "count": 1
+    },
+    {
+      "brand": "Zenith",
+      "count": 1
+    },
+    {
+      "brand": "Birchwood Casey",
+      "count": 1
+    },
+    {
+      "brand": "MTN",
+      "count": 1
+    },
+    {
+      "brand": "HydraPak",
+      "count": 1
+    },
+    {
+      "brand": "Drainbo",
+      "count": 1
+    },
+    {
+      "brand": "Sani-Spritz",
+      "count": 1
+    },
+    {
+      "brand": "Diamond",
+      "count": 1
+    },
+    {
+      "brand": "Spot Clean",
+      "count": 1
+    },
+    {
+      "brand": "BriteWipes",
+      "count": 1
+    },
+    {
+      "brand": "TowelZilla",
+      "count": 1
+    },
+    {
+      "brand": "Oak Patch Gifts",
+      "count": 1
+    },
+    {
+      "brand": "Westinghouse",
+      "count": 1
+    },
+    {
+      "brand": "Curad",
+      "count": 1
+    },
+    {
+      "brand": "recteq",
+      "count": 1
+    },
+    {
+      "brand": "El Arroyo",
+      "count": 1
+    },
+    {
+      "brand": "Hyper Wipes",
+      "count": 1
+    },
+    {
+      "brand": "Millrose",
+      "count": 1
+    },
+    {
+      "brand": "Eccolo",
+      "count": 1
+    },
+    {
+      "brand": "LimeOut",
+      "count": 1
+    },
+    {
+      "brand": "Acme",
+      "count": 1
+    },
+    {
+      "brand": "Tannery",
+      "count": 1
+    },
+    {
+      "brand": "Unique",
+      "count": 1
+    },
+    {
+      "brand": "FunkAway",
+      "count": 1
+    },
+    {
+      "brand": "Odors Away",
+      "count": 1
+    },
+    {
+      "brand": "Flood",
+      "count": 1
+    },
+    {
+      "brand": "Lift Off",
+      "count": 1
+    },
+    {
+      "brand": "Paslode",
+      "count": 1
+    },
+    {
+      "brand": "Lifter-1",
+      "count": 1
+    },
+    {
+      "brand": "SmudgeAway",
+      "count": 1
+    },
+    {
+      "brand": "MOXIE",
+      "count": 1
+    },
+    {
+      "brand": "Fiora",
+      "count": 1
+    },
+    {
+      "brand": "Cabot",
+      "count": 1
+    },
+    {
+      "brand": "Zinsser",
+      "count": 1
+    },
+    {
+      "brand": "Bruce",
+      "count": 1
+    },
+    {
+      "brand": "Malco",
+      "count": 1
+    },
+    {
+      "brand": "Singer",
+      "count": 1
+    },
+    {
+      "brand": "Stoner",
+      "count": 1
+    },
+    {
+      "brand": "Meguiar's",
+      "count": 1
+    },
+    {
+      "brand": "Gold Medal",
+      "count": 1
+    },
+    {
+      "brand": "AutoShow",
+      "count": 1
+    },
+    {
+      "brand": "Blade Maid",
+      "count": 1
+    },
+    {
+      "brand": "Grandma's Secret",
+      "count": 1
+    },
+    {
+      "brand": "B2Z",
+      "count": 1
+    },
+    {
+      "brand": "Sonic Power",
+      "count": 1
+    },
+    {
+      "brand": "North Pole Plumbing Company",
+      "count": 1
+    },
+    {
+      "brand": "First Aid Only",
+      "count": 1
+    },
+    {
+      "brand": "Plaskolite",
+      "count": 1
+    },
+    {
+      "brand": "Mr. Metal",
+      "count": 1
+    },
+    {
+      "brand": "Thompson's WaterSeal",
+      "count": 1
+    },
+    {
+      "brand": "KitchenAid",
+      "count": 1
+    },
+    {
+      "brand": "Good Old Values",
+      "count": 1
+    },
+    {
+      "brand": "Keurig",
+      "count": 1
+    },
+    {
+      "brand": "Duro-Cel",
+      "count": 1
+    },
+    {
+      "brand": "Weiler",
+      "count": 1
+    },
+    {
+      "brand": "Gardner Bender",
+      "count": 1
+    },
+    {
+      "brand": "Manna",
+      "count": 1
+    },
+    {
+      "brand": "Green Gobbler",
+      "count": 1
+    },
+    {
+      "brand": "Frost King",
+      "count": 1
+    },
+    {
+      "brand": "Hope's",
+      "count": 1
+    },
+    {
+      "brand": "Leaktite",
+      "count": 1
+    },
+    {
+      "brand": "Atsko",
+      "count": 1
+    },
+    {
+      "brand": "The Works",
+      "count": 1
+    },
+    {
+      "brand": "Tilex",
+      "count": 1
+    },
+    {
+      "brand": "Fluid Film",
+      "count": 1
+    },
+    {
+      "brand": "Corona",
+      "count": 1
+    },
+    {
+      "brand": "Smith's",
+      "count": 1
+    },
+    {
+      "brand": "Hachiman",
+      "count": 1
+    },
+    {
+      "brand": "Two Left Feet",
+      "count": 1
+    },
+    {
+      "brand": "Krumbs Kitchen",
+      "count": 1
+    },
+    {
+      "brand": "Zenport",
+      "count": 1
+    },
+    {
+      "brand": "Kurly Kate",
+      "count": 1
+    },
+    {
+      "brand": "Max Pro",
+      "count": 1
+    },
+    {
+      "brand": "Flex Pail",
+      "count": 1
+    },
+    {
+      "brand": "HP Co.",
+      "count": 1
+    },
+    {
+      "brand": "Purafilter",
+      "count": 1
+    },
+    {
+      "brand": "Turtle Wax",
+      "count": 1
+    },
+    {
+      "brand": "TOWN AND CNTRY LINEN CORP",
+      "count": 1
+    },
+    {
+      "brand": "Caro Home",
+      "count": 1
+    },
+    {
+      "brand": "Gentle Planet",
+      "count": 1
+    },
+    {
+      "brand": "Welspun",
+      "count": 1
+    },
+    {
+      "brand": "Turkish Towel Company",
+      "count": 1
+    },
+    {
+      "brand": "Purely Organic",
+      "count": 1
+    },
+    {
+      "brand": "The Unscented Company",
+      "count": 1
+    },
+    {
+      "brand": "Mer-Maid",
+      "count": 1
+    },
+    {
+      "brand": "OXY",
+      "count": 1
+    },
+    {
+      "brand": "Faultless",
+      "count": 1
+    },
+    {
+      "brand": "Zud",
+      "count": 1
+    },
+    {
+      "brand": "Hero Clean",
+      "count": 1
+    },
+    {
+      "brand": "Dremel",
+      "count": 1
+    },
+    {
+      "brand": "Sunbrite",
+      "count": 1
+    },
+    {
+      "brand": "Buffalo",
+      "count": 1
+    },
+    {
+      "brand": "Zout",
+      "count": 1
+    },
+    {
+      "brand": "As Seen On Tv",
+      "count": 1
+    },
+    {
+      "brand": "Spot Shot",
+      "count": 1
+    },
+    {
+      "brand": "Kleen King",
+      "count": 1
+    },
+    {
+      "brand": "Klean Strip",
+      "count": 1
+    },
+    {
+      "brand": "A/C Pro",
+      "count": 1
+    },
+    {
+      "brand": "Penofin",
+      "count": 1
+    },
+    {
+      "brand": "Rutland",
+      "count": 1
+    },
+    {
+      "brand": "Pro-Lab",
+      "count": 1
+    },
+    {
+      "brand": "Gojo",
+      "count": 1
+    },
+    {
+      "brand": "RevoClean",
+      "count": 1
+    },
+    {
+      "brand": "Oatey",
+      "count": 1
+    },
+    {
+      "brand": "Permatex",
+      "count": 1
+    },
+    {
+      "brand": "iFLY Smart",
+      "count": 1
+    },
+    {
+      "brand": "Blazing LEDz",
+      "count": 1
+    },
+    {
+      "brand": "Danco",
+      "count": 1
+    },
+    {
+      "brand": "Whitmor",
+      "count": 1
+    },
+    {
+      "brand": "Gunk",
+      "count": 1
+    },
+    {
+      "brand": "Spongezz",
+      "count": 1
+    },
+    {
+      "brand": "Goop",
+      "count": 1
+    },
+    {
+      "brand": "Euroscrubby",
+      "count": 1
+    },
+    {
+      "brand": "Boulder Clean",
+      "count": 1
+    },
+    {
+      "brand": "Phueut",
+      "count": 1
+    },
+    {
+      "brand": "Juvale",
+      "count": 1
+    },
+    {
+      "brand": "GoodSense",
+      "count": 1
+    },
+    {
+      "brand": "Essentials",
+      "count": 1
+    },
+    {
+      "brand": "LA’s Totally Awesome",
+      "count": 1
+    },
+    {
+      "brand": "Catchmaster",
+      "count": 1
+    },
+    {
+      "brand": "Air-Scent",
+      "count": 1
+    },
+    {
+      "brand": "H-E-B Mi Tienda",
+      "count": 1
+    },
+    {
+      "brand": "Field & Future by H-E-B",
+      "count": 1
+    },
+    {
+      "brand": "BestAir",
+      "count": 1
+    },
+    {
+      "brand": "RSVP International",
+      "count": 1
+    },
+    {
+      "brand": "GreenPolly",
+      "count": 1
+    },
+    {
+      "brand": "GreenWise",
+      "count": 1
+    },
+    {
+      "brand": "airBoss",
+      "count": 1
+    },
+    {
+      "brand": "Clean Works",
+      "count": 1
+    },
+    {
+      "brand": "Big Roll",
+      "count": 1
+    },
+    {
+      "brand": "Pic",
+      "count": 1
+    },
+    {
+      "brand": "CYIKE",
+      "count": 1
+    },
+    {
+      "brand": "Mop And Glo Multi Surface Floor Cleaner - 32 Oz",
+      "count": 1
+    },
+    {
+      "brand": "Value Corner Bath Tissue - 12 Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Signature Select Ultra Strong Bath Tissue - 12 Mega Rolls",
+      "count": 1
+    },
+    {
+      "brand": "LHPY",
+      "count": 1
+    },
+    {
+      "brand": "Rose of Eden Home and Scents",
+      "count": 1
+    },
+    {
+      "brand": "Green Label",
+      "count": 1
+    },
+    {
+      "brand": "Wudkey",
+      "count": 1
+    },
+    {
+      "brand": "Lynzavix",
+      "count": 1
+    },
+    {
+      "brand": "GREAT NORTHERN",
+      "count": 1
+    },
+    {
+      "brand": "Livi",
+      "count": 1
+    },
+    {
+      "brand": "AJM Packaging Corporation",
+      "count": 1
+    },
+    {
+      "brand": "Aoibox",
+      "count": 1
+    },
+    {
+      "brand": "JAM Paper",
+      "count": 1
+    },
+    {
+      "brand": "Stay Away",
+      "count": 1
+    },
+    {
+      "brand": "DCT",
+      "count": 1
+    },
+    {
+      "brand": "Hot Shot",
+      "count": 1
+    },
+    {
+      "brand": "SZRSTH",
+      "count": 1
+    },
+    {
+      "brand": "LifEasy",
+      "count": 1
+    },
+    {
+      "brand": "STARBIAO",
+      "count": 1
+    },
+    {
+      "brand": "Sentryse",
+      "count": 1
+    },
+    {
+      "brand": "Poweart",
+      "count": 1
+    },
+    {
+      "brand": "Yezivo",
+      "count": 1
+    },
+    {
+      "brand": "kibhous",
+      "count": 1
+    },
+    {
+      "brand": "Fuvuan",
+      "count": 1
+    },
+    {
+      "brand": "SXT-160",
+      "count": 1
+    },
+    {
+      "brand": "VAETTLO",
+      "count": 1
+    },
+    {
+      "brand": "Leebein",
+      "count": 1
+    },
+    {
+      "brand": "AIRROBO",
+      "count": 1
+    },
+    {
+      "brand": "PUSCRIENO",
+      "count": 1
+    },
+    {
+      "brand": "Arenviy",
+      "count": 1
+    },
+    {
+      "brand": "Synoshi",
+      "count": 1
+    },
+    {
+      "brand": "Scootworks",
+      "count": 1
+    },
+    {
+      "brand": "Loheer",
+      "count": 1
+    },
+    {
+      "brand": "KOLAGAN",
+      "count": 1
+    },
+    {
+      "brand": "Love Home & Planet",
+      "count": 1
+    },
+    {
+      "brand": "HOT SHOT",
+      "count": 1
+    },
+    {
+      "brand": "All-Clad",
+      "count": 1
+    },
+    {
+      "brand": "Glade Format: Grocery",
+      "count": 1
+    },
+    {
+      "brand": "CM SCRUBBER",
+      "count": 1
+    },
+    {
+      "brand": "EcoVenger",
+      "count": 1
+    },
+    {
+      "brand": "Wondercide",
+      "count": 1
+    },
+    {
+      "brand": "O2frepak",
+      "count": 1
+    },
+    {
+      "brand": "ETSUS",
+      "count": 1
+    },
+    {
+      "brand": "Vacplus",
+      "count": 1
+    },
+    {
+      "brand": "Clean Revolution",
+      "count": 1
+    },
+    {
+      "brand": "ECOLipak",
+      "count": 1
+    },
+    {
+      "brand": "SAVE TREES",
+      "count": 1
+    },
+    {
+      "brand": "Fengjie",
+      "count": 1
+    },
+    {
+      "brand": "squish",
+      "count": 1
+    },
+    {
+      "brand": "BPAWA",
+      "count": 1
+    },
+    {
+      "brand": "VEYOFLY",
+      "count": 1
+    },
+    {
+      "brand": "MEXERRIS",
+      "count": 1
+    },
+    {
+      "brand": "TINA&TONY",
+      "count": 1
+    },
+    {
+      "brand": "Moku Home",
+      "count": 1
+    },
+    {
+      "brand": "JXDSICH",
+      "count": 1
+    },
+    {
+      "brand": "CLEARWARE",
+      "count": 1
+    },
+    {
+      "brand": "SmilinFit",
+      "count": 1
+    },
+    {
+      "brand": "cleanan",
+      "count": 1
+    },
+    {
+      "brand": "Uncle Todd's",
+      "count": 1
+    },
+    {
+      "brand": "NOYATECH",
+      "count": 1
+    },
+    {
+      "brand": "Lerine",
+      "count": 1
+    },
+    {
+      "brand": "BESTSTAR",
+      "count": 1
+    },
+    {
+      "brand": "TIENBE",
+      "count": 1
+    },
+    {
+      "brand": "Compostic",
+      "count": 1
+    },
+    {
+      "brand": "YeahWhee",
+      "count": 1
+    },
+    {
+      "brand": "Sudstainables",
+      "count": 1
+    },
+    {
+      "brand": "CleanBoss",
+      "count": 1
+    },
+    {
+      "brand": "Ctosree",
+      "count": 1
+    },
+    {
+      "brand": "NEWLONIS",
+      "count": 1
+    },
+    {
+      "brand": "Fourluoo",
+      "count": 1
+    },
+    {
+      "brand": "BESTVIP",
+      "count": 1
+    },
+    {
+      "brand": "BuggyBands",
+      "count": 1
+    },
+    {
+      "brand": "Havawish",
+      "count": 1
+    },
+    {
+      "brand": "LOVECO",
+      "count": 1
+    },
+    {
+      "brand": "Garden Genius",
+      "count": 1
+    },
+    {
+      "brand": "Blue Bubble",
+      "count": 1
+    },
+    {
+      "brand": "Heigble",
+      "count": 1
+    },
+    {
+      "brand": "Qinyoung",
+      "count": 1
+    },
+    {
+      "brand": "RAVPUIA",
+      "count": 1
+    },
+    {
+      "brand": "HHXI",
+      "count": 1
+    },
+    {
+      "brand": "Vancace",
+      "count": 1
+    },
+    {
+      "brand": "Thirteen Chefs",
+      "count": 1
+    },
+    {
+      "brand": "NCSIFDD",
+      "count": 1
+    },
+    {
+      "brand": "Roboebcreck",
+      "count": 1
+    },
+    {
+      "brand": "VerdantGlow",
+      "count": 1
+    },
+    {
+      "brand": "Zappix",
+      "count": 1
+    },
+    {
+      "brand": "AYNUUY",
+      "count": 1
+    },
+    {
+      "brand": "Signature SELECT Tall Kitchen Bags With Drawstring 13 Gallon - 45 Count",
+      "count": 1
+    },
+    {
+      "brand": "Signature SELECT Everyday Heavy Duty Plastic Spoons Box - 48 Count",
+      "count": 1
+    },
+    {
+      "brand": "Signature SELECT Everyday Coated 9 Inch White Paper Plates - 100 Count",
+      "count": 1
+    },
+    {
+      "brand": "Signature Select Trash Bags Kitchen Flex Value Pack 110 Bags - 110 CT",
+      "count": 1
+    },
+    {
+      "brand": "Value Corner Kitchen Bags Drawstring Tall 13 Gallon - 125 Count",
+      "count": 1
+    },
+    {
+      "brand": "Bayer",
+      "count": 1
+    },
+    {
+      "brand": "Grant's",
+      "count": 1
+    },
+    {
+      "brand": "Signature Select Soft & Strong Bath Tissue -12 Double Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Open Nature Bathroom Tissue - 12 Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Signature Select Ultra Soft Bath Tissue - 24 Mega Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Signature Select Soft & Strong Bath Tissue - 6 Mega Rolls",
+      "count": 1
+    },
+    {
+      "brand": "Value Corner Bath Tissue 4 Roll - 4 RL",
+      "count": 1
+    },
+    {
+      "brand": "Rejoice",
+      "count": 1
+    },
+    {
+      "brand": "Chryslara",
+      "count": 1
+    },
+    {
+      "brand": "SQUEAK",
+      "count": 1
+    },
+    {
+      "brand": "ZYNOR",
+      "count": 1
+    },
+    {
+      "brand": "Odor Bully",
+      "count": 1
+    },
+    {
+      "brand": "Good Natured Brand",
+      "count": 1
+    },
+    {
+      "brand": "meonlin",
+      "count": 1
+    },
+    {
+      "brand": "CAF EXIMO",
+      "count": 1
+    },
+    {
+      "brand": "Not verified",
+      "count": 1
+    },
+    {
+      "brand": "Tranquil Touch",
+      "count": 1
+    },
+    {
+      "brand": "SETIPS",
+      "count": 1
+    },
+    {
+      "brand": "Mozi Wash",
+      "count": 1
+    },
+    {
+      "brand": "QUEP",
+      "count": 1
+    },
+    {
+      "brand": "Saker",
+      "count": 1
+    },
+    {
+      "brand": "Ezzomy",
+      "count": 1
+    },
+    {
+      "brand": "ECOLAB",
+      "count": 1
+    }
+  ],
+  "queueBasis": "One primary label per eligible ID after exclusions and additions. An unresolved search remains in the queue.",
+  "missingBrandTitleQueue": [
+    "HC-d7e49d48bdee",
+    "HC-11e51a607fe3",
+    "HC-8c38759bf21c",
+    "HC-53da5b1868c7",
+    "HC-ad629b28036e",
+    "HC-b27e3770f901",
+    "HC-01d8ef51616a",
+    "HC-cf795060844c",
+    "HC-1fb16533ab00",
+    "HC-ef18b8ec15d8",
+    "HC-657ccd486c49",
+    "HC-1c72e9ae9ddf",
+    "HC-79b4f643b4d1",
+    "HC-389abc1822fd",
+    "HC-35ff8c3bc2ef",
+    "HC-5d612ade30da",
+    "HC-44318cd6f1a6",
+    "HC-869990be9e78",
+    "HC-694ef15e4012",
+    "HC-939353b702ed",
+    "HC-e0b8b1cbebe9",
+    "HC-26105b297fbe",
+    "HC-9178eecab6ab",
+    "HC-a79ba5bea6e7",
+    "HC-9c53e0b558b0",
+    "HC-50370e4c3670",
+    "HC-f78be0ffb2b1",
+    "HC-0c97063bea95",
+    "HC-7cc5cea69e48",
+    "HC-80a3c851f519",
+    "HC-b8265e8ceb1f",
+    "HC-99e10ac4a61f",
+    "HC-02651056d586",
+    "HC-d627c9316144",
+    "HC-7cdd579f1600",
+    "HC-bbe2e23449e3",
+    "HC-55de59a6f668",
+    "HC-56d5c4f1dc95",
+    "HC-ec54dcf53331",
+    "HC-60ae612fbc74",
+    "HC-59246bae2cc2",
+    "HC-b2e78b5840ba",
+    "HC-d7c233ec6882",
+    "HC-219bca437908",
+    "HC-1314f986fddc",
+    "HC-9955b5d02cca",
+    "HC-5daba9d106d8",
+    "HC-b308c5be97bf",
+    "HC-0adba618f5e6",
+    "HC-6b7b645bdf77",
+    "HC-571de76b9772",
+    "HC-7e9eb936a040",
+    "HC-10a0961c1c2b",
+    "HC-c5a63b2ff8a2",
+    "HC-83531b16af20",
+    "HC-c9f47cd528c8",
+    "HC-ed2976eeae6a",
+    "HC-e4f3dfef8218",
+    "HC-4ba58d218cd5",
+    "HC-61367a7c6881",
+    "HC-f86c3dcc7a86",
+    "HC-ec7f76492dce",
+    "HC-95d121759a9d",
+    "HC-5c82561e8385",
+    "HC-117a01a3b762",
+    "HC-7f849fa5c847",
+    "HC-48e03abef3ae",
+    "HC-06759f0e2d76",
+    "HC-1710ed367820",
+    "HC-b93df5ad2c65",
+    "HC-6b48851d7aa0",
+    "HC-53c8072eb743",
+    "HC-6ef18364af74",
+    "HC-52b9012924f0",
+    "HC-d52665b2470b",
+    "HC-a5664583de61",
+    "HC-8ff2188e29b8",
+    "HC-27df455b224d",
+    "HC-b81e10c1bd2c",
+    "HC-898f2c197348",
+    "HC-d7d0adea8491",
+    "HC-b21adf1288c9",
+    "HC-d65773ed1988",
+    "HC-3dbb3e2a30c3",
+    "HC-c9c6d6151aba",
+    "HC-6217a2713422",
+    "HC-85e1dc72452a",
+    "HC-3a5001767a68",
+    "HC-ba0c20dd08d0",
+    "HC-8f6f968abb95",
+    "HC-6f4271936622",
+    "HC-cfa063b94831",
+    "HC-3398820bf788",
+    "HC-bf17017b6490",
+    "HC-b3d10edbf003",
+    "HC-4e561e9152dd",
+    "HC-d29e365421cf",
+    "HC-ddd674e576ae",
+    "HC-d2098aa85ba5",
+    "HC-dfee74c046b2",
+    "HC-13d7154b9be6",
+    "HC-e878f2a3a734",
+    "HC-fdbcaba0fba0",
+    "HC-4d984e437089",
+    "HC-f397f2d5a2cd",
+    "HC-e36f726d3e2d",
+    "HC-1a47859ec916",
+    "HC-7dbd9edfd698",
+    "HC-f9d96daeec50",
+    "HC-229d5e12b08f",
+    "HC-d96cbcb274be",
+    "HC-23716fa87004",
+    "HC-9299b332a7bf",
+    "HC-0e902230a8fd",
+    "HC-0a073ce669a5",
+    "HC-f6bc46121a88",
+    "HC-934de40c38a3",
+    "HC-d0d8fd273be5",
+    "HC-2602b7e966c7",
+    "HC-411cf70532e1",
+    "HC-f5406d68ae45",
+    "HC-613edd34ee50",
+    "HC-a3e8bca5d674",
+    "HC-0365e471f292",
+    "HC-a5e2590c286c",
+    "HC-dcf571e95fad",
+    "HC-4e671148cf77",
+    "HC-ee868b0bbe0a",
+    "HC-2568861ad6e1",
+    "HC-ddde1f2e1efd",
+    "HC-94882233ad79",
+    "HC-e1a62f52df40",
+    "HC-cd1c82c28dd3",
+    "HC-34db5e718ab5",
+    "HC-1b69bc9081fc",
+    "HC-188aca7be7ab",
+    "HC-a4aa23f6dae8",
+    "HC-e60868f79c71",
+    "HC-52cd16ab86fa",
+    "HC-4f8096952716",
+    "HC-cb68065065f0",
+    "HC-b77133810aee",
+    "HC-29aef3f99e64",
+    "HC-54a31f1044bc",
+    "HC-80fd3194bbc9",
+    "HC-e6134fac3b8c",
+    "HC-691e2d65988d",
+    "HC-7285e9af4d7e",
+    "HC-a7eafae9facb",
+    "HC-8449e76e7e74",
+    "HC-a54e2d8dea9e",
+    "HC-cda386b62a5a",
+    "HC-63bf07469708",
+    "HC-e2a9d6698ffa",
+    "HC-210694e2262a",
+    "HC-9e6ddaa2238f",
+    "HC-104afa0e8bab",
+    "HC-3a5fbfcdf9d3",
+    "HC-d5faa8bccf07",
+    "HC-20cdba044073",
+    "HC-141036b525aa",
+    "HC-430cc1c5fad8",
+    "HC-6da596f7c46a",
+    "HC-caf881ca6995",
+    "HC-be59f239b047",
+    "HC-704625b9226a",
+    "HC-53ac35375120",
+    "HC-3722c7a42137",
+    "HC-5a3228225210",
+    "HC-af26917fce5f",
+    "HC-4af759d727f2",
+    "HC-9cdada1c3fe4",
+    "HC-be09ff286227",
+    "HC-966f98e26904",
+    "HC-09896b2e3e09",
+    "HC-8b9f0f3b00f4",
+    "HC-611d9154d6ca",
+    "HC-4099ed11ae54",
+    "HC-5c444f30aab6",
+    "HC-fc35bc6b227c",
+    "HC-5670e9c24179",
+    "HC-29ed52cac94b",
+    "HC-2b50cb743a7c",
+    "HC-149982c3da78",
+    "HC-db929a100335",
+    "HC-a764caefdeb0",
+    "HC-28193b7ca467",
+    "HC-2cb8b8137b9e",
+    "HC-e81f8d5f1613",
+    "HC-6345a84bc48a",
+    "HC-1b510c5ffa81",
+    "HC-f1db6b6fb498",
+    "HC-a610c66f2916",
+    "HC-b182fcf3eef3",
+    "HC-e41b12c790dc",
+    "HC-06397a0b7c26",
+    "HC-3a5bb4751e33",
+    "HC-d5a32f731a05",
+    "HC-100ca9c40abd",
+    "HC-ff318be0f56f",
+    "HC-6e805dd60837",
+    "HC-3b4b600020c3",
+    "HC-ec852f7ae849",
+    "HC-b6fdc6e5151a",
+    "HC-51d683484a84",
+    "HC-bca310e70f9f",
+    "HC-bc7b1e6a5f55",
+    "HC-56ce2ce02d74",
+    "HC-cf1c0f25fb36",
+    "HC-ddf3688525f0",
+    "HC-9de293f28a5b",
+    "HC-e72b914bfe4c",
+    "HC-dda7796f6874",
+    "HC-a9def99a82b5",
+    "HC-acbfbcb143d5",
+    "HC-2d00d53b13e6",
+    "HC-8861c984f04d",
+    "HC-49825e2c583f",
+    "HC-a30a2d5b909a",
+    "HC-24df4b16ca22",
+    "HC-29dd2a699a91",
+    "HC-0e76ecc86283",
+    "HC-5b36d6b4a510",
+    "HC-d80c84d1d50f",
+    "HC-669993659d77",
+    "HC-bf01fe1fbd2a",
+    "HC-f2bb3c57b86e",
+    "HC-9f4ca6ae532c",
+    "HC-b999a3fb8075",
+    "HC-1ef0ed42d847",
+    "HC-abbca1049bb7",
+    "HC-d0133a527202",
+    "HC-16fbbc3473a3",
+    "HC-4159e6491f36",
+    "HC-029886b5b2f9",
+    "HC-9782a74c269d",
+    "HC-fab0eb9f7190",
+    "HC-d396931e95dd",
+    "HC-5aac5383f5dd",
+    "HC-fe1de6905635",
+    "HC-a2439b1840da",
+    "HC-a6d01316b86e",
+    "HC-0c677d97f78f",
+    "HC-ffcf38e77c49",
+    "HC-a348ee118716",
+    "HC-8368de1f714a",
+    "HC-64af752d6106",
+    "HC-831414e327a8",
+    "HC-23a616083547",
+    "HC-e4672319deb2",
+    "HC-fc2dafe213fd",
+    "HC-7b596daf220b",
+    "HC-a502765187f3",
+    "HC-2088e85cdb2c",
+    "HC-30e05988f8eb",
+    "HC-7ceafe7f8687",
+    "HC-df3a7dfcf6b5",
+    "HC-6b9faf4ca244",
+    "HC-3e75df6ce262",
+    "HC-3f0b4da692a2",
+    "HC-4bfdad8cea02",
+    "HC-55d46b2a7750",
+    "HC-f137aae8086c",
+    "HC-04967d7e7461",
+    "HC-2355251b23ca",
+    "HC-8cf7499cdf9b",
+    "HC-dbe1d3750d1a",
+    "HC-20b5b1734483",
+    "HC-83336b8052c8",
+    "HC-c342cb34de6d",
+    "HC-64c820d3e658",
+    "HC-d38b54f27be8",
+    "HC-4691a0100afa",
+    "HC-6dea05e006f6",
+    "HC-326b0677cf8a",
+    "HC-9a727c00e4d4",
+    "HC-4d6e4fbacf84",
+    "HC-3c2cf5e01e2a",
+    "HC-73ef92fb4c85",
+    "HC-a5fd923db69d",
+    "HC-a78b6ca0901c",
+    "HC-3a938e276eb3",
+    "HC-0b414fabe580",
+    "HC-63eb5d10660b",
+    "HC-b8c660ab5e4b",
+    "HC-bff441acd9e5",
+    "HC-f81ca2efb053",
+    "HC-3a0b72628462",
+    "HC-5fb10ca54956",
+    "HC-840f026860b5",
+    "HC-4bb4bfb1335d",
+    "HC-58a6f5c4bf24",
+    "HC-1ab922aa1743",
+    "HC-be57263ede39",
+    "HC-b8989bd41ea1",
+    "HC-02a6214bebd1",
+    "HC-b1992d522553",
+    "HC-a8d668a260bf",
+    "HC-071c3bf6cf0e",
+    "HC-97929b3aefbe",
+    "HC-bc069d7f8d1b",
+    "HC-8d9f8dcb89ad",
+    "HC-eab880bd812d",
+    "HC-6c3969bf112b",
+    "HC-4cef21ecc1ee",
+    "HC-c8c9430dcc9d",
+    "HC-861129b75413",
+    "HC-818edd05391a",
+    "HC-e72ad9a9932d",
+    "HC-237eb3477f3c",
+    "HC-b55ec586baae",
+    "HC-0dabeb426e8e",
+    "HC-d3ef2509f768",
+    "HC-43dc023f0c2d",
+    "HC-04068aa0b6d9",
+    "HC-2a9120cebe98",
+    "HC-7773ad72e775",
+    "HC-62e6f7723743",
+    "HC-6c902bf2ab0d",
+    "HC-24223122f9d9",
+    "HC-355ee1b99654",
+    "HC-96464d74bd03",
+    "HC-daa3bb4bb34c",
+    "HC-62ad7f47a58d",
+    "HC-a07a47db37cd",
+    "HC-5ea4b87d133f",
+    "HC-d54fe121b811",
+    "HC-4d66ec047670",
+    "HC-ae914df2a7fe",
+    "HC-424e061b4c32",
+    "HC-0c0359c6aaf9",
+    "HC-c8cddc47bbda",
+    "HC-99fbc57bb190",
+    "HC-62a1ba4a52bd",
+    "HC-0b524c27b83b",
+    "HC-aaa7bf367457",
+    "HC-db5342bd8d3a",
+    "HC-6b759d935157",
+    "HC-ca19cbfaed47",
+    "HC-1fca9a68bb9c",
+    "HC-8815010d176e",
+    "HC-e12bc608771e",
+    "HC-7188956da7bf",
+    "HC-ad0cd7a0acdc",
+    "HC-767f69ca8e03",
+    "HC-6ab4bd78f1a3",
+    "HC-ecf8527acfee",
+    "HC-c192aafafefd",
+    "HC-55efa7c8e3bd",
+    "HC-b596d0d7d924",
+    "HC-1f7d51e03f04",
+    "HC-a7f1c591ab2d",
+    "HC-3c2988fbc92b",
+    "HC-c56795a9caf0",
+    "HC-a416d1a62d1c",
+    "HC-4f4ba9a296b1",
+    "HC-b5dc11cf121a",
+    "HC-2aaa12811b31",
+    "HC-1160e10fef44",
+    "HC-95fec6173e31",
+    "HC-853984629ab2",
+    "HC-3b1b6c7745d6",
+    "HC-ca0c410b7fef",
+    "HC-d941301e44c3",
+    "HC-70ae2b9ac22e",
+    "HC-c7992b40e38a",
+    "HC-25eaefe18dee",
+    "HC-01e974e1d746",
+    "HC-b8de594fb467",
+    "HC-2a417a5b0186",
+    "HC-c1e8758fa905",
+    "HC-1cba023b4574",
+    "HC-817bb477a30d",
+    "HC-48634fd3cc82",
+    "HC-44324225a5cc",
+    "HC-c2d9f539e5fa",
+    "HC-1057c442bae3",
+    "HC-ed1052db30d3",
+    "HC-13b67640aa17",
+    "HC-cc8189cd1e98",
+    "HC-b063c488b0ee",
+    "HC-5580adab5571",
+    "HC-43f92a8920e3",
+    "HC-b940e0b578d0",
+    "HC-23b94ddc3895",
+    "HC-a7e6e7861536",
+    "HC-50a0b1bbe7f0",
+    "HC-90c56760650c",
+    "HC-bb067ed40eed",
+    "HC-89f2d09a2a33",
+    "HC-381fb2257aba",
+    "HC-84bafa53f984",
+    "HC-3ad9b0f3293f",
+    "HC-9c53ead1a2d9",
+    "HC-c1f42897d19e",
+    "HC-1559dd89f5a4",
+    "HC-12237c5bcbb3",
+    "HC-cb70a99b4917",
+    "HC-2701d901fd72",
+    "HC-64159b53fec3",
+    "HC-f2c1728ddb30",
+    "HC-9cb364a8b17f",
+    "HC-c7dd0c3a2bb3",
+    "HC-820062f3c5f5",
+    "HC-26447b4bce5e",
+    "HC-715deecf957d",
+    "HC-b99334323a4f",
+    "HC-378122c0b4ee",
+    "HC-81fc7781ac6c",
+    "HC-e56741215c79",
+    "HC-a0ef28d7e20a",
+    "HC-f3ae569924fc",
+    "HC-15fc66e5b70e",
+    "HC-653531312604",
+    "HC-b8289fd802a0",
+    "HC-09e203997bae",
+    "HC-e013c9ecaea2",
+    "HC-d6cd15eed0bc",
+    "HC-07e809d4797b",
+    "HC-6ebd9cd823cf",
+    "HC-467727f900d1",
+    "HC-be20cfec7063",
+    "HC-c15e50951e52",
+    "HC-27907398157d",
+    "HC-41059d7107f8",
+    "HC-486b29bc673d",
+    "HC-b70702540a4d",
+    "HC-1088faa34b01",
+    "HC-bd747ffd7e95",
+    "HC-7679ccf4e3aa",
+    "HC-919afdcd9ca4",
+    "HC-ab6250dcc2d3",
+    "HC-89b91393733a",
+    "HC-e9746508b033",
+    "HC-87c42634e2eb",
+    "HC-943d1b4c8e9f",
+    "HC-6c51c6a94345",
+    "HC-11572be2197d",
+    "HC-7ae03dd3aa19",
+    "HC-e035576bc8db",
+    "HC-6f8c7935688f",
+    "HC-292a26cafc29",
+    "HC-265eea32f9be",
+    "HC-5ddcd871f1cc",
+    "HC-60f3aea5e355",
+    "HC-f6fddd8b9e06",
+    "HC-a5066e726563",
+    "HC-ed7ce6fa97de",
+    "HC-39d52a96837a",
+    "HC-3c070b3232cb",
+    "HC-bdf00eea6a9a",
+    "HC-7eacf9f70b91",
+    "HC-990857ed4ebd",
+    "HC-1123c65f65e2",
+    "HC-e77d16496a33",
+    "HC-d552300d0a27",
+    "HC-91b2991705ed",
+    "HC-971856bc7d99",
+    "HC-9eb82cbe0547",
+    "HC-dc840195a05b",
+    "HC-69c3dc132562",
+    "HC-ad3e95f9e762",
+    "HC-97b34dca584d",
+    "HC-9500eb29c8bc",
+    "HC-3702f58d9422",
+    "HC-7ef7d0b96f10",
+    "HC-636c38260c25",
+    "HC-de89fcbe46a8",
+    "HC-32c672430ef9",
+    "HC-8252defa24d7",
+    "HC-b8408d6fc0bf",
+    "HC-f0f2d4df479d",
+    "HC-d34225993d4f",
+    "HC-c30fc25fef10",
+    "HC-79e737fad6d8",
+    "HC-241446337579",
+    "HC-9f26b7fd14e0",
+    "HC-51da8e8c2463",
+    "HC-243b5d29aec0",
+    "HC-fa3fc4407a99",
+    "HC-443a0a115084",
+    "HC-47e22f554d17",
+    "HC-fd10f2eaa52d",
+    "HC-a9f1a634ae10",
+    "HC-5b0f7ec91272",
+    "HC-d1e022611b4d",
+    "HC-648c595808bc",
+    "HC-0bb9977d4de6",
+    "HC-1f2c27a2b1ff",
+    "HC-68d07031ad58",
+    "HC-b59c766b3035",
+    "HC-a241a608b4ec",
+    "HC-66bf1a0ace58",
+    "HC-d98e21cb0ca1",
+    "HC-f6d60554d99d",
+    "HC-a4c82c44b439",
+    "HC-fabfc0a8a481",
+    "HC-1aefb55a239b",
+    "HC-6682ed468468",
+    "HC-b03c49148f99",
+    "HC-2a509d5ec341",
+    "HC-dc8b996c97e8",
+    "HC-93cf58aa4398",
+    "HC-05947d987ed2",
+    "HC-5acccbc5d58f",
+    "HC-b9de551dbd77",
+    "HC-04644d0708c9",
+    "HC-2f3eba6a6eb6",
+    "HC-00a511c5490f",
+    "HC-62736069022b",
+    "HC-9d3182a567b3",
+    "HC-a308c9e1aa1f",
+    "HC-4b5b22924540",
+    "HC-07f0eea3c6ce",
+    "HC-d2848370c5c0",
+    "HC-80ef37caf8f3",
+    "HC-856001e4d54d",
+    "HC-bd350e6370c4",
+    "HC-e85df99ab801",
+    "HC-94467c52204c",
+    "HC-945c2020d5b4",
+    "HC-d1a6c0465b11",
+    "HC-ab4081ab0d72",
+    "HC-223ea58774ee",
+    "HC-ef937213cad8",
+    "HC-a59a9243e477",
+    "HC-edb773bedcf6",
+    "HC-25b817cc15b6",
+    "HC-9028670018e1",
+    "HC-f1ff0db783fb",
+    "HC-0aa5bae40253",
+    "HC-8eb389697a98",
+    "HC-8f90193a9ddb",
+    "HC-cbc4828b48c4",
+    "HC-05e38aafc5c7",
+    "HC-9f6c4ed9b42e",
+    "HC-12219acf6646",
+    "HC-be9001b98eb6",
+    "HC-d90dec718c40",
+    "HC-ac179ca1d2f2",
+    "HC-2a829dae27e6",
+    "HC-0e1727d6abfa",
+    "HC-4c96aa43a539",
+    "HC-7ef339d44164",
+    "HC-c095c79f4a60",
+    "HC-acc218256a70",
+    "HC-bc532483ecce",
+    "HC-8ffe4fb89ed4",
+    "HC-55775bdadd30",
+    "HC-18fb93e725bb",
+    "HC-4e129d562b2d",
+    "HC-8a2058375e44",
+    "HC-c6ee43656607",
+    "HC-6e7b0cd84870",
+    "HC-7297dabbe1a9",
+    "HC-550f977d4578",
+    "HC-95ce94515ab0",
+    "HC-195848112c33",
+    "HC-3cb643c67d21",
+    "HC-0b99c66a74f3",
+    "HC-bb7bf194bcd5",
+    "HC-afaf2d94d003",
+    "HC-0db021761202",
+    "HC-95271a586b01",
+    "HC-c96942145206",
+    "HC-0da5b97c1a70",
+    "HC-539268ec63ad",
+    "HC-a9f369fee3fb",
+    "HC-cdfecf986ff6",
+    "HC-a62966adedd2",
+    "HC-56d55f61988e",
+    "HC-80a39a3dab9b",
+    "HC-31d044b2e61e",
+    "HC-a67688a8539b",
+    "HC-115a2266f803",
+    "HC-b4d559f21349",
+    "HC-0a358f1262a9",
+    "HC-d4aba1a72cd8",
+    "HC-948a733fa83c",
+    "HC-10f9f9f2664b",
+    "HC-b376dce71b86",
+    "HC-691a54025f5d",
+    "HC-1e3982eb05bb",
+    "HC-8c1ec7dd9a89",
+    "HC-8086ba734112",
+    "HC-076e3eb82c45",
+    "HC-03a19b9f5de4",
+    "HC-e0a00dfc8957",
+    "HC-38e223aad99d",
+    "HC-4394516495ed",
+    "HC-8ec0fbeb48ab",
+    "HC-53137d50199c",
+    "HC-c29b9aaccc8f",
+    "HC-017979a25682",
+    "HC-929f74925089",
+    "HC-59153a096471",
+    "HC-c7ea460ca4a8",
+    "HC-844a9eeb62cf",
+    "HC-df10160a7c1d",
+    "HC-f72fa75e9cf1",
+    "HC-7e41e098e624",
+    "HC-fae7d075f5b6",
+    "HC-ba8bf969253a",
+    "HC-2ded6ecca01c",
+    "HC-33f911e93ef8",
+    "HC-7ac2fb9747d9",
+    "HC-fa9350ea9188",
+    "HC-52ac363bc45a",
+    "HC-73ee5865ca21",
+    "HC-1a9a0149ade6",
+    "HC-3ad9277148f8",
+    "HC-cf1a89252a1c",
+    "HC-daee731f8bcf",
+    "HC-c9b55dfee483",
+    "HC-62d26bebcbba",
+    "HC-f8bd74fb97b2",
+    "HC-043053daeea3",
+    "HC-be78c4a8c123",
+    "HC-c35fce46f481",
+    "HC-9e8d08672dc2",
+    "HC-8cd6730677fb",
+    "HC-6b56d55dbf39",
+    "HC-2325d1d29987",
+    "HC-649452849626",
+    "HC-18bbe463613d",
+    "HC-53f831c4ae86",
+    "HC-118ac55eb452",
+    "HC-47e2d6d7c2a5",
+    "HC-2f6966ee24b8",
+    "HC-b943e7c47dc0",
+    "HC-4a81bb033e20",
+    "HC-0fcc14f00ecc",
+    "HC-fe0451405378",
+    "HC-90306f3a27ab",
+    "HC-467d159b1686",
+    "HC-9e4872a58fe0",
+    "HC-96a7ba39a276",
+    "HC-a202174fbf3f",
+    "HC-7ef743e9d984",
+    "HC-0dcaffd5cac6",
+    "HC-2980c2c918bd",
+    "HC-7b36ba7a14f4",
+    "HC-131d61ebc31e",
+    "HC-c4491112dbd0",
+    "HC-73470f94558d",
+    "HC-79a8c7e9440e",
+    "HC-dbc9421917b1",
+    "HC-a44efbcb95ea",
+    "HC-4212244af1f0",
+    "HC-73a6bad7d445",
+    "HC-c7009adf0117",
+    "HC-f5ef7bba3910",
+    "HC-8e59121c6181",
+    "HC-bc2261c4c9aa",
+    "HC-e52f21c43bcf",
+    "HC-6ed6f4e71002",
+    "HC-d472aed303df",
+    "HC-c505ee3cc2c2",
+    "HC-8a23dbba80c2",
+    "HC-7c8fd65c17fb",
+    "HC-1cce0dfeccf8",
+    "HC-ad5168d5b887",
+    "HC-0233201082a7",
+    "HC-c1533f2f86cd",
+    "HC-9ee183f0c39f",
+    "HC-01b67c814456",
+    "HC-2878fdb1c4e0",
+    "HC-c8f0d73dcd61",
+    "HC-afead4ed6455",
+    "HC-f7f849b0d729",
+    "HC-3cca63be2432",
+    "HC-2bb930e4f746",
+    "HC-14dd5b5f0063",
+    "HC-e366b08b377d",
+    "HC-59f9441c0653",
+    "HC-b82e75591680",
+    "HC-04900bacaacc",
+    "HC-641b3b39effe",
+    "HC-d1ce50accff9",
+    "HC-10b4a0372e39",
+    "HC-fdb7ec155cdf",
+    "HC-f953213a732e",
+    "HC-dd83ce24f210",
+    "HC-161c44f3ef6b",
+    "HC-87e730b32249",
+    "HC-d6a296d3be6c",
+    "HC-4cc8fba00cdf",
+    "HC-8fcbecf7608e",
+    "HC-916ed331744c",
+    "HC-0a878076e580",
+    "HC-170f229eb20d",
+    "HC-2af6432c53e9",
+    "HC-342cc576d485",
+    "HC-50fcbb74fb92",
+    "HC-9f4504026239",
+    "HC-03daa1040e6d",
+    "HC-44d3930f495b",
+    "HC-c7d3082539bd",
+    "HC-72d64e3608b6",
+    "HC-007381d7c911",
+    "HC-259dfac24083",
+    "HC-3769def0a69b",
+    "HC-a863849dd0c0",
+    "HC-996707acf68f",
+    "HC-5ed61eb2461c",
+    "HC-ee56cec4c1be",
+    "HC-057a8d7c5828",
+    "HC-81b3e7525a50",
+    "HC-38949932c478",
+    "HC-96b50a082fa2",
+    "HC-f79a04df0de0",
+    "HC-0bfbac400625",
+    "HC-0d7d95826fa2",
+    "HC-3a7d31f06c1a",
+    "HC-1d64220f6279",
+    "HC-7e2cb3da1672",
+    "HC-775c0caeca59",
+    "HC-2138c787eccd",
+    "HC-eedf3885f460",
+    "HC-f8b81ce7f230",
+    "HC-c22ac8cf4766",
+    "HC-336487ef2239",
+    "HC-f61355956a65",
+    "HC-66a7c0e406de",
+    "HC-18b42c5d6de8",
+    "HC-5907e2c890dc",
+    "HC-42516b02620a",
+    "HC-866a8c14b38a",
+    "HC-9e61695adb2b",
+    "HC-0c33c09847c1",
+    "HC-4247315afa17",
+    "HC-0f7c5f05fdcc",
+    "HC-e0790d96b324",
+    "HC-d35a6b25f520",
+    "HC-7a9d66b718ab",
+    "HC-46bfc80e4fc1",
+    "HC-a25de007f7a4",
+    "HC-0c2d9ae3051f",
+    "HC-11ca17a40b1a",
+    "HC-0a29c78c96e2",
+    "HC-f491f2340630",
+    "HC-793ae0238aa3",
+    "HC-7474a0cb3edf",
+    "HC-3c7bbaf1820b",
+    "HC-f09a31b6550b",
+    "HC-0df8d1cd9395",
+    "HC-cb3a2a88eb5f",
+    "HC-8e959b9d1dd2",
+    "HC-fa36834db985",
+    "HC-4d2d6857b8d3",
+    "HC-dd1566d19d5c",
+    "HC-021d3f52f8e1",
+    "HC-727ffe72d622",
+    "HC-0301455da904",
+    "HC-cd9b1f03976d",
+    "HC-219fc1e83929",
+    "HC-151c149303b6",
+    "HC-cb664e95881d",
+    "HC-96fbee8ebf21",
+    "HC-41972bcd7a32",
+    "HC-7d1488bb3846",
+    "HC-f170d6c0244d",
+    "HC-911392b530b1",
+    "HC-be1128791ec0",
+    "HC-31c989c3fa10",
+    "HC-82f465cf7744",
+    "HC-1769403926fb",
+    "HC-3168889ce915",
+    "HC-b90b00922c5a",
+    "HC-461a1e628bed",
+    "HC-79df1fa1e811",
+    "HC-ed565a5c8a0a",
+    "HC-3c0197f4c6f5",
+    "HC-cee8c38719d2",
+    "HC-a43003631687",
+    "HC-dc0cc71fd9a9",
+    "HC-51fb62e45222",
+    "HC-1b1b05a98c05",
+    "HC-0f4cf04c6320",
+    "HC-9953a9339ea0",
+    "HC-e3840aadca94",
+    "HC-e8bc2eb485bb",
+    "HC-81d2bc288912",
+    "HC-1e1a127b8b3b",
+    "HC-77fc5a388286",
+    "HC-a764042c0445",
+    "HC-ad1dca90a0dd",
+    "HC-72e4fbf935d9",
+    "HC-56d48c778f3f",
+    "HC-94fbb703cfd1",
+    "HC-97b1857dd49a",
+    "HC-55c631035aa6",
+    "HC-e8386e7fbd08",
+    "HC-77959f6e0bdd",
+    "HC-3f1ec99888e1",
+    "HC-c6e6afbdeade",
+    "HC-26d5ee5a0cfc",
+    "HC-0e6fa20c22c5",
+    "HC-2dcb32bb3dfc",
+    "HC-ae069853fde1",
+    "HC-df0c0ecc0d66",
+    "HC-c632bf6ba9d9",
+    "HC-40449c5d4cb3",
+    "HC-72576a8388bd",
+    "HC-67ce0272c33b",
+    "HC-f59a19606b17",
+    "HC-54faed0dc15d",
+    "HC-2acd3736f7d2",
+    "HC-84b2e13ee7e7",
+    "HC-a4c26041c76e",
+    "HC-e27dea34df4b",
+    "HC-8ed2592316f2",
+    "HC-4ab477d27c5d",
+    "HC-1b23135a8d1d",
+    "HC-4c271d238a0f",
+    "HC-01c5f27cd222",
+    "HC-22a6b0f4fd0a",
+    "HC-f96646e73cae",
+    "HC-283c4629bb08",
+    "HC-8ea54005d4b4",
+    "HC-cedefefe40bd",
+    "HC-870fcec4dbe3",
+    "HC-c34e1e070523",
+    "HC-aab10e5f8dc1",
+    "HC-cdfd93db3443",
+    "HC-51f65f446262",
+    "HC-c2801e278ea3",
+    "HC-514e0dfc9e6c",
+    "HC-9ecc8df4254a",
+    "HC-644b6a63768f",
+    "HC-ee9f37cef8c1",
+    "HC-b2e356c024be",
+    "HC-219ea07ae588",
+    "HC-ff8f6b146db6",
+    "HC-3767a9ee8ef6",
+    "HC-bea879890d0e",
+    "HC-84c21b8f04d9",
+    "HC-45c8d24375e4",
+    "HC-09403ec83317",
+    "HC-116609922fd5",
+    "HC-49fdbd26dcb2",
+    "HC-1102142764a3",
+    "HC-47468fa1fc8a",
+    "HC-9c02a120f22d",
+    "HC-5e59f3ee69f8",
+    "HC-a8a47a773eb6",
+    "HC-3be8f8a586aa",
+    "HC-3a41cd9845dd",
+    "HC-fa9c739c6c1f",
+    "HC-c005620d30dc",
+    "HC-0cb2c1760280",
+    "HC-f441cb7f5f3a",
+    "HC-8b9679a83e7d",
+    "HC-5c8c11241058",
+    "HC-855d23776a19",
+    "HC-5d3daa659030",
+    "HC-6f1685c9f6d8",
+    "HC-27a3de390d63",
+    "HC-345a70658670",
+    "HC-df2dece4d961",
+    "HC-1778e3126947",
+    "HC-52ec0cb80845",
+    "HC-004b95e5c59e",
+    "HC-e1090856d41b",
+    "HC-3613947f5be1",
+    "HC-ffb53ebb6883",
+    "HC-d387ebf895e1",
+    "HC-6834115a8564",
+    "HC-eaba9e021fea",
+    "HC-f9455c97d4a6",
+    "HC-2891023d7c93",
+    "HC-c607cee544a6",
+    "HC-735502270448",
+    "HC-956c370fd013",
+    "HC-f069f3b2a5f2",
+    "HC-91ceb3fbe5f3",
+    "HC-4cb5d01c2397",
+    "HC-b06996d129a5",
+    "HC-0fa57955fa63",
+    "HC-0eba12335a7a",
+    "HC-9b2c1d3d906d",
+    "HC-c0e7b05fd53d",
+    "HC-04fc2f3397b8",
+    "HC-56d8d4988b4c",
+    "HC-46f70799236c",
+    "HC-e7f34397478b",
+    "HC-078e7bcc9f07",
+    "HC-d772f68e2c19",
+    "HC-ed36e6b26199",
+    "HC-3294a37a17a6",
+    "HC-497058ae1418",
+    "HC-a43193d41695",
+    "HC-68db4bc6efd1",
+    "HC-f770f3feebf4",
+    "HC-a8180d6f56c3",
+    "HC-65ad6661f6f6",
+    "HC-3cb4fbd08759",
+    "HC-238949f1a722",
+    "HC-459d45cda0df",
+    "HC-818816e6a864",
+    "HC-4aad8c34e34a",
+    "HC-084722d48fae",
+    "HC-a44a1ae34498",
+    "HC-e2ba6e132c7f",
+    "HC-4b3d815e441b",
+    "HC-c0f79517abc7",
+    "HC-e822b1170651",
+    "HC-f55242e5c423",
+    "HC-ecdf6fdc24c9",
+    "HC-fb747a1b1fb8",
+    "HC-5f4c12e5f12b",
+    "HC-cc73d4c27119",
+    "HC-610842cde995",
+    "HC-cd10ef0aa96a",
+    "HC-a59595b6ee82",
+    "HC-577e3ded96e5",
+    "HC-56ec02dcd09b",
+    "HC-0112c716728e",
+    "HC-a32f35324578",
+    "HC-266e2fae703f",
+    "HC-27a4e60083a8",
+    "HC-bbdc00dba18f",
+    "HC-0acc906a606a",
+    "HC-6587d63cf9f8",
+    "HC-aa36c01400e2",
+    "HC-b9835e36725e",
+    "HC-64569005935f",
+    "HC-e68808bac318",
+    "HC-ca2f7b928a90",
+    "HC-37436c3c1ce2",
+    "HC-0c2479f3ae88",
+    "HC-041e7c66783e",
+    "HC-5e9184ed72ff",
+    "HC-7f2826b97b1c",
+    "HC-f6ea5c79194c",
+    "HC-602e83d8a6e7",
+    "HC-05c96ed6e26a",
+    "HC-463ea52677fc",
+    "HC-25ea2aa43c05",
+    "HC-2d26d1996a75",
+    "HC-68b9e53a77a6",
+    "HC-4cfe3b743085",
+    "HC-ba9c23a5125c",
+    "HC-5a357c350b63",
+    "HC-e00a9422f062",
+    "HC-0f86198a4b94",
+    "HC-27702b88beb5",
+    "HC-788a8e9cf244",
+    "HC-b5694d33ebbf",
+    "HC-c92df048ca78",
+    "HC-f457a0902c81",
+    "HC-3afc12f2480d",
+    "HC-77839e4bd0fd",
+    "HC-2f49ed9db8bd",
+    "HC-1e70d23d9261",
+    "HC-14007764cd2f",
+    "HC-abf36a0210a7",
+    "HC-3cc6420b567b",
+    "HC-e9869a7bb47f",
+    "HC-d7b6559abf4d",
+    "HC-56c90cc15f67",
+    "HC-353e5f1103da",
+    "HC-4896db2435f7",
+    "HC-8bd5c3fadf53",
+    "HC-2ccc76a72dc1",
+    "HC-9778997120a6",
+    "HC-1e40811d3fbc",
+    "HC-4a43bd72ea72",
+    "HC-e1549a288e97",
+    "HC-f74ad9580cf0",
+    "HC-60a0dba8d7fb",
+    "HC-d17d4366ddd4",
+    "HC-97e27750272e",
+    "HC-b04b83ec57bf",
+    "HC-0b4333e674b4",
+    "HC-e575522ffa36",
+    "HC-f9fd395b1e1b",
+    "HC-ae58d0debc5d",
+    "HC-a2e7b9826bae",
+    "HC-316123acf0f0",
+    "HC-e3ef9f3ccc20",
+    "HC-7ae2317ee204",
+    "HC-82d5780a3f0c",
+    "HC-343571a67a47",
+    "HC-19ac4a8f1eba",
+    "HC-031e4feaf0d9",
+    "HC-3fff2f85fe5a",
+    "HC-27589e00c68f",
+    "HC-5607d330ecac",
+    "HC-cf41339d66e2",
+    "HC-ff1bc94cfaf2",
+    "HC-ec3274de3d9e",
+    "HC-c83ff4850235",
+    "HC-389d826c36ea",
+    "HC-9d978294c264",
+    "HC-10ccad2824ce",
+    "HC-154c9b755f4f",
+    "HC-4d2a31ccd651",
+    "HC-e21e2ea9bbcc",
+    "HC-ff85e13f718c",
+    "HC-036feddad4e1",
+    "HC-201945c0480a",
+    "HC-bb01e08e102f",
+    "HC-4e046df2575a",
+    "HC-8a3fd2a9b3a6",
+    "HC-75086c02c19a",
+    "HC-4bef40663c88",
+    "HC-9c6729333322",
+    "HC-399da4fa96ea",
+    "HC-e1074185e52b",
+    "HC-c31ed61d3096",
+    "HC-bffd7c590f1f",
+    "HC-ab1c73d413e5",
+    "HC-99e96eaccfd9",
+    "HC-384c72c30022",
+    "HC-396da87ba30d",
+    "HC-05bbd936a85e",
+    "HC-9c61dbd662cf",
+    "HC-16e74f28dae5",
+    "HC-40cd8649c831",
+    "HC-14a4c37d0699",
+    "HC-d24899317fbf",
+    "HC-5719d2c50e6b",
+    "HC-3cc543e61faf",
+    "HC-d874139b4481",
+    "HC-bf5e102f4134",
+    "HC-31252350a857",
+    "HC-36740e2d202c",
+    "HC-d24213a76d12",
+    "HC-e67170b36443",
+    "HC-59f3c49ec6cb",
+    "HC-8d7f0ce398fe",
+    "HC-890967dd29ac",
+    "HC-0504e6b4159a",
+    "HC-d6ec1f85d0c9",
+    "HC-15adc2de83d8",
+    "HC-15061dabd9b3",
+    "HC-6d5e9ad81684",
+    "HC-bba7852542aa",
+    "HC-b05cbafce6d2",
+    "HC-6835c42165c0",
+    "HC-1464448a2d7b",
+    "HC-9e1e2ab4d964",
+    "HC-f076babc0d62",
+    "HC-92475becc85b",
+    "HC-6375e81e4551",
+    "HC-de5d3b75c87f",
+    "HC-eb4c1ae68685",
+    "HC-c6a6ece40927",
+    "HC-0bd25bce8943",
+    "HC-f89cee6b8f92",
+    "HC-bdfe5f28bc9b",
+    "HC-b95e4dc92225",
+    "HC-99230a2ac518",
+    "HC-6ce559c39307",
+    "HC-aa387a0848ac",
+    "HC-da8fa84422c0",
+    "HC-6373092eb53e",
+    "HC-bf3c52a49bb2",
+    "HC-0e9e5381a544",
+    "HC-7bbc9b9c7b79",
+    "HC-fa282670733f",
+    "HC-812a7c800430",
+    "HC-3911837b77f4",
+    "HC-d76a0bce0d62",
+    "HC-fb679b47dbc9",
+    "HC-0528a703b6d7",
+    "HC-a44a171621ce",
+    "HC-8ab590dac5ae",
+    "HC-349c242d7ae2",
+    "HC-c752f3ff1470",
+    "HC-6d47a4f655fe",
+    "HC-7d5269032b35",
+    "HC-8bcfec1219ba",
+    "HC-c4f03e759666",
+    "HC-ffd48afcd8c5",
+    "HC-9b154c62fb7e",
+    "HC-672cbb058c0f",
+    "HC-11e930c20514",
+    "HC-8fe720acf685",
+    "HC-f8303a525cd0",
+    "HC-3df711ab7e8b",
+    "HC-3f5ea8bf4e50",
+    "HC-0d8545f357ac",
+    "HC-6564e62d697a",
+    "HC-e12f52e681ce",
+    "HC-aa3f773a0ae5",
+    "HC-084346a3a2fc",
+    "HC-37a1c8bca99a",
+    "HC-b8767021ed4c",
+    "HC-81616088b90d",
+    "HC-93e000d480bd",
+    "HC-df72de3c2ad8",
+    "HC-997a1de2921b",
+    "HC-d14ab604b1e1",
+    "HC-7dc7b73a35d2",
+    "HC-3c76eeab85f4",
+    "HC-984e0c6560f8",
+    "HC-30229f8ae2b5",
+    "HC-ef2e0fa109f6",
+    "HC-9afe3abf47ff",
+    "HC-44835921cba6",
+    "HC-31e97135c3d5",
+    "HC-0244417606d6",
+    "HC-ecdd779d985b",
+    "HC-6258e0732704",
+    "HC-54b3e81a6b48",
+    "HC-b5f19aa44f31",
+    "HC-f1e615381076",
+    "HC-d2f9740e42bc",
+    "HC-963eee2e3e09",
+    "HC-c688db9966a4",
+    "HC-36ada934c533",
+    "HC-7398a5473328",
+    "HC-fa7abc68b1f1",
+    "HC-f69d3a0a1559",
+    "HC-e3074855b0e4",
+    "HC-88f4cfe7bf7b",
+    "HC-7fe451de28f8",
+    "HC-178ab2d8bc7f",
+    "HC-b0b974f31129",
+    "HC-e068f5be9b64",
+    "HC-b0a5c02fe6c8",
+    "HC-dc0b401bb60a",
+    "HC-7ea693d781a3",
+    "HC-4d4cb94a4345",
+    "HC-b4ca85b36582",
+    "HC-3f68d297ebec",
+    "HC-f59ec46d9cc3",
+    "HC-24e70995ab62",
+    "HC-18332126eb5f",
+    "HC-d034fa403e1a",
+    "HC-45dbfac2ac77",
+    "HC-4112d5c2d08a",
+    "HC-ee4b5b338d7d",
+    "HC-7d185a4c0f84",
+    "HC-3f5a569fa662",
+    "HC-998d6b8a59be",
+    "HC-4dc9e6cec1b1",
+    "HC-fd4bdbab120a",
+    "HC-29a119536b61",
+    "HC-1cabab3586f9",
+    "HC-ea70f993eb6a",
+    "HC-8d29e7f5948a",
+    "HC-96029c50ed6c",
+    "HC-708450a5b2bd",
+    "HC-90c7d9d8d29c",
+    "HC-e17f71407a7b",
+    "HC-49415f67ef68",
+    "HC-f7835cf7e194",
+    "HC-168a95a18bc1",
+    "HC-2311c16644ff",
+    "HC-ea0c19b55cc8",
+    "HC-4e2596ef570b",
+    "HC-98d78fe8a191",
+    "HC-79de27ab613a",
+    "HC-1ac5d4d672a6",
+    "HC-feb1f15ea936",
+    "HC-1ae2842611ea",
+    "HC-682f9496a400",
+    "HC-c97162ed3717",
+    "HC-6057402a9633",
+    "HC-901dde645fe0",
+    "HC-bdc50d8418f0",
+    "HC-3302f9ac8521",
+    "HC-22e7c759337a",
+    "HC-b17f0acea78a",
+    "HC-55045d6bfbbe",
+    "HC-c47690e28bde",
+    "HC-287c1200ef7e",
+    "HC-d7d1dfe71d4c",
+    "HC-70c2c0cebd99",
+    "HC-77585d6887a6",
+    "HC-8ea6231852f4",
+    "HC-b253792d5a87",
+    "HC-9f3c0e34df50",
+    "HC-5bb1ebb09920",
+    "HC-baac9c4ef5a0",
+    "HC-df5cf1343255",
+    "HC-a3f1bed38bf7",
+    "HC-d86f49b3bfe2",
+    "HC-4579a3bb7a50",
+    "HC-2fe9a1537c7c",
+    "HC-4d4eaaef59de",
+    "HC-3a9c08e2d0d6",
+    "HC-56b1010ba4ac",
+    "HC-54be170edd45",
+    "HC-65dbbb13b33f",
+    "HC-a1c12a6c465d",
+    "HC-42e001876b66",
+    "HC-ff368722ef54",
+    "HC-87166c697461",
+    "HC-d4f02f3a241b",
+    "HC-8c54beeff564",
+    "HC-d00e7139a1d0",
+    "HC-5c0bd11347ee",
+    "HC-a772ee28ef2a",
+    "HC-0107ebf1f26b",
+    "HC-9094a5e9f8f9",
+    "HC-939bb5d6dbd4",
+    "HC-6f51e097be15",
+    "HC-94eded0b0609",
+    "HC-d12528f0bb11",
+    "HC-8b1d0243ab0e",
+    "HC-e89331e2c778",
+    "HC-0da3da1d8193",
+    "HC-e00f5d5970ae",
+    "HC-bb847cdf3bfd",
+    "HC-49afdbceb344",
+    "HC-2558827755cb",
+    "HC-7eb41e7dd438",
+    "HC-cd6e407e3888",
+    "HC-668fed441ebb",
+    "HC-7ccc071d83d2",
+    "HC-176ca6587c3f",
+    "HC-28794ffa9609",
+    "HC-c75631e119c0",
+    "HC-270cdd1010c8",
+    "HC-3e3ad8551d38",
+    "HC-ef49e40b76cd",
+    "HC-a69e735dd90f",
+    "HC-5c30aba5428f",
+    "HC-d1bc8678b3b7",
+    "HC-c59e7f26e437",
+    "HC-7ee999844ff2",
+    "HC-b4cbb150a27f",
+    "HC-fe288a58fe14",
+    "HC-d3511f10e30b",
+    "HC-7762c24bfa9f",
+    "HC-09d7d330f1c0",
+    "HC-72d7173103a2",
+    "HC-bc0c616d4710",
+    "HC-da02d5e60048",
+    "HC-0a68ec7bddd7",
+    "HC-f2da7bb51980",
+    "HC-355b85ee3a7f",
+    "HC-d759fefd5974",
+    "HC-13e8b2439c3d",
+    "HC-14a59de46401",
+    "HC-547baf0fcb5d",
+    "HC-d64dd40c1aa6",
+    "HC-f00f809da66d",
+    "HC-bad7c33d1d4b",
+    "HC-fda280fefab1",
+    "HC-5099d45bf143",
+    "HC-3691c97134e6",
+    "HC-078d40fd7e51",
+    "HC-57846b73314b",
+    "HC-34645e2b2817",
+    "HC-f1ad3b5ec4ec",
+    "HC-0a603e68e1b8",
+    "HC-ecf9ca8db434",
+    "HC-aa29571675ab",
+    "HC-50670c865ce0",
+    "HC-c7d721e0caa1",
+    "HC-2725267c448b",
+    "HC-0fceacf7bbd7",
+    "HC-64e7a642a146",
+    "HC-642b109c89f0",
+    "HC-d6365571aca0",
+    "HC-057d7cbfe014",
+    "HC-9bdf0078df90",
+    "HC-5709c2c34d91",
+    "HC-b03ee8119bb9",
+    "HC-17272121241b",
+    "HC-fd98e0009905",
+    "HC-5a4063af4280",
+    "HC-006045f49e57",
+    "HC-800fc4018412",
+    "HC-b753f98faba9",
+    "HC-84450a73c516",
+    "HC-eefbd3e006d3",
+    "HC-56e56f9d78db",
+    "HC-d83c15c732bc",
+    "HC-8d7427f100d4",
+    "HC-08205301a37d",
+    "HC-30295bdd4c61",
+    "HC-19c10d8cb9b2",
+    "HC-2a05b09e9c00",
+    "HC-95beae325c6f",
+    "HC-127aa44d9294",
+    "HC-c17f7dad7b5c",
+    "HC-4809a8c36abb",
+    "HC-f9cd0a67216b",
+    "HC-492f6b8cc027",
+    "HC-13582b8135a9",
+    "HC-d072547477ac",
+    "HC-f2270aea3d3a",
+    "HC-226004300ab2",
+    "HC-ac7c5c7878bf",
+    "HC-98de3b371e9f",
+    "HC-8637e7152de7",
+    "HC-d87482f7d1cb",
+    "HC-04ccba3636db",
+    "HC-157bc7bbf82e",
+    "HC-3eae989643f8",
+    "HC-5a467fea3748",
+    "HC-82e0f7c90acf",
+    "HC-bd62961e0fbf",
+    "HC-f710f7c00469",
+    "HC-eb9726ea595d",
+    "HC-7fe1653ba325",
+    "HC-8ab9cfbd9293",
+    "HC-e051d8be546d",
+    "HC-56221b2b4296",
+    "HC-d4a32deee127",
+    "HC-8b18b9ae5fcd",
+    "HC-f7643371c25f",
+    "HC-f5d9f4cbe1e9",
+    "HC-6899e4393e4d",
+    "HC-b488d835aad5",
+    "HC-d70022ef768e",
+    "HC-3e6d1538fb16",
+    "HC-dc560bb2cef1",
+    "HC-df5ead3f5dc9",
+    "HC-50d7c00d8d6e",
+    "HC-70c50a630833",
+    "HC-94b6fbf15af4",
+    "HC-fe0ea2521a31",
+    "HC-297350bcdff4",
+    "HC-a1d05c9297d2",
+    "HC-2fbaac70ce5a",
+    "HC-602c772a149a",
+    "HC-a52bb4a636c6",
+    "HC-1a2774d7d8c3",
+    "HC-08116ca28a2a",
+    "HC-108ba2549a4d",
+    "HC-e854fdebcb1f",
+    "HC-7694547d4c10",
+    "HC-7a419bb4009d",
+    "HC-3e41df34e120",
+    "HC-3421007f0186",
+    "HC-63ee453638e4",
+    "HC-5dda01dbf231",
+    "HC-21d324f9402e",
+    "HC-853a7a49b5e4",
+    "HC-d6439ca1eb56",
+    "HC-6bbe503ea492",
+    "HC-fbd2aa5cbfd0",
+    "HC-2a7f310aa96e",
+    "HC-3bac18e5d06a",
+    "HC-8f7da6d4ce58",
+    "HC-99fe9ada3feb",
+    "HC-d9a038004d09",
+    "HC-36a947f68a53",
+    "HC-47c27cf4c62d",
+    "HC-4eaa1713b9b0",
+    "HC-2bb4921da078",
+    "HC-702d11813271",
+    "HC-578ba98d99b0",
+    "HC-ba03f897825d",
+    "HC-4bf252ad7705",
+    "HC-ea8c15bab51a",
+    "HC-b5164c502aea",
+    "HC-7c13e1fc590c",
+    "HC-ee347d8b40dd",
+    "HC-503eda707009",
+    "HC-e86927b49635",
+    "HC-a2e42bba52e0",
+    "HC-fac623f883a6",
+    "HC-3749484f2840",
+    "HC-d8cc20969658",
+    "HC-da8bdd46d0ac",
+    "HC-d6e63e47f88f",
+    "HC-e59e7773c31f",
+    "HC-d1d97e9c5642",
+    "HC-779eb587fc22",
+    "HC-4c94355b8846",
+    "HC-d5ae60c74812",
+    "HC-9b503b1b884a",
+    "HC-7759c4c02db1",
+    "HC-722b98d8905d",
+    "HC-3321eb09cf6d",
+    "HC-25ab3e80c208",
+    "HC-bdd7bee9acc3",
+    "HC-f6f3d551290b",
+    "HC-bec74f15aa19",
+    "HC-2f28ccfe73c2",
+    "HC-c7ddfbf263f0",
+    "HC-426195543cdb",
+    "HC-e665041463a5",
+    "HC-91e71d506ec6",
+    "HC-f9cc1fd342c6",
+    "HC-a09e4a1b0d66",
+    "HC-937bf26b18a7",
+    "HC-c03ab0bdd1a4",
+    "HC-61e6e4e62980",
+    "HC-a69eb7d5a3f8",
+    "HC-55a4cfee18fa",
+    "HC-86c518a9d945",
+    "HC-625382209f3f",
+    "HC-8db7e579a177",
+    "HC-ca95388ebf96",
+    "HC-2fd4171ff810",
+    "HC-56ab78f506f4",
+    "HC-b9a8a223810b",
+    "HC-4f1248860238",
+    "HC-2305b170be0f",
+    "HC-28799c02db4c",
+    "HC-e3e3903da6f0",
+    "HC-1974a32ae875",
+    "HC-8f8ea259842f",
+    "HC-7078f41df9c8",
+    "HC-a8cf461831ee",
+    "HC-9fbd71751993",
+    "HC-8bd57cd1e3da",
+    "HC-b1db2afdf398",
+    "HC-669f58f0d3c3",
+    "HC-bd0e0485c0fa",
+    "HC-5d1d6508f348",
+    "HC-a8f6abc0f705",
+    "HC-ad79292e5aad",
+    "HC-1f54ceba9337",
+    "HC-6353fe612b60",
+    "HC-bf5d9ac129ad",
+    "HC-f4b33f6b2c5c",
+    "HC-108411c8fd72",
+    "HC-999ba5f766c8",
+    "HC-4bcaff4f1067",
+    "HC-26a0b282196c",
+    "HC-3bbdaf1f46b1",
+    "HC-b4bc58f7d87d",
+    "HC-ba5715c46474",
+    "HC-a9eaf103e4c8",
+    "HC-65459bd49561",
+    "HC-b41cb8343b17",
+    "HC-bb03b16d4146",
+    "HC-3cc124fe5cc2",
+    "HC-6fdb96db368a",
+    "HC-b13c4c5bc5b1",
+    "HC-c9712bcf951a",
+    "HC-e50fe5d62bda",
+    "HC-21fb948e39c3",
+    "HC-1a58bfb6ccc7",
+    "HC-a21802fa66f0",
+    "HC-fee121b3c858",
+    "HC-21cb632a90f9",
+    "HC-394a3f86576f",
+    "HC-cd80dbd9831a",
+    "HC-6831b9ccc00e",
+    "HC-0cc3fb36e269",
+    "HC-3ed9f6a6ce87",
+    "HC-af23cace3c08",
+    "HC-09a943c8023d",
+    "HC-357374d6a9c3",
+    "HC-8755415ea3d1",
+    "HC-b2851c613bfd",
+    "HC-e6dcc603696a",
+    "HC-54411fa1f894",
+    "HC-fc1dcd1c92ee",
+    "HC-3f180ab1f22b",
+    "HC-5c710001be37",
+    "HC-8b376cd556da",
+    "HC-ebf5b9e780e7",
+    "HC-0844865b4338",
+    "HC-33d3526a21b4",
+    "HC-47aacc985f55",
+    "HC-8228c4a84111",
+    "HC-ed4aec28d63e",
+    "HC-4b8a135200f7",
+    "HC-7f8d0371b8ac",
+    "HC-f31b6767eb9b",
+    "HC-daad2a18d46b",
+    "HC-c6de88541891",
+    "HC-88db09b58fff",
+    "HC-4b9ce390b442",
+    "HC-6f3ca17d6260",
+    "HC-78a26c937996",
+    "HC-955ef71ec76a",
+    "HC-afd25963bfe7",
+    "HC-c289b44c701d",
+    "HC-0fd81fb6fbe4",
+    "HC-783efbbcb9da",
+    "HC-0e0918933fbb",
+    "HC-2a6442cc9919",
+    "HC-b979ba60b240",
+    "HC-278993a71937",
+    "HC-897cd3d0a26f",
+    "HC-e6a482b1db6a",
+    "HC-c6e783f8950b",
+    "HC-c53a6d40eb8c",
+    "HC-2a563bd7d25e",
+    "HC-0989e4fa0b29",
+    "HC-184d3f5196c9",
+    "HC-eb890136834b",
+    "HC-012cff173ff4",
+    "HC-a2b21154ffab",
+    "HC-4dcac904f5b8",
+    "HC-cae4ebaa3a67",
+    "HC-f5d7a9cac87a",
+    "HC-2a12ceca2261",
+    "HC-e28b9903d0c4",
+    "HC-76bc2de4f98f",
+    "HC-4518b1efbc45",
+    "HC-4a25d282b9d2",
+    "HC-ea1466a8123c",
+    "HC-f44de8869b05",
+    "HC-5e10d56a4894",
+    "HC-9d21ca532183",
+    "HC-1ad8666364fc",
+    "HC-504994bcfd18",
+    "HC-fe2c42ad2101",
+    "HC-ca167b6bd1a8",
+    "HC-4cf197a83609",
+    "HC-5304348cdac4",
+    "HC-169d8d6e143b",
+    "HC-57c2a3fb4c91",
+    "HC-fd7b77fff839",
+    "HC-5dc52809ba92",
+    "HC-dbd4b6923c36",
+    "HC-a8b896397713",
+    "HC-7703cb648faa",
+    "HC-a9f765ede6ed",
+    "HC-a46d57ff6c3a",
+    "HC-87af3c8f57c8",
+    "HC-a3f1c8a628ce",
+    "HC-dac355dc431d",
+    "HC-1ce95e0a5044",
+    "HC-a768ba29ef97",
+    "HC-767b70ccca68",
+    "HC-b08b830d2de9",
+    "HC-1ee5658fb0cf",
+    "HC-464073b5e5cf",
+    "HC-504fbbcfadbe",
+    "HC-94d3bff1aa48",
+    "HC-2eef7454f2cb",
+    "HC-3834b8334f76",
+    "HC-0e68210abbc1",
+    "HC-b0e11b9694a0",
+    "HC-1578700a750e",
+    "HC-4abc52dafbcd",
+    "HC-821c53e6421b",
+    "HC-440ca80609df",
+    "HC-43753099ff27",
+    "HC-d6aab2705418",
+    "HC-49df90f6ba4b",
+    "HC-1b53775574e9",
+    "HC-0381db0cf3f9",
+    "HC-fcef74fa2b2f",
+    "HC-88edf1ee46f8",
+    "HC-6c753f982f84",
+    "HC-88338950b52c",
+    "HC-74cfa50145f9",
+    "HC-e14a0484a703",
+    "HC-cd0158206c79",
+    "HC-b97b73b879b5",
+    "HC-376a3396a388",
+    "HC-89c244260bd8",
+    "HC-3a7fb14a970f",
+    "HC-153a24af97c8",
+    "HC-8967981107c8",
+    "HC-4f5875546ad3",
+    "HC-0a72d6186508",
+    "HC-59e6340bfcc3",
+    "HC-06d951c15f18",
+    "HC-6be14f7d8498",
+    "HC-59df32f333d1",
+    "HC-4836b50b4ec0",
+    "HC-e2dff18b167c",
+    "HC-75005a258a9f",
+    "HC-02d88f46cb63",
+    "HC-bef1a023def5",
+    "HC-e5efa387cfdf",
+    "HC-858263d6d3c8",
+    "HC-26362500f1f6",
+    "HC-7a2f4dd069ad",
+    "HC-8d3e85ad8261",
+    "HC-a70c71b421b0",
+    "HC-73133474d256",
+    "HC-cb297fb682a1",
+    "HC-318f19549f5b",
+    "HC-440b3b2fa86d",
+    "HC-31ea59ba3bab",
+    "HC-dafb49e7badc",
+    "HC-b69365ef2bdc",
+    "HC-12a31e38eac9",
+    "HC-bcffdac01132",
+    "HC-8957726bffde",
+    "HC-e49762276884",
+    "HC-33bf2b9af259",
+    "HC-4c17155cb6e4",
+    "HC-030e1ecaec30",
+    "HC-869dab02ef3c",
+    "HC-2ffadac8d47d",
+    "HC-0080c49807f0",
+    "HC-e3b643b76cc7",
+    "HC-80c966b45aa2",
+    "HC-7de48ae5e243",
+    "HC-b63750831c6f",
+    "HC-39347065b407",
+    "HC-60625ef788a4",
+    "HC-695cb2fb1469",
+    "HC-4ddd813352e4",
+    "HC-3483f48eeb8f",
+    "HC-4cc72a014ee6",
+    "HC-6cdf494519d3",
+    "HC-929d7ccb585c",
+    "HC-6d3420d81614",
+    "HC-b6099dd9f86d",
+    "HC-d88474eb425a",
+    "HC-6469340cd42b",
+    "HC-30c179a45ab8",
+    "HC-32eecc449245",
+    "HC-56b1ab0ba253",
+    "HC-011720212cdb",
+    "HC-3458729922f0",
+    "HC-b0a48baeb82b",
+    "HC-efef4f2a16b7",
+    "HC-05bc4194818d",
+    "HC-fc9412548d7b",
+    "HC-7d93bbb96bb8",
+    "HC-dff2cfe8895a",
+    "HC-60e2dd962fdb",
+    "HC-b3871c0e9e79",
+    "HC-ebb58aaf0404",
+    "HC-3c86c50eb314",
+    "HC-cb6fef0aad65",
+    "HC-3fedc4d67f25",
+    "HC-2effe0f3a3ac",
+    "HC-3e57c70de173",
+    "HC-a796af33903f",
+    "HC-ab72cda47344",
+    "HC-5521581094f3",
+    "HC-339124ca1a98",
+    "HC-f765e97c937c",
+    "HC-970ec130303e",
+    "HC-ffdbc838d2b7",
+    "HC-446d4ce0164b",
+    "HC-34aa3c2c38b9",
+    "HC-388f3fdd966a",
+    "HC-00ffe03b75e5",
+    "HC-4a13d75bf5df",
+    "HC-c18e11f1e380",
+    "HC-1c8c4638b488",
+    "HC-6100176551d6",
+    "HC-5459f688d3ce",
+    "HC-39371a79b761",
+    "HC-25fc3e9864c0",
+    "HC-1923aad39d65",
+    "HC-922aa93c4352",
+    "HC-42d6e1224c9a",
+    "HC-6ece98a24aa9",
+    "HC-d72cbe2431eb",
+    "HC-0ff06769e045",
+    "HC-3ee2ab0d0da9",
+    "HC-2715bd840035",
+    "HC-126a60701a44",
+    "HC-7e96b7f93d69",
+    "HC-dbadd3a1a2d1",
+    "HC-43d21dd7baac",
+    "HC-b2c643c1f38d",
+    "HC-e48ffe523a90",
+    "HC-445deaddca30",
+    "HC-8a31463b4e52",
+    "HC-2a31b6f36d36",
+    "HC-7677c0255454",
+    "HC-9743260cd22b",
+    "HC-b7402129ae5a",
+    "HC-2928973719fa",
+    "HC-98185d70d105",
+    "HC-e919a9823891",
+    "HC-f3bbba2a7494",
+    "HC-1d4ca4e4e943",
+    "HC-0de5507c3589",
+    "HC-7732fc621c40",
+    "HC-dc0cffdcce8d",
+    "HC-50e689233432",
+    "HC-22e7ef0b7020",
+    "HC-9cac9d34e98b",
+    "HC-33e7d44501a5",
+    "HC-ccbe75e6cfdd",
+    "HC-365f744c5faa",
+    "HC-ed2ec3b3e8b2",
+    "HC-498fcec12c9b",
+    "HC-379cbbb68267",
+    "HC-8f19d1f06a51",
+    "HC-682f7f57483e",
+    "HC-1905bdacad50",
+    "HC-f4757eab5e6e",
+    "HC-99f9910566bd",
+    "HC-ce00d94c525a",
+    "HC-67e10383a018",
+    "HC-7dd8c50c7352",
+    "HC-24c40801f388",
+    "HC-dc9296613906",
+    "HC-e536e48d8441",
+    "HC-c29c6e4347fe",
+    "HC-eb58240207ec",
+    "HC-5bd5a21a2dd2",
+    "HC-33d7d9e8ce7f",
+    "HC-62837e3fd9fa",
+    "HC-1df4bf0776d2",
+    "HC-77e89333b6e9",
+    "HC-06b82a9560b0",
+    "HC-7a7724b1d755",
+    "HC-4f4df91c498f",
+    "HC-830f0add7a7f",
+    "HC-e6f1b5e21eec",
+    "HC-8c360015f27d",
+    "HC-4b486dc1447b",
+    "HC-c5555e77fbd0",
+    "HC-a5f6f881678b",
+    "HC-4b233a76ac2d",
+    "HC-34d5f9480a77",
+    "HC-2821a8a22aec",
+    "HC-02bf2a271a54",
+    "HC-c7ae785dffec",
+    "HC-05938017184e",
+    "HC-1d022e98112e"
+  ],
+  "unresolvedChecks": {
+    "directSearchColumns": [
+      "url",
+      "status",
+      "textCharacters",
+      "title"
+    ],
+    "directSearch": [
+      [
+        "https://www.target.com/s?searchTerm=Bakken%20disposable%20cutlery",
+        200,
+        301,
+        "\"Bakken disposable cutlery\" : Target skip to main content skip to footer Target "
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Kitchen%20Classics%20food%20storage",
+        200,
+        305,
+        "\"Kitchen Classics food storage\" : Target skip to main content skip to footer Tar"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Ritz%20dusting%20cloth",
+        200,
+        294,
+        "\"Ritz dusting cloth\" : Target skip to main content skip to footer Target Circle™"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Sof%20Sole",
+        200,
+        284,
+        "\"Sof Sole\" : Target skip to main content skip to footer Target Circle™ Target Ci"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Zip%20Top%20silicone",
+        200,
+        292,
+        "\"Zip Top silicone\" : Target skip to main content skip to footer Target Circle™ T"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Drillbrush%20cleaning",
+        200,
+        295,
+        "\"Drillbrush cleaning\" : Target skip to main content skip to footer Target Circle"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Intex%20shop%20towels",
+        200,
+        293,
+        "\"Intex shop towels\" : Target skip to main content skip to footer Target Circle™ "
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Generic%20spray%20mop%2045%20degree",
+        200,
+        303,
+        "\"Generic spray mop 45 degree\" : Target skip to main content skip to footer Targe"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=HomeShine%20scrubber",
+        200,
+        294,
+        "\"HomeShine scrubber\" : Target skip to main content skip to footer Target Circle™"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Advion%20cleaner",
+        200,
+        290,
+        "\"Advion cleaner\" : Target skip to main content skip to footer Target Circle™ Tar"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=CUZMOK%20vacuum",
+        200,
+        289,
+        "\"CUZMOK vacuum\" : Target skip to main content skip to footer Target Circle™ Targ"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Kitchen%20Clean%20gray%20refillable%20dish%20brush",
+        200,
+        316,
+        "\"Kitchen Clean gray refillable dish brush\" : Target skip to main content skip to"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Matein%2039L%20rolling%20cleaning%20caddy%2014%20pockets",
+        200,
+        320,
+        "\"Matein 39L rolling cleaning caddy 14 pockets\" : Target skip to main content ski"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Ezzomy%20touchless%20vacuum%20black%205%20bags",
+        200,
+        312,
+        "\"Ezzomy touchless vacuum black 5 bags\" : Target skip to main content skip to foo"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=BAICIWE%20spray%20squeegee%2055%20inch",
+        200,
+        306,
+        "\"BAICIWE spray squeegee 55 inch\" : Target skip to main content skip to footer Ta"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Instant%20Power%20hair%20grease%20drain%20opener%201971",
+        200,
+        319,
+        "\"Instant Power hair grease drain opener 1971\" : Target skip to main content skip"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=Instant%20Power%20hair%20grease%20drain%20cleaner%201972",
+        200,
+        320,
+        "\"Instant Power hair grease drain cleaner 1972\" : Target skip to main content ski"
+      ],
+      [
+        "https://www.target.com/s?searchTerm=ECOLAB%20degreaser%207700434",
+        200,
+        300,
+        "\"ECOLAB degreaser 7700434\" : Target skip to main content skip to footer Target C"
+      ]
+    ],
+    "indexedSearches": [
+      {
+        "query": "site:target.com/p/ \"Venom Steel\" gloves",
+        "examples": [
+          "https://www.target.com/c/dress-up-pretend-play-toys-games/marvel/-/N-5xt99Z5xmps",
+          "https://www.target.com/c/spider-man/-/N-5tdvl%3FNao%3D1128"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Gonesh\" incense",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"De-Solv-it\" cleaner",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Coghlan’s\"",
+        "examples": [
+          "https://www.target.com/p/-/A-1012786768"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Minwax\"",
+        "examples": [
+          "https://www.target.com/s/minwax%2Bwax",
+          "https://www.target.com/s/minwax%2Bwood%2Bfiller%2Bcolors"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Home Armor\" mold",
+        "examples": [
+          "https://www.target.com/s/mold%2Barmor",
+          "https://www.target.com/s/mold%2Bbleach"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Howard\" Feed-N-Wax",
+        "examples": [
+          "https://www.target.com/s/howard%2Bfeed%2Bn%2Bwax",
+          "https://www.target.com/s/texture%2Bwax"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Moldex\"",
+        "examples": [
+          "https://www.target.com/s/ear%2Bplugs%2Bmoldex",
+          "https://www.target.com/s/moldex%2Bspark%2Bplug%2Bear%2Bplugs"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Azuna\" air freshener",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Caboo\" tissue",
+        "examples": [
+          "https://www.target.com/p/-/A-94609771",
+          "https://www.target.com/p/-/A-94370775"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Parker & Bailey\" cleaner",
+        "examples": [
+          "https://www.target.com/s/large%2Bburp%2Bcloths",
+          "https://www.target.com/s/burp%2Bpad"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Sof Sole\" shoe",
+        "examples": [
+          "https://www.target.com/s/sof%2Bsole",
+          "https://www.target.com/b/sof-sole/-/N-q643le4ziyl"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Super Clean\" degreaser",
+        "examples": [
+          "https://www.target.com/p/-/A-89783672",
+          "https://www.target.com/p/-/A-89604310"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Gel-Gloss\" polish",
+        "examples": [
+          "https://www.target.com/s/gel%2Bgloss%2Bcleaner",
+          "https://www.target.com/s/nail%2Bpolish%2Bgift%2Bideas"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Tuscany Candle\" jar",
+        "examples": [
+          "https://www.target.com/s/tuscany%2Bcandle",
+          "https://www.target.com/s/lilac%2Bcandle"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Kaboom\" foam",
+        "examples": [
+          "https://www.target.com/s/kaboom%2Bfoam",
+          "https://www.target.com/s/kaboom%2Bfoaming%2Bcleaner"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Drill Brush\" scrub",
+        "examples": [
+          "https://www.target.com/s/drill%2Bscrubber",
+          "https://www.target.com/s/scrub%2Bbrush%2Battachment%2Bfor%2Bdrill"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Core Kitchen\" brush",
+        "examples": [
+          "https://www.target.com/b/core-kitchen/-/N-q643ler1czv",
+          "https://www.target.com/c/cutlery-knife-accessories-kitchen-dining/core-kitchen/-/N-5xtrbZq643ler1czv"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Carpet Fresh\" powder",
+        "examples": [
+          "https://www.target.com/c/floor-cleaning-supplies-household-essentials/powder/-/N-5xsytZ56co9",
+          "https://www.target.com/c/carpet-cleaners-floor-cleaning-supplies-household-essentials/powder/-/N-22bi2Z56co9"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"QEP\" grout",
+        "examples": [
+          "https://www.target.com/s/qep%2Btile%2Bsaw",
+          "https://www.target.com/p/-/A-91180154"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Better Living\" shower",
+        "examples": [
+          "https://www.target.com/b/better-living-products/-/N-kquli",
+          "https://www.target.com/c/bath-home-decor/better-living-products/-/N-5xtvcZkquli"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Arrow Home Products\"",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Capture\" dry carpet",
+        "examples": [
+          "https://www.target.com/s/capture%2Bcarpet",
+          "https://www.target.com/s/carpet%2Bfloor%2Bmats"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Joy\" dishwashing liquid",
+        "examples": [
+          "https://www.target.com/c/dish-soaps-dishwashing-cleaning-supplies-household-essentials/joy/-/N-5xsyuZp8e3h",
+          "https://www.target.com/b/joy/-/N-p8e3h"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Bring It On\" Cleaner",
+        "examples": [
+          "https://www.target.com/p/-/A-94645962",
+          "https://www.target.com/p/-/A-17221197"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Benjamin Moore\" paint",
+        "examples": [
+          "https://www.target.com/c/paint-home-improvement/benjamin-moore/-/N-559xzZq643leasdho",
+          "https://www.target.com/c/paint-rollers-brushes-applicators-home-improvement/benjamin-moore/-/N-8vqylZq643leasdho"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Spectrum\" cleaning organizer",
+        "examples": [
+          "https://www.target.com/b/spectrum-diversified/-/N-v7zxp",
+          "https://www.target.com/c/storage-organization-home-decor/spectrum-diversified/-/N-5xto8Zv7zxp"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Holloway House\" cleaner",
+        "examples": [
+          "https://www.target.com/p/-/A-91912687",
+          "https://www.target.com/p/-/A-77277225"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Safely\" cleaning",
+        "examples": [
+          "https://www.target.com/p/-/A-51952741",
+          "https://www.target.com/s/safely%2Bglass"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Bon Ami\" cleanser",
+        "examples": [
+          "https://www.target.com/s/bonami%2Bpowder%2Bcleanser",
+          "https://www.target.com/s/bon%2Bami%2Bcleanser"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Cloralen\"",
+        "examples": [
+          "https://www.target.com/p/-/A-94861863",
+          "https://www.target.com/c/sanitizers-laundry-care/cloralen/-/N-17ojnZq643le7ro4w"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Fluidmaster\"",
+        "examples": [
+          "https://www.target.com/b/fluidmaster/-/N-i6frt",
+          "https://www.target.com/c/plumbing-parts-repair-home-improvement/fluidmaster/-/N-qwm3gZi6frt"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Freshware\" containers",
+        "examples": [
+          "https://www.target.com/p/-/A-1004013656",
+          "https://www.target.com/p/-/A-1004013500"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Goof Off\" remover",
+        "examples": [
+          "https://www.target.com/s/goof%2Boff",
+          "https://www.target.com/b/goof-off/-/N-q643le1lw9q"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Grease Monkey\" gloves",
+        "examples": [
+          "https://www.target.com/s/grease%2Bmonkey%2Bnitrile%2Bgloves",
+          "https://www.target.com/s/grease%2Bmonkey%2Bgloves"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Intex\"",
+        "examples": [
+          "https://www.target.com/c/swimming-pools-camping-outdoor-recreation-sports-outdoors/intex/-/N-5xt5eZ5xwyn",
+          "https://www.target.com/c/new-in-sports-outdoors/intex/-/N-61a60Z5xwyn"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Karat\" cups",
+        "examples": [
+          "https://www.target.com/b/karat/-/N-q643le55u4g",
+          "https://www.target.com/c/paper-plastic-products-household-essentials/karat/-/N-pyor3Zq643le55u4g"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Lexol\"",
+        "examples": [
+          "https://www.target.com/b/lexol/-/N-nvyp7",
+          "https://www.target.com/c/interior-cleaners-protectants-car-detailing-automotive/lexol/-/N-1notqZnvyp7"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Mu Kitchen\" towel",
+        "examples": [
+          "https://www.target.com/b/mu-kitchen/-/N-5d67n",
+          "https://www.target.com/s/mu%2Bkitchen%2Bkitchen%2Btowels"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Old English\" polish",
+        "examples": [
+          "https://www.target.com/s/old%2Benglish%2Bwood%2Bpolish",
+          "https://www.target.com/p/-/A-90820423"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Purdy\" brush",
+        "examples": [
+          "https://www.target.com/c/painting-supplies-accessories-paint-home-improvement/purdy/-/N-d7dmrZq643leusra3",
+          "https://www.target.com/p/-/A-93439388"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Rebel Green\"",
+        "examples": [
+          "https://www.target.com/c/dish-soaps-cleaning-supplies-household-essentials/rebel-green/-/N-5xsyuZ1e3ef",
+          "https://www.target.com/b/rebel-green/-/N-1e3ef"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Scotts\" lawn",
+        "examples": [
+          "https://www.target.com/c/lawn-garden-outdoor-living/scotts/-/N-5xtq0Z5903i",
+          "https://www.target.com/c/gardening-lawn-care-patio-garden/scotts/-/N-5xtq0Z5903i"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Wright’s\" polish",
+        "examples": [
+          "https://www.target.com/p/-/A-14778795",
+          "https://www.target.com/p/-/A-95019046"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"2000 Flushes\"",
+        "examples": [
+          "https://www.target.com/s/2000%2Bflushes%2Btablets",
+          "https://www.target.com/p/-/A-78305255"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Air Innovations\" humidifier",
+        "examples": [
+          "https://www.target.com/p/-/A-86814092",
+          "https://www.target.com/s/aromatherapy%2Bhumidifier%2Bair%2Binnovations"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Bell + Howell\" scrubber",
+        "examples": [
+          "https://www.target.com/c/sponges-scrub-brushes-cleaning-tools-supplies-household-essentials/bell-howell/-/N-18eweZp83o7",
+          "https://www.target.com/c/scrub-brushes-sponges-cleaning-tools-supplies-household-essentials/bell-howell/-/N-pr2hyZp83o7"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Brasso\"",
+        "examples": [
+          "https://www.target.com/s/brasso%2Bcleaner",
+          "https://www.target.com/s/wc%2Bcleaner"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"d-CON\"",
+        "examples": [
+          "https://www.target.com/c/insect-pest-control-lawn-garden-outdoor-living/d-con/-/N-5xtpoZq643letx7kn",
+          "https://www.target.com/c/household-essentials-deals/d-con/-/N-5585pZq643letx7kn"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Dropps\" laundry",
+        "examples": [
+          "https://www.target.com/c/laundry-detergent/dropps/-/N-uqe9qZq643lezmdly",
+          "https://www.target.com/c/target-clean/dropps/-/N-p4n12Zq643lezmdly"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Furemover\" broom",
+        "examples": [
+          "https://www.target.com/s/evriholder%2Bfuremover%2Bbroom",
+          "https://www.target.com/s/furemover%2Bbroom"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Harold Import\" brush",
+        "examples": [
+          "https://www.target.com/b/harold-imports/-/N-q643le7cxm",
+          "https://www.target.com/b/hic/-/N-uybwy"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Hydrapeak\"",
+        "examples": [
+          "https://www.target.com/b/hydrapeak/-/N-q643le4b6iw",
+          "https://www.target.com/c/water-bottles-glassware-drinkware-dining-entertaining-kitchen/hydrapeak/-/N-5xt53Zq643le4b6iw"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"MomRemedy\"",
+        "examples": [
+          "https://www.target.com/b/momremedy/-/N-q643le15nq2",
+          "https://www.target.com/c/laundry-detergent/momremedy/-/N-uqe9qZq643le15nq2"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Party Essentials\" cups",
+        "examples": [
+          "https://www.target.com/s/party%2Bessentials",
+          "https://www.target.com/p/-/A-15723662"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Range Kleen\"",
+        "examples": [
+          "https://www.target.com/b/range-kleen/-/N-5v33l",
+          "https://www.target.com/c/kitchen-utensils-gadgets-dining/range-kleen/-/N-5xtqvZ5v33l"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Ritz\" towels",
+        "examples": [
+          "https://www.target.com/p/-/A-90145446",
+          "https://www.target.com/b/ritz/-/N-560yt"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"S.O.S\" pads soap",
+        "examples": [
+          "https://www.target.com/b/s-o/-/N-q643lehp6pd",
+          "https://www.target.com/c/cleaning-tools-supplies-household-essentials/s-o-s-/-/N-5xsyvZq643lehp6pd"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Skoy\" scrub",
+        "examples": [
+          "https://www.target.com/s/skoy%2Bscrub",
+          "https://www.target.com/s/powerpaste%2Bscrub"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"The Turkish Towel Company\"",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Ty-D-Bol\"",
+        "examples": [
+          "https://www.target.com/c/bathroom-cleaners-cleaning-supplies-household-essentials/ty-d-bol/-/N-5xsywZq643lerw9pv",
+          "https://www.target.com/c/toilet-bowl-cleaners-bathroom-cleaning-supplies-household-essentials/sale/-/N-rw396Z5tdv0"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"WeatherTech\" mat",
+        "examples": [
+          "https://www.target.com/c/floor-mats-cargo-liners-interior-car-accessories-automotive/weathertech/-/N-67pq1Z4y1sb",
+          "https://www.target.com/b/weathertech/-/N-4y1sb"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"World Centric\"",
+        "examples": [
+          "https://www.target.com/s/world%2Bcentric",
+          "https://www.target.com/b/world-centric/-/N-8ejt0"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"WypAll\"",
+        "examples": [
+          "https://www.target.com/b/wypall/-/N-q643lee36c5",
+          "https://www.target.com/c/cleaning-tools-supplies-household-essentials/wypall/-/N-5xsyvZq643lee36c5"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Zwipes\"",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Mop & Glo\"",
+        "examples": [
+          "https://www.target.com/c/cleaning-supplies-household-essentials/mop-glo/-/N-5xsyyZq643lenyop5",
+          "https://www.target.com/c/household-essentials-deals/mop-glo/-/N-5585pZq643lenyop5"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Reynera\"",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Cape Cod\" polish",
+        "examples": [
+          "https://www.target.com/b/cape-cod/-/N-560hf",
+          "https://www.target.com/sl/hyannis-cape-cod/3324"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Dirt Devil\" vacuum",
+        "examples": [
+          "https://www.target.com/c/upright-vacuums-floor-cleaning-home-appliances/dirt-devil/-/N-5xtudZ5xvks",
+          "https://www.target.com/c/vacuum-floor-care-deals/dirt-devil/-/N-bo9qmZ5xvks"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Puracy\" stain",
+        "examples": [
+          "https://www.target.com/s/puracy%2Blaundry%2Bstain%2Bremover",
+          "https://www.target.com/s/puracy%2Bcarpet"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Santeen\"",
+        "examples": [
+          "https://www.target.com/p/-/A-82173398",
+          "https://www.target.com/p/-/A-82173444"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Tru Earth\"",
+        "examples": [
+          "https://www.target.com/b/tru-earth/-/N-q643lean9b1",
+          "https://www.target.com/c/laundry-scent-boosters/tru-earth/-/N-pdrf3Zq643lean9b1"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Spectrum\" toilet paper holder Euro",
+        "examples": [
+          "https://www.target.com/p/-/A-93079205",
+          "https://www.target.com/c/mini-travel-size-products/p-g/toilet-paper/-/N-4ucorZfh1jl"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Better Living\" Looeez",
+        "examples": [
+          "https://www.target.com/b/better-living-products/-/N-kquli",
+          "https://www.target.com/c/cleaning-tools-supplies-household-essentials/better-living-products/-/N-5xsyvZkquli"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"MU Kitchen\" dishcloth",
+        "examples": [
+          "https://www.target.com/b/mu-kitchen/-/N-5d67n",
+          "https://www.target.com/p/-/A-52695983"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Intex\" shop towels",
+        "examples": [
+          "https://www.target.com/c/new-in-sports-outdoors/intex/-/N-61a60Z5xwyn",
+          "https://www.target.com/s/air%2Bmattress%2Bpump%2Baccessories"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Ritz\" dust cloth cleaner",
+        "examples": [
+          "https://www.target.com/s/microfiber%2Bcloth%2Bcamera%2Blens",
+          "https://www.target.com/b/ritz/-/N-560yt"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Drillbrush\" cleaning scrub",
+        "examples": [
+          "https://www.target.com/c/cleaning-supplies-household-essentials/drillbrush/-/N-5xsyyZq643lec8w9d",
+          "https://www.target.com/s/scrub%2Bbrush%2Battachment%2Bfor%2Bdrill"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Karat Earth\" cups",
+        "examples": [
+          "https://www.target.com/c/storage-organization-home/-/N-5xto8%3FNao%3D984",
+          "https://www.target.com/b/the-noble-collection/-/N-q643leno5zl"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Anchor Hocking\" storage glass",
+        "examples": [
+          "https://www.target.com/s/anchor%2Bhocking",
+          "https://www.target.com/s/anchor%2Bhocking%2Bglass%2Bstorage%2Bcontainers"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Bakken\" disposable pans",
+        "examples": [
+          "https://www.target.com/b/bakken-swiss/-/N-q643leh4sxp",
+          "https://www.target.com/c/pots-pans-cookware-kitchen-dining/bakken-swiss/-/N-yqpatZq643leh4sxp"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Bee’s Wrap\" wrap",
+        "examples": [
+          "https://www.target.com/p/-/A-93658855",
+          "https://www.target.com/p/-/A-94979721"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Kitchen Classics\" storage",
+        "examples": [
+          "https://www.target.com/c/food-storage-containers-kitchen-dining/kitchen-basics/-/N-5xtr1Z560rg",
+          "https://www.target.com/p/-/A-1005753236"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Creative Converting\" plates",
+        "examples": [
+          "https://www.target.com/b/creative-converting/-/N-pt3ig",
+          "https://www.target.com/c/disposable-plates-tableware-paper-plastic-products-household-essentials/creative-converting/-/N-pst6kZpt3ig"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Zip Top\" storage",
+        "examples": [
+          "https://www.target.com/s/zip%2Bstorage",
+          "https://www.target.com/s/zip%2Bstorage%2Bbag"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Prepworks\" Progressive",
+        "examples": [
+          "https://www.target.com/b/prepworks/-/N-qzx1w",
+          "https://www.target.com/s/prepworks%2Bprogressive"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Krumbs Kitchen\"",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Rigwa Life\"",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"GoodCook\" food storage",
+        "examples": [
+          "https://www.target.com/c/food-storage-containers-kitchen-organization-dining/goodcook/-/N-1dr46Zq643ler3le8",
+          "https://www.target.com/c/food-storage-kitchen-organization-dining/goodcook/-/N-5xtr1Zq643ler3le8"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"ProKeeper\"",
+        "examples": [
+          "https://www.target.com/s/prokeeper",
+          "https://www.target.com/b/prokeeper/-/N-q643less02z"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Vacplus\" moisture",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Eco Max\" cleaner",
+        "examples": [
+          "https://www.target.com/p/-/A-95196284",
+          "https://www.target.com/p/-/A-1005515418"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Smart & Final\" bags",
+        "examples": [
+          "https://www.target.com/p/-/A-85177008",
+          "https://www.target.com/s/aesthetic%2Bbirthday%2Bcard%2Bideas"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"212 MAIN\" storage",
+        "examples": [
+          "https://www.target.com/c/drums-percussion-musical-instruments/212-main/-/N-5xswcZq643le7s634",
+          "https://www.target.com/c/drums-percussion-musical-instruments/in-stores/-/N-5xswc"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Air Innovations\" iFLO site:air-innovations.com",
+        "examples": [
+          "https://www.target.com/c/-/N-4xw74Zq643ley3sim",
+          "https://www.target.com/c/home-sale/air-innovations/-/N-4u97iZq643ley3sim"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Simple Green\" all-purpose cleaner",
+        "examples": [
+          "https://www.target.com/s/pure%2Bgreen%2Bcleaners",
+          "https://www.target.com/s/simple%2Bgreen"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Caboo\" bamboo bath",
+        "examples": [
+          "https://www.target.com/p/-/A-94609771",
+          "https://www.target.com/p/-/A-94370775"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Progressive\" kitchen tools",
+        "examples": [
+          "https://www.target.com/b/progressive-international/-/N-hbfln",
+          "https://www.target.com/c/kitchen-utensils-gadgets-dining/progressive-international/-/N-5xtqvZhbfln"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"KEPEAK\" steam cleaner",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Ezzomy\" vacuum",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"14 pockets\" rolling cleaning caddy extra large",
+        "examples": [
+          "https://www.target.com/p/-/A-1002531920",
+          "https://www.target.com/p/-/A-90999481"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"55\" spray window squeegee extension",
+        "examples": [
+          "https://www.target.com/c/cleaning-tools-supplies-household-essentials/ou/-/N-5xsyvZq643lesybmi",
+          "https://www.target.com/s/blinds%2Bcleaner"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Instant Power\" drain",
+        "examples": [
+          "https://www.target.com/s/drain%2Bpods",
+          "https://www.target.com/s/garbage%2Bdisposal%2Bfresheners"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"ECOLAB\" degreaser",
+        "examples": [
+          "https://www.target.com/b/ecolab/-/N-q643ledrqml"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"30 seconds\" outdoor cleaner",
+        "examples": [
+          "https://www.target.com/s/30%2Bseconds%2Boutdoor%2Bcleaner",
+          "https://www.target.com/p/-/A-1004055128"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Harris\" cleaning vinegar",
+        "examples": [
+          "https://www.target.com/b/harris/-/N-q643le7g1en",
+          "https://www.target.com/c/all-purpose-cleaners-cleaning-supplies-household-essentials/harris/-/N-5xsyxZq643le7g1en"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Kitchen Classics\" glass container 4 cups",
+        "examples": [
+          "https://www.target.com/p/-/A-1005753236",
+          "https://www.target.com/p/-/A-1000181750"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Bakken\" plastic cutlery",
+        "examples": [
+          "https://www.target.com/b/bakken-swiss/-/N-q643leh4sxp",
+          "https://www.target.com/c/bakeware-sets-cookware-kitchen-dining/ceramic/-/N-4rqx4Zm7khw"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Cuzmok\" vacuum",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"HomeShine\" scrubber",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Advion\" multi surface",
+        "examples": [
+          "https://www.target.com/p/-/A-13923950",
+          "https://www.target.com/s/advion%2Broach"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"45\" spray mop microfiber one hand lift",
+        "examples": [
+          "https://www.target.com/p/-/A-76198629",
+          "https://www.target.com/c/floor-cleaning-supplies-household-essentials/ceramic/-/N-5xsytZ579x8"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Kitchen Clean\" gray soap dispensing dish brush",
+        "examples": [
+          "https://www.target.com/p/-/A-16823908",
+          "https://www.target.com/c/cleaning-supplies-household-essentials/target-brands/-/N-5xsyyZxmf9o"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Saker\" steam cleaner",
+        "examples": [
+          "https://www.target.com/p/-/A-1012691136",
+          "https://www.target.com/p/-/A-94505195"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"QUEP\" 9 heads scrubber",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"2500W\" 12 attachment steam cleaner",
+        "examples": [
+          "https://www.target.com/c/vacuum-floor-care-deals/steam-cleaners/-/N-bo9qmZqrha7",
+          "https://www.target.com/c/steam-mops-cleaners-vacuums-floor-cleaning-home-appliances/portable/-/N-5xtufZ5y64z"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"20V\" cordless scrubber tools for home",
+        "examples": [
+          "https://www.target.com/c/power-tools-tool-sets-home-improvement/battery/-/N-5xtsfZagj5f",
+          "https://www.target.com/c/tools-tool-sets-home-improvement/shipping/-/N-5xtsi"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Kitchen Classics\" 4 cups clear food storage 3pk",
+        "examples": [
+          "https://www.target.com/p/-/A-1000181750",
+          "https://www.target.com/c/food-storage-containers-kitchen-dining/kitchen-basics/-/N-5xtr1Z560rg"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Ezzomy\" touchless black vacuum 5",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Matein\" rolling caddy",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"BAICIWE\" squeegee",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"FixPro X\" red 19 steam",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Instant Power\" 1971 20 oz hair grease",
+        "examples": [
+          "https://www.target.com/s/instant%2Bpower%2Bhair%2Band%2Bgrease",
+          "https://www.target.com/s/hair%2Band%2Bgrease%2Bdrain"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Instant Power\" 1972 gallon",
+        "examples": [
+          "https://www.target.com/s/garbage%2Bdisposal%2Bfresheners",
+          "https://www.target.com/s/drain%2Bcleaner%2Bodor"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Ecolab\" 7700434",
+        "examples": [
+          "https://www.target.com/b/ecolab/-/N-q643ledrqml"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Harris\" VINE30-128",
+        "examples": [
+          "https://www.target.com/s/harris%2Bvinegar",
+          "https://www.target.com/c/kitchen-cleaners/harris/-/N-5xsysZq643le7g1en"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Drillbrush\" brush set steel handle",
+        "examples": [
+          "https://www.target.com/s/drill%2Bbrush",
+          "https://www.target.com/c/cleaning-supplies-household-essentials/drillbrush/-/N-5xsyyZq643lec8w9d"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Bakken Swiss\" cutlery",
+        "examples": [
+          "https://www.target.com/b/bakken-swiss/-/N-q643leh4sxp",
+          "https://www.target.com/c/cookware-kitchen-dining/bakken-swiss/-/N-5xts6Zq643leh4sxp"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"S&T\" disposable food storage",
+        "examples": [
+          "https://www.target.com/p/-/A-1003466718",
+          "https://www.target.com/p/-/A-94054697"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Smart & Simple\" trash bags",
+        "examples": [
+          "https://www.target.com/c/home-improvement/in-stores/-/N-5xtt9%3FNao%3D768",
+          "https://www.target.com/c/home-improvement/-/N-5xtt9%3FNao%3D792"
+        ]
+      },
+      {
+        "query": "site:target.com \"Target Plus\" Matein 39L cleaning caddy",
+        "examples": [
+          "https://plus.target.com/pdfs/Eligibility%20Checklist.pdf#page=1",
+          "https://www.target.com/help/article/000063028"
+        ]
+      },
+      {
+        "query": "site:target.com \"Target Plus\" BAICIWE spray squeegee 55 inch",
+        "examples": [
+          "https://plus.target.com/pdfs/Eligibility%20Checklist.pdf#page=1",
+          "https://corporate.target.com/getmedia/6586e9f8-2690-4187-af24-17123a192ebd/Cara_Sylvester.pdf#page=48"
+        ]
+      },
+      {
+        "query": "site:target.com \"Target Plus\" FixPro X KEPEAK 2500W steamer",
+        "examples": [
+          "https://plus.target.com/pdfs/Eligibility%20Checklist.pdf#page=1",
+          "https://corporate.target.com/getmedia/6586e9f8-2690-4187-af24-17123a192ebd/Cara_Sylvester.pdf#page=48"
+        ]
+      },
+      {
+        "query": "site:target.com \"Target Plus\" Ezzomy automatic dustpan",
+        "examples": [
+          "https://plus.target.com/pdfs/Eligibility%20Checklist.pdf#page=1",
+          "https://corporate.target.com/news-features/article/2026/07/target-plus-growth"
+        ]
+      },
+      {
+        "query": "site:target.com \"Target Plus\" Instant Power hair grease opener 1971 1972",
+        "examples": [
+          "https://corporate.target.com/getmedia/86b9e663-237a-4bf5-8dbb-9867ebbec39c/Brian-Close-Open.pdf#page=105",
+          "https://corporate.target.com/getmedia/bdf97636-bbbd-4e3b-aac9-6463c0ee7298/2019-Mar-05-TGT-N-140970664057-Transcript.pdf#page=16"
+        ]
+      },
+      {
+        "query": "site:target.com \"Target Plus\" Ecolab industrial degreaser 7700434",
+        "examples": [
+          "https://plus.target.com/pdfs/Eligibility%20Checklist.pdf#page=1",
+          "https://gfc.target.com/marketing/Payments_Module1.pdf#page=3"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Clean People\" laundry",
+        "examples": [
+          "https://www.target.com/c/laundry-detergent/clean-people/-/N-uqe9qZq643leewk1a",
+          "https://www.target.com/b/clean-people/-/N-q643leewk1a"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Quick Shine\" floor finish",
+        "examples": [
+          "https://www.target.com/s/quick%2Bshine",
+          "https://www.target.com/s/quick%2Bshine%2Bfloor%2Bcleaner"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Ingredients Matter\" detergent",
+        "examples": [
+          "https://www.target.com/p/-/A-1007522686",
+          "https://www.target.com/c/face-toners-cleansers-skin-care-beauty/in-stores/-/N-69lc8"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Vacplus\" moisture",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Krumbs Kitchen\"",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Rigwa Life\" containers",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Eco Max\" cleaner",
+        "examples": [
+          "https://www.target.com/p/-/A-95196284",
+          "https://www.target.com/p/-/A-1005515418"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"212 Main\" tableware",
+        "examples": [
+          "https://www.target.com/c/drums-percussion-musical-instruments/212-main/-/N-5xswcZq643le7s634",
+          "https://www.target.com/c/drums-percussion-musical-instruments/in-stores/-/N-5xswc"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Miele\" vacuum",
+        "examples": [
+          "https://www.target.com/s/miele%2Bcordless%2Bvacuum%2Bcleaners",
+          "https://www.target.com/s/miele%2Bturbo%2Bvacuum"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Godrej Aer\"",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Goddard’s\" polish",
+        "examples": [
+          "https://www.target.com/p/-/A-92997794",
+          "https://www.target.com/p/-/A-93885716"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Spontex\" sponge",
+        "examples": [
+          "https://www.target.com/s/spontex%2Bsponge",
+          "https://www.target.com/p/-/A-1010559129"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Jacent\" brush",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Simple Green\" all purpose",
+        "examples": [
+          "https://www.target.com/s/simple%2Bgreen",
+          "https://www.target.com/s/simple%2Bgreen%2Bdegreaser"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Home Armor\" cleaner",
+        "examples": [
+          "https://www.target.com/s/mold%2Barmor",
+          "https://www.target.com/s/interior%2Bwipes"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Superio\" broom",
+        "examples": [
+          "https://www.target.com/b/unique-wellness/-/N-q643leeqh1l",
+          "https://www.target.com/c/incontinence-personal-care/unique-wellness/-/N-5xtzlZq643leeqh1l"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Gonesh\" incense",
+        "examples": []
+      },
+      {
+        "query": "site:target.com/p/ \"Rug Doctor\" cleaning solution",
+        "examples": [
+          "https://www.target.com/s/carpet%2Bshampoo%2Brug%2Bdoctor",
+          "https://www.target.com/s/rug%2Bdoctor%2Bcarpet%2Bcleaner"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Lundmark\" wax",
+        "examples": [
+          "https://www.target.com/p/-/A-91371266"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Marathon\" tissue",
+        "examples": [
+          "https://www.target.com/p/-/A-1008634761",
+          "https://www.target.com/p/-/A-1008634350"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Instant Power\" drain opener 1972",
+        "examples": [
+          "https://www.target.com/s/drain%2Bopener",
+          "https://www.target.com/s/instant%2Bpower%2Bheavy%2Bduty%2Bdrain%2Bopener"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"HIC Kitchen\"",
+        "examples": [
+          "https://www.target.com/p/-/A-1009405408",
+          "https://www.target.com/p/-/A-1006584924"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Moldex\" cleaner",
+        "examples": [
+          "https://www.target.com/s/ear%2Bplugs%2Bmoldex",
+          "https://www.target.com/s/moldex%2Bspark%2Bplug%2Bear%2Bplugs"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"HDX\" trash bag",
+        "examples": [
+          "https://www.target.com/s/hdx%2Btrash%2Bbags",
+          "https://www.target.com/s/hdx%2Bgarbage%2Bbags"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Fresh Products\" odor",
+        "examples": [
+          "https://www.target.com/b/ultra-fresh/-/N-q643le5fmco",
+          "https://www.target.com/c/air-fresheners-household-essentials/cotton/-/N-5xsz0Zjat85hk5ore"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Karat Earth\"",
+        "examples": [
+          "https://www.target.com/c/storage-organization-home/-/N-5xto8%3FNao%3D984",
+          "https://www.target.com/b/the-noble-collection/-/N-q643leno5zl"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"30 seconds\" cleaner",
+        "examples": [
+          "https://www.target.com/p/-/A-1004055128",
+          "https://www.target.com/p/-/A-84007121"
+        ]
+      },
+      {
+        "query": "site:target.com/p/ \"Kanak Sustainables\"",
+        "examples": []
+      }
+    ],
+    "limitations": "Target search pages may return only navigation. Indexed links may be unrelated. Only confirmed product matches support exclusions. Seller names alone do not identify brands. Target Plus coverage is incomplete.",
+    "unresolved": [
+      "Intex shop towels vs pool products",
+      "Ritz cleaning vs kitchen textiles",
+      "Air Innovations AC drain care vs humidifiers",
+      "Bakken disposables vs cookware",
+      "Spectrum pest products vs home accessories",
+      "Target 49150122 inaccessible. Verified MU Kitchen via 52695983.",
+      "Six added listings have no confirmed match from these searches. Recheck brand and variant."
+    ]
+  }
+}

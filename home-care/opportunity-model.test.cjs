@@ -50,6 +50,8 @@ test('matches product format and category, without substring or generic-claim sh
     ['sustainable-formats','Concentrated cleaning refill tablets','Naturals',true],
     ['pest-formats','Replacement hanging strap','Pest Control',false],
     ['pest-formats','Flying insect trap refill cards','Pest Control',true],
+    ['home-organization','Handwoven Rattan Hamper — White Wash','Home Organization',true],
+    ['home-organization','Handwoven Rattan Legal Size Storage Box','Home Organization',false],
     ['home-organization','Laundry detergent refill','Laundry Care',false],
     ['home-organization','Collapsible laundry basket','Laundry Care',true],
     ['fragrance-free','Scratch-free surface cleaner','Surface Cleaners',false],
