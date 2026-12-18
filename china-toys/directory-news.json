@@ -1,5 +1,59 @@
 [
   {
+    "id": "heyone-faya-time-picking-land-source-check-20261218",
+    "title": "FAYA Time-Picking Land US retailer source confirms single box and nine-box set",
+    "summary": "A live Kouhigh Toys product-page check found separate structured variants for a single random figure and a nine-box non-repeat set. The page lists nine regular designs plus a secret, PVC/ABS/magnets and approximately 10–12 cm height. Structured and visible stock messaging differ, so checkout availability is unverified. A product-gallery image link was captured and an enrichment candidate submitted; count it as a collected character only after the catalog image and filter reconciliation pass. No manufacturer launch, original retailer listing date or mainland inventory evidence.",
+    "date": "2026-12-18",
+    "eventDate": null,
+    "sourcePublished": null,
+    "checked": "2026-12-18",
+    "added": "2026-12-18",
+    "type": "Retailer source and character coverage check",
+    "dateLabel": "US retailer listing checked December 18",
+    "market": "United States",
+    "currency": "USD",
+    "priceBasis": "Exact structured retailer variant offers; availability unverified",
+    "packOptions": [
+      {
+        "name": "A Single Box",
+        "sku": "HEYONE-BB-S-FAYA-TIME",
+        "variantId": "44367628599472",
+        "gtin": "6977558952164",
+        "price": 16.99,
+        "count": 1,
+        "currency": "USD",
+        "checked": "2026-12-18",
+        "availability": null,
+        "url": "https://kouhightoys.com/products/faya-time-picking-land-series-blind-box?variant=44367628599472"
+      },
+      {
+        "name": "Complete Set of 9",
+        "sku": "HEYONE-BB-WS-FAYA-TIME",
+        "variantId": "44367628632240",
+        "price": 152.91,
+        "count": 9,
+        "currency": "USD",
+        "checked": "2026-12-18",
+        "availability": null,
+        "url": "https://kouhightoys.com/products/faya-time-picking-land-series-blind-box?variant=44367628632240"
+      }
+    ],
+    "sources": [
+      {
+        "label": "US retailer product details and structured variant data",
+        "url": "https://kouhightoys.com/products/faya-time-picking-land-series-blind-box"
+      },
+      {
+        "label": "Single-box variant",
+        "url": "https://kouhightoys.com/products/faya-time-picking-land-series-blind-box?variant=44367628599472"
+      },
+      {
+        "label": "Nine-box variant",
+        "url": "https://kouhightoys.com/products/faya-time-picking-land-series-blind-box?variant=44367628632240"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "checked": "2026-12-18",
     "added": "2026-12-18",
