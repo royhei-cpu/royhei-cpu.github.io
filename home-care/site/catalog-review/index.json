@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-17",
-  "sourceCheckedAt": "2026-12-17",
+  "reviewedAt": "2026-12-18",
+  "sourceCheckedAt": "2026-12-18",
   "files": [
     "part-001.json",
     "part-002.json",
@@ -57,9 +57,10 @@
     "daily-2026-12-12.json",
     "daily-2026-12-15.json",
     "daily-2026-12-16.json",
-    "daily-2026-12-17.json"
+    "daily-2026-12-17.json",
+    "daily-2026-12-18.json"
   ],
-  "added": 3962,
+  "added": 3988,
   "photoPacks": [
     "photos-001.json.gz",
     "photos-002.json.gz",
@@ -377,5 +378,5 @@
     "gap-review-20261102-53.json.gz",
     "gap-review-20261102-54.json.gz"
   ],
-  "reviewScope": "Daily entry checks across 20 retailers and selected product, pagination and Target overlap checks. Three TikTok Shop listings and three Home Depot listings added. Retailer and Target coverage remains partial. Monday trend review retained at 14 December."
+  "reviewScope": "Daily route checks across 20 retailers, selected TikTok Shop and Home Depot listings, Walgreens promotion and partial Target overlap checks. Last Monday review remains 14 December. Category and pagination gaps remain."
 }

@@ -1,0 +1,4339 @@
+{
+  "checkedAt": "2026-12-18",
+  "scope": "Daily public route checks and selected product reviews. Matrix counts use retained primary categories. They do not imply a fresh check of every category or item. Zero represents a collection gap.",
+  "canonicalCount": 10319,
+  "verifiedAdditions": 26,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 1,
+  "coverageComplete": false,
+  "sources": [
+    {
+      "retailer": "Ace Hardware",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants",
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants?pageSize=180",
+        "https://www.acehardware.com/wypall-powerclean-x80-assorted-wiping-cloth-125-in-w-x-12-in-l-455-sheet-1-pk/p/1037436",
+        "https://www.acehardware.com/blowze-tissues-sesame-street---oscar-124-ct-facial-tissue/p/6085852",
+        "https://www.acehardware.com/blowze-tissues-sesame-street---elmo-124-ct-facial-tissue/p/6085850",
+        "https://www.acehardware.com/blowze-tissues-sesame-street---cookie-monster-124-ct-facial-tissue/p/6085851",
+        "https://www.acehardware.com/worry-free-non-scented-scent-concentrated-all-purpose-cleaning-vinegar-liquid-1-gal/p/1039247"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants?pageSize=180",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.acehardware.com/wypall-powerclean-x80-assorted-wiping-cloth-125-in-w-x-12-in-l-455-sheet-1-pk/p/1037436",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.acehardware.com/blowze-tissues-sesame-street---oscar-124-ct-facial-tissue/p/6085852",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.acehardware.com/blowze-tissues-sesame-street---elmo-124-ct-facial-tissue/p/6085850",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.acehardware.com/blowze-tissues-sesame-street---cookie-monster-124-ct-facial-tissue/p/6085851",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.acehardware.com/worry-free-non-scented-scent-concentrated-all-purpose-cleaning-vinegar-liquid-1-gal/p/1039247",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "pagination": "Blocked",
+      "note": "Department and item routes returned 403. An indexed Ace page identifies the Spectrum Euro model 54270. No accessible category pagination.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 259,
+          "visible": 50,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 189,
+          "visible": 45,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 21,
+          "visible": 5,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 1963,
+          "visible": 438,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 101,
+          "visible": 5,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 208,
+          "visible": 52,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 313,
+          "visible": 81,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 5,
+          "visible": 2,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 69,
+          "visible": 5,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 233,
+          "visible": 76,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 470,
+          "visible": 145,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 70,
+          "visible": 12,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 95,
+          "visible": 11,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Albertsons",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.albertsons.com/shop/mf/aisles/paper-cleaning-home?loc=33",
+        "https://www.albertsons.com/shop/pd/signature-select-dish-soap-liquid-lemon-18-fl-oz/970591109"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.albertsons.com/shop/mf/aisles/paper-cleaning-home?loc=33",
+          "status": 200,
+          "textCharacters": 12041,
+          "pageTitle": "Shop for Paper, Cleaning & Home at your local albertsons Online or In-Store Unsupported browser "
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/signature-select-dish-soap-liquid-lemon-18-fl-oz/970591109",
+          "status": 200,
+          "textCharacters": 14124,
+          "pageTitle": "Signature SELECT Dish Soap Liquid Lemon - 18 Fl. Oz. - albertsons Unsupported browser You're cur"
+        }
+      ],
+      "pagination": "Location-dependent, partial",
+      "note": "Cleaning aisle and Signature SELECT dish item. Store required.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 16,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 2,
+          "visible": 1,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 31,
+          "visible": 19,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 9,
+          "visible": 2,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 4,
+          "visible": 2,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 5,
+          "visible": 0,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 3,
+          "visible": 3,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 2,
+          "visible": 1,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 1,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 8,
+          "visible": 5,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 3,
+          "visible": 1,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 5,
+          "visible": 3,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Amazon US",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.aboutamazon.com/stores-amazon-shopping-news",
+        "https://www.amazon.com/dp/B0H69KGR4Y",
+        "https://www.amazon.com/dp/B086YYM4SZ",
+        "https://www.amazon.com/dp/B08RFCCBR1",
+        "https://www.amazon.com/dp/B07HRCDDL1",
+        "https://www.amazon.com/dp/B09KTKYP9F",
+        "https://www.amazon.com/dp/B098D79MQB",
+        "https://www.amazon.com/dp/B09JGPVMBB",
+        "https://www.amazon.com/dp/B0BFLJWCX4",
+        "https://www.amazon.com/dp/B0BYJDCWP9",
+        "https://www.amazon.com/dp/B09SYYRBVP",
+        "https://www.amazon.com/dp/B0CH1TQ64Y",
+        "https://www.amazon.com/dp/B0DHCSLKK8",
+        "https://www.amazon.com/dp/B09KM5LWL1",
+        "https://www.amazon.com/dp/B09NQ42ZZT",
+        "https://www.amazon.com/dp/B09BWFX1L6",
+        "https://www.amazon.com/dp/B07F246YG1"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.aboutamazon.com/stores-amazon-shopping-news",
+          "status": 200,
+          "textCharacters": 8058,
+          "pageTitle": "Amazon shopping news: Prime, deals, stores, and more News Stores and Shopping AWS Devices Entert"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0H69KGR4Y",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B086YYM4SZ",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B08RFCCBR1",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B07HRCDDL1",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09KTKYP9F",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B098D79MQB",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09JGPVMBB",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0BFLJWCX4",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0BYJDCWP9",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09SYYRBVP",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0CH1TQ64Y",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0DHCSLKK8",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09KM5LWL1",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09NQ42ZZT",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09BWFX1L6",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B07F246YG1",
+          "status": 503,
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "pagination": "Blocked",
+      "note": "Shopping news accessible. Sixteen exact ASIN requests returned HTTP 503. First eight also inaccessible through a separate public page reader.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 83,
+          "visible": 32,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 24,
+          "visible": 4,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 76,
+          "visible": 36,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 89,
+          "visible": 13,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 34,
+          "visible": 15,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 25,
+          "visible": 5,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 64,
+          "visible": 23,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 80,
+          "visible": 15,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 6,
+          "visible": 1,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 42,
+          "visible": 4,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 37,
+          "visible": 11,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 21,
+          "visible": 5,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 55,
+          "visible": 8,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 65,
+          "visible": 12,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 36,
+          "visible": 9,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.bjs.com/category/household-essentials/cleaning-and-household-goods",
+        "https://www.bjs.com/product/berkley-jensen-household-disinfecting-wipes-340-ct/3000000000002556759/",
+        "https://www.bjs.com/product/berkley-jensen-heavy-duty-cellulose-scrub-sponges-27-ct/3000000000004082287/",
+        "https://www.bjs.com/product/berkley-jensen-food-storage-variety-pack-340-ct/3000000000004643787/",
+        "https://www.bjs.com/product/berkley-jensen-trash-basket-liners-200-ct4-6-gal/3000000000005168757/",
+        "https://www.bjs.com/product/berkley-jensen-aluminum-foil-2-pk250-sq-ft/3000000000005759253/",
+        "https://www.bjs.com/product/berkley-jensen-choose-a-size-ultra-paper-towels-12-ct140-sheets/3000000000004479773/"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.bjs.com/category/household-essentials/cleaning-and-household-goods",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-household-disinfecting-wipes-340-ct/3000000000002556759/",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-heavy-duty-cellulose-scrub-sponges-27-ct/3000000000004082287/",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-food-storage-variety-pack-340-ct/3000000000004643787/",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-trash-basket-liners-200-ct4-6-gal/3000000000005168757/",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-aluminum-foil-2-pk250-sq-ft/3000000000005759253/",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-choose-a-size-ultra-paper-towels-12-ct140-sheets/3000000000004479773/",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "pagination": "Blocked",
+      "note": "Club routes and selected item links restricted.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 4,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 7,
+          "visible": 1,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 2,
+          "visible": 2,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 3,
+          "visible": 0,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 1,
+          "visible": 1,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 6,
+          "visible": 1,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 3,
+          "visible": 2,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 2,
+          "visible": 1,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "CVS",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.cvs.com/shop/household/cleaning-supplies",
+        "https://www.cvs.com/shop/ty-d-bol-toilet-bowl-cleaner-tablets-lavender-3-ct-prodid-823262",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=2",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=3",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=4",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=5",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=6",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=7",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=8",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=9",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=10",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=11",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=12",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=13",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=14",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=15",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=16",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=17",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=18",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=19",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=20",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=21",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=22",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=23",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=24",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=25",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=26",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=27",
+        "https://www.cvs.com/shop/household/cleaning-supplies?page=28"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies",
+          "status": 200,
+          "textCharacters": 11734,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/ty-d-bol-toilet-bowl-cleaner-tablets-lavender-3-ct-prodid-823262",
+          "status": 200,
+          "textCharacters": 5164,
+          "pageTitle": "Ty‑D‑Bol Toilet Bowl Cleaner Tablets, Lavender, 3 ct - CVS Pharmacy Skip to main content Search "
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=2",
+          "status": 200,
+          "textCharacters": 9196,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=3",
+          "status": 200,
+          "textCharacters": 9264,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=4",
+          "status": 200,
+          "textCharacters": 9281,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=5",
+          "status": 200,
+          "textCharacters": 9293,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=6",
+          "status": 200,
+          "textCharacters": 9336,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=7",
+          "status": 200,
+          "textCharacters": 9417,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=8",
+          "status": 200,
+          "textCharacters": 9203,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=9",
+          "status": 200,
+          "textCharacters": 9464,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=10",
+          "status": 200,
+          "textCharacters": 9327,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=11",
+          "status": 200,
+          "textCharacters": 9383,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=12",
+          "status": 200,
+          "textCharacters": 9344,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=13",
+          "status": 200,
+          "textCharacters": 9337,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=14",
+          "status": 200,
+          "textCharacters": 9507,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=15",
+          "status": 200,
+          "textCharacters": 9570,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=16",
+          "status": 200,
+          "textCharacters": 9379,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=17",
+          "status": 200,
+          "textCharacters": 9193,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=18",
+          "status": 200,
+          "textCharacters": 9242,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=19",
+          "status": 200,
+          "textCharacters": 9006,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=20",
+          "status": 200,
+          "textCharacters": 8882,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=21",
+          "status": 200,
+          "textCharacters": 8818,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=22",
+          "status": 200,
+          "textCharacters": 8974,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=23",
+          "status": 200,
+          "textCharacters": 9092,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=24",
+          "status": 200,
+          "textCharacters": 9071,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=25",
+          "status": 200,
+          "textCharacters": 9109,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=26",
+          "status": 200,
+          "textCharacters": 9012,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=27",
+          "status": 200,
+          "textCharacters": 9093,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=28",
+          "status": 200,
+          "textCharacters": 8732,
+          "pageTitle": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy Sign In or Create an Account Pha"
+        }
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Requested CVS cleaning pages 1–28 and Ty-D-Bol. Listings, pack variants and store inventory not exhaustively reconciled. Page 28 linked to earlier pages. No claim of a reconciled inventory.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 56,
+          "visible": 14,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 22,
+          "visible": 3,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 41,
+          "visible": 12,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 31,
+          "visible": 1,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 19,
+          "visible": 18,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 7,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 31,
+          "visible": 7,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 15,
+          "visible": 0,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 28,
+          "visible": 4,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 19,
+          "visible": 2,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 21,
+          "visible": 4,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 42,
+          "visible": 11,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 10,
+          "visible": 1,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 6,
+          "visible": 2,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Costco",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.costco.com/opt/home-cleaning-essentials",
+        "https://www.costco.com/opt/spring-cleaning-supplies",
+        "https://www.costco.com/.product.100460596.html",
+        "https://www.costco.com/.product.4101000054.html",
+        "https://www.costco.com/.product.4201015283.html",
+        "https://www.costco.com/.product.100573371.html",
+        "https://www.costco.com/.product.4000117924.html",
+        "https://www.costco.com/.product.100381463.html",
+        "https://www.costco.com/.product.4000291335.html",
+        "https://www.costco.com/.product.4201011110.html"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.costco.com/opt/home-cleaning-essentials",
+          "status": 200,
+          "textCharacters": 18799,
+          "pageTitle": "Home Cleaning Essentials | Costco Skip to Main Content element). --> While Supplies Last Online-"
+        },
+        {
+          "url": "https://www.costco.com/opt/spring-cleaning-supplies",
+          "status": 200,
+          "textCharacters": 18939,
+          "pageTitle": "Spring Cleaning Supplies | Costco Skip to Main Content element). --> While Supplies Last Online-"
+        },
+        {
+          "url": "https://www.costco.com/.product.100460596.html",
+          "status": 200,
+          "textCharacters": 5851,
+          "pageTitle": "Nouvelle Legende Ribbed Microfiber Bar Towel, White with Green Stripe, 14 in x 18 in, 12-count |"
+        },
+        {
+          "url": "https://www.costco.com/.product.4101000054.html",
+          "status": 200,
+          "textCharacters": 6933,
+          "pageTitle": "Multipurpose Noodle Hand Towel, 3-pack | Costco Skip to Main Content While Supplies Last Online-"
+        },
+        {
+          "url": "https://www.costco.com/.product.4201015283.html",
+          "status": 200,
+          "textCharacters": 8771,
+          "pageTitle": "Odor Bully Odor Neutralizer + Surface Cleaner, Fresh, Spray + Concentrate Refill Bundle | Costco"
+        },
+        {
+          "url": "https://www.costco.com/.product.100573371.html",
+          "status": 200,
+          "textCharacters": 12353,
+          "pageTitle": "Haier 47 dBa 18\" Top Control Dishwasher, Low-profile ADA Compliant, Piranha Hard Food Disposer |"
+        },
+        {
+          "url": "https://www.costco.com/.product.4000117924.html",
+          "status": 200,
+          "textCharacters": 8358,
+          "pageTitle": "Dr. Jacobs Naturals Pure Castile Soap, Variety Pack, 32 oz, 3-count | Costco Skip to Main Conten"
+        },
+        {
+          "url": "https://www.costco.com/.product.100381463.html",
+          "status": 200,
+          "textCharacters": 5843,
+          "pageTitle": "Simple Green All-Purpose Cleaner, 32 fl oz + 140 fl oz Refill | Costco Skip to Main Content Whil"
+        },
+        {
+          "url": "https://www.costco.com/.product.4000291335.html",
+          "status": 200,
+          "textCharacters": 7443,
+          "pageTitle": "Eurow Trek N' Clean Microfiber Floor Mat, 2-pack | Costco Skip to Main Content While Supplies La"
+        },
+        {
+          "url": "https://www.costco.com/.product.4201011110.html",
+          "status": 200,
+          "textCharacters": 8030,
+          "pageTitle": "FurMe Washing Machine Cleaner Max Tablets, 2-pack, 48 Count | Costco Skip to Main Content While "
+        }
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Home cleaning essentials curated set and spring cleaning. No warehouse enumeration. Eight further individual product routes returned retailer content.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 6,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 4,
+          "visible": 2,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 16,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 33,
+          "visible": 13,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 9,
+          "visible": 1,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 4,
+          "visible": 0,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 8,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 4,
+          "visible": 0,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 18,
+          "visible": 2,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 4,
+          "visible": 1,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 11,
+          "visible": 6,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 2,
+          "visible": 1,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 18,
+          "visible": 7,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 3,
+          "visible": 0,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Dollar General",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.dollargeneral.com/c/household-essentials/cleaning-supplies",
+        "https://www.dollargeneral.com/p/true-living-heavy-duty-oven-cleaner-lemon-scent-13-oz/849607068156"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.dollargeneral.com/c/household-essentials/cleaning-supplies",
+          "status": 200,
+          "textCharacters": 18706,
+          "pageTitle": "Shop Cleaning Supplies at Dollar General Categories On Sale $1 Every Day Christmas Holiday Gifts"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/true-living-heavy-duty-oven-cleaner-lemon-scent-13-oz/849607068156",
+          "status": 200,
+          "textCharacters": 9447,
+          "pageTitle": "Buy True Living Heavy Duty Oven Cleaner, Lemon Scent, 13 oz from Dollar General - Instore Catego"
+        }
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Cleaning supplies and True Living oven cleaner.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 46,
+          "visible": 4,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 9,
+          "visible": 2,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 28,
+          "visible": 3,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 38,
+          "visible": 1,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 29,
+          "visible": 11,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 8,
+          "visible": 4,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 24,
+          "visible": 8,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 31,
+          "visible": 3,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 20,
+          "visible": 8,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 17,
+          "visible": 6,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 3,
+          "visible": 1,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 47,
+          "visible": 7,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 4,
+          "visible": 4,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 24,
+          "visible": 6,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Dollar Tree",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.dollartree.com/",
+        "https://sameday.dollartree.com/store/dollar-tree/products/17950911-la-s-totally-awesome-all-purpose-concentrated-cleaner-32-fl-oz"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.dollartree.com/",
+          "status": 200,
+          "textCharacters": 7,
+          "pageTitle": "0)) -->"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/17950911-la-s-totally-awesome-all-purpose-concentrated-cleaner-32-fl-oz",
+          "status": 200,
+          "textCharacters": 717,
+          "pageTitle": "LA's Totally Awesome All Purpose Concentrated Cleaner Same-Day Delivery | Dollar Tree Skip Navig"
+        }
+      ],
+      "pagination": "Location-dependent, partial",
+      "note": "Main page empty. Same-day cleaner page is a separate local channel.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 1,
+          "visible": 1,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 1,
+          "visible": 1,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 1,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 1,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 1,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 6,
+          "visible": 4,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 2,
+          "visible": 2,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "H-E-B",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.heb.com/category/shop/everyday-essentials/2863/490018",
+        "https://www.heb.com/product-detail/field-future-by-h-e-b-dishwashing-liquid-fragrance-free/5010074",
+        "https://www.heb.com/product-detail/field-future-by-h-e-b-dishwashing-liquid-refill-fragrance-free/6670502",
+        "https://www.heb.com/product-detail/field-future-by-h-e-b-dishwashing-liquid-citrus-bergamot/12559015",
+        "https://www.heb.com/product-detail/h-e-b-10-in-seasonal-winter-paper-plates/16351578"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.heb.com/category/shop/everyday-essentials/2863/490018",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.heb.com/product-detail/field-future-by-h-e-b-dishwashing-liquid-fragrance-free/5010074",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.heb.com/product-detail/field-future-by-h-e-b-dishwashing-liquid-refill-fragrance-free/6670502",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.heb.com/product-detail/field-future-by-h-e-b-dishwashing-liquid-citrus-bergamot/12559015",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.heb.com/product-detail/h-e-b-10-in-seasonal-winter-paper-plates/16351578",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "pagination": "Blocked",
+      "note": "Five category and item routes returned 403.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 13,
+          "visible": 0,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 2,
+          "visible": 2,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 1,
+          "visible": 1,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 6,
+          "visible": 0,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 1,
+          "visible": 1,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 3,
+          "visible": 3,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 4,
+          "visible": 0,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 2,
+          "visible": 2,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 2,
+          "visible": 2,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Home Depot",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33",
+        "https://www.homedepot.com/p/sets/general-merchandise/package/The-Pink-Stuff-and-Scrub-Daddy-Cleaning-Paste-3-Pack-Cleaning-Bundle/package_4567",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=12",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=24",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=36",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=48",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=60",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=72",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=84",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=96",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=108",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=120",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=132",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=144",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=156",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=168",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=180",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=192",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=204",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=216",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=228",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=240",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=252",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=264",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=276",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=288",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=300",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=312",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=324",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=336",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=348",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=360",
+        "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=372",
+        "https://www.homedepot.com/p/30-Seconds-2-5-Gal-Outdoor-Cleaner-Concentrate-2-5G30SJ/202591276",
+        "https://www.homedepot.com/p/Instant-Power-20-oz-Hair-and-Grease-Drain-Opener-1971/304680130",
+        "https://www.homedepot.com/p/Instant-Power-128-oz-Hair-and-Grease-Drain-Cleaner-1972/302373121",
+        "https://www.homedepot.com/p/ECOLAB-1-Gal-Industrial-Degreaser-4-Pack-7700434/321780240",
+        "https://www.homedepot.com/p/Harris-128-oz-30-Cleaning-Vinegar-All-Purpose-Cleaner-Concentrate-VINE30-128/309463051",
+        "https://www.homedepot.com/p/HDX-121-oz-Pro-Strength-Concentrated-Outdoor-Liquid-Bleach-Cleaner-23948948401/316768435",
+        "https://www.homedepot.com/p/HDX-1-Gal-All-Purpose-Cleaning-Vinegar-HD180504/340300856",
+        "https://www.homedepot.com/p/ECOLAB-1-Gal-High-Gloss-Wet-Look-Floor-Finish-Protects-and-Restores-Floor-Shine-Use-on-Vinyl-Tile-Linoleum-and-Rubber-7700428/333846567",
+        "https://www.homedepot.com/p/ECOLAB-5-Gal-High-Traffic-Low-Maintenance-Non-Slip-Floor-Finish-for-Concrete-Vinyl-Epoxy-Linoleum-Flooring-7700437/337017412",
+        "https://www.homedepot.com/p/ECOLAB-5-Gal-Professional-Strength-Industrial-Degreaser-Attacks-Grease-Buildup-and-Stains-7700435/327612960",
+        "https://www.homedepot.com/p/Instant-Power-Crystal-Lye-Drain-Cleaner-1650/204374017",
+        "https://www.homedepot.com/p/Instant-Power-128-oz-Main-Line-Cleaner-Drain-Cleaner-1801/100126446",
+        "https://www.homedepot.com/p/ECOLAB-5-Gal-Fast-Action-Floor-Stripper-Concentrate-Removes-Heavy-Build-Up-on-Vinyl-Epoxy-and-Concrete-Flooring-7700436/337017144",
+        "https://www.homedepot.com/p/HDX-Disinfecting-Liquid-Laundry-Bleach-121-fl-oz-23268948401/317400634",
+        "https://www.homedepot.com/p/ECOLAB-32-oz-Acidic-Toilet-Bowl-Cleaner-and-Limescale-Remover-for-Bathroom-Toilets-and-Urinals-7700448/327567778",
+        "https://www.homedepot.com/p/ECOLAB-1-Gal-High-Traffic-Low-Maintenance-Non-Slip-Floor-Finish-for-Concrete-Vinyl-Epoxy-Linoleum-Flooring-7700426/333846529",
+        "https://www.homedepot.com/p/HDX-81-oz-Concentrated-Germicidal-Disinfecting-Liquid-Bleach-Cleaner-23268949602/311687699",
+        "https://www.homedepot.com/p/HDX-121-fl-oz-Low-Splash-Regular-Liquid-Bleach-Cleaner-23468948401/317400635",
+        "https://www.homedepot.com/p/ECOLAB-1-Gal-Outdoor-Concrete-and-Driveway-Pressure-Wash-Construction-Grade-Concentrate-Cleaner-2-Pack-7700404C2/324330201",
+        "https://www.homedepot.com/p/Instant-Power-67-6-oz-Hair-and-Grease-Drain-Openers-Chemicals-1970/100169339",
+        "https://www.homedepot.com/p/Instant-Power-33-8-oz-Hair-and-Grease-Drain-Cleaner-1969/100144566"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33",
+          "status": 200,
+          "textCharacters": 13663,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/p/sets/general-merchandise/package/The-Pink-Stuff-and-Scrub-Daddy-Cleaning-Paste-3-Pack-Cleaning-Bundle/package_4567",
+          "status": 200,
+          "textCharacters": 3507,
+          "pageTitle": "The Pink Stuff and Scrub Daddy Cleaning Paste 3 Pack Cleaning Bundle - The Home Depot Specials &"
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=12",
+          "status": 200,
+          "textCharacters": 13695,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=24",
+          "status": 200,
+          "textCharacters": 13572,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=36",
+          "status": 200,
+          "textCharacters": 13703,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=48",
+          "status": 200,
+          "textCharacters": 13678,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=60",
+          "status": 200,
+          "textCharacters": 13760,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=72",
+          "status": 200,
+          "textCharacters": 13778,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=84",
+          "status": 200,
+          "textCharacters": 13519,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=96",
+          "status": 200,
+          "textCharacters": 13554,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=108",
+          "status": 200,
+          "textCharacters": 13563,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=120",
+          "status": 200,
+          "textCharacters": 13706,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=132",
+          "status": 200,
+          "textCharacters": 13765,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=144",
+          "status": 200,
+          "textCharacters": 13553,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=156",
+          "status": 200,
+          "textCharacters": 13561,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=168",
+          "status": 200,
+          "textCharacters": 13596,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=180",
+          "status": 200,
+          "textCharacters": 13698,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=192",
+          "status": 200,
+          "textCharacters": 13693,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=204",
+          "status": 200,
+          "textCharacters": 13645,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=216",
+          "status": 200,
+          "textCharacters": 13614,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=228",
+          "status": 200,
+          "textCharacters": 13685,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=240",
+          "status": 200,
+          "textCharacters": 13509,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=252",
+          "status": 200,
+          "textCharacters": 13637,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=264",
+          "status": 200,
+          "textCharacters": 13699,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=276",
+          "status": 200,
+          "textCharacters": 13492,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=288",
+          "status": 200,
+          "textCharacters": 13611,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=300",
+          "status": 200,
+          "textCharacters": 13822,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=312",
+          "status": 200,
+          "textCharacters": 13603,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=324",
+          "status": 200,
+          "textCharacters": 13558,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=336",
+          "status": 200,
+          "textCharacters": 13781,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=348",
+          "status": 200,
+          "textCharacters": 13892,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=360",
+          "status": 200,
+          "textCharacters": 13670,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=372",
+          "status": 200,
+          "textCharacters": 13663,
+          "pageTitle": "Cleaning Products - The Home Depot Specials & Offers Appliances Bath Blinds & Window Treatments "
+        },
+        {
+          "url": "https://www.homedepot.com/p/30-Seconds-2-5-Gal-Outdoor-Cleaner-Concentrate-2-5G30SJ/202591276",
+          "status": 200,
+          "textCharacters": 17397,
+          "pageTitle": "30 Seconds 2.5 Gal. Outdoor Cleaner Concentrate 2.5G30SJ - The Home Depot Specials & Offers Appl"
+        },
+        {
+          "url": "https://www.homedepot.com/p/Instant-Power-20-oz-Hair-and-Grease-Drain-Opener-1971/304680130",
+          "status": 200,
+          "textCharacters": 16271,
+          "pageTitle": "Instant Power 20 oz. Hair and Grease Drain Opener 1971 - The Home Depot Specials & Offers Applia"
+        },
+        {
+          "url": "https://www.homedepot.com/p/Instant-Power-128-oz-Hair-and-Grease-Drain-Cleaner-1972/302373121",
+          "status": 200,
+          "textCharacters": 3149,
+          "pageTitle": "Instant Power 128 oz. Hair and Grease Drain Cleaner 1972 - The Home Depot Specials & Offers Appl"
+        },
+        {
+          "url": "https://www.homedepot.com/p/ECOLAB-1-Gal-Industrial-Degreaser-4-Pack-7700434/321780240",
+          "status": 200,
+          "textCharacters": 16142,
+          "pageTitle": "ECOLAB 1 Gal. Professional Strength Industrial Degreaser, Attacks Grease, Buildup and Stains (4 "
+        },
+        {
+          "url": "https://www.homedepot.com/p/Harris-128-oz-30-Cleaning-Vinegar-All-Purpose-Cleaner-Concentrate-VINE30-128/309463051",
+          "status": 200,
+          "textCharacters": 16780,
+          "pageTitle": "Harris 128 oz. 30% Cleaning Vinegar All Purpose Cleaner Concentrate VINE30-128 - The Home Depot "
+        },
+        {
+          "url": "https://www.homedepot.com/p/HDX-121-oz-Pro-Strength-Concentrated-Outdoor-Liquid-Bleach-Cleaner-23948948401/316768435",
+          "status": 200,
+          "textCharacters": 14719,
+          "pageTitle": "HDX 121 oz. Pro Strength Concentrated Outdoor Liquid Bleach Cleaner 23948948401 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/HDX-1-Gal-All-Purpose-Cleaning-Vinegar-HD180504/340300856",
+          "status": 200,
+          "textCharacters": 12322,
+          "pageTitle": "HDX 1 Gal. All Purpose Cleaning Vinegar HD180504 - The Home Depot Specials & Offers Appliances B"
+        },
+        {
+          "url": "https://www.homedepot.com/p/ECOLAB-1-Gal-High-Gloss-Wet-Look-Floor-Finish-Protects-and-Restores-Floor-Shine-Use-on-Vinyl-Tile-Linoleum-and-Rubber-7700428/333846567",
+          "status": 200,
+          "textCharacters": 15919,
+          "pageTitle": "ECOLAB 1 Gal. High Gloss Wet Look Floor Finish Protects and Restores Floor Shine, Use on Vinyl, "
+        },
+        {
+          "url": "https://www.homedepot.com/p/ECOLAB-5-Gal-High-Traffic-Low-Maintenance-Non-Slip-Floor-Finish-for-Concrete-Vinyl-Epoxy-Linoleum-Flooring-7700437/337017412",
+          "status": 200,
+          "textCharacters": 16778,
+          "pageTitle": "ECOLAB 5 Gal. High Traffic Low Maintenance Non Slip Floor Finish for Concrete, Vinyl, Epoxy, Lin"
+        },
+        {
+          "url": "https://www.homedepot.com/p/ECOLAB-5-Gal-Professional-Strength-Industrial-Degreaser-Attacks-Grease-Buildup-and-Stains-7700435/327612960",
+          "status": 200,
+          "textCharacters": 15050,
+          "pageTitle": "ECOLAB 5 Gal. Professional Strength Industrial Degreaser, Attacks Grease, Buildup and Stains 770"
+        },
+        {
+          "url": "https://www.homedepot.com/p/Instant-Power-Crystal-Lye-Drain-Cleaner-1650/204374017",
+          "status": 200,
+          "textCharacters": 15016,
+          "pageTitle": "Instant Power Crystal Lye Drain Cleaner 1650 - The Home Depot Specials & Offers Appliances Bath "
+        },
+        {
+          "url": "https://www.homedepot.com/p/Instant-Power-128-oz-Main-Line-Cleaner-Drain-Cleaner-1801/100126446",
+          "status": 200,
+          "textCharacters": 15492,
+          "pageTitle": "Instant Power 128 oz. Main Line Cleaner Drain Cleaner 1801 - The Home Depot Specials & Offers Ap"
+        },
+        {
+          "url": "https://www.homedepot.com/p/ECOLAB-5-Gal-Fast-Action-Floor-Stripper-Concentrate-Removes-Heavy-Build-Up-on-Vinyl-Epoxy-and-Concrete-Flooring-7700436/337017144",
+          "status": 200,
+          "textCharacters": 19170,
+          "pageTitle": "ECOLAB 5 Gal. Fast Action Floor Stripper Concentrate Removes Heavy Build Up on Vinyl, Epoxy and "
+        },
+        {
+          "url": "https://www.homedepot.com/p/HDX-Disinfecting-Liquid-Laundry-Bleach-121-fl-oz-23268948401/317400634",
+          "status": 200,
+          "textCharacters": 12228,
+          "pageTitle": "HDX Disinfecting Liquid Laundry Bleach, 121 fl. oz. 23268948401 - The Home Depot Specials & Offe"
+        },
+        {
+          "url": "https://www.homedepot.com/p/ECOLAB-32-oz-Acidic-Toilet-Bowl-Cleaner-and-Limescale-Remover-for-Bathroom-Toilets-and-Urinals-7700448/327567778",
+          "status": 200,
+          "textCharacters": 18421,
+          "pageTitle": "ECOLAB 32 oz. Acidic Toilet Bowl Cleaner and Limescale Remover for Bathroom Toilets and Urinals "
+        },
+        {
+          "url": "https://www.homedepot.com/p/ECOLAB-1-Gal-High-Traffic-Low-Maintenance-Non-Slip-Floor-Finish-for-Concrete-Vinyl-Epoxy-Linoleum-Flooring-7700426/333846529",
+          "status": 200,
+          "textCharacters": 17405,
+          "pageTitle": "ECOLAB 1 Gal. High Traffic Low Maintenance Non Slip Floor Finish for Concrete, Vinyl, Epoxy, Lin"
+        },
+        {
+          "url": "https://www.homedepot.com/p/HDX-81-oz-Concentrated-Germicidal-Disinfecting-Liquid-Bleach-Cleaner-23268949602/311687699",
+          "status": 200,
+          "textCharacters": 16964,
+          "pageTitle": "HDX 81 oz. Concentrated Germicidal Disinfecting Liquid Bleach Cleaner 23268949602 - The Home Dep"
+        },
+        {
+          "url": "https://www.homedepot.com/p/HDX-121-fl-oz-Low-Splash-Regular-Liquid-Bleach-Cleaner-23468948401/317400635",
+          "status": 200,
+          "textCharacters": 11368,
+          "pageTitle": "HDX 121 fl. oz. Low Splash Regular Liquid Bleach Cleaner 23468948401 - The Home Depot Specials &"
+        },
+        {
+          "url": "https://www.homedepot.com/p/ECOLAB-1-Gal-Outdoor-Concrete-and-Driveway-Pressure-Wash-Construction-Grade-Concentrate-Cleaner-2-Pack-7700404C2/324330201",
+          "status": 200,
+          "textCharacters": 20769,
+          "pageTitle": "ECOLAB 1 Gal. Outdoor Concrete and Driveway Pressure Wash Construction Grade Concentrate Cleaner"
+        },
+        {
+          "url": "https://www.homedepot.com/p/Instant-Power-67-6-oz-Hair-and-Grease-Drain-Openers-Chemicals-1970/100169339",
+          "status": 200,
+          "textCharacters": 16176,
+          "pageTitle": "Instant Power 67.6 oz. Hair and Grease Drain Openers & Chemicals 1970 - The Home Depot Specials "
+        },
+        {
+          "url": "https://www.homedepot.com/p/Instant-Power-33-8-oz-Hair-and-Grease-Drain-Cleaner-1969/100144566",
+          "status": 200,
+          "textCharacters": 3150,
+          "pageTitle": "Instant Power 33.8 oz. Hair and Grease Drain Cleaner 1969 - The Home Depot Specials & Offers App"
+        }
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Cleaning Products category and 31 offsets through Nao=372, plus individual models. Pages can include repeated or sponsored products. More offsets and variant checks remain. Nao=372 still displayed the first range. Distinct offset requests do not prove distinct result pages.",
+      "verifiedAdditions": 15,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 12,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 3,
+          "visible": 1,
+          "additions": 1
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 8,
+          "visible": 0,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 22,
+          "visible": 18,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 15,
+          "visible": 4,
+          "additions": 4
+        },
+        "Food Wrap & Storage": {
+          "canonical": 4,
+          "visible": 4,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 3,
+          "visible": 2,
+          "additions": 2
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 13,
+          "visible": 4,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 11,
+          "visible": 9,
+          "additions": 6
+        },
+        "Surface Cleaners": {
+          "canonical": 7,
+          "visible": 4,
+          "additions": 2
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 15,
+          "visible": 5,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 5,
+          "visible": 4,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Kroger",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.kroger.com/pl/cleaning-and-household/26",
+        "https://www.kroger.com/pl/cleaning-household/18011"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.kroger.com/pl/cleaning-and-household/26",
+          "status": 200,
+          "textCharacters": 9541,
+          "pageTitle": "Kroger Skip to content Shop Save Pickup & Delivery Services Pharmacy & Health Sign In Cart Picku"
+        },
+        {
+          "url": "https://www.kroger.com/pl/cleaning-household/18011",
+          "status": 200,
+          "textCharacters": 8206,
+          "pageTitle": "Kroger Skip to content Shop Save Pickup & Delivery Services Pharmacy & Health Sign In Cart Picku"
+        }
+      ],
+      "pagination": "Location-dependent, partial",
+      "note": "Cleaning collection routes only. Store and offers unresolved.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 3,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 24,
+          "visible": 3,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 8,
+          "visible": 3,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 3,
+          "visible": 3,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 24,
+          "visible": 5,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 39,
+          "visible": 4,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 40,
+          "visible": 7,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 7,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 15,
+          "visible": 8,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 27,
+          "visible": 11,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Lowe’s",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.lowes.com/pl/cleaning-supplies/all/4294599040-1501564859",
+        "https://www.lowes.com/pl/floor-cleaning/floor-cleaners/simple-green/4294598979-4294955096"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.lowes.com/pl/cleaning-supplies/all/4294599040-1501564859",
+          "status": 200,
+          "textCharacters": 3919,
+          "pageTitle": "all Cleaning Supplies at Lowes.com Skip to main content Skip to main content Finish your holiday"
+        },
+        {
+          "url": "https://www.lowes.com/pl/floor-cleaning/floor-cleaners/simple-green/4294598979-4294955096",
+          "status": 200,
+          "textCharacters": 2572,
+          "pageTitle": "Simple Green Floor Cleaners at Lowes.com Skip to main content Skip to main content Finish your h"
+        }
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Cleaning supplies and floor cleaner pages.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 24,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 14,
+          "visible": 1,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 9,
+          "visible": 3,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 15,
+          "visible": 3,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 13,
+          "visible": 10,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 2,
+          "visible": 1,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 4,
+          "visible": 0,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 7,
+          "visible": 3,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 5,
+          "visible": 2,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 8,
+          "visible": 0,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 40,
+          "visible": 2,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 3,
+          "visible": 0,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 3,
+          "visible": 3,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Meijer",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.meijer.com/shopping/departments/household-essentials/cleaners",
+        "https://www.meijer.com/shopping/product/meijer-paper-plates-8-5-8-90-ct/70882074320",
+        "https://www.meijer.com/shopping/product/meijer-essential-paper-towels-6-double-rolls/70882099883",
+        "https://www.meijer.com/shopping/product/meijer-re-closable-double-zipper-gallon-storage-bags-38-ct/70882096291",
+        "https://www.meijer.com/shopping/product/meijer-double-zipper-sandwich-bags-6-5-in-x-5-88-in-90-pk/70882096281",
+        "https://www.meijer.com/shopping/product/meijer-aluminum-foil-75-ft/70882043892",
+        "https://www.meijer.com/shopping/product/cheer-collection-crevice-cleaning-brush-set-black-3-pack/81010271428"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.meijer.com/shopping/departments/household-essentials/cleaners",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-paper-plates-8-5-8-90-ct/70882074320",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-essential-paper-towels-6-double-rolls/70882099883",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-re-closable-double-zipper-gallon-storage-bags-38-ct/70882096291",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-double-zipper-sandwich-bags-6-5-in-x-5-88-in-90-pk/70882096281",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-aluminum-foil-75-ft/70882043892",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/cheer-collection-crevice-cleaning-brush-set-black-3-pack/81010271428",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "pagination": "Blocked",
+      "note": "Department and product pages restricted.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 158,
+          "visible": 7,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 32,
+          "visible": 4,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 5,
+          "visible": 4,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 151,
+          "visible": 37,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 116,
+          "visible": 13,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 184,
+          "visible": 98,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 49,
+          "visible": 1,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 52,
+          "visible": 33,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 224,
+          "visible": 25,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 84,
+          "visible": 19,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 31,
+          "visible": 9,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 40,
+          "visible": 8,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 143,
+          "visible": 33,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 89,
+          "visible": 23,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 51,
+          "visible": 17,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Publix",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.publix.com/c/cleaning/ca9497ce-0bbd-43a5-b086-aafc26b22b50",
+        "https://www.publix.com/pd/publix-bathroom-tissue-4-16-mega-rolls-super-soft/RIO-PCI-116575"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.publix.com/c/cleaning/ca9497ce-0bbd-43a5-b086-aafc26b22b50",
+          "status": 200,
+          "textCharacters": 2139,
+          "pageTitle": "Cleaning | Publix Super Markets --> Skip to Main Content All stores will close at 7 p.m. on Chri"
+        },
+        {
+          "url": "https://www.publix.com/pd/publix-bathroom-tissue-4-16-mega-rolls-super-soft/RIO-PCI-116575",
+          "status": 200,
+          "textCharacters": 2223,
+          "pageTitle": "Publix Bathroom Tissue, Mega Rolls, Super Soft | Publix Super Markets --> Skip to Main Content A"
+        }
+      ],
+      "pagination": "Location-dependent, partial",
+      "note": "Cleaning and bathroom tissue. Store-dependent.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 35,
+          "visible": 1,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 6,
+          "visible": 0,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 4,
+          "visible": 0,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 4,
+          "visible": 0,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 5,
+          "visible": 0,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 10,
+          "visible": 2,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 2,
+          "visible": 1,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 31,
+          "visible": 4,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 3,
+          "visible": 2,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Quince",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls",
+        "https://www.quince.com/home/100-new-zealand-wool-dryer-balls?color=natural",
+        "https://www.quince.com/accessories/cashmere/cashmere-comb?color=natural-wood",
+        "https://www.quince.com/home/handwoven-rattan-hamper?color=white-wash",
+        "https://www.quince.com/home/handwoven-rattan-legal-size-storage-box?color=natural",
+        "https://www.quince.com/home/handwoven-rattan-storage-chest?color=white-wash",
+        "https://www.quince.com/home/woven-leather-baskets?color=brown",
+        "https://www.quince.com/home/handwoven-rattan-legal-size-storage-box?color=white-wash",
+        "https://www.quince.com/home/woven-leather-baskets?color=cognac"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls",
+          "status": 200,
+          "textCharacters": 2614,
+          "pageTitle": "100% New Zealand Wool Dryer Balls Skip to main content View our accessibility statement Cutoff e"
+        },
+        {
+          "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls?color=natural",
+          "status": 200,
+          "textCharacters": 2625,
+          "pageTitle": "100% New Zealand Wool Dryer Balls in Natural Skip to main content View our accessibility stateme"
+        },
+        {
+          "url": "https://www.quince.com/accessories/cashmere/cashmere-comb?color=natural-wood",
+          "status": 200,
+          "textCharacters": 2263,
+          "pageTitle": "Cashmere Comb in Natural Wood Skip to main content View our accessibility statement Cutoff exten"
+        },
+        {
+          "url": "https://www.quince.com/home/handwoven-rattan-hamper?color=white-wash",
+          "status": 200,
+          "textCharacters": 2492,
+          "pageTitle": "Handwoven Rattan Hamper in White Wash Skip to main content View our accessibility statement Cuto"
+        },
+        {
+          "url": "https://www.quince.com/home/handwoven-rattan-legal-size-storage-box?color=natural",
+          "status": 200,
+          "textCharacters": 2556,
+          "pageTitle": "1P Rattan Legal Size Storage Box in Natural Skip to main content View our accessibility statemen"
+        },
+        {
+          "url": "https://www.quince.com/home/handwoven-rattan-storage-chest?color=white-wash",
+          "status": 200,
+          "textCharacters": 2510,
+          "pageTitle": "Handwoven Rattan Storage Chest in White Wash Skip to main content View our accessibility stateme"
+        },
+        {
+          "url": "https://www.quince.com/home/woven-leather-baskets?color=brown",
+          "status": 200,
+          "textCharacters": 2887,
+          "pageTitle": "Woven Leather Baskets (Set of 3) in Brown Skip to main content View our accessibility statement "
+        },
+        {
+          "url": "https://www.quince.com/home/handwoven-rattan-legal-size-storage-box?color=white-wash",
+          "status": 200,
+          "textCharacters": 2528,
+          "pageTitle": "1P Rattan Legal Size Storage Box in White Wash Skip to main content View our accessibility state"
+        },
+        {
+          "url": "https://www.quince.com/home/woven-leather-baskets?color=cognac",
+          "status": 200,
+          "textCharacters": 2899,
+          "pageTitle": "Woven Leather Baskets (Set of 3) in Cognac Skip to main content View our accessibility statement"
+        }
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Nine routes including eight retained variants. Wool dryer balls displayed a waitlist. Current availability unverified.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 6,
+          "visible": 6,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 2,
+          "visible": 2,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Safeway",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home?loc=3127",
+        "https://www.safeway.com/shop/pd/signature-select-cleaner-toilet-bowl-with-bleach-24-oz/960056277"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home?loc=3127",
+          "status": 200,
+          "textCharacters": 12138,
+          "pageTitle": "Shop for Paper, Cleaning & Home at your local safeway Online or In-Store Close Unsupported brows"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/signature-select-cleaner-toilet-bowl-with-bleach-24-oz/960056277",
+          "status": 200,
+          "textCharacters": 15831,
+          "pageTitle": "Signature SELECT Cleaner Toilet Bowl With Bleach - 24 Oz - safeway Close Unsupported browser You"
+        }
+      ],
+      "pagination": "Location-dependent, partial",
+      "note": "Paper and cleaning aisle plus toilet cleaner.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 2,
+          "visible": 1,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 17,
+          "visible": 17,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 3,
+          "visible": 0,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 4,
+          "visible": 0,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 4,
+          "visible": 4,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 1,
+          "visible": 0,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 1,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 7,
+          "visible": 5,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 7,
+          "visible": 7,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 2,
+          "visible": 2,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Sam’s Club",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151",
+        "https://www.samsclub.com/ip/Husky-55-Gallon-Clear-Flap-Tie-Drum-Liner-Trash-Bags-80-ct/7325701469",
+        "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=2",
+        "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=3",
+        "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=4"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151",
+          "status": 200,
+          "textCharacters": 26872,
+          "pageTitle": "Commercial Janitorial Supplies for Sale Near Me & Online - Sam's Club Skip to Main Content How d"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/Husky-55-Gallon-Clear-Flap-Tie-Drum-Liner-Trash-Bags-80-ct/7325701469",
+          "status": 200,
+          "textCharacters": 24367,
+          "pageTitle": "Husky 55-Gallon Clear Flap Tie Drum Liner Trash Bags (80 ct.) - Samsclub.com Join Now Skip to Ma"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=2",
+          "status": 200,
+          "textCharacters": 28145,
+          "pageTitle": "Commercial Janitorial Supplies for Sale Near Me & Online - Sam's Club Skip to Main Content How d"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=3",
+          "status": 200,
+          "textCharacters": 28508,
+          "pageTitle": "Commercial Janitorial Supplies for Sale Near Me & Online - Sam's Club Join Now Skip to Main Cont"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=4",
+          "status": 200,
+          "textCharacters": 18775,
+          "pageTitle": "Commercial Janitorial Supplies for Sale Near Me & Online - Sam's Club Skip to Main Content How d"
+        }
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Commercial janitorial pages 1–4 and Husky liner. Last numbered page sampled. Local availability unresolved.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 83,
+          "visible": 0,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 9,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 59,
+          "visible": 13,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 60,
+          "visible": 15,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 25,
+          "visible": 0,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 88,
+          "visible": 20,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 9,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 57,
+          "visible": 7,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 80,
+          "visible": 5,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 11,
+          "visible": 4,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 18,
+          "visible": 10,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 29,
+          "visible": 2,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 14,
+          "visible": 3,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 24,
+          "visible": 3,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "TikTok Shop",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://shop.tiktok.com/us/k/house-cleaning-supplies",
+        "https://shop.tiktok.com/us/pdp/soap-dispensing-dish-brush-with-refillable-handle-gray/1732804155388302304",
+        "https://shop.tiktok.com/us/pdp/electric-spin-scrubber-by-quep-cordless-power-cleaning-tool-with-long-handle/1729456439003222483",
+        "https://shop.tiktok.com/us/pdp/portable-2500w-handheld-steam-cleaner-12-attachments-fast-heat-up/1732822189855051988",
+        "https://shop.tiktok.com/us/pdp/advion-all-purpose-household-cleaner-for-bathrooms-surfaces/1732751216230502767",
+        "https://shop.tiktok.com/us/pdp/microfiber-spray-mop-45deg-spray-1-hand-lift-streak-free/1732892536997384415",
+        "https://shop.tiktok.com/us/pdp/electric-spin-scrubber-upgrade-cordless-design-7-brush-heads-dual-speed-ipx7-waterproof-ideal-for-ba/1732021482392031405",
+        "https://shop.tiktok.com/us/pdp/bissell-turboclean-upright-carpet-upholstery-cleaner-1-gallon/1732311772934017991",
+        "https://shop.tiktok.com/us/pdp/shark-hydrovac-messmaster-3-in-1-vacuum-mop-clean-wd161/1732321194921726640",
+        "https://shop.tiktok.com/us/pdp/shark-everymess-vacuum-stain-remover-vx102-3-in-1-cleaner/1732568311243444912",
+        "https://shop.tiktok.com/us/pdp/saker-ever-steam-cleaner-portable-handheld-steamer-400ml-tank/1732514621631599476",
+        "https://shop.tiktok.com/us/pdp/electric-spin-scrubber-20v-cordless-long-handle-versatile/1732612229451387668",
+        "https://shop.tiktok.com/us/pdp/ixlion-cordless-vacuum-cleaner-55-min-run-time-hepa-filter/1732239717760340662",
+        "https://shop.tiktok.com/us/shop/7496162220799920767",
+        "https://shop.tiktok.com/us/pdp/1732804155388302304",
+        "https://shop.tiktok.com/us/pdp/1731082971818267263",
+        "https://shop.tiktok.com/us/pdp/39-piece-home-cleaning-set-9-tools-30-cloths-streak-free-squeegee/1732513448918356164",
+        "https://shop.tiktok.com/us/pdp/extra-large-rolling-cleaning-caddy-with-14-pockets-and-trolley-insulated-compartment-durable-polyester-water-resistant-organizer/1732460734385853031",
+        "https://shop.tiktok.com/us/pdp/ezzomy-touchless-vacuum-26000pa-suction-pet-kitchen-use/1732417640570327323",
+        "https://shop.tiktok.com/us/pdp/55-spray-window-squeegee-kit-with-extension-pole-pads/1729524588093740307",
+        "https://shop.tiktok.com/us/pdp/kepeak-2500w-portable-steamer-for-home-car-detailing/1732397401327834084",
+        "https://shop.tiktok.com/us/pdp/phueut-automatic-electric-spin-scrubber-with-5-brush-heads-extendable-handle/1729444593306603754",
+        "https://shop.tiktok.com/us/pdp/cordless-electric-spin-scrubber-9-in-1-cleaning-tool/1732770584164602679",
+        "https://shop.tiktok.com/us/pdp/cordless-electric-spin-scrubber-9-brush-heads-ipx7-waterproof/1732818162598449260",
+        "https://shop.tiktok.com/us/pdp/cordless-electric-spin-scrubber-9-brush-heads-5-speeds/1732539658478785019",
+        "https://shop.tiktok.com/us/pdp/1732501411530576786",
+        "https://shop.tiktok.com/us/pdp/self-wringing-spin-mop-bucket-11l-360deg-rotation-microfiber/1732859937627017917",
+        "https://shop.tiktok.com/us/pdp/vevor-mop-and-bucket-set-360-rotating-3-pads-wet-dry/1732327699476615288",
+        "https://shop.tiktok.com/us/pdp/8l-folding-bucket-mop-set-360deg-rotate-easy-clean/1732893855653007994",
+        "https://shop.tiktok.com/us/pdp/self-wringing-microfiber-mop-bucket-set-for-all-floors/1732536730840568078",
+        "https://shop.tiktok.com/us/pdp/chef-preserve-compact-vacuum-sealer-reusable-bags-portable/1732270318955631081",
+        "https://shop.tiktok.com/us/pdp/1732608201234747407",
+        "https://shop.tiktok.com/us/pdp/handheld-vacuum-sealer-for-food-30-reusable-bags-cordless/1732811271282725542",
+        "https://shop.tiktok.com/us/pdp/sealpro-vacuum-sealer-fast-efficient-food-preservation/1732714019377287414",
+        "https://shop.tiktok.com/us/pdp/large-cleaning-caddy-bag-with-sturdy-support-dividers/1732737500765459307",
+        "https://shop.tiktok.com/us/pdp/white-steam-cleaner-with-multiple-attachments-accessories/1732855762855564145",
+        "https://shop.tiktok.com/us/pdp/portable-steam-cleaner-1050w-120f-14-accessories-safe/1732778071097840280",
+        "https://shop.tiktok.com/us/pdp/large-wearable-cleaning-laundry-caddy-bag-with-handle-strap/1732958904764305924",
+        "https://shop.tiktok.com/us/pdp/abcde-spin-mop-bucket-set-360deg-rotating-microfiber-heads/1732429659095339791",
+        "https://shop.tiktok.com/us/pdp/handheld-mattress-vacuum-cleaner-18kpa-suction-uv-c-light/1732926852109210466",
+        "https://shop.tiktok.com/us/pdp/cordless-pressure-washer-by-shintyool-portable-bottle-charger-base-perfect-for-car-home-cleaning-gar/1731236289885213002",
+        "https://shop.tiktok.com/us/pdp/rolling-cleaning-caddy-bag-with-wheels-large-cart-trolley/1732155885379097198",
+        "https://shop.tiktok.com/us/pdp/multi-color-wear-resistant-cleaning-storage-bag-with-5-compartments/1732349266689233491",
+        "https://shop.tiktok.com/us/pdp/large-cleaning-caddy-bag-with-handle-strap-heavy-duty/1732940829920826357",
+        "https://shop.tiktok.com/us/pdp/turbo-jet-blower-by-brand-cordless-leaf-blower-with-brushless-motor/1730265456935932567",
+        "https://shop.tiktok.com/us/pdp/5-in-1-wireless-vacuum-cleaner-lightweight-powerful/1732703380786286938",
+        "https://shop.tiktok.com/us/pdp/blue-light-anti-mite-spray-gun-kit-pet-friendly-deodorizer/1732669652719669560",
+        "https://shop.tiktok.com/us/pdp/kringle-express-50-piece-gift-bag-set-jumbo-to-sizes/1731642463894148039",
+        "https://shop.tiktok.com/us/pdp/flameless-candle-aroma-diffuser-by-lifelines-with-usb-charger-oils/1730902284646454215",
+        "https://shop.tiktok.com/us/pdp/alien-seal-tape-by-qvc-insulation-3-rolls-49l-silicone/1730890085422306247",
+        "https://shop.tiktok.com/us/pdp/cool-maker-bracelet-maker-by-qvc-create-fun-bead-bracelets/1731387932981826503",
+        "https://shop.tiktok.com/us/pdp/timber-ridge-redwood-flow-motion-rocker-chair-lightweight-supports-300-lbs-folds-flat-for-easy-transport/1732287505087632327",
+        "https://shop.tiktok.com/us/pdp/dr-scholls-madison-lace-casual-sneakers-comfortable-fit-arch-support-removable-insole/1731012106829534151"
+      ],
+      "attempts": [
+        {
+          "url": "https://shop.tiktok.com/us/k/house-cleaning-supplies",
+          "status": 200,
+          "textCharacters": 11775,
+          "pageTitle": "House Cleaning Supplies | TikTok Shop Categories Coupon center Orders Sell Get app Customer supp"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/soap-dispensing-dish-brush-with-refillable-handle-gray/1732804155388302304",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/electric-spin-scrubber-by-quep-cordless-power-cleaning-tool-with-long-handle/1729456439003222483",
+          "status": 200,
+          "textCharacters": 12249,
+          "pageTitle": "QUEP 9 in 1 Electric Spin Scrubber for Bathroom Cleaning - TikTok Shop Categories Categories Cou"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/portable-2500w-handheld-steam-cleaner-12-attachments-fast-heat-up/1732822189855051988",
+          "status": 200,
+          "textCharacters": 7689,
+          "pageTitle": "2500W Portable Handheld Steam Cleaner, 12 Attachments, Adjustable Output, Fast Heat-Up, Multi-Su"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/advion-all-purpose-household-cleaner-for-bathrooms-surfaces/1732751216230502767",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/microfiber-spray-mop-45deg-spray-1-hand-lift-streak-free/1732892536997384415",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/electric-spin-scrubber-upgrade-cordless-design-7-brush-heads-dual-speed-ipx7-waterproof-ideal-for-ba/1732021482392031405",
+          "status": 200,
+          "textCharacters": 11831,
+          "pageTitle": "Cordless Electric Spin Scrubber for Bathroom Cleaning - TikTok Shop Categories Categories Coupon"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/bissell-turboclean-upright-carpet-upholstery-cleaner-1-gallon/1732311772934017991",
+          "status": 200,
+          "textCharacters": 5782,
+          "pageTitle": "Bissell TurboClean Upright Carpet & Upholstery Cleaner - Household Appliance - TikTok Shop QVC, "
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/shark-hydrovac-messmaster-3-in-1-vacuum-mop-clean-wd161/1732321194921726640",
+          "status": 200,
+          "textCharacters": 9527,
+          "pageTitle": "Shark HydroVac MessMaster WD161 3-in-1 Corded Vacuum Mop - TikTok Shop Shark Home All New Bestse"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/shark-everymess-vacuum-stain-remover-vx102-3-in-1-cleaner/1732568311243444912",
+          "status": 200,
+          "textCharacters": 16319,
+          "pageTitle": "Shark EveryMess VX102 Teal Portable Vacuum and Stain Remover - TikTok Shop Categories Categories"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/saker-ever-steam-cleaner-portable-handheld-steamer-400ml-tank/1732514621631599476",
+          "status": 200,
+          "textCharacters": 12252,
+          "pageTitle": "Saker Ever Steam Instant-Heat Handheld Steam Cleaner - Portable Deep Cleaning Tool - TikTok Shop"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/electric-spin-scrubber-20v-cordless-long-handle-versatile/1732612229451387668",
+          "status": 200,
+          "textCharacters": 10496,
+          "pageTitle": "Electric Spin Scrubber 20V Cordless Long Handle - Tools - TikTok Shop Categories Categories Coup"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/ixlion-cordless-vacuum-cleaner-55-min-run-time-hepa-filter/1732239717760340662",
+          "status": 200,
+          "textCharacters": 12533,
+          "pageTitle": "CUZMOK Cordless Vacuum Cleaner 180W HEPA - TikTok Shop Categories Categories Coupon center Order"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/shop/7496162220799920767",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/1732804155388302304",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/1731082971818267263",
+          "status": 200,
+          "textCharacters": 11817,
+          "pageTitle": "Azuna Air Freshener Luxe Glass Jar Odor Eliminator - TikTok Shop Categories Categories Coupon ce"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/39-piece-home-cleaning-set-9-tools-30-cloths-streak-free-squeegee/1732513448918356164",
+          "status": 200,
+          "textCharacters": 12117,
+          "pageTitle": "39-Piece Plastic Home Cleaning Set with Reusable Cloths - TikTok Shop Categories Categories Coup"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/extra-large-rolling-cleaning-caddy-with-14-pockets-and-trolley-insulated-compartment-durable-polyester-water-resistant-organizer/1732460734385853031",
+          "status": 200,
+          "textCharacters": 13085,
+          "pageTitle": "Extra Large Rolling Cleaning Caddy with Wheels and Trolley - 39L Waterproof Polyester Organizer "
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/ezzomy-touchless-vacuum-26000pa-suction-pet-kitchen-use/1732417640570327323",
+          "status": 200,
+          "textCharacters": 12426,
+          "pageTitle": "Ezzomy Touchless Automatic Dustpan Vacuum Cleaner with Replaceable Dust Bags, 26000Pa Suction - "
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/55-spray-window-squeegee-kit-with-extension-pole-pads/1729524588093740307",
+          "status": 200,
+          "textCharacters": 10858,
+          "pageTitle": "55\" Spray Window Squeegee with Extension Pole & Washable Pads - TikTok Shop Categories Categorie"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/kepeak-2500w-portable-steamer-for-home-car-detailing/1732397401327834084",
+          "status": 200,
+          "textCharacters": 9263,
+          "pageTitle": "2500W Handheld Portable Steam Cleaner for Home Cleaning - Tools & Hardware - TikTok Shop FixPro "
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/phueut-automatic-electric-spin-scrubber-with-5-brush-heads-extendable-handle/1729444593306603754",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/cordless-electric-spin-scrubber-9-in-1-cleaning-tool/1732770584164602679",
+          "status": 200,
+          "textCharacters": 7833,
+          "pageTitle": "Electric Spin Scurbber 9-in-1 Cordles Cleaning Brush with Extendable Handle for Bathroom,Kitchen"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/cordless-electric-spin-scrubber-9-brush-heads-ipx7-waterproof/1732818162598449260",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/cordless-electric-spin-scrubber-9-brush-heads-5-speeds/1732539658478785019",
+          "status": 200,
+          "textCharacters": 8135,
+          "pageTitle": "9-in-1 Cordless Electric Spin Scrubber for Bathroom & Tile - TikTok Shop FYP-SportGold All New B"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/1732501411530576786",
+          "status": 200,
+          "textCharacters": 4774,
+          "pageTitle": "TikTok Shop Categories Categories Coupon center Orders Orders Sell Sell Get app Customer support"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/self-wringing-spin-mop-bucket-11l-360deg-rotation-microfiber/1732859937627017917",
+          "status": 200,
+          "textCharacters": 3295,
+          "pageTitle": "Self Wringing Spin Mop Bucket 11L Microfiber Mop Picks Up Hair Absorbent Mop Head 360 Spin Clean"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/vevor-mop-and-bucket-set-360-rotating-3-pads-wet-dry/1732327699476615288",
+          "status": 200,
+          "textCharacters": 11930,
+          "pageTitle": "VEVOR Backtoschool Mop and Bucket Set with Wringer - TikTok Shop Categories Categories Coupon ce"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/8l-folding-bucket-mop-set-360deg-rotate-easy-clean/1732893855653007994",
+          "status": 200,
+          "textCharacters": 7626,
+          "pageTitle": "8L Folding Bucket Rotating Mop and Bucket Set, Hands-Free Wring Floor Mop, Dry Wet Dust Removal "
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/self-wringing-microfiber-mop-bucket-set-for-all-floors/1732536730840568078",
+          "status": 200,
+          "textCharacters": 4774,
+          "pageTitle": "TikTok Shop Categories Categories Coupon center Orders Orders Sell Sell Get app Customer support"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/chef-preserve-compact-vacuum-sealer-reusable-bags-portable/1732270318955631081",
+          "status": 200,
+          "textCharacters": 12773,
+          "pageTitle": "Chef Preserve Compact Vacuum Sealer for Food - TikTok Shop Categories Categories Coupon center O"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/1732608201234747407",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/handheld-vacuum-sealer-for-food-30-reusable-bags-cordless/1732811271282725542",
+          "status": 200,
+          "textCharacters": 0,
+          "pageTitle": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/sealpro-vacuum-sealer-fast-efficient-food-preservation/1732714019377287414",
+          "status": 200,
+          "textCharacters": 7597,
+          "pageTitle": "TIBO SealPro Handheld Vacuum Sealer for Food, Cordless Rechargeable with Reusable Bags, 5 Second"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/large-cleaning-caddy-bag-with-sturdy-support-dividers/1732737500765459307",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/white-steam-cleaner-with-multiple-attachments-accessories/1732855762855564145",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/advion-all-purpose-household-cleaner-for-bathrooms-surfaces/1732751216230502767",
+          "status": 200,
+          "textCharacters": 7897,
+          "pageTitle": "Advion Multi-Surface All-Purpose Cleaner, Surface Cleaner Solution, Effective for Bathroom and D"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/portable-steam-cleaner-1050w-120f-14-accessories-safe/1732778071097840280",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/large-wearable-cleaning-laundry-caddy-bag-with-handle-strap/1732958904764305924",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/abcde-spin-mop-bucket-set-360deg-rotating-microfiber-heads/1732429659095339791",
+          "status": 200,
+          "textCharacters": 10118,
+          "pageTitle": "Spin Mop and Bucket Set with Wringer, 61-Inch Handle - TikTok Shop Categories Categories Coupon "
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/bissell-turboclean-upright-carpet-upholstery-cleaner-1-gallon/1732311772934017991",
+          "status": 200,
+          "textCharacters": 5782,
+          "pageTitle": "Bissell TurboClean Upright Carpet & Upholstery Cleaner - Household Appliance - TikTok Shop QVC, "
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/handheld-mattress-vacuum-cleaner-18kpa-suction-uv-c-light/1732926852109210466",
+          "status": 200,
+          "textCharacters": 10139,
+          "pageTitle": "(Clearance Price)Handheld Mattress Vacuum Cleaner, 18kPa Powerful Suction, 36,000 Taps/Min, 3-Ta"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/cordless-pressure-washer-by-shintyool-portable-bottle-charger-base-perfect-for-car-home-cleaning-gar/1731236289885213002",
+          "status": 200,
+          "textCharacters": 3960,
+          "pageTitle": "SEES Cordless Pressure Washer Bottle Portable Cleaner, 300/500/1000 PSI - TikTok Shop SEESE Stor"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/rolling-cleaning-caddy-bag-with-wheels-large-cart-trolley/1732155885379097198",
+          "status": 200,
+          "textCharacters": 9312,
+          "pageTitle": "Rolling Cleaning Caddy Bag with Wheels for Housekeepers - TikTok Shop Categories Categories Coup"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/multi-color-wear-resistant-cleaning-storage-bag-with-5-compartments/1732349266689233491",
+          "status": 200,
+          "textCharacters": 11173,
+          "pageTitle": "Cleaning Caddy Bag with 5 Compartments, Lake Green - TikTok Shop Categories Categories Coupon ce"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/large-cleaning-caddy-bag-with-handle-strap-heavy-duty/1732940829920826357",
+          "status": 200,
+          "textCharacters": 6524,
+          "pageTitle": "Large Cleaning Caddy Bag with Handle & Shoulder Strap, Heavy Duty Cleaning Supplies Organizer wi"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/electric-spin-scrubber-upgrade-cordless-design-7-brush-heads-dual-speed-ipx7-waterproof-ideal-for-ba/1732021482392031405",
+          "status": 200,
+          "textCharacters": 7232,
+          "pageTitle": "Cordless Electric Spin Scrubber for Bathroom Cleaning - TikTok Shop HomeShine Store Top Rated Sh"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/turbo-jet-blower-by-brand-cordless-leaf-blower-with-brushless-motor/1730265456935932567",
+          "status": 200,
+          "textCharacters": 12956,
+          "pageTitle": "SEESE Turbo Jet Blower Cordless Air Duster - TikTok Shop Categories Categories Coupon center Ord"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/5-in-1-wireless-vacuum-cleaner-lightweight-powerful/1732703380786286938",
+          "status": 200,
+          "textCharacters": 14,
+          "pageTitle": "Security Check"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/shark-hydrovac-messmaster-3-in-1-vacuum-mop-clean-wd161/1732321194921726640",
+          "status": 200,
+          "textCharacters": 14114,
+          "pageTitle": "Shark HydroVac MessMaster WD161 3-in-1 Corded Vacuum Mop - TikTok Shop Categories Categories Cou"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/blue-light-anti-mite-spray-gun-kit-pet-friendly-deodorizer/1732669652719669560",
+          "status": 200,
+          "textCharacters": 10621,
+          "pageTitle": "Blue Light Anti-Mite Probiotic Odor Eliminator Spray Gun Kit with 4 Refills, Bio-Enzyme Pet-Frie"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/kringle-express-50-piece-gift-bag-set-jumbo-to-sizes/1731642463894148039",
+          "status": 200,
+          "textCharacters": 11184,
+          "pageTitle": "Kringle Express Gift Bag & Tags Set, 50-Piece Holiday Wrapping - TikTok Shop Categories Categori"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/flameless-candle-aroma-diffuser-by-lifelines-with-usb-charger-oils/1730902284646454215",
+          "status": 200,
+          "textCharacters": 10485,
+          "pageTitle": "Lifelines Rechargeable Flameless Candle Aroma Diffuser - TikTok Shop Categories Categories Coupo"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/alien-seal-tape-by-qvc-insulation-3-rolls-49l-silicone/1730890085422306247",
+          "status": 200,
+          "textCharacters": 9727,
+          "pageTitle": "Alien Seal Anti-Draft Insulation Seal Tape - TikTok Shop Categories Categories Coupon center Ord"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/cool-maker-bracelet-maker-by-qvc-create-fun-bead-bracelets/1731387932981826503",
+          "status": 200,
+          "textCharacters": 8087,
+          "pageTitle": "Cool Maker Bracelet Maker with Bead Pack - TikTok Shop Categories Categories Coupon center Order"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/timber-ridge-redwood-flow-motion-rocker-chair-lightweight-supports-300-lbs-folds-flat-for-easy-transport/1732287505087632327",
+          "status": 200,
+          "textCharacters": 12683,
+          "pageTitle": "Timber Ridge Redwood Flow Motion DC Rocker - TikTok Shop Categories Categories Coupon center Ord"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/dr-scholls-madison-lace-casual-sneakers-comfortable-fit-arch-support-removable-insole/1731012106829534151",
+          "status": 200,
+          "textCharacters": 11032,
+          "pageTitle": "Dr. Scholl's Madison Lace Casual Sneakers - TikTok Shop Categories Categories Coupon center Orde"
+        }
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "US cleaning collection and product pages. Security checks and generic storefronts limit item validation. Azuna store returned 404 while the individual product page was readable. Seller offers remain unverified at checkout.",
+      "verifiedAdditions": 11,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 107,
+          "visible": 102,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 14,
+          "visible": 7,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 23,
+          "visible": 23,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 105,
+          "visible": 76,
+          "additions": 9
+        },
+        "Dishwashing": {
+          "canonical": 16,
+          "visible": 12,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 6,
+          "visible": 4,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 9,
+          "visible": 6,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 114,
+          "visible": 109,
+          "additions": 2
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 128,
+          "visible": 104,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 19,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 10,
+          "visible": 6,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 123,
+          "visible": 121,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 4,
+          "visible": 2,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 31,
+          "visible": 14,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 101,
+          "visible": 55,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 162,
+          "visible": 143,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Walgreens",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.walgreens.com/store/store/category/productlist.jsp?N=20003487&Ns=Start_Date&Nso=1",
+        "https://www.walgreens.com/store/c/complete-home-zipper-freezer-bags-quart/ID=prod6394143-product",
+        "https://www.walgreens.com/promotion/offer-details",
+        "https://www.walgreens.com/store/c/walgreens-double-zipper-seal-freezer-bags-quart/ID=300449782-product",
+        "https://www.walgreens.com/store/c/walgreens-slider-storage-bags-gallon/ID=prod6394161-product"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.walgreens.com/store/store/category/productlist.jsp?N=20003487&Ns=Start_Date&Nso=1",
+          "status": 200,
+          "textCharacters": 8624,
+          "pageTitle": "Household Essentials | Walgreens Skip to main content Earn up to $25 in rewards* 20% OFF eligibl"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/complete-home-zipper-freezer-bags-quart/ID=prod6394143-product",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.walgreens.com/promotion/offer-details",
+          "result": "Public terms read. MERRY20 for eligible online items, 16–26 December."
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/walgreens-double-zipper-seal-freezer-bags-quart/ID=300449782-product",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/walgreens-slider-storage-bags-gallon/ID=prod6394161-product",
+          "status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Household page and promotion terms. Complete Home quart bag returned 403.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 8,
+          "visible": 1,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 17,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 40,
+          "visible": 11,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 14,
+          "visible": 3,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 3,
+          "visible": 0,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 9,
+          "visible": 0,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 18,
+          "visible": 8,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 2,
+          "visible": 0,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 8,
+          "visible": 2,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 3,
+          "visible": 1,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 7,
+          "visible": 0,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 25,
+          "visible": 0,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 3,
+          "visible": 2,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 5,
+          "visible": 3,
+          "additions": 0
+        }
+      }
+    },
+    {
+      "retailer": "Walmart",
+      "checkedAt": "2026-12-18",
+      "routes": [
+        "https://www.walmart.com/shop/household-essentials/new-arrivals",
+        "https://www.walmart.com/shop/household-essentials/cleaning",
+        "https://www.walmart.com/ip/5199685162",
+        "https://www.walmart.com/ip/586322005",
+        "https://business.walmart.com/ip/Bon-Ami-Powder-Cleanser-Kitchen-and-Bath-14-oz-Household-Cleaners/26378949",
+        "https://www.walmart.com/ip/11027533",
+        "https://www.walmart.com/ip/18099370104",
+        "https://www.walmart.com/ip/3912972488",
+        "https://www.walmart.com/ip/728160828",
+        "https://www.walmart.com/ip/SZRSTH-Electric-Spin-Scrubber-450RPM-3-Speed-Cordless-Cleaning-Brush-with-8-Replaceable-Brush-Shower-Scrubber-for-Bathroom-Tub-Tile-Floor-Car/8403751852",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=2",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=3",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=4",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=5",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=6",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=7",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=8",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=9",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=10",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=11",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=12",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=13",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=14",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=15",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=16",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=17",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=18",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=19",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=20",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=21",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=22",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=23",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=24",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=25",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=26",
+        "https://www.walmart.com/shop/household-essentials/new-arrivals?page=27",
+        "https://www.walmart.com/shop/household-essentials/cleaning?page=2",
+        "https://www.walmart.com/shop/household-essentials/cleaning?page=3",
+        "https://www.walmart.com/shop/household-essentials/cleaning?page=4",
+        "https://www.walmart.com/shop/household-essentials/cleaning?page=5",
+        "https://www.walmart.com/shop/household-essentials/cleaning?page=6",
+        "https://www.walmart.com/shop/household-essentials/cleaning?page=7",
+        "https://www.walmart.com/shop/household-essentials/cleaning?page=8",
+        "https://www.walmart.com/shop/household-essentials/cleaning?page=9",
+        "https://www.walmart.com/shop/household-essentials/cleaning?page=10",
+        "https://www.walmart.com/shop/household-essentials/cleaning?page=11"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals",
+          "status": 200,
+          "textCharacters": 35104,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 82,
+          "additionalLinkIds": 82
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning",
+          "status": 200,
+          "textCharacters": 38042,
+          "pageTitle": "Cleaning Supplies - Walmart.com Skip to Main Content Pickup or delivery? Cancel EN Reorder My It",
+          "embeddedItemLinks": 95,
+          "additionalLinkIds": 95
+        },
+        {
+          "url": "https://www.walmart.com/ip/5199685162",
+          "status": 200,
+          "textCharacters": 18705,
+          "pageTitle": "Puracy Surface Cleaner, 25 Fl Oz, 3-Count - Walmart.com Skip to Main Content Pickup or delivery?"
+        },
+        {
+          "url": "https://www.walmart.com/ip/586322005",
+          "status": 200,
+          "textCharacters": 20948,
+          "pageTitle": "Better Life Filth-Fighting All-Purpose Cleaner, 32 Fl Oz, Pomegranate Scent - Walmart.com Skip t"
+        },
+        {
+          "url": "https://business.walmart.com/ip/Bon-Ami-Powder-Cleanser-Kitchen-and-Bath-14-oz-Household-Cleaners/26378949",
+          "status": 200,
+          "textCharacters": 33126,
+          "pageTitle": "Bon Ami Powder | Bathroom disinfectants for grocery retail - Walmart Business Supplies Skip to M"
+        },
+        {
+          "url": "https://www.walmart.com/ip/11027533",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.walmart.com/ip/18099370104",
+          "status": 200,
+          "textCharacters": 18379,
+          "pageTitle": "Caboo, Bamboo Paper Towels, 8 Rolls, 120 Sheets per Roll - Walmart.com Skip to Main Content Pick"
+        },
+        {
+          "url": "https://www.walmart.com/ip/3912972488",
+          "status": 200,
+          "textCharacters": 21409,
+          "pageTitle": "Dishwasher Detergent and Booster | Scent Free | 48 Loads (1 lb) | Ultra Clean, Spot Free, Quick "
+        },
+        {
+          "url": "https://www.walmart.com/ip/728160828",
+          "status": 200,
+          "textCharacters": 20687,
+          "pageTitle": "Puracy Natural Multi-Surface Cleaner Concentrate - Green Tea & Lime - Walmart.com Skip to Main C"
+        },
+        {
+          "url": "https://www.walmart.com/ip/SZRSTH-Electric-Spin-Scrubber-450RPM-3-Speed-Cordless-Cleaning-Brush-with-8-Replaceable-Brush-Shower-Scrubber-for-Bathroom-Tub-Tile-Floor-Car/8403751852",
+          "status": 200,
+          "textCharacters": 28043,
+          "pageTitle": "SZRSTH Electric Spin Scrubber, 450RPM 3 Speed Cordless Cleaning Brush with 8 Replaceable Brush S"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=2",
+          "status": 200,
+          "textCharacters": 34597,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 72,
+          "additionalLinkIds": 62
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=3",
+          "status": 200,
+          "textCharacters": 34973,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 71,
+          "additionalLinkIds": 61
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=4",
+          "status": 200,
+          "textCharacters": 35414,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 78,
+          "additionalLinkIds": 68
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=5",
+          "status": 200,
+          "textCharacters": 32387,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 62,
+          "additionalLinkIds": 52
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=6",
+          "status": 200,
+          "textCharacters": 33747,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 57,
+          "additionalLinkIds": 47
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=7",
+          "status": 200,
+          "textCharacters": 33888,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 59,
+          "additionalLinkIds": 49
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=8",
+          "status": 200,
+          "textCharacters": 34009,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 86,
+          "additionalLinkIds": 76
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=9",
+          "status": 200,
+          "textCharacters": 32686,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 71,
+          "additionalLinkIds": 61
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=10",
+          "status": 200,
+          "textCharacters": 33251,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 70,
+          "additionalLinkIds": 60
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=11",
+          "status": 200,
+          "textCharacters": 34548,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 84,
+          "additionalLinkIds": 74
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=12",
+          "status": 200,
+          "textCharacters": 32556,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 88,
+          "additionalLinkIds": 78
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=13",
+          "status": 200,
+          "textCharacters": 32761,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 62,
+          "additionalLinkIds": 52
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=14",
+          "status": 200,
+          "textCharacters": 32721,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 79,
+          "additionalLinkIds": 69
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=15",
+          "status": 200,
+          "textCharacters": 33309,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 103,
+          "additionalLinkIds": 93
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=16",
+          "status": 200,
+          "textCharacters": 33923,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 65,
+          "additionalLinkIds": 55
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=17",
+          "status": 200,
+          "textCharacters": 32999,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 84,
+          "additionalLinkIds": 74
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=18",
+          "status": 200,
+          "textCharacters": 32751,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 76,
+          "additionalLinkIds": 66
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=19",
+          "status": 200,
+          "textCharacters": 33624,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 71,
+          "additionalLinkIds": 61
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=20",
+          "status": 200,
+          "textCharacters": 33462,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 108,
+          "additionalLinkIds": 98
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=21",
+          "status": 200,
+          "textCharacters": 31156,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 79,
+          "additionalLinkIds": 69
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=22",
+          "status": 200,
+          "textCharacters": 31792,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 58,
+          "additionalLinkIds": 48
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=23",
+          "status": 200,
+          "textCharacters": 31683,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 71,
+          "additionalLinkIds": 61
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=24",
+          "status": 200,
+          "textCharacters": 32154,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 97,
+          "additionalLinkIds": 87
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=25",
+          "status": 200,
+          "textCharacters": 31585,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 66,
+          "additionalLinkIds": 56
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=26",
+          "status": 200,
+          "textCharacters": 32288,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 79,
+          "additionalLinkIds": 69
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=27",
+          "status": 200,
+          "textCharacters": 35180,
+          "pageTitle": "Shop All Household Essentials New Arrivals - Walmart.com Skip to Main Content Pickup or delivery",
+          "embeddedItemLinks": 82,
+          "additionalLinkIds": 0
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=2",
+          "status": 200,
+          "textCharacters": 38566,
+          "pageTitle": "Cleaning Supplies - Walmart.com Skip to Main Content Pickup or delivery? Cancel EN Reorder My It",
+          "embeddedItemLinks": 101,
+          "additionalLinkIds": 82
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=3",
+          "status": 200,
+          "textCharacters": 38660,
+          "pageTitle": "Cleaning Supplies - Walmart.com Skip to Main Content Pickup or delivery? Cancel EN Reorder My It",
+          "embeddedItemLinks": 82,
+          "additionalLinkIds": 63
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=4",
+          "status": 200,
+          "textCharacters": 37476,
+          "pageTitle": "Cleaning Supplies - Walmart.com Skip to Main Content Pickup or delivery? Cancel EN Reorder My It",
+          "embeddedItemLinks": 90,
+          "additionalLinkIds": 72
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=5",
+          "status": 200,
+          "textCharacters": 37072,
+          "pageTitle": "Cleaning Supplies - Walmart.com Skip to Main Content Pickup or delivery? Cancel EN Reorder My It",
+          "embeddedItemLinks": 91,
+          "additionalLinkIds": 72
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=6",
+          "status": 200,
+          "textCharacters": 36904,
+          "pageTitle": "Cleaning Supplies - Walmart.com Skip to Main Content Pickup or delivery? Cancel EN Reorder My It",
+          "embeddedItemLinks": 77,
+          "additionalLinkIds": 58
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=7",
+          "status": 200,
+          "textCharacters": 36300,
+          "pageTitle": "Cleaning Supplies - Walmart.com Skip to Main Content Pickup or delivery? Cancel EN Reorder My It",
+          "embeddedItemLinks": 102,
+          "additionalLinkIds": 83
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=8",
+          "status": 200,
+          "textCharacters": 35958,
+          "pageTitle": "Cleaning Supplies - Walmart.com Skip to Main Content Pickup or delivery? Cancel EN Reorder My It",
+          "embeddedItemLinks": 79,
+          "additionalLinkIds": 59
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=9",
+          "status": 200,
+          "textCharacters": 35193,
+          "pageTitle": "Cleaning Supplies - Walmart.com Skip to Main Content Pickup or delivery? Cancel EN Reorder My It",
+          "embeddedItemLinks": 75,
+          "additionalLinkIds": 57
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=10",
+          "status": 200,
+          "textCharacters": 33182,
+          "pageTitle": "Cleaning Supplies - Walmart.com Skip to Main Content Pickup or delivery? Cancel EN Reorder My It",
+          "embeddedItemLinks": 73,
+          "additionalLinkIds": 54
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=11",
+          "status": 404,
+          "error": "HTTP Error 404: Not Found",
+          "embeddedItemLinks": 0,
+          "additionalLinkIds": 0
+        }
+      ],
+      "pagination": "Partial, not exhausted",
+      "note": "Walmart household new arrivals page 27 yielded no further embedded link IDs. Cleaning checks stopped at page 11. Cleaning returned 404 at page 11. Embedded link counts can include recommendations and repeats across pages. No inventory count inferred. Of eight retained item routes, US-017 Joy Ultra Lemon 30 fl oz returned HTTP 404. A permanent delisting is unverified.",
+      "verifiedAdditions": 0,
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 79,
+          "visible": 10,
+          "additions": 0
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 50,
+          "visible": 23,
+          "additions": 0
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Cleaning Tools": {
+          "canonical": 153,
+          "visible": 90,
+          "additions": 0
+        },
+        "Dishwashing": {
+          "canonical": 100,
+          "visible": 17,
+          "additions": 0
+        },
+        "Disposable Tabletop": {
+          "canonical": 27,
+          "visible": 12,
+          "additions": 0
+        },
+        "Floor & Carpet Care": {
+          "canonical": 23,
+          "visible": 8,
+          "additions": 0
+        },
+        "Food Wrap & Storage": {
+          "canonical": 19,
+          "visible": 7,
+          "additions": 0
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "additions": 0
+        },
+        "Laundry Care": {
+          "canonical": 45,
+          "visible": 6,
+          "additions": 0
+        },
+        "Naturals": {
+          "canonical": 14,
+          "visible": 8,
+          "additions": 0
+        },
+        "Paper Towels": {
+          "canonical": 14,
+          "visible": 5,
+          "additions": 0
+        },
+        "Pest Control": {
+          "canonical": 43,
+          "visible": 21,
+          "additions": 0
+        },
+        "Specialty Cleaners": {
+          "canonical": 46,
+          "visible": 18,
+          "additions": 0
+        },
+        "Surface Cleaners": {
+          "canonical": 146,
+          "visible": 59,
+          "additions": 0
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 15,
+          "visible": 4,
+          "additions": 0
+        },
+        "Trash Bags": {
+          "canonical": 42,
+          "visible": 42,
+          "additions": 0
+        }
+      }
+    }
+  ],
+  "newsQueries": [
+    {
+      "query": "site:prnewswire.com \"December 17, 2026\" laundry household cleaning launch",
+      "examples": [
+        "https://www.prnewswire.com/news-releases/monclos-makes-strong-us-debut-at-target-generating-210-000-in-sales-within-two-weeks-and-ranking-no-2-among-personal-care-bestsellers-302970573.html",
+        "https://www.prnewswire.com/news-releases/homes--villas-by-marriott-bonvoy-gives-guests-more-flexibility-in-how-they-pay-for-their-stay-with-flex-pay-launch-302970848.html"
+      ]
+    },
+    {
+      "query": "site:businesswire.com \"Dec 17, 2026\" home cleaning launch",
+      "examples": []
+    },
+    {
+      "query": "site:walgreens.com MERRY20 2026 december coupon terms December 18",
+      "examples": [
+        "https://www.walgreens.com/promotion/offer-details",
+        "https://www.walgreens.com/promotion/offer-details?msockid=21ec1108f79262ca1dbd07e0f69663a6"
+      ]
+    }
+  ],
+  "targetOverlapAudit": "target-overlap-audit-2026-12-18.json",
+  "mondayAssortmentReview": "2026-12-14",
+  "limitations": "Category coverage and pagination remain partial. Indexed pages and cached imagery establish product identity only. Local stock, purchases, launches, prices and first listing dates are unverified. No seven-area trend review or rank changes today.",
+  "candidateReview": [
+    {
+      "url": "https://shop.tiktok.com/us/pdp/phueut-automatic-electric-spin-scrubber-with-5-brush-heads-extendable-handle/1729444593306603754",
+      "status": 200,
+      "textCharacters": 14,
+      "pageTitle": "Security Check",
+      "retailerItemId": "1729444593306603754",
+      "result": "Access blocked or unsuccessful."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/cordless-electric-spin-scrubber-9-in-1-cleaning-tool/1732770584164602679",
+      "status": 200,
+      "textCharacters": 7833,
+      "pageTitle": "Electric Spin Scurbber 9-in-1 Cordles Cleaning Brush with Extendable Handle for Bathroom,Kitchen",
+      "retailerItemId": "1732770584164602679",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/cordless-electric-spin-scrubber-9-brush-heads-ipx7-waterproof/1732818162598449260",
+      "status": 200,
+      "textCharacters": 14,
+      "pageTitle": "Security Check",
+      "retailerItemId": "1732818162598449260",
+      "result": "Access blocked or unsuccessful."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/cordless-electric-spin-scrubber-9-brush-heads-5-speeds/1732539658478785019",
+      "status": 200,
+      "textCharacters": 8135,
+      "pageTitle": "9-in-1 Cordless Electric Spin Scrubber for Bathroom & Tile - TikTok Shop FYP-SportGold All New B",
+      "retailerItemId": "1732539658478785019",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/1732501411530576786",
+      "status": 200,
+      "textCharacters": 4774,
+      "pageTitle": "TikTok Shop Categories Categories Coupon center Orders Orders Sell Sell Get app Customer support",
+      "retailerItemId": "1732501411530576786",
+      "result": "Storefront returned without product identity."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/self-wringing-spin-mop-bucket-11l-360deg-rotation-microfiber/1732859937627017917",
+      "status": 200,
+      "textCharacters": 3295,
+      "pageTitle": "Self Wringing Spin Mop Bucket 11L Microfiber Mop Picks Up Hair Absorbent Mop Head 360 Spin Clean",
+      "retailerItemId": "1732859937627017917",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/vevor-mop-and-bucket-set-360-rotating-3-pads-wet-dry/1732327699476615288",
+      "status": 200,
+      "textCharacters": 11930,
+      "pageTitle": "VEVOR Backtoschool Mop and Bucket Set with Wringer - TikTok Shop Categories Categories Coupon ce",
+      "retailerItemId": "1732327699476615288",
+      "result": "Held. Target-carried brand or previously retained listing."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/8l-folding-bucket-mop-set-360deg-rotate-easy-clean/1732893855653007994",
+      "status": 200,
+      "textCharacters": 7626,
+      "pageTitle": "8L Folding Bucket Rotating Mop and Bucket Set, Hands-Free Wring Floor Mop, Dry Wet Dust Removal ",
+      "retailerItemId": "1732893855653007994",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/self-wringing-microfiber-mop-bucket-set-for-all-floors/1732536730840568078",
+      "status": 200,
+      "textCharacters": 4774,
+      "pageTitle": "TikTok Shop Categories Categories Coupon center Orders Orders Sell Sell Get app Customer support",
+      "retailerItemId": "1732536730840568078",
+      "result": "Storefront returned without product identity."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/chef-preserve-compact-vacuum-sealer-reusable-bags-portable/1732270318955631081",
+      "status": 200,
+      "textCharacters": 12773,
+      "pageTitle": "Chef Preserve Compact Vacuum Sealer for Food - TikTok Shop Categories Categories Coupon center O",
+      "retailerItemId": "1732270318955631081",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/1732608201234747407",
+      "status": 200,
+      "textCharacters": 14,
+      "pageTitle": "Security Check",
+      "retailerItemId": "1732608201234747407",
+      "result": "Access blocked or unsuccessful."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/handheld-vacuum-sealer-for-food-30-reusable-bags-cordless/1732811271282725542",
+      "status": 200,
+      "textCharacters": 0,
+      "pageTitle": "",
+      "retailerItemId": "1732811271282725542",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/sealpro-vacuum-sealer-fast-efficient-food-preservation/1732714019377287414",
+      "status": 200,
+      "textCharacters": 7597,
+      "pageTitle": "TIBO SealPro Handheld Vacuum Sealer for Food, Cordless Rechargeable with Reusable Bags, 5 Second",
+      "retailerItemId": "1732714019377287414",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/HDX-121-oz-Pro-Strength-Concentrated-Outdoor-Liquid-Bleach-Cleaner-23948948401/316768435",
+      "status": 200,
+      "textCharacters": 14719,
+      "pageTitle": "HDX 121 oz. Pro Strength Concentrated Outdoor Liquid Bleach Cleaner 23948948401 - The Home Depot",
+      "retailerItemId": "316768435",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/HDX-1-Gal-All-Purpose-Cleaning-Vinegar-HD180504/340300856",
+      "status": 200,
+      "textCharacters": 12322,
+      "pageTitle": "HDX 1 Gal. All Purpose Cleaning Vinegar HD180504 - The Home Depot Specials & Offers Appliances B",
+      "retailerItemId": "340300856",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/ECOLAB-1-Gal-High-Gloss-Wet-Look-Floor-Finish-Protects-and-Restores-Floor-Shine-Use-on-Vinyl-Tile-Linoleum-and-Rubber-7700428/333846567",
+      "status": 200,
+      "textCharacters": 15919,
+      "pageTitle": "ECOLAB 1 Gal. High Gloss Wet Look Floor Finish Protects and Restores Floor Shine, Use on Vinyl, ",
+      "retailerItemId": "333846567",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/ECOLAB-5-Gal-High-Traffic-Low-Maintenance-Non-Slip-Floor-Finish-for-Concrete-Vinyl-Epoxy-Linoleum-Flooring-7700437/337017412",
+      "status": 200,
+      "textCharacters": 16778,
+      "pageTitle": "ECOLAB 5 Gal. High Traffic Low Maintenance Non Slip Floor Finish for Concrete, Vinyl, Epoxy, Lin",
+      "retailerItemId": "337017412",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/ECOLAB-5-Gal-Professional-Strength-Industrial-Degreaser-Attacks-Grease-Buildup-and-Stains-7700435/327612960",
+      "status": 200,
+      "textCharacters": 15050,
+      "pageTitle": "ECOLAB 5 Gal. Professional Strength Industrial Degreaser, Attacks Grease, Buildup and Stains 770",
+      "retailerItemId": "327612960",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/Instant-Power-Crystal-Lye-Drain-Cleaner-1650/204374017",
+      "status": 200,
+      "textCharacters": 15016,
+      "pageTitle": "Instant Power Crystal Lye Drain Cleaner 1650 - The Home Depot Specials & Offers Appliances Bath ",
+      "retailerItemId": "204374017",
+      "result": "Held. Pack size unresolved."
+    },
+    {
+      "url": "https://www.homedepot.com/p/Instant-Power-128-oz-Main-Line-Cleaner-Drain-Cleaner-1801/100126446",
+      "status": 200,
+      "textCharacters": 15492,
+      "pageTitle": "Instant Power 128 oz. Main Line Cleaner Drain Cleaner 1801 - The Home Depot Specials & Offers Ap",
+      "retailerItemId": "100126446",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/ECOLAB-5-Gal-Fast-Action-Floor-Stripper-Concentrate-Removes-Heavy-Build-Up-on-Vinyl-Epoxy-and-Concrete-Flooring-7700436/337017144",
+      "status": 200,
+      "textCharacters": 19170,
+      "pageTitle": "ECOLAB 5 Gal. Fast Action Floor Stripper Concentrate Removes Heavy Build Up on Vinyl, Epoxy and ",
+      "retailerItemId": "337017144",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/HDX-Disinfecting-Liquid-Laundry-Bleach-121-fl-oz-23268948401/317400634",
+      "status": 200,
+      "textCharacters": 12228,
+      "pageTitle": "HDX Disinfecting Liquid Laundry Bleach, 121 fl. oz. 23268948401 - The Home Depot Specials & Offe",
+      "retailerItemId": "317400634",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/ECOLAB-32-oz-Acidic-Toilet-Bowl-Cleaner-and-Limescale-Remover-for-Bathroom-Toilets-and-Urinals-7700448/327567778",
+      "status": 200,
+      "textCharacters": 18421,
+      "pageTitle": "ECOLAB 32 oz. Acidic Toilet Bowl Cleaner and Limescale Remover for Bathroom Toilets and Urinals ",
+      "retailerItemId": "327567778",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/ECOLAB-1-Gal-High-Traffic-Low-Maintenance-Non-Slip-Floor-Finish-for-Concrete-Vinyl-Epoxy-Linoleum-Flooring-7700426/333846529",
+      "status": 200,
+      "textCharacters": 17405,
+      "pageTitle": "ECOLAB 1 Gal. High Traffic Low Maintenance Non Slip Floor Finish for Concrete, Vinyl, Epoxy, Lin",
+      "retailerItemId": "333846529",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/HDX-81-oz-Concentrated-Germicidal-Disinfecting-Liquid-Bleach-Cleaner-23268949602/311687699",
+      "status": 200,
+      "textCharacters": 16964,
+      "pageTitle": "HDX 81 oz. Concentrated Germicidal Disinfecting Liquid Bleach Cleaner 23268949602 - The Home Dep",
+      "retailerItemId": "311687699",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/HDX-121-fl-oz-Low-Splash-Regular-Liquid-Bleach-Cleaner-23468948401/317400635",
+      "status": 200,
+      "textCharacters": 11368,
+      "pageTitle": "HDX 121 fl. oz. Low Splash Regular Liquid Bleach Cleaner 23468948401 - The Home Depot Specials &",
+      "retailerItemId": "317400635",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/ECOLAB-1-Gal-Outdoor-Concrete-and-Driveway-Pressure-Wash-Construction-Grade-Concentrate-Cleaner-2-Pack-7700404C2/324330201",
+      "status": 200,
+      "textCharacters": 20769,
+      "pageTitle": "ECOLAB 1 Gal. Outdoor Concrete and Driveway Pressure Wash Construction Grade Concentrate Cleaner",
+      "retailerItemId": "324330201",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/Instant-Power-67-6-oz-Hair-and-Grease-Drain-Openers-Chemicals-1970/100169339",
+      "status": 200,
+      "textCharacters": 16176,
+      "pageTitle": "Instant Power 67.6 oz. Hair and Grease Drain Openers & Chemicals 1970 - The Home Depot Specials ",
+      "retailerItemId": "100169339",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://www.homedepot.com/p/Instant-Power-33-8-oz-Hair-and-Grease-Drain-Cleaner-1969/100144566",
+      "status": 200,
+      "textCharacters": 3150,
+      "pageTitle": "Instant Power 33.8 oz. Hair and Grease Drain Cleaner 1969 - The Home Depot Specials & Offers App",
+      "retailerItemId": "100144566",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/large-cleaning-caddy-bag-with-sturdy-support-dividers/1732737500765459307",
+      "status": 200,
+      "textCharacters": 14,
+      "pageTitle": "Security Check",
+      "retailerItemId": "1732737500765459307",
+      "result": "Access blocked or unsuccessful."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/white-steam-cleaner-with-multiple-attachments-accessories/1732855762855564145",
+      "status": 200,
+      "textCharacters": 14,
+      "pageTitle": "Security Check",
+      "retailerItemId": "1732855762855564145",
+      "result": "Access blocked or unsuccessful."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/advion-all-purpose-household-cleaner-for-bathrooms-surfaces/1732751216230502767",
+      "status": 200,
+      "textCharacters": 7897,
+      "pageTitle": "Advion Multi-Surface All-Purpose Cleaner, Surface Cleaner Solution, Effective for Bathroom and D",
+      "retailerItemId": "1732751216230502767",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/portable-steam-cleaner-1050w-120f-14-accessories-safe/1732778071097840280",
+      "status": 200,
+      "textCharacters": 14,
+      "pageTitle": "Security Check",
+      "retailerItemId": "1732778071097840280",
+      "result": "Access blocked or unsuccessful."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/large-wearable-cleaning-laundry-caddy-bag-with-handle-strap/1732958904764305924",
+      "status": 200,
+      "textCharacters": 14,
+      "pageTitle": "Security Check",
+      "retailerItemId": "1732958904764305924",
+      "result": "Access blocked or unsuccessful."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/abcde-spin-mop-bucket-set-360deg-rotating-microfiber-heads/1732429659095339791",
+      "status": 200,
+      "textCharacters": 10118,
+      "pageTitle": "Spin Mop and Bucket Set with Wringer, 61-Inch Handle - TikTok Shop Categories Categories Coupon ",
+      "retailerItemId": "1732429659095339791",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/bissell-turboclean-upright-carpet-upholstery-cleaner-1-gallon/1732311772934017991",
+      "status": 200,
+      "textCharacters": 5782,
+      "pageTitle": "Bissell TurboClean Upright Carpet & Upholstery Cleaner - Household Appliance - TikTok Shop QVC, ",
+      "retailerItemId": "1732311772934017991",
+      "result": "Held. Target-carried brand or previously retained listing."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/handheld-mattress-vacuum-cleaner-18kpa-suction-uv-c-light/1732926852109210466",
+      "status": 200,
+      "textCharacters": 10139,
+      "pageTitle": "(Clearance Price)Handheld Mattress Vacuum Cleaner, 18kPa Powerful Suction, 36,000 Taps/Min, 3-Ta",
+      "retailerItemId": "1732926852109210466",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/cordless-pressure-washer-by-shintyool-portable-bottle-charger-base-perfect-for-car-home-cleaning-gar/1731236289885213002",
+      "status": 200,
+      "textCharacters": 3960,
+      "pageTitle": "SEES Cordless Pressure Washer Bottle Portable Cleaner, 300/500/1000 PSI - TikTok Shop SEESE Stor",
+      "retailerItemId": "1731236289885213002",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/rolling-cleaning-caddy-bag-with-wheels-large-cart-trolley/1732155885379097198",
+      "status": 200,
+      "textCharacters": 9312,
+      "pageTitle": "Rolling Cleaning Caddy Bag with Wheels for Housekeepers - TikTok Shop Categories Categories Coup",
+      "retailerItemId": "1732155885379097198",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/multi-color-wear-resistant-cleaning-storage-bag-with-5-compartments/1732349266689233491",
+      "status": 200,
+      "textCharacters": 11173,
+      "pageTitle": "Cleaning Caddy Bag with 5 Compartments, Lake Green - TikTok Shop Categories Categories Coupon ce",
+      "retailerItemId": "1732349266689233491",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/large-cleaning-caddy-bag-with-handle-strap-heavy-duty/1732940829920826357",
+      "status": 200,
+      "textCharacters": 6524,
+      "pageTitle": "Large Cleaning Caddy Bag with Handle & Shoulder Strap, Heavy Duty Cleaning Supplies Organizer wi",
+      "retailerItemId": "1732940829920826357",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/electric-spin-scrubber-upgrade-cordless-design-7-brush-heads-dual-speed-ipx7-waterproof-ideal-for-ba/1732021482392031405",
+      "status": 200,
+      "textCharacters": 7232,
+      "pageTitle": "Cordless Electric Spin Scrubber for Bathroom Cleaning - TikTok Shop HomeShine Store Top Rated Sh",
+      "retailerItemId": "1732021482392031405",
+      "result": "Added with seller or retailer, exact option and matched image."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/turbo-jet-blower-by-brand-cordless-leaf-blower-with-brushless-motor/1730265456935932567",
+      "status": 200,
+      "textCharacters": 12956,
+      "pageTitle": "SEESE Turbo Jet Blower Cordless Air Duster - TikTok Shop Categories Categories Coupon center Ord",
+      "retailerItemId": "1730265456935932567",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/5-in-1-wireless-vacuum-cleaner-lightweight-powerful/1732703380786286938",
+      "status": 200,
+      "textCharacters": 14,
+      "pageTitle": "Security Check",
+      "retailerItemId": "1732703380786286938",
+      "result": "Access blocked or unsuccessful."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/shark-hydrovac-messmaster-3-in-1-vacuum-mop-clean-wd161/1732321194921726640",
+      "status": 200,
+      "textCharacters": 14114,
+      "pageTitle": "Shark HydroVac MessMaster WD161 3-in-1 Corded Vacuum Mop - TikTok Shop Categories Categories Cou",
+      "retailerItemId": "1732321194921726640",
+      "result": "Held. Target-carried brand or previously retained listing."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/blue-light-anti-mite-spray-gun-kit-pet-friendly-deodorizer/1732669652719669560",
+      "status": 200,
+      "textCharacters": 10621,
+      "pageTitle": "Blue Light Anti-Mite Probiotic Odor Eliminator Spray Gun Kit with 4 Refills, Bio-Enzyme Pet-Frie",
+      "retailerItemId": "1732669652719669560",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/kringle-express-50-piece-gift-bag-set-jumbo-to-sizes/1731642463894148039",
+      "status": 200,
+      "textCharacters": 11184,
+      "pageTitle": "Kringle Express Gift Bag & Tags Set, 50-Piece Holiday Wrapping - TikTok Shop Categories Categori",
+      "retailerItemId": "1731642463894148039",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/flameless-candle-aroma-diffuser-by-lifelines-with-usb-charger-oils/1730902284646454215",
+      "status": 200,
+      "textCharacters": 10485,
+      "pageTitle": "Lifelines Rechargeable Flameless Candle Aroma Diffuser - TikTok Shop Categories Categories Coupo",
+      "retailerItemId": "1730902284646454215",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/alien-seal-tape-by-qvc-insulation-3-rolls-49l-silicone/1730890085422306247",
+      "status": 200,
+      "textCharacters": 9727,
+      "pageTitle": "Alien Seal Anti-Draft Insulation Seal Tape - TikTok Shop Categories Categories Coupon center Ord",
+      "retailerItemId": "1730890085422306247",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/cool-maker-bracelet-maker-by-qvc-create-fun-bead-bracelets/1731387932981826503",
+      "status": 200,
+      "textCharacters": 8087,
+      "pageTitle": "Cool Maker Bracelet Maker with Bead Pack - TikTok Shop Categories Categories Coupon center Order",
+      "retailerItemId": "1731387932981826503",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/timber-ridge-redwood-flow-motion-rocker-chair-lightweight-supports-300-lbs-folds-flat-for-easy-transport/1732287505087632327",
+      "status": 200,
+      "textCharacters": 12683,
+      "pageTitle": "Timber Ridge Redwood Flow Motion DC Rocker - TikTok Shop Categories Categories Coupon center Ord",
+      "retailerItemId": "1732287505087632327",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    },
+    {
+      "url": "https://shop.tiktok.com/us/pdp/dr-scholls-madison-lace-casual-sneakers-comfortable-fit-arch-support-removable-insole/1731012106829534151",
+      "status": 200,
+      "textCharacters": 11032,
+      "pageTitle": "Dr. Scholl's Madison Lace Casual Sneakers - TikTok Shop Categories Categories Coupon center Orde",
+      "retailerItemId": "1731012106829534151",
+      "result": "Held. Scope, identity, pack or exact photo not established."
+    }
+  ],
+  "routeCount": 268
+}

@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-17",
+  "checkedAt": "2026-12-18",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
-  "coverage": "Partial Target.com and Target Plus review, including missing-brand titles. Unresolved listings remain eligible and may overlap Target.",
+  "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
     {
       "brand": "Mrs. Meyer's Clean Day",
@@ -20,7 +20,11 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/household-essentials/-/N-5xsz1",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-16fbbc3473a3",
+        "HC-b999a3fb8075"
+      ]
     },
     {
       "brand": "Downy",
@@ -34,14 +38,21 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/household-essentials/-/N-5xsz1",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-c8c353e07e0c"
+      ]
     },
     {
       "brand": "Lysol",
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/household-essentials/-/N-5xsz1",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-d396931e95dd",
+        "HC-db929a100335"
+      ]
     },
     {
       "brand": "Scrubbing Bubbles",
@@ -97,7 +108,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/household-essentials/-/N-5xsz1",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-6217a2713422"
+      ]
     },
     {
       "brand": "Bounty",
@@ -111,7 +125,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/household-essentials/-/N-5xsz1",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-8f19d1f06a51"
+      ]
     },
     {
       "brand": "Kleenex",
@@ -149,7 +166,10 @@
       ],
       "sourceUrl": "https://www.target.com/c/cleaning-supplies-household-essentials/-/N-5xsyy",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "CMP-032"
+      ]
     },
     {
       "brand": "Sprayway",
@@ -179,14 +199,25 @@
       ],
       "sourceUrl": "https://www.target.com/c/laundry-care-household-essentials/-/N-5xsyr",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-1ef0ed42d847",
+        "HC-50fcbb74fb92",
+        "HC-55a4cfee18fa",
+        "HC-72d64e3608b6",
+        "HC-96464d74bd03",
+        "HC-c7d3082539bd"
+      ]
     },
     {
       "brand": "Gain",
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/laundry-care-household-essentials/-/N-5xsyr",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-abbca1049bb7"
+      ]
     },
     {
       "brand": "Persil",
@@ -244,7 +275,11 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/cleaning-tools-supplies-household-essentials/wood-surfaces/-/N-5xsyvZ57994",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-63bf07469708",
+        "HC-e2a9d6698ffa"
+      ]
     },
     {
       "brand": "Libman",
@@ -288,7 +323,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/air-fresheners-sanitizers-household-essentials/air-fresheners/-/N-f3798Zraukc",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-f692bae07a17"
+      ]
     },
     {
       "brand": "DampRid",
@@ -318,7 +356,11 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/food-storage-bags-wraps-household-essentials/-/N-5xsym",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-91e71d506ec6",
+        "HC-93e000d480bd"
+      ]
     },
     {
       "brand": "Ziploc",
@@ -342,7 +384,11 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/s/cleaning%2Bliquid",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-4099ed11ae54",
+        "HC-611d9154d6ca"
+      ]
     },
     {
       "brand": "Fabuloso",
@@ -398,7 +444,19 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/vacuums-floor-care-home-appliances/cordless/-/N-5xtui",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-25fedbc09b59",
+        "HC-300d53f14969",
+        "HC-3e35080aa11d",
+        "HC-43408d4b8305",
+        "HC-4d39ef95d010",
+        "HC-8f0294fdff0d",
+        "HC-a595709be39e",
+        "HC-aaef9809b153",
+        "HC-bb6f31171e51",
+        "HC-e0e0a253d40d"
+      ]
     },
     {
       "brand": "Dyson",
@@ -426,7 +484,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/kitchen-cleaners-cleaning-supplies-household-essentials/zep/-/N-5xsysZ7gz66",
       "checkedAt": "2026-11-25",
-      "evidence": "Target public page displays branded product listings. Brand-level exclusion; not a claim of identical packs or local stock. Pagination not exhaustively reconciled."
+      "evidence": "Target public page displays branded product listings. Brand-level exclusion; not a claim of identical packs or local stock. Pagination not exhaustively reconciled.",
+      "matchingRecordIds": [
+        "HC-9e6ddaa2238f"
+      ]
     },
     {
       "brand": "The Pink Stuff",
@@ -464,7 +525,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/p/-/A-15107705",
       "checkedAt": "2026-11-25",
-      "evidence": "Target product page identifies Rubbermaid Power Scrubber and TCIN 15107705. Brand-level exclusion across retailers, not identical pack or stock verification."
+      "evidence": "Target product page identifies Rubbermaid Power Scrubber and TCIN 15107705. Brand-level exclusion across retailers, not identical pack or stock verification.",
+      "matchingRecordIds": [
+        "HC-210694e2262a"
+      ]
     },
     {
       "brand": "HOTO",
@@ -508,7 +572,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/p/weiman-stainless-steel-wipes-30ct/-/A-12901971",
       "checkedAt": "2026-11-25",
-      "evidence": "30-count stainless steel wipes; exact Target product page opened. Brand-level exclusion across competitors; no identical-pack, current price, stock or first-listing claim."
+      "evidence": "30-count stainless steel wipes; exact Target product page opened. Brand-level exclusion across competitors; no identical-pack, current price, stock or first-listing claim.",
+      "matchingRecordIds": [
+        "HC-30ee33a02995"
+      ]
     },
     {
       "brand": "E-Cloth",
@@ -619,7 +686,11 @@
       "sourceUrl": "https://www.target.com/b/ecos/-/N-jd3vf",
       "evidence": "Target brand page opened on 25 November 2026 and displayed branded product offers. Brand-level overlap, including marketplace offers; no identical-pack, current stock or current-price claim.",
       "aliases": [],
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-11-25",
+      "matchingRecordIds": [
+        "HC-a502765187f3",
+        "HC-cf1c0f25fb36"
+      ]
     },
     {
       "brand": "Brawny",
@@ -1902,7 +1973,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/p/-/A-1012058961",
       "evidence": "Target lists Karat 16oz Translucent PP Plastic U-Rim Disposable Cups, 95mm for Sealing Films, 2,000 Count (C1011) sold by dj direct inc. Brand evidence only.",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-17",
+      "matchingRecordIds": [
+        "HC-ea0c19b55cc8"
+      ]
     },
     {
       "brand": "Lexol",
@@ -1949,7 +2023,11 @@
       ],
       "sourceUrl": "https://www.target.com/p/-/A-93709695",
       "evidence": "Target lists Harold Import 14 Inch Wooden Spoon sold by eKitchenWorld. Brand evidence only.",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-17",
+      "matchingRecordIds": [
+        "HC-3998ca88c128",
+        "HC-b2ad4408c69c"
+      ]
     },
     {
       "brand": "MomRemedy",
@@ -2099,6 +2177,779 @@
       "sourceUrl": "https://www.target.com/p/-/A-94922082",
       "evidence": "Target lists Clean People Laundry Detergent Sheets - Fragrance Free - 48 Loads: Hypoallergenic, Dye-Free, Paraben-Free, Vegan. Brand evidence only.",
       "checkedAt": "2026-12-17"
+    },
+    {
+      "brand": "Linzer",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1002812612",
+      "evidence": "Target lists Linzer Project Select 14.25 in W Regular Paint Roller Kit Threaded End sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Reel Paper",
+      "aliases": [
+        "Reel Bamboo",
+        "Reel Premium"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-93867382",
+      "evidence": "Target lists Reel Paper Premium Bamboo Toilet Paper - 24 Mega Rolls. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Pyrex",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-90669755",
+      "evidence": "Target lists Pyrex® Simply Store® 6pc 1c Round Glass Storage Set with Assorted Color Lids. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "melii",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93152331",
+      "evidence": "Target lists Melii 4 Compartment Snackle - Pink. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Bentgo",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-54368071",
+      "evidence": "Target lists Bentgo Fresh Leakproof Versatile 4 Compartment Bento-Style Lunch Box with Removable Divider - Gray. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Bright Box",
+      "aliases": [
+        "Bright Box Labs"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1006824666",
+      "evidence": "Target lists Bright Box Microfiber Cloths - Case of 8/3 pack, 5 ct sold by Natural Commerce. Brand evidence only.",
+      "checkedAt": "2026-12-18",
+      "aliasSource": "https://brightboxlabs.com/collections/cleaning-tools/products/bamboo-handle-brush-1ct?variant=53175482188087"
+    },
+    {
+      "brand": "20 Mule Team",
+      "aliases": [
+        "Mule Team Borax"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-13315486",
+      "evidence": "Target lists Mule Team Borax All Natural Detergent Booster & Multi-Purpose Household Cleaner - 65oz. Brand evidence only.",
+      "checkedAt": "2026-12-18",
+      "matchingRecordIds": [
+        "HC-97929b3aefbe",
+        "HC-d0133a527202"
+      ]
+    },
+    {
+      "brand": "VEVOR",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1009097010",
+      "evidence": "Target lists VEVOR Mop and Bucket with Wringer Set, Wet & Dry Use, Flat Mop and Bucket System with 3 Washable Microfiber Pads, Whit sold by Vevor Store Inc. Brand evidence only.",
+      "checkedAt": "2026-12-18",
+      "matchingRecordIds": [
+        "HC-fe2c42ad2101"
+      ]
+    },
+    {
+      "brand": "ATTITUDE",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-92935630",
+      "evidence": "Target lists Attitude Olive Leaves Hand Soap - 16 oz sold by Natural Commerce. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Mothers",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003706900",
+      "evidence": "Target lists Mothers VLR Leather/Rubber/Vinyl Cleaner/Conditioner Spray 24 oz sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Arkwright",
+      "aliases": [
+        "Arkwright Home"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-91241919",
+      "evidence": "Target lists Arkwright Las Rayas Striped Pool Towels (4-Pack), 30x60 in., 100% Ring Spun Cotton - Dark Grey sold by Arkwright Home. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Trimaco",
+      "aliases": [
+        "SuperTuff"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1005131490",
+      "evidence": "Target lists Trimaco SuperTuff 6 ft. W X 9 ft. L 8 oz Canvas Drop Cloth 1 pk sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Fluidmaster",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1014635499",
+      "evidence": "Target lists Fluidmaster K-540A-015 Universal 3-Inch Toilet Flush Valve Repair Kit with Toilet Tool Multicolor sold by Jupiter Sales. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Fresh Step",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94894553",
+      "evidence": "Target lists Fresh Step Odor Shield Multi-Cat Clumping Cat Litter - Gain Scented - 22lbs. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "BLACK+DECKER",
+      "aliases": [
+        "Black & Decker",
+        "Black Decker"
+      ],
+      "sourceUrl": "https://www.target.com/c/handheld-vacuums-floor-care-home-appliances-decor/black-decker/-/N-4y73pZ4vr5n",
+      "evidence": "Target lists BLACK+DECKER handheld vacuums. Brand-level evidence.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Narwal",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94964413",
+      "checkedAt": "2026-12-18",
+      "evidence": "Indexed Target US product pages identify Narwal S30 and Freo Z10 (TCIN 94963942). Brand carried historically. Direct links returned 404 on recheck. Current availability unresolved."
+    },
+    {
+      "brand": "Bell + Howell",
+      "aliases": [
+        "Bell and Howell",
+        "Bell & Howell"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1002278244",
+      "evidence": "Target lists Bell + Howell Rechargeable Work Light 750 Lumens – Portable, Multi-Directional LED with Phone Charging Capability sold by Emson. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Paint USA",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1002585042",
+      "evidence": "Target lists Paint USA Cotton Terry Terry Towels 14 in. W X 17 in. L 6 pk (Case of 12) sold by Everyday Goods. Brand evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Spectrum Diversified",
+      "aliases": [
+        "Spectrum Euro"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-89909959",
+      "evidence": "Target lists Spectrum Diversified Scoop Medium Basket Silver. Brand evidence only.",
+      "checkedAt": "2026-12-18",
+      "aliasSources": [
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants/toilet-paper/6462055",
+        "https://eshop-spectrum-qa-44.d365eshop.com/bath"
+      ]
+    },
+    {
+      "brand": "Rebel Green",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-90462631",
+      "evidence": "Target lists Rebel Green Peppermint & Lemon Glass Spray - 32 fl oz/2ct: Cleaners and Disinfectants, Streak-Free, Windows and Mirrors. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Gear Hugger",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-92406944",
+      "evidence": "Target lists Gear Hugger ECO 3oz Multi Purpose Lubricant - Sports, Outdoors. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Sttelli",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-92704335",
+      "evidence": "Target lists Sttelli 5-Piece Bathroom Essentials Bundle - Soap Dispenser, Soap Dish, Suction-Cup Razor Wall Hook, Toothbrush Cup, No-Glue Wall Organizer - Gre sold by PRUNE. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "NatureZway",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1010516628",
+      "evidence": "Target lists NatureZWay Bamboo Sponge - Case of 24 - 2 pcks sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Citrusafe",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1004011642",
+      "evidence": "Target lists Citrusafe Grill Dual Head Brush 1 pk sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Swag Pacific",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93906336",
+      "evidence": "Target lists Swag Pacific 24 ounce Spray Bottle sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "US Pumice",
+      "aliases": [
+        "Pumie"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1005904126",
+      "evidence": "Target lists US Pumice Pumie Heavy Duty Scouring Stick For Bath/Toilet 6 in. L 1 pk (Case of 12) sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Fulton",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-92549942",
+      "evidence": "Target lists Fulton Fireplace Ash Shovel, Black Enameled Steel, Longer Handle, 21 x 5 x 9.25 Inches Deep, USA Made sold by Lehman's Home and Garden. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Handee Pockets",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005904140",
+      "evidence": "Target lists Handee Pockets Microfiber Glass & Mirror Cleaning Cloth 6.25 in. W X 9.75 in. L 2 pk (Case of 6) sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Performance Tool",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003525805",
+      "evidence": "Target lists Performance Tool - Mechanics Products Tape - White - 1/2 in x 33 ft - Case of 6 sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Nuvera",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-14770804",
+      "evidence": "Target lists Nuvera 8 fl oz Unscented Coffee Maker Cleaner: Liquid Descaler for Coffee Pot & Machine, Multi-Surface Appliance Cleaner. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Greased Lightning",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91321247",
+      "evidence": "Target lists Greased Lightning Fresh Scent Cleaner and Degreaser 1 gal Liquid (Pack of 4) sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Air Innovations",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-86814092",
+      "evidence": "Target lists Air Innovations MH-701BA Ultrasonic Cool Mist Aromatherapy Humidifier, Black sold by Spreetail. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "d-CON",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-87502901",
+      "evidence": "Target lists d-CON Bait Station Corner Fit - 11ct: Pesticides Refill, Indoor Outdoor Use, 47% Active Ingredient. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Eco-Products",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93280340",
+      "evidence": "Target lists Eco-Products Cutlery for Cutlerease Dispensing System, Spoon, White, 960/carton - 6in sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Zero Odor",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-89085835",
+      "evidence": "Target lists Zero Odor Multi-Purpose Odor Eliminator -128oz sold by Zero Odor. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Ozium",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-47343499",
+      "evidence": "Target lists Ozium 3.5oz Original Scent Air Sanitizer Spray: Odor Eliminator & Freshener. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "CrossWave",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-51666380",
+      "evidence": "Target lists BISSELL® Crosswave™ All-In-One Multi-Surface Cleaner Collection. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Medline",
+      "aliases": [
+        "MEDLINE INDUSTRIES INC."
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1002822156",
+      "evidence": "Target lists Medline OAT3002 Restore Touch Powder-Free Nitrile Exam Gloves with Oatmeal, Size M (Box of 300) sold by Preferred Pharmacy Plus. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Outset",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94998380",
+      "evidence": "Target lists Outset Golf Club Griller's Set. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Stansport",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1007646261",
+      "evidence": "Target lists Stansport 42\" Cotton Canvas Duffel Bag With Shoulder Strap sold by Stansport. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Helen’s Asian Kitchen",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1004334858",
+      "evidence": "Target lists Helen’s Asian Kitchen Natural Bamboo Dish Drying Rack Foldable sold by Lehman's Home and Garden. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Plink",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1009563515",
+      "evidence": "Target lists Plink Garbage Disposal Freshener & Cleaner, Washes Away Foul Odors, Lemon Scent, 10 Uses per Pack sold by Brand Authorized. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "R&M International",
+      "aliases": [
+        "R&M International Corp"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-90024669",
+      "evidence": "Target lists R&M International 7 Piece Nativity Scene Cookie Cutter Set sold by eKitchenWorld. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Simpson Strong-Tie",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1013596787",
+      "evidence": "Target lists Simpson Strong-Tie 3.825 in. H x 3.825 in. W x 34-7/8 in. D Powder Coated Black Steel Mailbox Post sold by Jupiter Sales. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Warner",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003525852",
+      "evidence": "Target lists Warner 2-1/2 in. W Carbon Steel Stiff 6-in-1 Painter's Tool (Case of 5) sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "RectorSeal",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1013625326",
+      "evidence": "Target lists Rectorseal White Pipe Thread Sealant 8 oz. sold by Jupiter Sales. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "NASCAR",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1002271979",
+      "evidence": "Target lists Men's NASCAR Daytona 500 Stars And Stripes Short Sleeve Graphic T-Shirt - Cardinal Red - Large sold by Hybrid Apparel. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Cuisipro",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-89837774",
+      "evidence": "Target lists Cuisipro 13.5 x 9.5-Inch Rectangular Steel Nonstick Roasting Pan sold by eKitchenWorld. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "CLC",
+      "aliases": [
+        "CLC Work Gear"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1002510533",
+      "evidence": "Target lists CLC 7 in. H Polyester Bucket Organizer 18 pocket Black/Tan 1 pc sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Final Touch",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1008925827",
+      "evidence": "Target lists Final Touch 2 Tier Cocktail Rimmer sold by eKitchenWorld. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "EarthStone",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1009563587",
+      "evidence": "Target lists EarthStone Bath Cleaning Block, Chemical-Free Eco-Friendly Bathroom Cleaner sold by Brand Authorized. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Westinghouse",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1015592289",
+      "evidence": "Target lists Westinghouse 24 Inch Roku Smart TV, HD, Wi-Fi, Mobile App, Apple AirPlay, Alexa & Google Assistant Compatible sold by Westinghouse. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Curad",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005132006",
+      "evidence": "Target lists Curad Extra Long Heavy Duty Bandages 0.75\" x 4.75\", 20 Count sold by Hey Pharma. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Eccolo",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-81278243",
+      "evidence": "Target lists Ruled Journal Soft Layers Suede - Eccolo: Light Pink Hard Cover, Lined Paper, 256 Pages, 7.875 x 10 Inches. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Cabot",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93545504",
+      "evidence": "Target lists Cabot 6 in. W Wood Stain Pad For Decks sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Zinsser",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1002523795",
+      "evidence": "Target lists Zinsser Primer, Water, 1 qt, Gray, Interior/Exterior 286258 sold by SIM Supply. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "First Aid Only",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94500910",
+      "evidence": "Target lists First Aid Only Elite Wilderness First Aid Kit 70pc. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "KitchenAid",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1010453146",
+      "evidence": "Target lists KitchenAid Artisan Plus 5qt Tilt-Head Stand Mixer Sun Dried Tomato. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Gardner Bender",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91000885",
+      "evidence": "Target lists Gardner Bender 50-1000 V Voltage Continuity Tester 1-AAA Battery Included sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Green Gobbler",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94905610",
+      "evidence": "Target lists Green Gobbler Fruit Fly Killer Insecticides - 32 fl oz. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Frost King",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1004175320",
+      "evidence": "Target lists Frost King - Aluminum sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Leaktite",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-90599115",
+      "evidence": "Target lists Leaktite 3 Qt. Deep Well Paint Tray Liner 1044681 sold by SIM Supply. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Zenport",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1010848365",
+      "evidence": "Target lists Zenport Folding Saw 6-Inch SF150 Red sold by Zenport. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Turtle Wax",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-13727482",
+      "evidence": "Target lists Turtle Wax Quick &Easy Wax & Dry 26 fl oz. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "The Unscented Company",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1006275455",
+      "evidence": "Target lists The Unscented Company Daily Conditioner, For All Hair Types, Fragrance Free, 16.9 fl oz (500 ml) sold by iHerb. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Faultless",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-12880539",
+      "evidence": "Target lists Faultless Starch Premium Spray Starch - 20oz. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Hero Clean",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91314625",
+      "evidence": "Target lists Hero Clean Clean Scent Odor Eliminator 17 oz Liquid (Pack of 6) sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Pro-Lab",
+      "aliases": [
+        "Prolab"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1003554494",
+      "evidence": "Target lists Pro-Lab Lead in Water Test Kit sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Oatey",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91331044",
+      "evidence": "Target lists Oatey White 1/2 in. W X 260 in. L Thread Seal Tape 0.1 oz sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Permatex",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1013598574",
+      "evidence": "Target lists Permatex 81343 Anti-Seize Lubricant, 1 oz. Tube sold by Jupiter Sales. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Danco",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1014634891",
+      "evidence": "Target lists Danco 61805 1-1/4\" OD x 1/4\" ID x 1/16\" Wall, Rubber Faucet Washer, 1 per Bag sold by Jupiter Sales. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Whitmor",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94483248",
+      "evidence": "Target lists Whitmor Multifunctional Hanging Organizer with Drawer Inserts 1ct White. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Boulder Clean",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93319935",
+      "evidence": "Target lists Boulder Clean All Purpose, Bathroom & Glass Surface Cleaner - Case of 4 - 3pack sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Juvale",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1013212557",
+      "evidence": "Target lists Juvale 50-Pack Silver Polka Dot Paper Ice Cream Cups - 8 oz Disposable Dessert Bowls for Sundaes & Frozen Yogurt sold by Debco. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Georgia-Pacific",
+      "aliases": [
+        "GEORGIA PACIFIC (.COM)"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-91575032",
+      "evidence": "Target lists Georgia Pacific Professional GP enMotion Automated Touchless Antimicrobial Foam Soap Refill, Unscented, 1,200 mL, 2 per Carton sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "303 Products",
+      "aliases": [
+        "303"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1000524208",
+      "evidence": "Target lists 303 Products 30397303 Auto Protectant Wipes - 25 Count sold by Myriad Sales Group. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "All-Clad",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1009154396",
+      "evidence": "Target lists All-Clad 12” D3® Stainless Steel Fry Pan sold by Groupe SEB USA. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "AIRROBO",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-93499647",
+      "evidence": "Target lists AirRobo Robot Vacuum and Mop Combo, Self-Emptying 60-Day Capacity Home Mapping, Wi-Fi/App/Alexa/Remote T20+ Robotic Vacuum for Pet Hard Floors Ca sold by 232 Inc.. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "JAM Paper",
+      "aliases": [
+        "JAM Paper & Envelope"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-51316889",
+      "evidence": "Target lists JAM Paper 50pk Basis 28lb Paper 8.5\" x 11\". Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "PIC",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91656635",
+      "evidence": "Target lists PIC Insect Repellent Coil For Mosquitoes 4.4 oz sold by Everyday Goods. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "BestAir",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-84064304",
+      "evidence": "Target lists BestAir 2pk 28.5\" x 4\" Aprilaire & Spacegard Xpanda Replacement Air Furnace Filter MERV 13: EPA Certified, Captures Allergens. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Great Northern Popcorn",
+      "aliases": [
+        "Great Northern"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-89209916",
+      "evidence": "Target lists Great Northern Popcorn 6.5QT Stove Popper, Red sold by Lincoln's Department Store. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Compostic",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-89977332",
+      "evidence": "Target lists Compostic 100% Compostable Gallon Bags - 20ct. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Thirteen Chefs",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-88273625",
+      "evidence": "Target lists Thirteen Chefs 30 x 18 Inch Dishwasher Safe HDPE Plastic Cutting Board, White sold by Spreetail. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "POWEART",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003481741",
+      "evidence": "Target lists POWEART N7S Cordless Vacuum Cleaner, 6-in-1 Lightweight Stick Vacuum with Powerful Suction, 6-Cell 2200mAh Rechargeable Battery sold by INSE. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Invisible Glass",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-13793579",
+      "evidence": "Target lists Invisible Glass Aerosol Glass Cleaner 19-oz.. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "RUTLAND",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/rutland/-/N-q643let6btf",
+      "evidence": "Target brand page lists Rutland Fire Starter Squares. Brand-level check only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Dremel",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/dremel/-/N-5qsj9",
+      "evidence": "Target brand page lists EZ Lock rotary tool kit. Brand-level check only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Keurig",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/keurig/-/N-5uvm4",
+      "evidence": "Target brand page lists K-Supreme Gen 2 coffee maker. Brand-level check only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Meguiars",
+      "aliases": [
+        "Meguiar's"
+      ],
+      "sourceUrl": "https://www.target.com/b/meguiars/-/N-4xo36",
+      "evidence": "Target brand page lists Quik Scratch Eraser Kit. Brand-level check only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Glass Plus",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/glass-plus/-/N-q643leslsln",
+      "evidence": "Target brand page lists Spring Waterfall glass cleaner. Brand-level check only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "SUPERMOSS",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/supermoss/-/N-3jd6f",
+      "evidence": "Target brand page lists Sphagnum moss bale. Brand-level check only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Scotts Outdoor",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/scotts/-/N-5903i",
+      "evidence": "Target brand page lists Tall Fescue Grass Seed. Restrict to Scotts outdoor products. Scott’s Liquid Gold is a separate identity.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Sonic Power",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91746334",
+      "evidence": "Target lists Sonic Power Electric Scrubber - White: Cleaning Tools, Plastic Material, 16\" Depth. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Lifelines",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-90783445",
+      "evidence": "Target lists 0.25floz Lifelines Flameless Candle Diffuser - Frosted Glass Cream. Brand or product line evidence only.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Mr. Leather",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91321238",
+      "evidence": "Everyday Goods lists Mr. Leather Original Scent leather cleaner and conditioner on Target Plus. Product title identifies the line. The linked brand facet says Mr. Heater and is not used as an alias.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "El Arroyo",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/c/glassware-drinkware-kitchen-dining/el-arroyo/-/N-5xtruZq643leulern",
+      "evidence": "Target displays the El Arroyo 16 oz Guac Is Extra mug. Brand-level evidence.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Singer",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/s/sewing%20machine%20singer",
+      "evidence": "Target displays the Singer 4523 sewing machine. Brand-level evidence.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Dirt Devil",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/c/stick-vacuums-floor-cleaning-home-appliances/dirt-devil/-/N-4y73nZ5xvks",
+      "evidence": "Target displays the Dirt Devil Vibe 3-in-1 stick vacuum. Brand-level evidence.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Mop & Glo",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/c/cleaning-supplies-household-essentials/mop-glo/-/N-5xsyyZq643lenyop5",
+      "evidence": "Target displays the Mop & Glo 32 oz Triple Action floor cleaner. Brand-level evidence.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "brand": "Bakken-Swiss",
+      "aliases": [
+        "Bakken",
+        "Bakken Swiss"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-91806546",
+      "aliasSource": "https://mybakken.com/products/bakken-disposable-cutlery-set-100-pieces-knives-heavy-duty-plastic-silverware",
+      "checkedAt": "2026-12-18",
+      "evidence": "Target lists Bakken-Swiss bakeware sold by Bakken-Swiss. The brand identifies its disposable cutlery as Bakken. This establishes shared brand identity across categories only."
+    },
+    {
+      "brand": "Yamazaki Home",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1010661111",
+      "evidence": "Target lists Yamazaki Home Trash Can - Wide sold by Yamazaki Home. Brand or product line evidence only. Apply to the Yamazaki Tower reference. Yamazaki Sangyo is a separate identity.",
+      "checkedAt": "2026-12-18",
+      "matchingRecordIds": [
+        "intl-rakuten-yamazaki-tower-stand"
+      ],
+      "aliasSource": "https://theyamazakihome.com/collections/collection_tower/products/tower-toilet-paper-stand"
     }
   ],
   "items": [
@@ -3125,5 +3976,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-17.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-18.json"
 }

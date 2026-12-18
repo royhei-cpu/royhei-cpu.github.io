@@ -107,7 +107,7 @@ test('28 November queue continuation excludes 18 confirmed brands while unresolv
  assert.equal(audit.visibleAfter,4479);
  for(const {retailer} of audit.retailers){
   for(const brand of ['Angel Soft','Drano','Hoover','iRobot',"Nature's Miracle",'Woolite','Fantastik','Mold Armor','Easy-Off','Combat','iDesign','Little Trees','RMR Solutions','Sterilite',"Dr. Bronner's",'Lemi Shine','Joseph Joseph','Stasher'])assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
-  for(const brand of ['Simple Green','NatureZway','Minwax','Dirty Labs','Miele'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
+  for(const brand of ['Simple Green','Minwax','Dirty Labs','Miele'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
  }
  for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
  assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
@@ -326,4 +326,24 @@ test('17 December title review and eligibility counts reconcile for each retaile
   assert.equal(filter.isEligible({name:'Replacement tray for Anchor Hocking glassware',retailer:row.retailer,brand:'Unreviewed example'}),true);
  }
  for(const item of audit.affectedRecords)assert.ok(filter.reason(item),item.id);
+});
+
+test('18 December applies newly verified Target Plus and title matches across all channels',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-18.json'));
+ assert.equal(evidence.requireClearance,false);
+ assert.equal(audit.completed,false);
+ assert.equal(audit.visibleBefore+audit.verifiedAdditions-audit.newlyExcludedCount,audit.visibleAfter);
+ assert.equal(new Set(audit.affectedRecords.map(x=>x.id)).size,audit.newlyExcludedCount);
+ for(const row of audit.affectedRecords)assert.equal(filter.isEligible(row),false,row.id);
+ for(const {retailer,canonical,visibleBefore,visibleAfter,newlyExcluded,verifiedAdditions} of audit.retailers){
+  assert.equal(visibleBefore+verifiedAdditions-newlyExcluded,visibleAfter,retailer);
+  assert.ok(canonical>=visibleAfter);
+  for(const brand of ['ACTIVE',"Mrs. Meyer's",'NatureZway','Bakken','Bakken-Swiss','Pyrex','Bell & Howell','VEVOR']){
+   assert.equal(filter.isEligible({retailer,brand,name:'Test variant'}),false,brand);
+   assert.equal(filter.isEligible({retailer,brand:'',name:brand+' test variant'}),false,brand);
+  }
+  assert.equal(filter.isEligible({retailer,brand:'Independent',name:'Pads compatible with O-Cedar'}),true);
+ }
+ assert.ok(audit.confirmedBrands.some(r=>r.brand==='NatureZway' && r.sourceUrl.endsWith('1010516628')));
+ assert.equal(filter.isEligible({id:'HC-63bf07469708',brand:'',name:'1433 O-Cedar RinseClean Spin Mop With Bucket'}),false);
 });
