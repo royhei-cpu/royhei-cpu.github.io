@@ -24,7 +24,7 @@
     },
     {
       "brand": "Heyone",
-      "records": 32,
+      "records": 33,
       "status": "Partial assortment"
     },
     {
@@ -163,7 +163,6 @@
         "a3e7573651a13eca",
         "91cb2e127e56a9ed",
         "929eed3f7d85a1d5",
-        "b8aad3231c853f08",
         "8cadb8afd0722632",
         "8b44ecf9e8872c49",
         "6fbf02a4de215561",
@@ -175,7 +174,8 @@
         "f323af0a12f40f8a",
         "d46a2777682b4f68",
         "4b9d42678e25403a",
-        "9864672353b05136"
+        "9864672353b05136",
+        "b8aad3231c853f08"
       ],
       "status": "Partial assortment"
     },
@@ -472,7 +472,6 @@
         "a3e7573651a13eca",
         "91cb2e127e56a9ed",
         "929eed3f7d85a1d5",
-        "b8aad3231c853f08",
         "8cadb8afd0722632",
         "8b44ecf9e8872c49",
         "6fbf02a4de215561",
@@ -484,7 +483,8 @@
         "f323af0a12f40f8a",
         "d46a2777682b4f68",
         "4b9d42678e25403a",
-        "9864672353b05136"
+        "9864672353b05136",
+        "b8aad3231c853f08"
       ],
       "status": "Partial assortment"
     },
@@ -1022,9 +1022,11 @@
     {
       "id": "faya",
       "name": "FAYA",
-      "records": 0,
-      "product_ids": [],
-      "status": "Not yet captured"
+      "records": 1,
+      "product_ids": [
+        "26cad425122f0c36"
+      ],
+      "status": "Partial assortment"
     },
     {
       "id": "wakuku",
@@ -2433,10 +2435,6 @@
     }
   ],
   "zero_result_characters": [
-    {
-      "id": "faya",
-      "name": "FAYA"
-    },
     {
       "id": "gate-unopened",
       "name": "Gate Unopened"
