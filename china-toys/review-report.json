@@ -17,7 +17,7 @@
       "url": "https://gotoptoy.com",
       "status": "complete",
       "checked": "2026-12-18",
-      "raw_products_read": 202,
+      "raw_products_read": 203,
       "currency": "USD"
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://didapop.com",
       "status": "complete",
       "checked": "2026-12-18",
-      "raw_products_read": 1943,
+      "raw_products_read": 1945,
       "currency": "USD"
     },
     {
@@ -1236,6 +1236,12 @@
     },
     {
       "id": "c08cf81fa8e37aeb",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "0e85c398283f7e6b",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -4573,6 +4579,12 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "2ceda8373435c03b",
+      "name": "Winnie the Pooh Candy Series Plush Keychain Blind Box",
+      "source": "https://gotoptoy.com/products/winnie-the-pooh-candy-series-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "c323a2bd9011f64c",
       "name": "Nommi Vintage Poetry Series Plush 400% Doll Blind Box",
       "source": "https://gotoptoy.com/products/nommi-vintage-poetry-series-plush-400-doll-blind-box",
@@ -6805,12 +6817,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "1474883f31770eab",
-      "name": "NuNu Magical Christmas Night Series Mini Beans Blind Bag",
-      "source": "https://toybeta.com/products/nunu-magical-christmas-night-series-beans-blind-bag",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "d4c49c2219282473",
       "name": "LOKIKI Waiting For The Wind Series Plush Blind Box",
       "source": "https://toybeta.com/products/lokiki-waiting-for-the-wind-series-plush-blind-box",
@@ -6880,12 +6886,6 @@
       "id": "a220d14737f01f47",
       "name": "Keeno Little Angel Series Mini Beans Blind Bag (4 PC)【OUO】",
       "source": "https://toybeta.com/products/keeno-little-angel-series-beans-blind-bag-4-pc",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "e0121654e7f9f869",
-      "name": "Liita Ballad in the Clouds Series Figures Blind Box【TNTSpace】",
-      "source": "https://toybeta.com/products/liita-ballad-in-the-clouds-series-figures-blind-box-tntspace",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -8392,12 +8392,6 @@
       "id": "b5dbed3baff86d33",
       "name": "LUCKY EMMA-Emma Hey Zodiac Series Mini Blind Box Figures【YAN CHUANG】",
       "source": "https://toybeta.com/products/lucky-emma-emma-hey-zodiac-series-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "2757071bef40514c",
-      "name": "Buddy Midnight Fantasy Series Beans Blind Bag",
-      "source": "https://toybeta.com/products/buddy-midnight-fantasy-series-beans-blind-bag",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12746,24 +12740,24 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4932,
-  "after_products": 4903,
+  "before_products": 4934,
+  "after_products": 4905,
   "stats": {
-    "products": 4901,
+    "products": 4903,
     "brands": 813,
     "squishy": 541,
-    "with_images": 4901,
+    "with_images": 4903,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4890,
+    "with_source_prices": 4892,
     "image_research_queue": 0,
     "with_trend_signals": 3,
     "with_specifications": 2641,
     "with_dimensions": 1410,
-    "with_variant_options": 4557,
-    "source_linked_images": 4564,
+    "with_variant_options": 4559,
+    "source_linked_images": 4566,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
     "with_shop_descriptions": 4078
@@ -12785,7 +12779,7 @@
       "group": "Core blind-box brands and stores",
       "basis": "Cross-checked editorial and market-reference coverage; no ordinal sales ranking implied.",
       "source": "https://t.cj.sina.com.cn/articles/view/5893582170/15f48ed5a00101b6ec",
-      "records": 324,
+      "records": 325,
       "with_details": 49,
       "with_china_price": 0,
       "with_release": 0,
