@@ -1,5 +1,59 @@
 [
   {
+    "id": "peak-ginichi-stock-observation-2026-12-18",
+    "date": "2026-12-18",
+    "dateLabel": "First verified in-stock observation; stock transition time unknown",
+    "announcementDate": null,
+    "launchDate": null,
+    "listingDate": null,
+    "checked": "2026-12-18",
+    "added": "2026-12-18",
+    "type": "Availability observation",
+    "title": "Ginichi lists all four saved Japan Roller Lite offers in stock",
+    "summary": "Direct product-page checks on 18 December show in stock for Black, Cypress and Stone carry-ons at JPY 99,000 each, and Black Trunk 95L at JPY 115,500, including tax. Prices match the saved 14 December observations. This replaces the earlier preorder context for this stock check only; the exact transition time, checkout and store inventory are not verified. Search retrieval still returned an older preorder copy for the trunk, while direct retrieval showed in stock. This is Japan retailer availability, not a new worldwide launch.",
+    "market": "Japan",
+    "sources": [
+      {
+        "label": "Black carry-on exact product page; directly checked 18 December",
+        "url": "https://www.ginichi.com/shop/g/g142016/"
+      },
+      {
+        "label": "Cypress carry-on exact product page; directly checked 18 December",
+        "url": "https://www.ginichi.com/shop/g/g142017/"
+      },
+      {
+        "label": "Stone carry-on exact product page; directly checked 18 December",
+        "url": "https://www.ginichi.com/shop/g/g142018/"
+      },
+      {
+        "label": "Black Trunk 95L exact product page; directly checked 18 December",
+        "url": "https://www.ginichi.com/shop/g/g142019/"
+      }
+    ]
+  },
+  {
+    "id": "maison-fleur-joli-voyage-announcement-2026-12-07",
+    "date": "2026-12-07",
+    "dateLabel": "Announcement date; newly reviewed 18 December",
+    "announcementDate": "2026-12-07",
+    "launchDate": null,
+    "plannedLaunchDate": "2026-12-18",
+    "plannedOnlineRelease": "2026-12-17T20:00:00+09:00",
+    "listingDate": null,
+    "checked": "2026-12-18",
+    "added": "2026-12-18",
+    "type": "Travel-bag announcement",
+    "title": "Maison de FLEUR announces quilted Joli Voyage travel bags",
+    "summary": "STRIPE International announces seven travel-related designs, including three soft carry-on bag styles in Light Pink and Black: Ribbon Puffer JPY 12,100, Ribbon Puffer 2Way JPY 11,000 and Puffer Boston JPY 12,100, tax included. These are bags, not wheeled suitcases. The 7 December release schedules stores for 18 December and the official web store from 17 December at 20:00 Japan time. Actual stock, exact SKU dimensions and model/color-matched interiors were not verified; announced prices are not added as observed retailer offers.",
+    "market": "Japan",
+    "sources": [
+      {
+        "label": "STRIPE International release dated 7 December",
+        "url": "https://prtimes.jp/a/?c=36659&f=d36659-1412-c1455cfd53e55132dcb677dcc589cff4.pdf&r=1412"
+      }
+    ]
+  },
+  {
     "id": "vip-savoy-paris-announcement-2026-12-16",
     "date": "2026-12-16",
     "dateLabel": "Company announcement; first retail availability not established",
