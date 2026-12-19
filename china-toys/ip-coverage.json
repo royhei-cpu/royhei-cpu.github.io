@@ -1,5 +1,5 @@
 {
-  "catalog_date": "2026-12-18",
+  "catalog_date": "2026-12-19",
   "sales_evidence_reviewed": "2026-10-30",
   "requested_brands": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "brand": "Finding Unicorn",
-      "records": 52,
+      "records": 53,
       "status": "Partial assortment"
     },
     {
@@ -751,10 +751,11 @@
     {
       "id": "farmer-bob",
       "name": "FARMER BOB",
-      "records": 11,
+      "records": 12,
       "product_ids": [
         "a16b86a43aba3ac7",
         "7246b7af86dd8655",
+        "1380a974ae6978de",
         "6e826e606451d9b6",
         "4278a91d6a0469b1",
         "9dac21ad938a9d7f",
@@ -1056,7 +1057,6 @@
         "4fb673d6eb211db1",
         "5509e82ba3a6f54a",
         "096e40d2680ca8e2",
-        "db0c56884a27c370",
         "168f586e5e99ac40",
         "5c1b96b908b25248",
         "6093615da04195e5",
@@ -1096,6 +1096,7 @@
         "1a911611c788f90a",
         "b3959522809c2145",
         "fa8b33903c3daa53",
+        "db0c56884a27c370",
         "053e48bc6932f38d",
         "f238f3328d3a4ef9",
         "58e955b336367458",
@@ -1159,7 +1160,7 @@
         "297fb8a726cc7245",
         "8fb4109116bedd7d",
         "bec1e5898981fc70",
-        "91d85df3edf61c96",
+        "9bd708cc26c47107",
         "7e865395dff975ed",
         "96ddb75f1a5454ef",
         "2c65f43bb46bc9f4",
@@ -1932,11 +1933,12 @@
     {
       "id": "shadure",
       "name": "SHADURE",
-      "records": 3,
+      "records": 4,
       "product_ids": [
         "d911b931d5dafc61",
         "12c35fd3117412ae",
-        "293f371c7b76f330"
+        "293f371c7b76f330",
+        "1f141eda35eab06d"
       ],
       "status": "Partial assortment"
     },

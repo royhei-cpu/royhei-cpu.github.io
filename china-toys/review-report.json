@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "version": "20261030-evidence-1",
   "source_checks": [
     {
@@ -7,8 +7,8 @@
       "name": "KikaGoods",
       "url": "https://www.kikagoods.com",
       "status": "complete",
-      "checked": "2026-12-18",
-      "raw_products_read": 971,
+      "checked": "2026-12-19",
+      "raw_products_read": 976,
       "currency": "USD"
     },
     {
@@ -16,7 +16,7 @@
       "name": "TOP TOY international store",
       "url": "https://gotoptoy.com",
       "status": "complete",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 203,
       "currency": "USD"
     },
@@ -25,7 +25,7 @@
       "name": "52TOYS international store",
       "url": "https://hi52toys.com",
       "status": "complete",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 218,
       "currency": "USD"
     },
@@ -34,7 +34,7 @@
       "name": "Rolife international store",
       "url": "https://www.rolifeonline.com",
       "status": "unavailable",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -43,7 +43,7 @@
       "name": "TOYZEROPLUS",
       "url": "https://toyzeroplus.com",
       "status": "complete",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 335,
       "currency": "HKD"
     },
@@ -52,7 +52,7 @@
       "name": "Hello Molynk",
       "url": "https://www.molynk.shop",
       "status": "unavailable",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -61,7 +61,7 @@
       "name": "Finding Unicorn international store",
       "url": "https://www.findingunicorn.net",
       "status": "unavailable",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -70,7 +70,7 @@
       "name": "Kouhigh Toys",
       "url": "https://kouhightoys.com",
       "status": "complete",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 248,
       "currency": "USD"
     },
@@ -79,8 +79,8 @@
       "name": "ToyBeta",
       "url": "https://toybeta.com",
       "status": "complete",
-      "checked": "2026-12-18",
-      "raw_products_read": 1279,
+      "checked": "2026-12-19",
+      "raw_products_read": 1281,
       "currency": "USD"
     },
     {
@@ -88,8 +88,8 @@
       "name": "DidaPop",
       "url": "https://didapop.com",
       "status": "complete",
-      "checked": "2026-12-18",
-      "raw_products_read": 1945,
+      "checked": "2026-12-19",
+      "raw_products_read": 1947,
       "currency": "USD"
     },
     {
@@ -97,7 +97,7 @@
       "name": "Pawmiga World",
       "url": "https://pawmiga.myshopify.com",
       "status": "complete",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 126,
       "currency": "USD"
     },
@@ -106,7 +106,7 @@
       "name": "Iris Squishy",
       "url": "https://irissquishy.com",
       "status": "complete",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 114,
       "currency": "USD"
     },
@@ -115,7 +115,7 @@
       "name": "RonRon Squishy",
       "url": "https://ronronsquishy.com",
       "status": "complete",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 52,
       "currency": "USD"
     },
@@ -124,8 +124,8 @@
       "name": "ANTHILL shopNplay",
       "url": "https://anthillshop.com",
       "status": "complete",
-      "checked": "2026-12-18",
-      "raw_products_read": 849,
+      "checked": "2026-12-19",
+      "raw_products_read": 858,
       "currency": "USD"
     },
     {
@@ -133,8 +133,8 @@
       "name": "JOTOYS international store",
       "url": "https://jotoys.store",
       "status": "complete",
-      "checked": "2026-12-18",
-      "raw_products_read": 56,
+      "checked": "2026-12-19",
+      "raw_products_read": 57,
       "currency": "USD"
     },
     {
@@ -142,7 +142,7 @@
       "name": "Sonny Angel Japan official store",
       "url": "https://www.sonnyangelstore.com",
       "status": "complete",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "raw_products_read": 111,
       "currency": "JPY"
     }
@@ -2259,9 +2259,16 @@
     }
   ],
   "new_ids": [
+    "1f141eda35eab06d",
     "15ad341289c9244d"
   ],
   "image_repairs": [
+    {
+      "id": "f979779e38e06855",
+      "name": "Cosmic Princess Kaguya! Love Festival Girls Series Nunu Style Plush Pendant Blind Box",
+      "source": "https://www.kikagoods.com/products/cosmic-princess-kaguya-love-festival-girls-series-nunu-style-plush-pendant-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
     {
       "id": "24e7f41610b2933e",
       "name": "Nommi Sleep Tight Tonight Series Plush Blind Box【Shipped in Jan./Feb. 2027】",
@@ -2347,8 +2354,8 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "9929d614e5fd491d",
-      "name": "The Smoke Kaidan Series Special 1/6 Action Figure BJD Blind Box【Shipped in Dec. 2026/Jan. 2027】",
+      "id": "51931a484ed2faa6",
+      "name": "The Smoke Kaidan Series Special 1/6 Action Figure BJD Blind Box【Shipped in Jan./Feb. 2027】",
       "source": "https://www.kikagoods.com/products/the-smoke-kaidan-series-special-1-6-action-figure-bjd-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
@@ -6817,6 +6824,24 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "856cfbf7fa896460",
+      "name": "Baby Three Fairy Tale Kindergarten Series Plush Dolls Blind Box【BB3】",
+      "source": "https://toybeta.com/products/baby-three-fairy-tale-kindergarten-series-plush-dolls-blind-box-复制",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "4cb5849b462aa317",
+      "name": "Baby Three-The Plush Blind Box Of Cat And Dog",
+      "source": "https://toybeta.com/products/baby-three-the-plush-blind-box-of-cat-and-dog",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "62930ec743f46e88",
+      "name": "Meiji & Dashu Unpredictable Series Beans Blind Bag",
+      "source": "https://toybeta.com/products/meiji-dashu-unpredictable-series-beans-blind-bag",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "d4c49c2219282473",
       "name": "LOKIKI Waiting For The Wind Series Plush Blind Box",
       "source": "https://toybeta.com/products/lokiki-waiting-for-the-wind-series-plush-blind-box",
@@ -7120,12 +7145,6 @@
       "id": "a4a8e263b8994e22",
       "name": "Dootie Dui Sugar Series Beans Blind Bag",
       "source": "https://toybeta.com/products/dootie-dui-sugar-series-beans-blind-bag",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "db0c56884a27c370",
-      "name": "Nanci Lamb's Travels Series Plush Blind Box【Rolife】",
-      "source": "https://toybeta.com/products/nanci-lambs-travels-series-plush-blind-box-rolife",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -8245,8 +8264,8 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "fbb044c995f3f38b",
-      "name": "Meiji & Rattoo Tough Days Series Beans Blind Bag",
+      "id": "21b5cbb61709a740",
+      "name": "Meiji & Dashu Tough Days Series Beans Blind Bag",
       "source": "https://toybeta.com/products/meiji-rattoo-tough-days-series-beans-blind-bag",
       "reason": "Store supplies an image for the selected price variant"
     },
@@ -12740,27 +12759,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4934,
-  "after_products": 4905,
+  "before_products": 4943,
+  "after_products": 4915,
   "stats": {
-    "products": 4903,
+    "products": 4913,
     "brands": 813,
     "squishy": 541,
-    "with_images": 4903,
+    "with_images": 4913,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4892,
+    "with_source_prices": 4901,
     "image_research_queue": 0,
     "with_trend_signals": 3,
-    "with_specifications": 2641,
-    "with_dimensions": 1410,
-    "with_variant_options": 4559,
-    "source_linked_images": 4566,
+    "with_specifications": 2649,
+    "with_dimensions": 1412,
+    "with_variant_options": 4569,
+    "source_linked_images": 4576,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4078
+    "with_shop_descriptions": 4088
   },
   "checklist": [
     {
@@ -12801,8 +12820,8 @@
       "group": "Core blind-box brands and stores",
       "basis": "Cross-checked editorial and market-reference coverage; no ordinal sales ranking implied.",
       "source": "https://t.cj.sina.com.cn/articles/view/5893582170/15f48ed5a00101b6ec",
-      "records": 52,
-      "with_details": 34,
+      "records": 53,
+      "with_details": 35,
       "with_china_price": 2,
       "with_release": 2,
       "status": "Partial — more series and China evidence needed"
@@ -12889,7 +12908,7 @@
       "group": "Core blind-box brands and stores",
       "basis": "Cross-checked editorial and market-reference coverage; no ordinal sales ranking implied.",
       "source": "https://t.cj.sina.com.cn/articles/view/5893582170/15f48ed5a00101b6ec",
-      "records": 76,
+      "records": 77,
       "with_details": 40,
       "with_china_price": 0,
       "with_release": 1,
@@ -13054,8 +13073,8 @@
       "group": "Squishy specialist watchlist",
       "basis": "Makers named by specialist stockists. Inclusion means assortment coverage to investigate, not proof each maker is nationally popular.",
       "source": "https://heartfeltsquishy.shoplineapp.com/categories/all-chinese-squishies",
-      "records": 55,
-      "with_details": 41,
+      "records": 56,
+      "with_details": 42,
       "with_china_price": 0,
       "with_release": 0,
       "status": "Partial — more series and China evidence needed"
