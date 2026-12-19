@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
@@ -333,7 +333,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/air-fresheners-sanitizers-household-essentials/air-fresheners/-/N-f3798Zraukc",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-a7e6e7861536"
+      ]
     },
     {
       "brand": "Poo-Pourri",
@@ -359,7 +362,9 @@
       "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
       "matchingRecordIds": [
         "HC-91e71d506ec6",
-        "HC-93e000d480bd"
+        "HC-93e000d480bd",
+        "HC-d6365571aca0",
+        "HC-b488d835aad5"
       ]
     },
     {
@@ -455,7 +460,8 @@
         "HC-a595709be39e",
         "HC-aaef9809b153",
         "HC-bb6f31171e51",
-        "HC-e0e0a253d40d"
+        "HC-e0e0a253d40d",
+        "HC-64f5b00a6f42"
       ]
     },
     {
@@ -658,7 +664,11 @@
       "sourceUrl": "https://www.target.com/b/oxiclean/-/N-56d34",
       "evidence": "Target brand page opened on 25 November 2026 and displayed branded product offers. Brand-level overlap, including marketplace offers; no identical-pack, current stock or current-price claim.",
       "aliases": [],
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-11-25",
+      "matchingRecordIds": [
+        "HC-a7440a113e79",
+        "HC-199656516d9a"
+      ]
     },
     {
       "brand": "Viva",
@@ -958,7 +968,10 @@
       "sourceUrl": "https://www.target.com/b/marcal/-/N-e18m2",
       "evidence": "Target brand page opened 26 November 2026 and displayed Marcal bathroom-tissue offers. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical packs, current stock, price or first-listing date.",
       "aliases": [],
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-11-26",
+      "matchingRecordIds": [
+        "HC-62e9a44828db"
+      ]
     },
     {
       "brand": "Hagerty",
@@ -2505,7 +2518,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/p/-/A-1009563515",
       "evidence": "Target lists Plink Garbage Disposal Freshener & Cleaner, Washes Away Foul Odors, Lemon Scent, 10 Uses per Pack sold by Brand Authorized. Brand or product line evidence only.",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-18",
+      "matchingRecordIds": [
+        "HC-229d5e12b08f"
+      ]
     },
     {
       "brand": "R&M International",
@@ -2827,7 +2843,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/p/-/A-13793579",
       "evidence": "Target lists Invisible Glass Aerosol Glass Cleaner 19-oz.. Brand or product line evidence only.",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-18",
+      "matchingRecordIds": [
+        "HC-e56be6b9dd30"
+      ]
     },
     {
       "brand": "RUTLAND",
@@ -2927,7 +2946,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/cleaning-supplies-household-essentials/mop-glo/-/N-5xsyyZq643lenyop5",
       "evidence": "Target displays the Mop & Glo 32 oz Triple Action floor cleaner. Brand-level evidence.",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-18",
+      "matchingRecordIds": [
+        "HC-4bb4bfb1335d"
+      ]
     },
     {
       "brand": "Bakken-Swiss",
@@ -2950,6 +2972,98 @@
         "intl-rakuten-yamazaki-tower-stand"
       ],
       "aliasSource": "https://theyamazakihome.com/collections/collection_tower/products/tower-toilet-paper-stand"
+    },
+    {
+      "brand": "Diamond Visions",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1013473721",
+      "evidence": "Target lists Diamond Visions USB Car Charger - Pack of 24 sold by Everyday Goods. Brand evidence only. Stock and exact pack equivalence unverified.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "Sellars",
+      "aliases": [
+        "ToolBox"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1004162895",
+      "evidence": "Target lists TOOLBOX Shop Towels with Big Grip Dispenser Bucket – 10\" x 12\", Recycled Fiber Towels, 200 Sheets sold by Esbenshades Garden Center. The Target brand link identifies Sellars. TOOLBOX is the shop towel line.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "Weiler",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005610403",
+      "evidence": "Target lists Weiler Crimped Wire Wheel Brush,Arbor Hole 93112 sold by SIM Supply. Brand evidence only. Stock and exact pack equivalence unverified.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "CIF",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-89709656",
+      "evidence": "Target lists Scrub Daddy CIF All-Purpose Cleaning Cream 16.9 fl oz. CIF is co-branded with Scrub Daddy. No identical international formulation is assumed.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "SmartRags",
+      "aliases": [
+        "Smart Rags"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-91942467",
+      "evidence": "Target lists Smart Rags Microfiber Cloths 12x12 Black (1 Box of 50 Cloths) sold by Arkwright Home. Arkwright Home identifies SmartRags in the description. Color equivalence is unverified.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "Trashrac",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1002748587",
+      "evidence": "Target lists Sunbeam TrashRac 3 gal White Plastic Wastebasket sold by Everyday Goods. The Sunbeam listing names the TrashRac bag system. This rule covers that line only.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "AC-Safe",
+      "aliases": [
+        "AC Safe"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1004138311",
+      "evidence": "Target lists AC-Safe 14 in. H X 21 in. W Square Indoor Window Air Conditioner Cover sold by Everyday Goods. Brand evidence only. Stock and exact pack equivalence unverified.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "Shawshank LEDz",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003087806",
+      "evidence": "Target lists Shawshank LEDz Assorted Plastic Expandable Fly Swatter sold by Everyday Goods. Brand evidence only. Stock and exact pack equivalence unverified.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "Custom Building Products",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1013625301",
+      "evidence": "Target lists Custom Building Products Polyblend Natural Gray Siliconized Acrylic Caulk 10.5 oz. sold by Jupiter Sales. Brand evidence only. Stock and exact pack equivalence unverified.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "Noramco",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91231944",
+      "evidence": "Target lists Noramco 45 gal Trash Can Liners Twist Tie 250 pack 0.62 mil sold by Everyday Goods. Brand evidence only. Stock and exact pack equivalence unverified.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "Duro-Cel",
+      "aliases": [
+        "Duro Cel"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1005904088",
+      "evidence": "Target lists Duro-Cel Heavy Duty Turtleback Sponge For All Purpose 7-3/4 in. L 1 pc sold by Everyday Goods. Indexed Target page text identifies the sponge, size, count and marketplace seller. Direct reopen failed.",
+      "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "Blazing LEDz",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1009763526",
+      "evidence": "Target lists Blazing LEDz 168 lm Assorted LED Flashlight AAA Battery (Case of 12) sold by Everyday Goods. Brand evidence only. Stock and exact pack equivalence unverified.",
+      "checkedAt": "2026-12-19"
     }
   ],
   "items": [
@@ -3976,5 +4090,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-18.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-19.json"
 }
