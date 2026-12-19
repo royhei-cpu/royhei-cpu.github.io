@@ -8,7 +8,7 @@
       "url": "https://www.kikagoods.com",
       "status": "complete",
       "checked": "2026-12-19",
-      "raw_products_read": 976,
+      "raw_products_read": 973,
       "currency": "USD"
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://toybeta.com",
       "status": "complete",
       "checked": "2026-12-19",
-      "raw_products_read": 1281,
+      "raw_products_read": 1283,
       "currency": "USD"
     },
     {
@@ -348,6 +348,12 @@
     },
     {
       "id": "5cc856d24d286ee5",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "a9f66cb5b4e5f1cc",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -780,12 +786,6 @@
     },
     {
       "id": "4bb19536bb483150",
-      "from": "DidaPop",
-      "to": "Brand not disclosed",
-      "type": "brand label"
-    },
-    {
-      "id": "71941768387803fb",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -2259,7 +2259,6 @@
     }
   ],
   "new_ids": [
-    "1f141eda35eab06d",
     "15ad341289c9244d"
   ],
   "image_repairs": [
@@ -6824,6 +6823,12 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "11030fd28a30326d",
+      "name": "LULUMI The Rift Invitation Series Figures Blind Box",
+      "source": "https://toybeta.com/products/lulumi-the-rift-invitation-series-figures-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "856cfbf7fa896460",
       "name": "Baby Three Fairy Tale Kindergarten Series Plush Dolls Blind Box【BB3】",
       "source": "https://toybeta.com/products/baby-three-fairy-tale-kindergarten-series-plush-dolls-blind-box-复制",
@@ -6851,12 +6856,6 @@
       "id": "7d0853737c1f5c32",
       "name": "MIMIA Journal Dreamy Princess House Series MJD Blind Box【PINYUN】",
       "source": "https://toybeta.com/products/mimia-journal-dreamy-princess-house-series-mjd-blind-box-pinyun",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "83723d42acbaf270",
-      "name": "Hirono Between Places Series Plush Doll Pendant Blind Box",
-      "source": "https://toybeta.com/products/hirono-between-places-series-plush-doll-pendant-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12759,13 +12758,13 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4943,
-  "after_products": 4915,
+  "before_products": 4945,
+  "after_products": 4916,
   "stats": {
-    "products": 4913,
+    "products": 4914,
     "brands": 813,
     "squishy": 541,
-    "with_images": 4913,
+    "with_images": 4914,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
@@ -12773,13 +12772,13 @@
     "with_source_prices": 4901,
     "image_research_queue": 0,
     "with_trend_signals": 3,
-    "with_specifications": 2649,
-    "with_dimensions": 1412,
-    "with_variant_options": 4569,
-    "source_linked_images": 4576,
+    "with_specifications": 2650,
+    "with_dimensions": 1413,
+    "with_variant_options": 4570,
+    "source_linked_images": 4577,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4088
+    "with_shop_descriptions": 4089
   },
   "checklist": [
     {
