@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-20",
   "version": "20261030-evidence-1",
   "source_checks": [
     {
@@ -7,7 +7,7 @@
       "name": "KikaGoods",
       "url": "https://www.kikagoods.com",
       "status": "complete",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 973,
       "currency": "USD"
     },
@@ -16,7 +16,7 @@
       "name": "TOP TOY international store",
       "url": "https://gotoptoy.com",
       "status": "complete",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 203,
       "currency": "USD"
     },
@@ -25,7 +25,7 @@
       "name": "52TOYS international store",
       "url": "https://hi52toys.com",
       "status": "complete",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 218,
       "currency": "USD"
     },
@@ -34,7 +34,7 @@
       "name": "Rolife international store",
       "url": "https://www.rolifeonline.com",
       "status": "unavailable",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -43,7 +43,7 @@
       "name": "TOYZEROPLUS",
       "url": "https://toyzeroplus.com",
       "status": "complete",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 335,
       "currency": "HKD"
     },
@@ -52,7 +52,7 @@
       "name": "Hello Molynk",
       "url": "https://www.molynk.shop",
       "status": "unavailable",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -61,7 +61,7 @@
       "name": "Finding Unicorn international store",
       "url": "https://www.findingunicorn.net",
       "status": "unavailable",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -70,7 +70,7 @@
       "name": "Kouhigh Toys",
       "url": "https://kouhightoys.com",
       "status": "complete",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 248,
       "currency": "USD"
     },
@@ -79,8 +79,8 @@
       "name": "ToyBeta",
       "url": "https://toybeta.com",
       "status": "complete",
-      "checked": "2026-12-19",
-      "raw_products_read": 1283,
+      "checked": "2026-12-20",
+      "raw_products_read": 1282,
       "currency": "USD"
     },
     {
@@ -88,8 +88,8 @@
       "name": "DidaPop",
       "url": "https://didapop.com",
       "status": "complete",
-      "checked": "2026-12-19",
-      "raw_products_read": 1947,
+      "checked": "2026-12-20",
+      "raw_products_read": 1951,
       "currency": "USD"
     },
     {
@@ -97,7 +97,7 @@
       "name": "Pawmiga World",
       "url": "https://pawmiga.myshopify.com",
       "status": "complete",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 126,
       "currency": "USD"
     },
@@ -106,7 +106,7 @@
       "name": "Iris Squishy",
       "url": "https://irissquishy.com",
       "status": "complete",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 114,
       "currency": "USD"
     },
@@ -115,8 +115,8 @@
       "name": "RonRon Squishy",
       "url": "https://ronronsquishy.com",
       "status": "complete",
-      "checked": "2026-12-19",
-      "raw_products_read": 52,
+      "checked": "2026-12-20",
+      "raw_products_read": 58,
       "currency": "USD"
     },
     {
@@ -124,8 +124,8 @@
       "name": "ANTHILL shopNplay",
       "url": "https://anthillshop.com",
       "status": "complete",
-      "checked": "2026-12-19",
-      "raw_products_read": 858,
+      "checked": "2026-12-20",
+      "raw_products_read": 860,
       "currency": "USD"
     },
     {
@@ -133,7 +133,7 @@
       "name": "JOTOYS international store",
       "url": "https://jotoys.store",
       "status": "complete",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 57,
       "currency": "USD"
     },
@@ -142,7 +142,7 @@
       "name": "Sonny Angel Japan official store",
       "url": "https://www.sonnyangelstore.com",
       "status": "complete",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "raw_products_read": 111,
       "currency": "JPY"
     }
@@ -1656,6 +1656,12 @@
     },
     {
       "id": "5a5ddc9ae7e81878",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "e0d31116d6fb13ed",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -6823,6 +6829,12 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "83723d42acbaf270",
+      "name": "Hirono Between Places Series Plush Doll Pendant Blind Box",
+      "source": "https://toybeta.com/products/hirono-between-places-series-plush-doll-pendant-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "11030fd28a30326d",
       "name": "LULUMI The Rift Invitation Series Figures Blind Box",
       "source": "https://toybeta.com/products/lulumi-the-rift-invitation-series-figures-blind-box",
@@ -11077,12 +11089,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "cd32a6d814ab522f",
-      "name": "SIINONO Let Me Tell You A Secret Series Plush Blind Box【HERE】",
-      "source": "https://toybeta.com/products/sinono-let-me-tell-you-a-secret-series-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "c0b0ed7c4ad35aca",
       "name": "Twinkle Twinkle Create Your Taste Series Blind Box Mini Figures",
       "source": "https://toybeta.com/products/twinkle-twinkle-create-your-taste-series-blind-box-mini-figures",
@@ -12758,27 +12764,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4945,
-  "after_products": 4916,
+  "before_products": 4952,
+  "after_products": 4923,
   "stats": {
-    "products": 4914,
+    "products": 4921,
     "brands": 813,
-    "squishy": 541,
-    "with_images": 4914,
+    "squishy": 547,
+    "with_images": 4921,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4901,
+    "with_source_prices": 4908,
     "image_research_queue": 0,
     "with_trend_signals": 3,
     "with_specifications": 2650,
     "with_dimensions": 1413,
-    "with_variant_options": 4570,
-    "source_linked_images": 4577,
+    "with_variant_options": 4577,
+    "source_linked_images": 4584,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4089
+    "with_shop_descriptions": 4096
   },
   "checklist": [
     {
