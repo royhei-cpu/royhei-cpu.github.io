@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-20",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
@@ -190,7 +190,13 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/laundry-care-household-essentials/-/N-5xsyr",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-ba0c20dd08d0",
+        "HC-c30fc25fef10",
+        "HC-259dfac24083",
+        "HC-0bfbac400625"
+      ]
     },
     {
       "brand": "Arm & Hammer",
@@ -3064,6 +3070,267 @@
       "sourceUrl": "https://www.target.com/p/-/A-1009763526",
       "evidence": "Target lists Blazing LEDz 168 lm Assorted LED Flashlight AAA Battery (Case of 12) sold by Everyday Goods. Brand evidence only. Stock and exact pack equivalence unverified.",
       "checkedAt": "2026-12-19"
+    },
+    {
+      "brand": "Nordic Ware",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-88156149",
+      "evidence": "Target lists Nordic Ware 9\" Carbon Steel Spring Form Pan Blue: Nonstick Cheesecake Pan, 9 Inch, Hand Wash, Oven-Safe, 5-Year Warranty. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Wilton",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-13189056",
+      "evidence": "Target lists Wilton 9\" Nonstick Ultra Bake Professional Round Cake Pan. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Totally Bamboo",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1011227476",
+      "evidence": "Target lists Totally Bamboo XXL Destination USA Cutting & Serving Board. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Genicook",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1011409764",
+      "evidence": "Target lists Genicook 17.6oz Square Food Storage Container with Glass Lid Black. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "BioBag",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-84589492",
+      "evidence": "Target lists BioBag Compostable Food Trash Bags - Small - 25ct/3gal. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "CHARD",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-76890158",
+      "evidence": "Target lists CHARD - 10 Tray Dehydrator: 800W Food Preserver, White, Plastic, 9.02 sq ft Drying Area, Spot Clean, 1-Year Warranty. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Zwilling",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-90240243",
+      "evidence": "Target lists ZWILLING Razor-Sharp 4-Stage Pull Through Knife Sharpener with Shear Sharpener, German Engineered Informed by 100+ Years of Mastery sold by Zwilling J.A. Henckels. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Drip EZ",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1013147476",
+      "evidence": "Target lists Drip EZ BBQ Grill Mitts - Heat Resistant up to 480°F - Durable Silicone for Grill Oven and Stove - S sold by Jupiter Sales. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "U-Konserve",
+      "aliases": [
+        "U Konserve"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1001260080",
+      "evidence": "Target lists U Konserve Stainless Steel Square Nesting Trio - Set of 3 (15, 30, & 50oz) sold by Green Sprouts. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Fanttik",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94759225",
+      "evidence": "Target lists Fanttik Battery Mini Leaf Blower. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "bObsweep",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1014499602",
+      "evidence": "Target lists bObsweep Maxim Pet All-in-One Robot Vacuum & Mop, Auto-Wash/Dry/Empty Dock, Advanced Navigation & Mapping Made in the U.S., with Data-Privacy Design sold by bObsweep. Maxim Pet is named in the bObsweep offering. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20",
+      "matchingRecordIds": [
+        "HC-e36f726d3e2d"
+      ]
+    },
+    {
+      "brand": "Stanley Tools",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94651474",
+      "evidence": "Target lists STANLEY Tools 10gal Portable Wet/Dry Vacuum Black. Bind only the verified Stanley wet/dry vacuum. Stanley Home Products is unrelated. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20",
+      "matchingRecordIds": [
+        "HC-9178eecab6ab"
+      ]
+    },
+    {
+      "brand": "Helio AirBroom",
+      "aliases": [
+        "As Seen On TV Helio AirBroom"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1004012189",
+      "evidence": "Target lists Helio AirBroom - As Seen on TV - Broom - 12 in. sold by Everyday Goods. Helio AirBroom only. Do not exclude generic As Seen on TV labels. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "LEM Products",
+      "aliases": [
+        "LEM"
+      ],
+      "sourceUrl": "https://www.target.com/c/food-storage-kitchen-organization-dining/lem-products/-/N-5xtr1Zq643led62na",
+      "evidence": "Target lists LEM Clear Meat Lug Liners 25 pk. Indexed Target category text confirms the LEM Products offer. Direct reopen failed. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "MOVA",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1012157897",
+      "evidence": "Target lists MOVA V50 Ultra Complete Robotic Vacuum 12\" Cleaning Path White. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "True & Tidy",
+      "aliases": [
+        "True and Tidy"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1012850525",
+      "evidence": "Target lists True & Tidy 4-in-1 Spray Mop Kit - White. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "RID-X",
+      "aliases": [
+        "Rid X"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-15114534",
+      "evidence": "Target lists RID-X Unscented Septic System Treatment & Maintenance Powder - 9.8oz. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Ensueno",
+      "aliases": [
+        "Ensueño"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-94861867",
+      "evidence": "Target lists Ensueno Spring Fresh Liquid Fabric Softener - 105oz. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "FOCA",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-14775719",
+      "evidence": "Target lists FOCA Fresh Scent Phosphate-Free Laundry Detergent Powder - 40 Loads/176.36oz. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "McCormick",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-13479069",
+      "evidence": "Target lists McCormick Grill Mates Gluten Free Roasted Garlic & Herb Seasoning - 2.75oz. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Kinder's",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94233046",
+      "evidence": "Target lists Kinder's Teriyaki Sauce - 15.5oz. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Rocco & Roxie",
+      "aliases": [
+        "Rocco & Roxie Supply Co."
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-80893303",
+      "evidence": "Target lists Rocco & Roxie Enzymatic Cleaner for Pet Urine Stain and Odor Eliminator - 32 fl oz. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Kitsch",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-88402004",
+      "evidence": "Target lists Kitsch Quick Dry Hair Towel - Eco White sold by Kitsch. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "SUOCO",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1011053990",
+      "evidence": "Target lists 16 Pack Vacuum Bags for Travel with Rechargeable Wireless Pump, Travel Essentials Compression Packing Bags for for Luggage and Suitcase sold by SpaceAid. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Thermos",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-88505762",
+      "evidence": "Target lists Thermos ICON 16oz Stainless Steel Food Storage Jar with Spoon. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "PaperChef",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1001726804",
+      "evidence": "Target lists PaperChef Parchment Paper Multipurpose - Count of 12 - 1 each sold by Everyday Goods. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Miller",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005157132",
+      "evidence": "Target lists Miller 8 qt Bucket Red sold by Everyday Goods. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Orange Glo",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94309411",
+      "evidence": "Target lists Orange GLO 4-in-1 Monthly Hardwood Liquid Floor Polish - Orange Scent - 24 fl oz. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Blue Monster",
+      "aliases": [
+        "Millrose Blue Monster",
+        "Mill Rose Blue Monster"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-91331056",
+      "evidence": "Target lists Mill Rose Blue Monster Blue 1/2 in. W X 1429 in. L Thread Seal Tape sold by Everyday Goods. Mill-Rose product line. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Cutter",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-88119835",
+      "evidence": "Target lists Cutter Repellent Area Outdoor Diffuser: Electric, No Flame, 10ft Protection Zone. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Ball",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-94304638",
+      "evidence": "Target lists Ball 16oz 4pk Glass Regular Mouth Mason Jar with Band and Lid Sunshine. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "RID",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-92660577",
+      "evidence": "Target lists RID Super Max 5-in-1 Hair & Home Complete Lice Treatment Kit. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Black Flag",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91657045",
+      "evidence": "Target lists Black Flag Indoor and Outdoor Insect Racket Zapper sold by Everyday Goods. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "brand": "Pursonic",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1001846870",
+      "evidence": "Target lists Pursonic 7-in-1 LED Light Therapy Beauty Device - Red Light Therapy Face & Neck Sculpting Wand sold by PURSONIC. Brand or product line evidence only. No claim of identical packs or stock.",
+      "checkedAt": "2026-12-20"
     }
   ],
   "items": [
@@ -4090,5 +4357,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-19.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-20.json"
 }
