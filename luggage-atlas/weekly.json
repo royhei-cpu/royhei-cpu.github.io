@@ -1,11 +1,11 @@
 {
-  "edition": "2026-12-19",
+  "edition": "2026-12-20",
   "periodStart": "2026-11-13",
-  "periodEnd": "2026-12-19",
+  "periodEnd": "2026-12-20",
   "baseline": false,
   "schedule": "Daily checks at 10:00 a.m. Shenzhen time; full review Mondays",
-  "nextScheduled": "2026-12-20",
-  "coverage": "Focused daily source review: Xiaomi Japan suitcase sale listing and size-specific dimensions documented; exact prices and stock unresolved. No new exact offers or matched photos. Comprehensive Monday 14 December review retained.",
+  "nextScheduled": "2026-12-21",
+  "coverage": "Focused daily review: zero new verified news or exact offers. Pelican preview already recorded; Quince Black Hybrid Carry-On remains USD 195. Xiaomi dynamic prices unresolved; Walmart and Samsonite retrieved copies are stale. Comprehensive Monday review retained; next full review 21 December.",
   "items": [
     {
       "id": "thule-enroute-widebody-japan-2026-12-04",
@@ -351,5 +351,13 @@
     "text": "Xiaomi’s Japan sale page lists Colorful Luggage in 20- and 24-inch sizes and High-capacity Luggage in 26-inch size, within the advertised 12–26 December sale. On 19 December, live page retrieval left price fields loading; indexed promotional prices were not adopted as verified exact offers. For Colorful Luggage, the official specification page gives overall dimensions of 375 × 235 × 570 mm (20-inch) and 445 × 275 × 670 mm (24-inch), including wheels, handles and side feet with the telescopic handle retracted. Published weights are about 2.7 and 3.4 kg; capacities about 40 and 67 L. PP shell, polyester lining and Black/Blue colors are listed. Airline acceptance varies. Launch date, color-specific stock, exact checkout prices and size/color-matched interior photographs remain unverified. These specifications do not apply to the separate 26-inch model.",
     "source": "https://www.mi.com/jp/event/offer-exclusive-deals/",
     "records": 0
+  },
+  "dailyReview": {
+    "checked": "2026-12-20",
+    "newVerifiedNews": 0,
+    "newExactOffers": 0,
+    "scope": "Focused primary-source rechecks; not a worldwide assortment census",
+    "log": "source-review-2026-12-20.csv",
+    "notes": "Crawl freshness limits prevent treating retrieved retailer promotion pages as current verified changes. Prior latestBulletin retains its original date."
   }
 }
