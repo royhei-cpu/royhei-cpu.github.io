@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-21",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
@@ -23,7 +23,8 @@
       "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
       "matchingRecordIds": [
         "HC-16fbbc3473a3",
-        "HC-b999a3fb8075"
+        "HC-b999a3fb8075",
+        "HC-9f4504026239"
       ]
     },
     {
@@ -73,7 +74,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/household-essentials/-/N-5xsz1",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-ef937213cad8"
+      ]
     },
     {
       "brand": "Cascade",
@@ -292,7 +296,11 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/cleaning-tools-supplies-household-essentials/wood-surfaces/-/N-5xsyvZ57994",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-25b817cc15b6",
+        "HC-9028670018e1"
+      ]
     },
     {
       "brand": "Bona",
@@ -467,7 +475,8 @@
         "HC-aaef9809b153",
         "HC-bb6f31171e51",
         "HC-e0e0a253d40d",
-        "HC-64f5b00a6f42"
+        "HC-64f5b00a6f42",
+        "HC-dc8b996c97e8"
       ]
     },
     {
@@ -3330,7 +3339,95 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/p/-/A-1001846870",
       "evidence": "Target lists Pursonic 7-in-1 LED Light Therapy Beauty Device - Red Light Therapy Face & Neck Sculpting Wand sold by PURSONIC. Brand or product line evidence only. No claim of identical packs or stock.",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-20",
+      "matchingRecordIds": [
+        "HC-8a2058375e44",
+        "HC-ee56cec4c1be",
+        "HC-057a8d7c5828",
+        "HC-550f977d4578",
+        "HC-4e129d562b2d"
+      ]
+    },
+    {
+      "brand": "Cheer Collection",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1009507726",
+      "evidence": "Target product page shows set of three crevice brushes sold by Cheer Collection. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "Zadro",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-82864650",
+      "evidence": "Target product page shows 12-inch shower squeegee. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "Uproot Clean",
+      "aliases": [
+        "UprootClean"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-95010786",
+      "evidence": "Target product page shows 5 oz Washing Machine Cleaner Pro. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "WaterWipes",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-81408515",
+      "evidence": "Target product page shows sensitive wipes in a 720-count pack. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "Summit Brands",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91494568",
+      "evidence": "Target product page shows Earth Stone grill cleaning kit sold by Everyday Goods. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "Woolzies",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003844848",
+      "evidence": "Target product page shows Laundry Oil Collection, three 10 ml bottles sold by SleekShop. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "PowerHouse",
+      "aliases": [
+        "Power House"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1005991972",
+      "evidence": "Target product page shows PowerHouse wipes sold by Hey Pharma. Target labels the brand Power House. The title describes bathroom wipes but the image shows orange multi-purpose wipes. Only brand identity is used. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "Joy",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/joy/-/N-p8e3h",
+      "evidence": "Indexed Target brand page (historical snapshot) shows Ultra Orange dishwashing liquid, 30 oz, carton of ten. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "Gojo",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/gojo/-/N-q643le9pyix",
+      "evidence": "Indexed Target brand page (historical snapshot) shows scrubbing hand towels and CX soap dispenser. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "Fiebing's",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/fiebing-s/-/N-q643le6xm7x",
+      "evidence": "Indexed Target brand page (historical snapshot) shows 14 oz Rawhide Cream leather cleaner. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "Old English",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/b/old-english/-/N-q643leckrp4",
+      "evidence": "Indexed Target brand page (historical snapshot) shows dark wood scratch cover, 8 oz, carton of six. Brand match only. Exact competitor pack and current stock unverified.",
+      "checkedAt": "2026-12-21"
     }
   ],
   "items": [
@@ -4357,5 +4454,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-20.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-21.json"
 }

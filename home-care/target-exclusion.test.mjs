@@ -347,3 +347,27 @@ test('18 December applies newly verified Target Plus and title matches across al
  assert.ok(audit.confirmedBrands.some(r=>r.brand==='NatureZway' && r.sourceUrl.endsWith('1010516628')));
  assert.equal(filter.isEligible({id:'HC-63bf07469708',brand:'',name:'1433 O-Cedar RinseClean Spin Mop With Bucket'}),false);
 });
+test('21 December Target evidence reconciles all retailers and binds specific missing-brand records',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-21.json'));
+ const added=JSON.parse(fs.readFileSync('home-care/site/catalog-review/daily-2026-12-21.json'));
+ assert.equal(evidence.requireClearance,false);
+ assert.equal(audit.retailers.length,20);
+ assert.equal(added.length,audit.verifiedAdditions);
+ assert.equal(new Set(added.map(x=>x.id)).size,added.length);
+ for(const x of added){
+  assert.equal(x.datePosted,audit.checkedAt);
+  assert.equal(x.retailerListedDate,'');
+  assert.ok(fs.existsSync(x.image.replace('/home-care/','home-care/site/')));
+ }
+ for(const row of audit.retailers){
+  assert.equal(row.visibleBefore+row.verifiedAdditions-row.newlyExcluded,row.visibleAfter);
+  for(const brand of ['ACTIVE',"Mrs. Meyer's",...audit.confirmedBrands.map(b=>b.brand)]){
+   assert.equal(filter.isEligible({brand,retailer:row.retailer,name:'Different pack'}),false);
+  }
+ }
+ assert.equal(audit.visibleAfter,audit.remainingVisibleBrandQueue.reduce((n,r)=>n+r.count,0));
+ assert.equal(audit.newlyExcludedCount,audit.affectedRecords.length);
+ for(const x of audit.affectedRecords)assert.ok(filter.reason(x),x.id);
+ for(const x of audit.titleReview.bindings)assert.equal(filter.reason({id:x.id}),x.brand);
+ assert.equal(filter.isEligible({brand:'Independent',name:'Refills for Pursonic scrubber'}),true);
+});

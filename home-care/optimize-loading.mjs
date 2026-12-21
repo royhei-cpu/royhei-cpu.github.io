@@ -64,6 +64,18 @@ html=html.slice(0,start)+expression+html.slice(end);
 html=html.replace(/<script>\(function\(\)\{function c\(\)\{var b=a\.contentDocument[\s\S]*?<\/script>/g,'');
 html=html.replace("const filters=['brand'", `const evidenceField=document.createElement('label');evidenceField.innerHTML='Evidence<select id="evidence-level"><option value="all">All evidence</option><option>Individual item link</option><option>Indexed / limited evidence</option><option>Search / category reference</option></select>';$('verification').parentElement.after(evidenceField);
 const filters=['evidence-level','brand'`);
+// Preserve the two recorded adjacent scope labels while offering one filter.
+// Build choices from eligible records so shard-only categories remain reachable.
+html=html.replace("const categoryChoices=[...$('category').options].map(o=>({value:o.value,text:o.text}));", `
+function matchesCatalogScope(d,scope){
+  return scope==='all'||d.merchantScope===scope||
+    (scope==='Home / adjacent references'&&d.merchantScope==='Home / adjacent');
+}
+const categoryChoices=[...$('category').options].map(o=>({value:o.value,text:o.text}));
+for(const value of new Set(ITEMS.flatMap(d=>[d.category,...(d.secondaryCategories||[])]))){
+  if(value&&!categoryChoices.some(c=>c.value===value))categoryChoices.push({value,text:value});
+}`).replace("$('scope').value==='all'||d.merchantScope===$('scope').value","matchesCatalogScope(d,$('scope').value)")
+    .replace("scope==='all'||d.merchantScope===scope).map","matchesCatalogScope(d,scope)).map");
 html=html.replace("[['brand','brand']", "[['evidence-level','evidenceLevel'],['brand','brand']");
 html=html.replace("const body=c.querySelector('.body'),facts=c.querySelector('.card-facts');", `const body=c.querySelector('.body'),facts=c.querySelector('.card-facts');
  const evidence=document.createElement('p');evidence.className='scope-label';evidence.textContent=d.evidenceLevel+(d.evidenceLevel==='Individual item link'?' · availability varies':' · current offer unverified');info.prepend(evidence);`);
