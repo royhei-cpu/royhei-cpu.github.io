@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-21",
   "version": "20261030-evidence-1",
   "source_checks": [
     {
@@ -7,8 +7,8 @@
       "name": "KikaGoods",
       "url": "https://www.kikagoods.com",
       "status": "complete",
-      "checked": "2026-12-20",
-      "raw_products_read": 971,
+      "checked": "2026-12-21",
+      "raw_products_read": 968,
       "currency": "USD"
     },
     {
@@ -16,7 +16,7 @@
       "name": "TOP TOY international store",
       "url": "https://gotoptoy.com",
       "status": "complete",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 203,
       "currency": "USD"
     },
@@ -25,7 +25,7 @@
       "name": "52TOYS international store",
       "url": "https://hi52toys.com",
       "status": "complete",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 218,
       "currency": "USD"
     },
@@ -34,7 +34,7 @@
       "name": "Rolife international store",
       "url": "https://www.rolifeonline.com",
       "status": "unavailable",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -43,7 +43,7 @@
       "name": "TOYZEROPLUS",
       "url": "https://toyzeroplus.com",
       "status": "complete",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 335,
       "currency": "HKD"
     },
@@ -52,7 +52,7 @@
       "name": "Hello Molynk",
       "url": "https://www.molynk.shop",
       "status": "unavailable",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -61,7 +61,7 @@
       "name": "Finding Unicorn international store",
       "url": "https://www.findingunicorn.net",
       "status": "unavailable",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -70,7 +70,7 @@
       "name": "Kouhigh Toys",
       "url": "https://kouhightoys.com",
       "status": "complete",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 248,
       "currency": "USD"
     },
@@ -79,8 +79,8 @@
       "name": "ToyBeta",
       "url": "https://toybeta.com",
       "status": "complete",
-      "checked": "2026-12-20",
-      "raw_products_read": 1283,
+      "checked": "2026-12-21",
+      "raw_products_read": 1284,
       "currency": "USD"
     },
     {
@@ -88,8 +88,8 @@
       "name": "DidaPop",
       "url": "https://didapop.com",
       "status": "complete",
-      "checked": "2026-12-20",
-      "raw_products_read": 1951,
+      "checked": "2026-12-21",
+      "raw_products_read": 1953,
       "currency": "USD"
     },
     {
@@ -97,7 +97,7 @@
       "name": "Pawmiga World",
       "url": "https://pawmiga.myshopify.com",
       "status": "complete",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 126,
       "currency": "USD"
     },
@@ -106,7 +106,7 @@
       "name": "Iris Squishy",
       "url": "https://irissquishy.com",
       "status": "complete",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 114,
       "currency": "USD"
     },
@@ -115,7 +115,7 @@
       "name": "RonRon Squishy",
       "url": "https://ronronsquishy.com",
       "status": "complete",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 58,
       "currency": "USD"
     },
@@ -124,7 +124,7 @@
       "name": "ANTHILL shopNplay",
       "url": "https://anthillshop.com",
       "status": "complete",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 889,
       "currency": "USD"
     },
@@ -133,7 +133,7 @@
       "name": "JOTOYS international store",
       "url": "https://jotoys.store",
       "status": "complete",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 57,
       "currency": "USD"
     },
@@ -142,7 +142,7 @@
       "name": "Sonny Angel Japan official store",
       "url": "https://www.sonnyangelstore.com",
       "status": "complete",
-      "checked": "2026-12-20",
+      "checked": "2026-12-21",
       "raw_products_read": 111,
       "currency": "JPY"
     }
@@ -414,6 +414,12 @@
     },
     {
       "id": "d4e38d91024f6732",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "7f10c230575937ba",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -2956,12 +2962,6 @@
       "id": "8975a191bdb3f8ed",
       "name": "Gululu's Cabin Series Blind Box",
       "source": "https://www.kikagoods.com/products/gululus-cabin-series-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "d911b931d5dafc61",
-      "name": "Shadure Twin Souls Series Blind Box",
-      "source": "https://www.kikagoods.com/products/shadure-twin-souls-series-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -6823,6 +6823,12 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "abd63443288d6749",
+      "name": "COCO Sweet Rebel Series Beans Blind Bag",
+      "source": "https://toybeta.com/products/coco-sweet-rebel-series-beans-blind-bag",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "99a2b6d26ead191f",
       "name": "[0201] Baby Three Jewelry Plush Box Blind Box",
       "source": "https://toybeta.com/products/baby-three-jewelry-box-blind-box",
@@ -6832,12 +6838,6 @@
       "id": "b9484baea2660e6e",
       "name": "Dudu Fashion Show Series Beans Blind Bag",
       "source": "https://toybeta.com/products/dudu-fashion-show-series-beans-blind-bag",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "83723d42acbaf270",
-      "name": "Hirono Between Places Series Plush Doll Pendant Blind Box",
-      "source": "https://toybeta.com/products/hirono-between-places-series-plush-doll-pendant-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12764,27 +12764,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4955,
-  "after_products": 4926,
+  "before_products": 4957,
+  "after_products": 4928,
   "stats": {
-    "products": 4924,
+    "products": 4926,
     "brands": 813,
     "squishy": 547,
-    "with_images": 4924,
+    "with_images": 4926,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4911,
+    "with_source_prices": 4913,
     "image_research_queue": 0,
     "with_trend_signals": 3,
-    "with_specifications": 2653,
-    "with_dimensions": 1414,
-    "with_variant_options": 4580,
-    "source_linked_images": 4587,
+    "with_specifications": 2654,
+    "with_dimensions": 1415,
+    "with_variant_options": 4582,
+    "source_linked_images": 4589,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4099
+    "with_shop_descriptions": 4101
   },
   "checklist": [
     {
