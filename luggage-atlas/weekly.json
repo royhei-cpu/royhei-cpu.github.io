@@ -1,11 +1,11 @@
 {
-  "edition": "2026-12-21",
+  "edition": "2026-12-22",
   "periodStart": "2026-11-13",
-  "periodEnd": "2026-12-21",
+  "periodEnd": "2026-12-22",
   "baseline": false,
   "schedule": "Daily checks at 10:00 a.m. Shenzhen time; full review Mondays",
-  "nextScheduled": "2026-12-22",
-  "coverage": "Monday coverage review: 3,377 retained offers across 140 retailer/storefront groups and 249 brand profiles. 52 tracked source URLs attempted: 41 HTTP 200 responses and 11 failures. Access is not verification of current offers or complete retailer assortments. Zero new verified news or exact offers in this review. Exact dimensions, variant-matched interiors and retailer coverage remain incomplete.",
+  "nextScheduled": "2026-12-23",
+  "coverage": "Daily source review: added official specification evidence for Xiaomi Japan’s 26-inch Mijia Extra Large. No new verified launch or exact priced offer. Monday 21 December coverage audit retained: 3,377 offers, 249 brands and 140 retailer/storefront groups; complete worldwide coverage is not claimed.",
   "items": [
     {
       "id": "thule-enroute-widebody-japan-2026-12-04",
@@ -345,19 +345,19 @@
     "note": "DTA / DTA Nova added; existing price and news brand references reconciled."
   },
   "latestBulletin": {
-    "checked": "2026-12-19",
-    "newsDate": "2026-12-19",
-    "title": "Xiaomi Japan lists Mijia suitcase sizes in year-end sale",
-    "text": "Xiaomi’s Japan sale page lists Colorful Luggage in 20- and 24-inch sizes and High-capacity Luggage in 26-inch size, within the advertised 12–26 December sale. On 19 December, live page retrieval left price fields loading; indexed promotional prices were not adopted as verified exact offers. For Colorful Luggage, the official specification page gives overall dimensions of 375 × 235 × 570 mm (20-inch) and 445 × 275 × 670 mm (24-inch), including wheels, handles and side feet with the telescopic handle retracted. Published weights are about 2.7 and 3.4 kg; capacities about 40 and 67 L. PP shell, polyester lining and Black/Blue colors are listed. Airline acceptance varies. Launch date, color-specific stock, exact checkout prices and size/color-matched interior photographs remain unverified. These specifications do not apply to the separate 26-inch model.",
-    "source": "https://www.mi.com/jp/event/offer-exclusive-deals/",
+    "checked": "2026-12-22",
+    "newsDate": "2026-12-22",
+    "title": "Xiaomi Japan confirms 26-inch Extra Large dimensions and packing layout",
+    "text": "Xiaomi Japan specifies its 26-inch Mijia Extra Large Luggage at 715 × 390 × 374 mm overall, including wheels, handles and side feet with the telescopic handle retracted. Body-only dimensions are 665 × 375 × 360 mm; capacity about 87 L and weight about 4.7 kg. The manufacturer allows 1–2 cm measurement variation. The shell is polycarbonate with polyester lining; listed colors are Charcoal Black and Avocado Green. Its product page describes a 3:7 opening split and a removable main-compartment divider. This is a source observation, not a newly established launch. Exact prices, stock, first listing date and color-matched interior photos remain unverified. These specifications must not be applied to Colorful or Classic Pro models.",
+    "source": "https://www.mi.com/jp/product/mijia-extra-large-luggage/specs/",
     "records": 0
   },
   "dailyReview": {
-    "checked": "2026-12-21",
-    "newVerifiedNews": 0,
+    "checked": "2026-12-22",
+    "newVerifiedNews": 1,
     "newExactOffers": 0,
-    "scope": "Monday saved-catalog coverage audit, 52 source-access checks and focused primary-source content rechecks; not a worldwide assortment census",
-    "log": "source-review-2026-12-21.csv",
-    "notes": "Xiaomi Colorful specifications and TRAVELIST rental announcement already recorded; BINHAO remains an OEM inquiry without a consumer price. Preserve prior observations and bulletin dates. See assortment-audit-2026-12-21.json, retailer-coverage-2026-12-21.csv and retailer-source-checks-2026-12-21.csv for scope and failures."
+    "scope": "One product-evidence update; zero newly verified launches. Focused primary-source review, not a worldwide assortment census.",
+    "log": "source-review-2026-12-22.csv",
+    "notes": "Quince Black Hybrid Carry-On remains USD 195. BINHAO consumer price unresolved. Xiaomi sale prices remain loading. Two guessed High-capacity URLs failed; the sale page led to the correct Extra Large model. Prior Monday audit and all saved observations retained."
   }
 }
