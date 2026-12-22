@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-22",
+    "firstObserved": "2026-12-22",
+    "checked": "2026-12-22",
+    "eventDate": null,
+    "publicationDate": null,
+    "id": "home-care-daily-review-2026-12-22",
+    "title": "19 Home Depot listings added and 45 Target overlaps hidden",
+    "type": "Directory and Target overlap update",
+    "dateLabel": "Daily checks on 22 December",
+    "summary": "New to the directory are HDX mop pads, scrub sponges, cleaning gloves and drain tools. Compare the single 20-inch hair snake with the two-pack. Both address the same task. Launch dates and checkout prices remain unverified. Target checks matched products including Plasticplace liners and Swiffer refills. TikTok access challenges prevented verification of new offers.",
+    "sources": [
+      {
+        "label": "HDX 20 in. Hair Snake",
+        "url": "https://www.homedepot.com/p/324601746"
+      },
+      {
+        "label": "HDX 2-Pack 20 in. Hair Snake",
+        "url": "https://www.homedepot.com/p/335368951"
+      },
+      {
+        "label": "HDX 15 in. Microfiber Hardwood Wet-Dry Flat Mop Refill Pad",
+        "url": "https://www.homedepot.com/p/323273362"
+      },
+      {
+        "label": "Target overlap audit",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-12-22.json"
+      },
+      {
+        "label": "Retailer checks and gaps",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/daily-source-review-2026-12-22.json"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "firstObserved": "2026-12-22",
+    "checked": "2026-12-22",
+    "eventDate": null,
+    "publicationDate": null,
+    "id": "walgreens-gift15-20261222",
+    "title": "Walgreens lists 15% off eligible online orders of $40 or more",
+    "type": "Promotion",
+    "dateLabel": "Observed 22 December, ends 26 December 2026",
+    "endDate": "2026-12-26",
+    "summary": "Walgreens.com lists GIFT15 through 11:59 p.m. Central on December 26. The code cannot be combined with another code on the same product. Exclusions include Arm & Hammer, clearance and bulk orders. Check eligibility at checkout. No pack-specific price change verified.",
+    "sources": [
+      {
+        "label": "Walgreens promotion terms",
+        "url": "https://www.walgreens.com/promotion/offer-details"
+      }
+    ]
+  },
+  {
     "id": "home-care-daily-review-2026-12-21",
     "title": "17 TikTok Shop offers and 19 Home Depot listings added",
     "type": "Directory and Target overlap update",

@@ -371,3 +371,21 @@ test('21 December Target evidence reconciles all retailers and binds specific mi
  for(const x of audit.titleReview.bindings)assert.equal(filter.reason({id:x.id}),x.brand);
  assert.equal(filter.isEligible({brand:'Independent',name:'Refills for Pursonic scrubber'}),true);
 });
+test('22 December photo matches and exact napkin exclusion preserve unrelated variants',()=>{
+ const a=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-22.json'));
+ assert.equal(a.retailers.length,20);
+ assert.equal(a.requireClearance,false);
+ assert.equal(a.visibleAfter,a.visibleBefore+a.verifiedAdditions-a.newlyExcludedCount);
+ assert.equal(a.affectedRecords.length,a.newlyExcludedCount);
+ for(const r of a.retailers){
+  assert.equal(r.visibleAfter,r.visibleBefore+r.verifiedAdditions-r.newlyExcluded);
+  for(const brand of ['ACTIVE',"Mrs. Meyer's",...a.confirmedBrands.map(b=>b.brand)]){
+   assert.ok(filter.reason({retailer:r.retailer,brand,name:'Another size'}));
+  }
+ }
+ for(const x of a.affectedRecords) assert.ok(filter.reason(x),x.id);
+ for(const x of a.titleReview.bindings) assert.equal(filter.reason({id:x.id}),x.brand);
+ assert.ok(filter.reason({url:a.confirmedItems[0].url}));
+ assert.equal(filter.reason({name:'Compatible with simplehuman bins',brand:'Independent'}),null);
+ assert.equal(filter.reason({name:'Other print lunch napkin',id:'other-print'}),null);
+});

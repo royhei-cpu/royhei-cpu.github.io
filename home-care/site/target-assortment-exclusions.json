@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-22",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
@@ -41,7 +41,8 @@
       "checkedAt": "2026-11-24",
       "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
       "matchingRecordIds": [
-        "HC-c8c353e07e0c"
+        "HC-c8c353e07e0c",
+        "HC-b77133810aee"
       ]
     },
     {
@@ -278,7 +279,11 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/cleaning-tools-supplies-household-essentials/wood-surfaces/-/N-5xsyvZ57994",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-a416d1a62d1c",
+        "HC-b5dc11cf121a"
+      ]
     },
     {
       "brand": "O-Cedar",
@@ -359,7 +364,10 @@
       ],
       "sourceUrl": "https://www.target.com/c/air-fresheners-sanitizers-household-essentials/air-fresheners/-/N-f3798Zraukc",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "CMP-079"
+      ]
     },
     {
       "brand": "Hearth & Hand with Magnolia",
@@ -579,14 +587,21 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/p/-/A-1004457643",
       "checkedAt": "2026-11-25",
-      "evidence": "Target public listing confirms brand presence; exclude brand across competitors. No identical-pack, stock or first-listing claim."
+      "evidence": "Target public listing confirms brand presence; exclude brand across competitors. No identical-pack, stock or first-listing claim.",
+      "matchingRecordIds": [
+        "HC-c83ff4850235",
+        "HC-9d978294c264"
+      ]
     },
     {
       "brand": "Fresh Wave",
       "aliases": [],
       "sourceUrl": "https://www.target.com/p/-/A-17482535",
       "checkedAt": "2026-11-25",
-      "evidence": "11 oz odor-removing gel; Target product identity confirms brand presence. Brand-level exclusion across competitors; no identical-pack, current price, stock or first-listing claim."
+      "evidence": "11 oz odor-removing gel; Target product identity confirms brand presence. Brand-level exclusion across competitors; no identical-pack, current price, stock or first-listing claim.",
+      "matchingRecordIds": [
+        "HC-ec54dcf53331"
+      ]
     },
     {
       "brand": "Weiman",
@@ -1157,7 +1172,10 @@
       "aliases": [
         "RMR-86 Solutions"
       ],
-      "checkedAt": "2026-11-28"
+      "checkedAt": "2026-11-28",
+      "matchingRecordIds": [
+        "HC-ee868b0bbe0a"
+      ]
     },
     {
       "brand": "Sterilite",
@@ -1718,7 +1736,20 @@
       "matchingRecordIds": [
         "HC-43e5bda869d9",
         "HC-85347dcc9a87",
-        "HC-efd32bd9772f"
+        "HC-efd32bd9772f",
+        "HC-389d826c36ea",
+        "HC-10ccad2824ce",
+        "HC-154c9b755f4f",
+        "HC-4d2a31ccd651",
+        "HC-e21e2ea9bbcc",
+        "HC-ff85e13f718c",
+        "HC-201945c0480a",
+        "HC-bb01e08e102f",
+        "HC-4e046df2575a",
+        "HC-8a3fd2a9b3a6",
+        "HC-75086c02c19a",
+        "HC-9c6729333322",
+        "HC-399da4fa96ea"
       ]
     },
     {
@@ -2138,7 +2169,17 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/p/-/A-94761767",
       "evidence": "Target lists Creative Converting Birthday Confetti Plates and Napkins 48ct. Brand evidence only.",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-17",
+      "matchingRecordIds": [
+        "HC-115a2266f803",
+        "HC-8c1ec7dd9a89",
+        "HC-8086ba734112",
+        "HC-2ded6ecca01c",
+        "HC-33f911e93ef8",
+        "HC-076e3eb82c45",
+        "HC-03a19b9f5de4",
+        "HC-f72fa75e9cf1"
+      ]
     },
     {
       "brand": "Zip Top",
@@ -3428,6 +3469,111 @@
       "sourceUrl": "https://www.target.com/b/old-english/-/N-q643leckrp4",
       "evidence": "Indexed Target brand page (historical snapshot) shows dark wood scratch cover, 8 oz, carton of six. Brand match only. Exact competitor pack and current stock unverified.",
       "checkedAt": "2026-12-21"
+    },
+    {
+      "brand": "Magic Mill",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1005635457",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target Plus seller Royalux lists the 24-piece borosilicate container and lid set. TikTok has matching product imagery. Brand evidence only. Other packs, variants and availability are unverified."
+    },
+    {
+      "brand": "Spray 'n Wash",
+      "aliases": [
+        "Spray n Wash",
+        "Spray N' Wash"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-52934015",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target lists Max with Oxi Action, 22 fl oz. Amazon shows the same stain remover brand on a 16 oz bottle. Brand evidence only. Other packs, variants and availability are unverified."
+    },
+    {
+      "brand": "Expo",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-14790216",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target lists Expo whiteboard cleaner, 8 oz. The Walmart refill photo shows EXPO. Brand evidence only. Other packs, variants and availability are unverified."
+    },
+    {
+      "brand": "Tyler Candle Company",
+      "aliases": [
+        "Tyler Candle",
+        "Tyler Glam Wash"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1013589128",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target Plus seller Sportsmed lists Diva Glamorous Wash, 128 fl oz. The retained Amazon Diva jug is 32 fl oz. Brand evidence only. Other packs, variants and availability are unverified."
+    },
+    {
+      "brand": "Ritz",
+      "aliases": [
+        "John Ritzenthaler Co",
+        "John Ritzenthaler Company"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1007633155",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target Plus seller John Ritzenthaler Company lists RITZ kitchen textiles. The Ace cleaning cloth photos show the RITZ diamond mark. Excludes this home textile label only. Brand evidence only. Other packs, variants and availability are unverified."
+    },
+    {
+      "brand": "Home Plus",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-90756975",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target Plus seller Everyday Goods lists the Home Plus chrome faucet under the Home Plus hardware label. Ace identifies Home Plus household tools. Brand evidence only. Other packs, variants and availability are unverified."
+    },
+    {
+      "brand": "OSI",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1013598609",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target lists OSI Quad Max sealant sold by Jupiter Sales. Ace identifies OSI foam cleaner, model 2874891. Brand evidence only. Other packs, variants and availability are unverified."
+    },
+    {
+      "brand": "Esponjabon",
+      "aliases": [
+        "Esponjabón"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-92045065",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target lists the Mother of Pearl soap sponge. Walgreens names the same Esponjabon product line. Brand evidence only. Other packs, variants and availability are unverified.",
+      "matchingRecordIds": [
+        "HC-dda7796f6874"
+      ]
+    },
+    {
+      "brand": "Diversey",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-91489173",
+      "checkedAt": "2026-12-22",
+      "evidence": "Everyday Goods lists Diversey Glance Original glass cleaner in a 12-bottle carton on Target Plus. Brand evidence only. Other packs, variants and availability are unverified.",
+      "matchingRecordIds": [
+        "HC-9782a74c269d"
+      ]
+    },
+    {
+      "brand": "BBQ-AID",
+      "aliases": [
+        "BBQ Aid",
+        "Knapp Made",
+        "CM Scrubber"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1010974934",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target Plus seller BBQ-AID identifies the KNAPP line and the 4-inch CM Scrubber. Amazon lists Knapp Made 7 by 5 inches. Brand evidence only. Other packs, variants and availability are unverified."
+    },
+    {
+      "brand": "Gold Medal",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1006442172",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target lists Gold Medal cotton candy cones via Sportsmed. The retained Heat n Kleen cleaner belongs to the Gold Medal concession equipment range. Brand evidence only. Other packs, variants and availability are unverified."
+    },
+    {
+      "brand": "Smith's",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1015686411",
+      "checkedAt": "2026-12-22",
+      "evidence": "Target Plus seller Concourse Sports lists the Smith’s PP1-MINI sharpener. The Ace reference is a Smith’s EdgeSport cut-resistant glove. Brand evidence only. Other packs, variants and availability are unverified."
     }
   ],
   "items": [
@@ -3479,6 +3625,13 @@
       "sourceUrl": "https://www.target.com/p/-/A-12992352",
       "checkedAt": "2026-12-11",
       "evidence": "Target and Meijer identify Liquid-Plumr Pro-Strength Clog Destroyer, 80 fl oz. Meijer UPC stem 4460000228 matches Target UPC 044600002286 after restoring the leading zero and calculated check digit. This item is already covered by the brand rule."
+    },
+    {
+      "id": "HC-c7ea460ca4a8",
+      "url": "https://www.meijer.com/shopping/product/paw-patrol-luncheon-napkin/1117977452",
+      "sourceUrl": "https://www.target.com/p/-/A-92644275",
+      "checkedAt": "2026-12-22",
+      "evidence": "PAW Patrol lunch napkin design matches. Meijer identifier 1117977452 equals Target UPC 011179774524 after dropping the leading zero and final check digit. Item-specific evidence only."
     }
   ],
   "requireClearance": false,
@@ -4454,5 +4607,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-21.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-22.json"
 }

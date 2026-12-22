@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-21",
-  "sourceCheckedAt": "2026-12-21",
+  "reviewedAt": "2026-12-22",
+  "sourceCheckedAt": "2026-12-22",
   "files": [
     "part-001.json",
     "part-002.json",
@@ -61,9 +61,10 @@
     "daily-2026-12-18.json",
     "daily-2026-12-19.json",
     "daily-2026-12-20.json",
-    "daily-2026-12-21.json"
+    "daily-2026-12-21.json",
+    "daily-2026-12-22.json"
   ],
-  "added": 4095,
+  "added": 4114,
   "photoPacks": [
     "photos-001.json.gz",
     "photos-002.json.gz",
@@ -381,5 +382,5 @@
     "gap-review-20261102-53.json.gz",
     "gap-review-20261102-54.json.gz"
   ],
-  "reviewScope": "Monday review of seven trends and partial assortment checks across 20 retailers and 17 categories. Target overlap and pagination remain open. See daily-source-review-2026-12-21.json."
+  "reviewScope": "Daily sample across 20 retailers. Home Depot additions and Target checks. Pagination and seller coverage partial. Last Monday review 21 December. See daily-source-review-2026-12-22.json."
 }
