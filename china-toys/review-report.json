@@ -8,7 +8,7 @@
       "url": "https://www.kikagoods.com",
       "status": "complete",
       "checked": "2026-12-22",
-      "raw_products_read": 972,
+      "raw_products_read": 959,
       "currency": "USD"
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://didapop.com",
       "status": "complete",
       "checked": "2026-12-22",
-      "raw_products_read": 1957,
+      "raw_products_read": 1958,
       "currency": "USD"
     },
     {
@@ -143,7 +143,7 @@
       "url": "https://www.sonnyangelstore.com",
       "status": "complete",
       "checked": "2026-12-22",
-      "raw_products_read": 111,
+      "raw_products_read": 109,
       "currency": "JPY"
     }
   ],
@@ -942,6 +942,12 @@
     },
     {
       "id": "37c45bf27da4ae9d",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "206e5cb410725f5e",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -2599,12 +2605,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "7e865395dff975ed",
-      "name": "LuLu the Piggy Lu's Table Series Blind Box",
-      "source": "https://www.kikagoods.com/products/lulu-the-piggy-lus-table-series-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "090d052dc74c5441",
       "name": "Cino Apple Circus Series Plush Blind Box",
       "source": "https://www.kikagoods.com/products/cino-apple-circus-series-plush-blind-box",
@@ -2911,12 +2911,6 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "8fc5495895f2b50a",
-      "name": "Octcats' QQ Mochi Series Plush Blind Box",
-      "source": "https://www.kikagoods.com/products/octcats-qq-mochi-series-plush-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
       "id": "73b8e9599c570b84",
       "name": "Cream Puff Bunny Series Blind Box",
       "source": "https://www.kikagoods.com/products/cream-puff-bunny-series-blind-box",
@@ -3016,12 +3010,6 @@
       "id": "764e77c4751159ba",
       "name": "Wendy At Sunset and Moonrise Series Blind Box",
       "source": "https://www.kikagoods.com/products/wendy-at-sunset-and-moonrise-series-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "bfa5d021b84b5097",
-      "name": "Emma Lift Me Up Series Blind Box",
-      "source": "https://www.kikagoods.com/products/emma-lift-me-up-series-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -3298,12 +3286,6 @@
       "id": "271d142da6aa765c",
       "name": "Till Sunshine Series Special 1/6 Action Figure MJD Blind Box",
       "source": "https://www.kikagoods.com/products/till-sunshine-series-special-1-6-action-figure-mjd-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "c9a62b831ed46cec",
-      "name": "Boboco Night of Elegant Rites 500% Series Plush Blind Box",
-      "source": "https://www.kikagoods.com/products/boboco-night-of-elegant-rites-500-series-plush-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -3814,12 +3796,6 @@
       "id": "51132e6b91ba9d88",
       "name": "Molinta Back to Rococo Series Blind Box",
       "source": "https://www.kikagoods.com/products/molinta-back-to-rococo-series-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "93a6657c69950470",
-      "name": "ShinWoo Ghost Bear Vampire Candy Shop Series Blind Box",
-      "source": "https://www.kikagoods.com/products/shinwoo-ghost-bear-vampire-candy-shop-series-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -6853,6 +6829,12 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "5f32f6623df4e7a5",
+      "name": "Fishy Sweet Travel Series Beans Blind Bag",
+      "source": "https://toybeta.com/products/fishy-sweet-trqvel-series-beans-blind-bag",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "037844fae9742565",
       "name": "JOJOY Stay At Home Together Series Beans Blind Bag",
       "source": "https://toybeta.com/products/jojoy-stay-at-home-together-series-beans-blind-bag",
@@ -6862,12 +6844,6 @@
       "id": "bd0a2c8e1e859a56",
       "name": "Tangtang-Gilded Days Of Old Dreams Series Beans Blind Box",
       "source": "https://toybeta.com/products/tangtang-gilded-days-of-old-dreams-series-beans-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "abd63443288d6749",
-      "name": "COCO Sweet Rebel Series Beans Blind Bag",
-      "source": "https://toybeta.com/products/coco-sweet-rebel-series-beans-blind-bag",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -7036,12 +7012,6 @@
       "id": "4b68b4861c31d1b0",
       "name": "【COUNT PACK】Zoraa Goodnight Cloud Mili Series Beans Blind Box",
       "source": "https://toybeta.com/products/zoraa-goodnight-cloud-mili-series-beans-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "8fe3b7a3d5ccc390",
-      "name": "BUER Little Winter Series Beans Blind Bag",
-      "source": "https://toybeta.com/products/count-pack-buer-little-winter-series-beans-blind-bag",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12788,27 +12758,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4964,
-  "after_products": 4935,
+  "before_products": 4966,
+  "after_products": 4937,
   "stats": {
-    "products": 4933,
+    "products": 4935,
     "brands": 814,
     "squishy": 547,
-    "with_images": 4933,
+    "with_images": 4935,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4920,
+    "with_source_prices": 4922,
     "image_research_queue": 0,
     "with_trend_signals": 3,
-    "with_specifications": 2658,
-    "with_dimensions": 1417,
-    "with_variant_options": 4588,
-    "source_linked_images": 4595,
+    "with_specifications": 2659,
+    "with_dimensions": 1418,
+    "with_variant_options": 4590,
+    "source_linked_images": 4597,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4105
+    "with_shop_descriptions": 4109
   },
   "checklist": [
     {
