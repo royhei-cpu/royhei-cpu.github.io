@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-21",
+  "reviewed": "2026-12-22",
   "version": "20261030-evidence-1",
   "source_checks": [
     {
@@ -7,7 +7,7 @@
       "name": "KikaGoods",
       "url": "https://www.kikagoods.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 972,
       "currency": "USD"
     },
@@ -16,7 +16,7 @@
       "name": "TOP TOY international store",
       "url": "https://gotoptoy.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 203,
       "currency": "USD"
     },
@@ -25,7 +25,7 @@
       "name": "52TOYS international store",
       "url": "https://hi52toys.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 219,
       "currency": "USD"
     },
@@ -34,7 +34,7 @@
       "name": "Rolife international store",
       "url": "https://www.rolifeonline.com",
       "status": "unavailable",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -43,7 +43,7 @@
       "name": "TOYZEROPLUS",
       "url": "https://toyzeroplus.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 335,
       "currency": "HKD"
     },
@@ -52,7 +52,7 @@
       "name": "Hello Molynk",
       "url": "https://www.molynk.shop",
       "status": "unavailable",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -61,7 +61,7 @@
       "name": "Finding Unicorn international store",
       "url": "https://www.findingunicorn.net",
       "status": "unavailable",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 0,
       "currency": "USD"
     },
@@ -70,7 +70,7 @@
       "name": "Kouhigh Toys",
       "url": "https://kouhightoys.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 248,
       "currency": "USD"
     },
@@ -79,7 +79,7 @@
       "name": "ToyBeta",
       "url": "https://toybeta.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 1279,
       "currency": "USD"
     },
@@ -88,8 +88,8 @@
       "name": "DidaPop",
       "url": "https://didapop.com",
       "status": "complete",
-      "checked": "2026-12-21",
-      "raw_products_read": 1954,
+      "checked": "2026-12-22",
+      "raw_products_read": 1957,
       "currency": "USD"
     },
     {
@@ -97,7 +97,7 @@
       "name": "Pawmiga World",
       "url": "https://pawmiga.myshopify.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 126,
       "currency": "USD"
     },
@@ -106,7 +106,7 @@
       "name": "Iris Squishy",
       "url": "https://irissquishy.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 114,
       "currency": "USD"
     },
@@ -115,7 +115,7 @@
       "name": "RonRon Squishy",
       "url": "https://ronronsquishy.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 58,
       "currency": "USD"
     },
@@ -124,7 +124,7 @@
       "name": "ANTHILL shopNplay",
       "url": "https://anthillshop.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 889,
       "currency": "USD"
     },
@@ -133,7 +133,7 @@
       "name": "JOTOYS international store",
       "url": "https://jotoys.store",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 57,
       "currency": "USD"
     },
@@ -142,7 +142,7 @@
       "name": "Sonny Angel Japan official store",
       "url": "https://www.sonnyangelstore.com",
       "status": "complete",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "raw_products_read": 111,
       "currency": "JPY"
     }
@@ -1745,6 +1745,12 @@
       "type": "brand label"
     },
     {
+      "id": "a4afad37594d0c8d",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
       "id": "f4b0c22ebd18e932",
       "from": "DidaPop",
       "to": "Brand not disclosed",
@@ -1800,6 +1806,12 @@
     },
     {
       "id": "926ef81d6da1aef7",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "ca5007e5412bdd2a",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -2884,6 +2896,12 @@
       "id": "eb4650c1cec62ea2",
       "name": "Bath Collection Cute Beans Squishy Blind Box",
       "source": "https://www.kikagoods.com/products/bath-collection-cute-beans-squishy-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "13f6884b60101ede",
+      "name": "Hootie Glow-in-the-Dark Serie Blind Box",
+      "source": "https://www.kikagoods.com/products/hootie-glow-in-the-dark-serie-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -6835,6 +6853,18 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "037844fae9742565",
+      "name": "JOJOY Stay At Home Together Series Beans Blind Bag",
+      "source": "https://toybeta.com/products/jojoy-stay-at-home-together-series-beans-blind-bag",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
+      "id": "bd0a2c8e1e859a56",
+      "name": "Tangtang-Gilded Days Of Old Dreams Series Beans Blind Box",
+      "source": "https://toybeta.com/products/tangtang-gilded-days-of-old-dreams-series-beans-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "abd63443288d6749",
       "name": "COCO Sweet Rebel Series Beans Blind Bag",
       "source": "https://toybeta.com/products/coco-sweet-rebel-series-beans-blind-bag",
@@ -7198,12 +7228,6 @@
       "id": "40669272d161434e",
       "name": "【COUNT PACK】POMMY Bestest With My Kitty Series Beans Blind Bag",
       "source": "https://toybeta.com/products/count-pack-pommy-bestest-with-my-kitty-series-beans-blind-bag",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "6ba1266980d3792c",
-      "name": "【COUNT PACK】Suna Little Warm · You Can Be Brave While Feeling Scared Series Beans Blind Bag",
-      "source": "https://toybeta.com/products/suna-little-warm-you-can-be-brave-while-feeling-scared-series-beans-blind-bag",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12764,27 +12788,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 4958,
-  "after_products": 4929,
+  "before_products": 4963,
+  "after_products": 4934,
   "stats": {
-    "products": 4927,
+    "products": 4932,
     "brands": 814,
     "squishy": 547,
-    "with_images": 4927,
+    "with_images": 4932,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4914,
+    "with_source_prices": 4919,
     "image_research_queue": 0,
     "with_trend_signals": 3,
-    "with_specifications": 2655,
-    "with_dimensions": 1415,
-    "with_variant_options": 4583,
-    "source_linked_images": 4590,
+    "with_specifications": 2658,
+    "with_dimensions": 1417,
+    "with_variant_options": 4588,
+    "source_linked_images": 4595,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4102
+    "with_shop_descriptions": 4105
   },
   "checklist": [
     {
