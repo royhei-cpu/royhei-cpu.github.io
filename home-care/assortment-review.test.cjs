@@ -35,3 +35,9 @@ test('bulk review separates count and size',()=>{
  for(const name of ['100 gallon 8 count','57 ct','1 box'])assert.equal(packExample({category:'Trash Bags',name}),false,name);
  assert.equal(packExample({category:'Dishwashing',name:'100ct tablets'}),false);
 });
+test('A repeated retailer or a second offer is not another retailer',()=>{
+ const x={name:'13 gal drawstring bags 100ct',retailer:'Walmart',url:'https://example.com/item',merchantScope:'Home Care',datePosted:'2026-12-23'};
+ const [g]=model.patterns([x,{...x,retailer:'Walmart US',url:x.url+'2'},{...x,retailer:'Costco',datePosted:'2026-12-16'},{...x,retailer:'Kroger',name:'13 gallon drawstring bags 40ct'}],'2026-12-23');
+ assert.deepEqual(g.reps.map(r=>r.retailer),['Walmart','Costco']);
+ assert.equal(model([],x.datePosted).packExample({name:'81 oz. bleach (2-Pack)'}),true);
+});

@@ -51,7 +51,7 @@ function productReviewModel(items, reviewDate, state = {}, sameDay = []) {
 
   function packExample(product) {
     const label = [product.name, product.pack, product.size].filter(Boolean).join(' ');
-    if (/\b(?:multi[ -]?pack|(?:pack|case) of (?:[2-9]|[1-9]\d+)|(?:[2-9]|[1-9]\d+)\s+(?:packs|rolls|boxes|bottles|cartons))\b/i.test(label)) return true;
+    if (/\b(?:multi[ -]?pack|(?:[2-9]|[1-9]\d+)[ -]?(?:pack|pk)\b|(?:pack|case) of (?:[2-9]|[1-9]\d+)|(?:[2-9]|[1-9]\d+)\s+(?:packs|rolls|boxes|bottles|cartons))\b/i.test(label)) return true;
     if (/^\s*\((?:[2-9]|[1-9]\d+) pack\)/i.test(label)) return true;
     if (product.category !== 'Trash Bags' && product.category !== 'Food Wrap & Storage') return false;
     return /\b(?:[1-9]\d{2,})[ -]?(?:ct|count|bags)\b/i.test(label);
@@ -61,3 +61,32 @@ function productReviewModel(items, reviewDate, state = {}, sameDay = []) {
 }
 
 if (typeof module !== 'undefined') module.exports = productReviewModel;
+
+// Count retailer breadth separately from catalogue additions and launches.
+// Each series uses one capacity and closure where those details are available.
+function hcPatternReview(items, asOf) {
+  const groups = [
+    ['Kitchen bags', '13-gallon drawstring packs of 100 or more', /(?:13\s*[- ]?gal(?:lon)?s?\b)/i, /draw\s*string/i, /(?:\b[1-9]\d{2,}\s*[- ]?(?:ct|count|bags)\b)/i],
+    ['Food storage', 'Stand-up or stand-and-fill bags and pouches', /\b(?:bags?|pouches?)\b/i, /stand[- ]?(?:up|and[- ]fill)|stand.?n.?(?:fill|stuff)/i, /freezer|sandwich|food|snack|kitchen|pouch/i],
+    ['Dishwashing', 'Soap-dispensing dish brushes and wands', /\b(?:dish|dishwashing|dishwand|dishwands)\b/i, /brush|wand/i, /soap|dispens|refillable/i],
+    ['Microfiber', 'Cloths dispensed from a roll', /microfiber/i, /roll|tear[- ]?(?:away|off)/i, /cloth|towel/i],
+    ['Laundry', 'Multi-bottle bleach packs', /\bbleach\b/i, /\b(?:2|3|4|6)\s*[- ]?(?:pack|bottles|pk)\b|pack of [2346]\b/i, /laundry|disinfect|liquid|germicid/i],
+    ['Surface care', 'Concentrates and tablets for spray bottles', /concentrate|tablets?/i, /all[- ]?purpose|multi[- ]?surface/i, /cleaner|cleaning/i]
+  ];
+  return groups.map(([label,description,...tests])=>{
+    const merchants=new Map();
+    for(const x of items){
+      if(!x.retailer || x.globalReference || !/^https:\/\//.test(x.url) || x.merchantScope!=='Home Care')continue;
+      const title=[x.name,x.pack].filter(Boolean).join(' ');
+      if(!tests.every(r=>r.test(title)))continue;
+      const key=x.retailer.trim().toLowerCase().replace(/\s+us$/,'');
+      if(!merchants.has(key)) merchants.set(key,[]);
+      const group=merchants.get(key);
+      if(!group.some(t=>t.url===x.url))group.push(x);
+    }
+    const reps=[...merchants.values()].map(rows=>rows.sort((a,b)=>String(b.datePosted||'').localeCompare(a.datePosted||''))[0]);
+    const dates=reps.map(x=>x.datePosted).filter(d=>d&&d<=asOf);
+    return {label,description,reps,dates};
+  }).filter(g=>g.reps.length).sort((a,b)=>b.reps.length-a.reps.length);
+}
+if(typeof module!=='undefined')module.exports.patterns=hcPatternReview;

@@ -78,7 +78,7 @@
   $('homecare-start')?.prepend(homeNotice);
   const bar = document.createElement('div');
   bar.className = 'hc-review-actions';
-  bar.innerHTML = '<span id="hc-selection-count" aria-live="polite"></span><button id="hc-shortlist" type="button">Compare selected</button><button id="hc-download" type="button">Export Excel or CSV</button><button type="button" id="hc-page-seen">Mark page seen</button>';
+  bar.innerHTML = '<span id="hc-selection-count" aria-live="polite"></span><button id="hc-shortlist" type="button">Compare selected</button><button id="hc-download" type="button">Export Excel with photos or CSV</button><button type="button" id="hc-page-seen">Mark page seen</button>';
   grid.before(bar);
   const count = $('hc-selection-count');
   let currentPage = [];
@@ -163,7 +163,9 @@
       default: return group?.id === focus.value;
     }
   }
+  let syncWeekly;
   function render(shown) {
+    syncWeekly?.();
     currentPage = shown.filter(d => !d.globalReference);
     count.textContent = picks.size ? picks.size.toLocaleString() + ' selected' : 'Select items to compare or export';
     $('hc-shortlist').hidden = $('hc-download').hidden = !picks.size;
@@ -190,7 +192,14 @@
         }
         const launch = model.launch(product);
         const info = card.querySelector('.date-history');
-        if (info) info.insertAdjacentHTML('beforeend', '<p>Product launch: '+(launch ? link(launch.source, humanDate(launch.date)) : 'Not verified')+'</p>');
+        if (info) info.insertAdjacentHTML('beforeend', '<p>Added to catalogue: '+esc(product.datePosted || 'Unknown')+' · Product launch: '+(launch ? link(launch.source, humanDate(launch.date)) : 'Unknown')+'</p>');
+      }
+      if(!card.querySelector('.hw-check')){
+        const meta=document.createElement('p');
+        meta.className='hw-check';
+        const launched=model.launch(product);
+        meta.textContent='Added '+(product.datePosted||'date unknown')+' · '+(launched?'Launched '+launched.date:'Launch date unknown')+' · '+(/out of stock|sold out|unavailable|waitlist/i.test([product.availability,product.availabilityStatus].join(' '))?'Check availability':'Confirm local stock');
+        toggle.before(meta);
       }
       const seen = model.seen.has(product.id);
       toggle.textContent = seen ? 'Seen ✓ · Mark unseen' : 'Mark seen';
@@ -232,8 +241,151 @@
     focusNote();
     draw();
   });
+  // Benchmark links are comparison references only. Never add them to PICKS or ITEMS.
+  function weeklyDesk(){
+    const start=$('homecare-start'),hero=start?.querySelector('.hc-home-hero');
+    if(!hero)return;
+    const asOf=weeklyUpdates.checkedAt;
+    const age=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?(Date.parse(asOf)-Date.parse(d))/86400000:Infinity;
+    const date=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?new Date(d+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}):'Unknown';
+    const profiles=[
+      ['HC-65874e15e72e','Tear-off microfiber','Format','50 washable cloths on a roll','90377949','up&up microfiber cloths, 3-pack','A roll lets guests pull a clean cloth at the point of use. Would a smaller roll fit a kitchen drawer?','Test whether a damp cloth tears cleanly and holds up after washing.'],
+      ['HC-8cac8435eecf','Two-bottle bleach pack','Pack value','Two 81 fl oz bottles','76536622','up&up regular bleach, 81 fl oz','A two-pack can reduce the price per bottle for households with room to store it.','Compare the formulas and shelf space before requesting a quote.'],
+      ['HC-4a976acb7677','Sponge with a scraper','Tool design','Dual-sided silicone sponge','84284930','Scrub Daddy dishwand with scraper','The scraper sits on a handheld sponge. Target’s reference puts it on a wand. Which grip works better inside a small pan?','Compare reach, grip and cleaning time with a dishwand.'],
+      ['HC-bc758b68e149','Step-on dustpan','Ease of use','15 in angle broom and dustpan','90377931','up&up clip-on dustpan','Guests can hold the pan down with one foot while sweeping. The Target reference clips to a broom for storage.','Test whether the lip stays flat on tile and wood.'],
+      ['HC-44a1d2a167eb','Five pairs of gloves','Pack value','Reusable latex gloves, L/XL','94272194','up&up heavy-duty latex gloves, large','A multipack could let guests keep a separate pair in each room. Fit and lining can affect value.','Check whether guests prefer a mixed-size pack or five identical pairs.']
+    ];
+    const eligible=x=>x && !x.globalReference && x.merchantScope==='Home Care' && /^https:\/\//.test(x.url)
+      && x.image && x.evidenceLevel==='Individual item link' && age(x.sourceCheckDate)>=0 && age(x.sourceCheckDate)<=28
+      && age(x.targetAssortmentCheckDate)>=0 && age(x.targetAssortmentCheckDate)<=28
+      && !/out of stock|unavailable|sold out|discontinued|waitlist|broken link/i.test([x.availability,x.availabilityStatus,x.verificationStatus].join(' '))
+      && (!window.HCTargetExclusions||window.HCTargetExclusions.isEligible(x));
+    const candidates=ITEMS.filter(eligible);
+    const byName=(pattern,category)=>candidates.filter(x=>pattern.test(x.name)&&(!category||category.test(x.name))).sort((a,b)=>String(b.datePosted||'').localeCompare(a.datePosted||''))[0];
+    // A refreshed matching offer can replace the same use case, never an unrelated item.
+    const recurring=[
+      [/microfiber/i,/tear[ -]?(?:away|off)|cloth roll/i,'Microfiber by the roll','Format','90377949','up&up microfiber cloths, 3-pack','Dispensing cloths from a roll could save space at the sink.','Test how easily one sheet tears away.'],
+      [/13\s*[- ]?gal/i,/\b[1-9]\d{2,}\s*[- ]?(?:ct|count|bags)\b/i,'Kitchen bag multipacks','Pack value','94769217','up&up 13-gallon bags, 160-count','Target already has a large pack. Does this offer save space or lower the cost per bag?','Compare the closure and film thickness at the same capacity.'],
+      [/dish|kitchen/i,/scrap(?:er|ing)/i,'Integrated scraper','Tool design','84284930','Scrub Daddy dishwand with scraper','A built-in scraper could reduce tool changes at the sink.','Compare the grip and reach against the Target wand.'],
+      [/step[ -]?on/i,/dust ?pan/i,'Step-on dustpan','Ease of use','90377931','up&up clip-on dustpan','Holding a pan with one foot may make it easier to sweep without bending.','Check floor contact and storage space.'],
+      [/latex/i,/reusable/i,'Reusable gloves','Fit and value','94272194','up&up heavy-duty latex gloves, large','Size, cuff length and the number of pairs can change the value to a household.','Compare lining and fit before comparing cost per pair.'],
+      [/pouch|food storage|freezer bag/i,/stand[- ]?up|write[- ]?on/i,'Freezer organization','Storage','84051678','up&up variety pack, 355-count','A label or a stand-up format could help guests find leftovers.','Check label legibility after freezing.']
+    ];
+    const list=profiles.filter(p=>eligible(byId.get(p[0])) && candidates.some(d=>d.id===p[0]));
+    for(const [test,feature,title,kind,ref,compare,benefit,next] of recurring){
+      const x=byName(test,feature);
+      if(!x||!x.datePosted||age(x.datePosted)<0||age(x.datePosted)>6||list.some(p=>p[0]===x.id))continue;
+      list.push([x.id,title,kind,x.pack||x.name,ref,compare,benefit,next]);
+    }
+    const featured=list.sort((a,b)=>Number(age(byId.get(b[0]).datePosted)<=6)-Number(age(byId.get(a[0]).datePosted)<=6)).slice(0,5);
+    const desk=document.createElement('div');desk.id='hc-week';
+    const patterns=hcPatternReview(ITEMS,asOf);
+    const ext=(url,label)=>/^https:\/\//.test(url)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' ↗</a>':esc(label);
+    const recent=featured.filter(p=>age(byId.get(p[0]).datePosted)<=6).length;
+    desk.innerHTML=`
+      <div class="hw-head"><div><p class="hw-k">HOME CARE &nbsp; / &nbsp; ${esc(date(asOf))}</p><h1 id="hc-start-title">This week’s opportunities</h1></div>
+      <a class="hc-start-primary" data-homecare-view="catalog" href="/home-care/?view=catalog#category-directory">Browse all products ↗</a></div>
+      <div class="hw-tools"><span>${recent} of ${featured.length} picks added in the last 7 days</span><button data-go="patterns">Compare retailer patterns</button><button data-go="watch">Watch categories</button><button data-go="unseen">Unseen products</button></div>
+      <div class="hw-work"><div class="hw-list" aria-label="Weekly picks">${featured.map(([id,title,kind],i)=>{
+        const x=byId.get(id);
+        return '<button data-week="'+i+'" aria-pressed="false"><img src="'+esc(x.image)+'" alt=""><span><small>'+esc(kind)+'</small><b>'+esc(title)+'</b><small>'+esc(x.retailer)+'<span class="hw-mark"></span></small></span></button>';
+      }).join('')}</div><div id="hw-detail" aria-live="polite"></div></div>
+      <div id="hw-tray" hidden><strong></strong><button data-go="compare">Compare selected</button><button data-go="export">Export Excel with photos or CSV</button></div>
+      <p class="hw-note">We screen for Target matches. These ideas still need review. A catalogue addition records when we found a listing. Only a dated launch source confirms a new product.</p>
+      <section id="hw-patterns" aria-labelledby="hw-pattern-title" tabindex="-1"><h2 id="hw-pattern-title">What are retailers offering in common?</h2>
+      <p>Each row groups similar listings by feature. Open it to see one example per retailer. A shared offer alone cannot tell us whether demand or distribution is growing.</p>
+      ${patterns.map(g=>'<details><summary><b>'+esc(g.label)+'</b><span>'+esc(g.description)+'</span><strong>'+(g.reps.length===1?'One retailer':g.reps.length+' retailers')+'</strong></summary><div class="hw-examples">'+g.reps.map(x=>'<div><b>'+esc(x.retailer)+'</b>'+ext(x.url,x.name)+'<small>Added '+esc(date(x.datePosted))+' · Launch '+esc(model.launch(x)?date(model.launch(x).date):'unknown')+' · '+esc(x.displayPrice||x.price||'Price unverified')+'</small></div>').join('')+'</div></details>').join('')}
+      <div class="hw-tools"><button data-go="packs">Browse bulk packs</button><button data-go="launch">Confirmed launches</button><button data-go="added">Recent additions</button><a href="/home-care/help.html">Quick guide ↗</a></div></section>`;
+    hero.replaceWith(desk);
+    let active=0;
+    const detail=$('hw-detail'),tray=$('hw-tray');
+    function sync(){
+      tray.hidden=!picks.size;
+      tray.firstElementChild.textContent=picks.size+' selected';
+      const id=featured[active]?.[0];
+      for(const btn of desk.querySelectorAll('[data-week]')){
+        const index=Number(btn.dataset.week),key=featured[index][0];
+        btn.setAttribute('aria-pressed',String(index===active));
+        btn.querySelector('.hw-mark').textContent=(model.seen.has(key)?' · Seen':'')+(picks.has(key)?' · Selected':'');
+      }
+      if(!id)return;
+      for(const [name,on,label,off] of [['select',picks.has(id),'Remove selection','Select item'],['seen',model.seen.has(id),'Mark unseen','Mark seen'],['follow',model.watches.has(byId.get(id).category),'Unfollow category','Follow category']]){
+        const b=desk.querySelector('[data-go="'+name+'"]');
+        if(b){b.textContent=on?label:off;b.setAttribute('aria-pressed',String(on));}
+      }
+      const w=desk.querySelector('[data-go="watch"]');
+      w.textContent=model.watches.size?'Watching '+model.watches.size+' · Manage':'Watch categories';
+    }
+    function display(){
+      if(!featured.length){
+        desk.querySelector('.hw-list').hidden=true;
+        detail.innerHTML='<h2>Awaiting fresh evidence</h2><p>No recent offers meet the shortlist checks. Browse the catalogue or check the retailer patterns below.</p>';
+        sync();return;
+      }
+      const [id,title,kind,pack,ref,benchmark,benefit,next]=featured[active];
+      const x=byId.get(id),launch=model.launch(x);
+      const single=byId.get('HC-2fe9094fd8d8');
+      const bleach=id==='HC-8cac8435eecf' && eligible(single) && single.price==='$4.75' && x.price==='$7.96' && x.sourceCheckDate==='2026-12-23' && single.sourceCheckDate===x.sourceCheckDate;
+      const cost=bleach?'$7.96 for two · $3.98 each':id==='HC-44a1d2a167eb'&&x.price==='$8.48'?'$8.48 for five · $1.70 per pair':x.displayPrice||x.price||'Price unverified';
+      detail.innerHTML=`<div class="hw-photo"><img src="${esc(x.image)}" alt="${esc(x.name)}"></div>
+        <div class="hw-copy"><p class="hw-k">${esc(x.retailer)} &nbsp; / &nbsp; ${esc(x.category)}</p>
+        <h2>${esc(title)}</h2><p>${ext(x.url,x.name)}</p>
+        <p class="hw-value">${esc(cost)}</p>
+        ${bleach?'<p><b>16% less per bottle</b> than the '+ext(single.url,'$4.75 HDX single')+'. Both are 81 fl oz per bottle. One retailer’s pack options.</p>':''}
+        <p><b>Target comparison</b> &nbsp;${ext('https://www.target.com/p/-/A-'+ref,benchmark)}${bleach?' ($4.99 on Dec 23, 2026). Compare pack sizes only. Formulas differ.':''}</p>
+        <p>${esc(benefit)}</p><p><b>Next check</b> &nbsp;${esc(next)}</p>
+        <div class="hw-buttons"><button data-go="select"></button><button data-go="seen"></button><button data-go="follow"></button></div>
+        <div class="hw-info">Added ${esc(date(x.datePosted))} · ${launch?ext(launch.source,'Launched '+date(launch.date)):'Launch date unknown'}<br>Listing checked ${esc(date(x.sourceCheckDate))} · ${/in stock/i.test(x.availabilityStatus||'')?'Check stock for your location':'Local stock unverified'}
+        <br>${ext(x.targetAssortmentSource||'','Check Target overlap')} · ${esc(date(x.targetAssortmentCheckDate))}</div></div>`;
+      sync();
+    }
+    function browse(action){
+      const nav=window.HCHomecareUpgradeController;
+      if(!nav){location.href='/home-care/?view=catalog&review='+action+'#category-directory';return;}
+      nav.navigate('catalog',{history:'push',scroll:false});
+      reset('all','all');clear();
+      if(action==='watch'){watchList.hidden=false;watchButton.setAttribute('aria-expanded','true');}
+      else if(action==='unseen')status.value='unseen';
+      else focus.value=action;
+      refresh();
+      requestAnimationFrame(()=>panel.scrollIntoView({block:'start'}));
+    }
+    desk.addEventListener('click',e=>{
+      const btn=e.target.closest('button');if(!btn)return;
+      if(btn.hasAttribute('data-week')){
+        active=Number(btn.dataset.week);display();
+        if(matchMedia('(max-width:760px)').matches)detail.scrollIntoView({block:'nearest'});
+        return;
+      }
+      const action=btn.dataset.go,id=featured[active]?.[0];
+      if(action==='patterns'){$('hw-patterns').focus();$('hw-patterns').scrollIntoView();return;}
+      if(action==='compare'){$('compare-selected')?.click();return;}
+      if(action==='export'){$('export')?.click();return;}
+      if(['watch','unseen','added','launch','packs'].includes(action)){browse(action);return;}
+      if(!id)return;
+      if(action==='select'){
+        picks.has(id)?picks.delete(id):picks.add(id);
+        try{localStorage.setItem('hc-merchant-picks',JSON.stringify([...picks]));}catch{}
+        draw();document.dispatchEvent(new CustomEvent('hc-selection-change',{detail:{selectedCount:picks.size}}));
+      }else{
+        if(action==='seen'){model.seen.has(id)?model.seen.delete(id):model.seen.add(id);recentPage=[];}
+        if(action==='follow'){const cat=byId.get(id).category;model.follow(cat,!model.watches.has(cat));}
+        save();showWatches();focusNote();draw();
+      }
+      sync();
+    });
+    document.addEventListener('hc-selection-change',sync);
+    document.addEventListener('homecare:viewchange',sync);
+    display();
+    const intent=new URLSearchParams(location.search).get('review');
+    if(['watch','unseen','added','launch','packs'].includes(intent))
+      window.addEventListener('load',()=>{if(window.HCHomecareUpgradeController)browse(intent);},{once:true});
+    return sync;
+  }
+
   window.HCReview = {accepts, render, launch: model.launch};
   showWatches();
   focusNote();
   draw();
+  syncWeekly=weeklyDesk();
 })();
