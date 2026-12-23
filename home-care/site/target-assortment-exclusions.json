@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-23",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
@@ -3574,6 +3574,59 @@
       "sourceUrl": "https://www.target.com/p/-/A-1015686411",
       "checkedAt": "2026-12-22",
       "evidence": "Target Plus seller Concourse Sports lists the Smith’s PP1-MINI sharpener. The Ace reference is a Smith’s EdgeSport cut-resistant glove. Brand evidence only. Other packs, variants and availability are unverified."
+    },
+    {
+      "brand": "Lattafa",
+      "aliases": [
+        "Lattafa Perfumes"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-1010807886",
+      "checkedAt": "2026-12-23",
+      "evidence": "Target Plus, Beauty House, Dynasty fragrance. TikTok Yara and bundled sprays identify Lattafa by title, retailer URL or package. HC-ba03f897825d photo shows Lattafa on the Vintage Radio and Asad cans. Brand only. Exact pack equivalence and stock unverified.",
+      "matchingRecordIds": [
+        "HC-d9a038004d09",
+        "HC-4eaa1713b9b0",
+        "HC-702d11813271",
+        "HC-ba03f897825d",
+        "HC-b5164c502aea"
+      ]
+    },
+    {
+      "brand": "United Solutions",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003766131",
+      "checkedAt": "2026-12-23",
+      "evidence": "Target Plus, Everyday Goods, blue 7 gal recycling bin. Retained dishpan title names United Solutions. Brand only. Exact pack equivalence and stock unverified."
+    },
+    {
+      "brand": "RSVP International",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1002343358",
+      "checkedAt": "2026-12-23",
+      "evidence": "Target Plus, eKitchenWorld, Endurance scoop. Target names RSVP International in its brand link. Ace lists Endurance compost bags. Brand only. Exact pack equivalence and stock unverified."
+    },
+    {
+      "brand": "Briotech",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1008320562",
+      "checkedAt": "2026-12-23",
+      "evidence": "Target Plus, Briotech, 4 fl oz topical skin spray. Retained Amazon disinfectant title names Briotech. Brand only. Exact pack equivalence and stock unverified."
+    },
+    {
+      "brand": "Dryel",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-14711590",
+      "checkedAt": "2026-12-23",
+      "evidence": "Target Dryel at-home dry cleaning kit, five loads. Meijer kit carries the Dryel name. Brand only. Exact pack equivalence and stock unverified."
+    },
+    {
+      "brand": "DUDE Wipes",
+      "aliases": [
+        "DUDE Flushable Wipes"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-81642089",
+      "checkedAt": "2026-12-23",
+      "evidence": "Target Mint Chill 144ct. Meijer unscented and TikTok Shea variants name DUDE Wipes or DUDE Flushable Wipes. Brand only. Exact pack equivalence and stock unverified."
     }
   ],
   "items": [
@@ -4607,5 +4660,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-22.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-23.json"
 }
