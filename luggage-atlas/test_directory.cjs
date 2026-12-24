@@ -89,3 +89,13 @@ assert.equal(run("directoryMarket({market:'US storefront'})"),'United States');
 assert.equal(run("directoryMarket({market:'UK'})"),'United Kingdom');
 assert.equal(run("directoryRows()[0].date"),run("window.ATLAS.prices.filter(p=>p.brand==='Quince').map(p=>p.date).sort().at(-1)"));
 console.log('PASS: combined retailer/brand/country selection, country evidence boundaries and latest-check ordering.');
+
+// A reviewed exterior must not retain the generic unverified storefront caption.
+for (const id of ['offer-cf60e41b','offer-e3dd438a']) {
+  const html=run(`directoryPhoto(offers().find(p=>p.id==='${id}'))`);
+  assert(html.includes('Model, size &amp; color matched') || html.includes('Model, size & color matched'));
+  assert(html.includes('offer-photo-assets/quince-hybrid-'));
+  assert(!html.includes('variant appearance unconfirmed'));
+}
+assert(run("directoryPhoto(offers().find(p=>p.sourcePhoto&&!offerPhotoAudit(p))).includes('Storefront product photo')"));
+console.log('PASS: audited product-card images retain matched scope; unaudited storefront labels stay qualified.');
