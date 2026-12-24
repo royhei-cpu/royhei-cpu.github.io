@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-24",
   "photos": [
     {
       "id": "refresh-biaggi-619b84ed11",
@@ -19793,13 +19793,31 @@
     {
       "id": "quince-hybrid-carry-black-reference-0",
       "brandId": "quince",
-      "view": "Product / source gallery",
-      "caption": "Hybrid Carry-On Suitcase · Black · source gallery reference",
+      "view": "Exterior",
+      "caption": "Hybrid Carry-On Suitcase · Black · exterior",
       "source": "https://www.quince.com/unisex/hybrid-carry-on-suitcase?color=black",
-      "imageUrl": "https://images.quince.com/1ocV9ufHuZYo9POF6M7BNm/d63a042755663254b492c52e9bed7698/U-OTH-119-BLA-0276_EDITED_01.jpg?w=200&q=50&h=250&reqOrigin=website-ssr",
-      "checked": "2026-11-28",
-      "remoteReference": true,
-      "scope": "Exact named product page gallery; image appearance, size, color and interior view have not been visually audited. Not an exact-offer photo match."
+      "imageUrl": "https://images.quince.com/1ocV9ufHuZYo9POF6M7BNm/d63a042755663254b492c52e9bed7698/U-OTH-119-BLA-0276_EDITED_01.jpg?w=800&q=85",
+      "checked": "2026-12-24",
+      "scope": "Exact named Black variant gallery, matched by product ID, SKU and variant media list and visually checked 24 December 2026. Production revision unknown; photograph is not independent product testing.",
+      "offerId": "offer-cf60e41b",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Hybrid Carry-On Suitcase",
+        "size": "Carry-On",
+        "color": "Black",
+        "sku": "LB133852",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official Black variant media list plus visual review",
+        "visualChecked": true,
+        "imageSha256": "205594047b3e10f74ee686f7dc553abeba76eb7a26b3c9ac6e481860eb33eccf",
+        "identifierSource": "https://www.quince.com/unisex/hybrid-carry-on-suitcase?color=black",
+        "identifierChecked": "2026-12-24",
+        "variantId": 118513,
+        "mediaId": "d325ed2e-c964-44ad-b155-5784a91da030"
+      },
+      "localPath": "offer-photo-assets/quince-hybrid-carry-black-exterior.jpg"
     },
     {
       "id": "quince-hybrid-carry-black-reference-1",
@@ -19815,13 +19833,31 @@
     {
       "id": "quince-hybrid-large-black-reference-0",
       "brandId": "quince",
-      "view": "Product / source gallery",
-      "caption": "Hybrid Large Check-In Suitcase · Black · source gallery reference",
+      "view": "Exterior",
+      "caption": "Hybrid Large Check-In Suitcase · Black · exterior",
       "source": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
-      "imageUrl": "https://images.quince.com/6ohs6hYNbpkTfYl8Oo430m/2f27a6da13e7a03941ac70a4425e54b4/U-OTH-121-BLA-0252_EDITED.jpg?w=200&q=50&h=250&reqOrigin=website-ssr",
-      "checked": "2026-11-28",
-      "remoteReference": true,
-      "scope": "Exact named product page gallery; image appearance, size, color and interior view have not been visually audited. Not an exact-offer photo match."
+      "imageUrl": "https://images.quince.com/6ohs6hYNbpkTfYl8Oo430m/2f27a6da13e7a03941ac70a4425e54b4/U-OTH-121-BLA-0252_EDITED.jpg?w=800&q=85",
+      "checked": "2026-12-24",
+      "scope": "Exact named Black variant gallery, matched by product ID, SKU and variant media list and visually checked 24 December 2026. Production revision unknown; photograph is not independent product testing.",
+      "offerId": "offer-e3dd438a",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Hybrid Large Check-In Suitcase",
+        "size": "Large Check-In",
+        "color": "Black",
+        "sku": "LB135160",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official Black variant media list plus visual review",
+        "visualChecked": true,
+        "imageSha256": "ba3bbb8e1f56a45d83b5fa42c77a786eaa8811f728b8b18adcf926f0141797ee",
+        "identifierSource": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
+        "identifierChecked": "2026-12-24",
+        "variantId": 119821,
+        "mediaId": "a4ec2bee-a651-4a8e-9850-6bd09a9269df"
+      },
+      "localPath": "offer-photo-assets/quince-hybrid-large-black-exterior.jpg"
     },
     {
       "id": "quince-hybrid-large-black-reference-1",
@@ -21275,6 +21311,64 @@
         "identifierSource": "https://www.level8cases.com/products/adventure-carry-on-20.js",
         "identifierChecked": "2026-12-17"
       }
+    },
+    {
+      "id": "quince-hybrid-carry-black-interior",
+      "brandId": "quince",
+      "offerId": "offer-cf60e41b",
+      "view": "Interior",
+      "caption": "Hybrid Carry-On Suitcase · Black · open interior",
+      "source": "https://www.quince.com/unisex/hybrid-carry-on-suitcase?color=black",
+      "imageUrl": "https://images.quince.com/1f6gaeHmdukYUaF69wLmgC/7f666c3a0c9ca8643fae34167bcee2df/U-OTH-119-BLA-0286_EDITED_07.jpg?w=800&q=85",
+      "checked": "2026-12-24",
+      "scope": "Exact named Black variant gallery, matched by product ID, SKU and variant media list and visually checked 24 December 2026. Production revision unknown; photograph is not independent product testing.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Hybrid Carry-On Suitcase",
+        "size": "Carry-On",
+        "color": "Black",
+        "sku": "LB133852",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official Black variant media list plus visual review",
+        "visualChecked": true,
+        "imageSha256": "b33d6f90e5988cab518634d690ebecd399dc0cdce7950460c477a5d0723d2b1a",
+        "identifierSource": "https://www.quince.com/unisex/hybrid-carry-on-suitcase?color=black",
+        "identifierChecked": "2026-12-24",
+        "variantId": 118513,
+        "mediaId": "b8048093-8ebf-4bfa-8664-383470bab088"
+      },
+      "localPath": "offer-photo-assets/quince-hybrid-carry-black-interior.jpg"
+    },
+    {
+      "id": "quince-hybrid-large-black-interior",
+      "brandId": "quince",
+      "offerId": "offer-e3dd438a",
+      "view": "Interior",
+      "caption": "Hybrid Large Check-In Suitcase · Black · open interior",
+      "source": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
+      "imageUrl": "https://images.quince.com/3uOkXq0QnJbKMWri2ycbaL/d0e857dc702c152ef333e9fc55e5fe35/U-OTH-121-BLA-0121_EDITED.jpg?w=800&q=85",
+      "checked": "2026-12-24",
+      "scope": "Exact named Black variant gallery, matched by product ID, SKU and variant media list and visually checked 24 December 2026. Production revision unknown; photograph is not independent product testing.",
+      "verificationStatus": "model-size-color-matched",
+      "identity": {
+        "model": "Hybrid Large Check-In Suitcase",
+        "size": "Large Check-In",
+        "color": "Black",
+        "sku": "LB135160",
+        "revision": null
+      },
+      "evidence": {
+        "type": "Official Black variant media list plus visual review",
+        "visualChecked": true,
+        "imageSha256": "97e70ec171727631e3ee71992bc1c50a5b2b7c50e62f6abee450e8ed3afb1c8a",
+        "identifierSource": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
+        "identifierChecked": "2026-12-24",
+        "variantId": 119821,
+        "mediaId": "52276f82-34b3-47c5-a9a0-6b6676f85e24"
+      },
+      "localPath": "offer-photo-assets/quince-hybrid-large-black-interior.jpg"
     }
   ],
   "byBrand": {
@@ -22294,7 +22388,9 @@
       "quince-hybrid-carry-black-reference-0",
       "quince-hybrid-carry-black-reference-1",
       "quince-hybrid-large-black-reference-0",
-      "quince-hybrid-large-black-reference-1"
+      "quince-hybrid-large-black-reference-1",
+      "quince-hybrid-carry-black-interior",
+      "quince-hybrid-large-black-interior"
     ],
     "rawrow": [
       "p119",
@@ -27208,7 +27304,65 @@
         "DIY tools, compatible spare parts and regional/service-only repair limits unverified."
       ],
       "note": "Listed as available in official variant payload. Displayed USD variant amount; checkout discount, tax and shipping not verified. The 15 December promotion names the 20-inch size only; no discounted transaction price inferred. Product launch and first listing dates unknown. Interior image is reused across three sizes and is a collection alternative."
+    },
+    {
+      "offerId": "offer-cf60e41b",
+      "offerIdentity": {
+        "brand": "Quince",
+        "product": "Hybrid Carry-On Suitcase · Black",
+        "currency": "USD",
+        "retailer": "Quince",
+        "source": "https://www.quince.com/unisex/hybrid-carry-on-suitcase?color=black"
+      },
+      "checked": "2026-12-24",
+      "productPage": "https://www.quince.com/unisex/hybrid-carry-on-suitcase?color=black",
+      "identity": {
+        "model": "Hybrid Carry-On Suitcase",
+        "size": "Carry-On",
+        "color": "Black",
+        "sku": "LB133852",
+        "revision": null
+      },
+      "photoIds": [
+        "quince-hybrid-carry-black-reference-0",
+        "quince-hybrid-carry-black-interior"
+      ],
+      "gaps": [
+        "Production revision, launch date and first retailer listing unknown.",
+        "Interior depth and explicit wheel/handle dimension inclusion unknown.",
+        "Factory identity, DIY tools and compatible spare parts unverified."
+      ],
+      "note": "Exact named Black variant gallery, matched by product ID, SKU and variant media list and visually checked 24 December 2026. Production revision unknown; photograph is not independent product testing. Historical price observations retained; current page prices unchanged."
+    },
+    {
+      "offerId": "offer-e3dd438a",
+      "offerIdentity": {
+        "brand": "Quince",
+        "product": "Hybrid Large Check-In Suitcase · Black",
+        "currency": "USD",
+        "retailer": "Quince",
+        "source": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black"
+      },
+      "checked": "2026-12-24",
+      "productPage": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
+      "identity": {
+        "model": "Hybrid Large Check-In Suitcase",
+        "size": "Large Check-In",
+        "color": "Black",
+        "sku": "LB135160",
+        "revision": null
+      },
+      "photoIds": [
+        "quince-hybrid-large-black-reference-0",
+        "quince-hybrid-large-black-interior"
+      ],
+      "gaps": [
+        "Production revision, launch date and first retailer listing unknown.",
+        "Interior depth and explicit wheel/handle dimension inclusion unknown.",
+        "Factory identity, DIY tools and compatible spare parts unverified."
+      ],
+      "note": "Exact named Black variant gallery, matched by product ID, SKU and variant media list and visually checked 24 December 2026. Production revision unknown; photograph is not independent product testing. Historical price observations retained; current page prices unchanged."
     }
   ],
-  "offerPhotoChecked": "2026-12-17"
+  "offerPhotoChecked": "2026-12-24"
 }

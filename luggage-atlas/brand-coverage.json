@@ -4,7 +4,7 @@
   "addedBrands": 150,
   "totalBrands": 249,
   "totalPricedOffers": 3377,
-  "totalPhotoReferences": 1600,
+  "totalPhotoReferences": 1602,
   "newBrandIds": [
     "dta-nova",
     "briefing",
@@ -1783,12 +1783,13 @@
       "source": "https://www.quince.com/unisex/carry-on-plus-polycarbonate-suitcase?color=navy",
       "checked": "2026-11-28",
       "pricedOffers": 4,
-      "photoReferences": 6,
-      "interiorReferences": 1,
+      "photoReferences": 8,
+      "interiorReferences": 3,
       "factoryVerified": false,
       "launchDateVerified": false,
       "assortmentComplete": false,
-      "status": "Existing sourced profile; assortment partial"
+      "status": "Four retained priced offers; Black Hybrid Carry-On and Large Check-In exterior/interior pairs verified. Other model references remain partial.",
+      "photoChecked": "2026-12-24"
     },
     {
       "brandId": "rawrow",
@@ -4105,5 +4106,6 @@
     "November 26: all 50 tracked retail channels attempted plus Home Depot; 30 channels gained priced listings. Listing-card photographs are not exact-offer audits. Category ranges, unpriced cards, blocked pages and unresolved brands were excluded; see retailer-coverage.json.",
     "November 27: ten exact-product observations added; worldwide coverage remains partial. Sand Stone full-open gallery image was excluded for a visible color mismatch. BAGSMART material statements conflict. Sam’s Club set dimensions are not assigned to individual components without evidence."
   ],
-  "countRefreshed": "2026-12-17"
+  "countRefreshed": "2026-12-24",
+  "photoCoverageChecked": "2026-12-24"
 }

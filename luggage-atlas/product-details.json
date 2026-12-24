@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "scope": "Evidence for individually reviewed offers. Older model records are available in model-features.json.",
   "records": [
     {
@@ -2385,20 +2385,22 @@
       "currency": "USD",
       "photoIds": [
         "quince-hybrid-carry-black-reference-0",
+        "quince-hybrid-carry-black-interior",
         "quince-hybrid-carry-black-reference-1"
       ],
       "uncertainty": [
         "Launch and retailer listing dates unknown.",
-        "Gallery images retained as source references, not visually verified exterior/interior matches.",
         "Factory, repair tools and compatible spare parts unknown.",
-        "Manufacturer-labelled exterior dimensions; wheel/handle inclusion not separately stated. Airline acceptance not inferred. Interior depth omitted. Size & Fit includes an unrelated aluminum-model compatibility link; not adopted."
+        "Manufacturer-labelled exterior dimensions; wheel/handle inclusion not separately stated. Airline acceptance not inferred. Interior depth omitted. Size & Fit includes an unrelated aluminum-model compatibility link; not adopted.",
+        "Matched Black exterior/interior gallery reviewed; production revision unknown. Earlier lifestyle reference remains unaudited."
       ],
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "specChecked": "2026-12-23",
       "capacity": "35 L",
       "weight": "9.2 lb",
       "interiorDimensions": "19.5 × 13.2 in (H × W); depth not supplied",
-      "specSource": "https://www.quince.com/unisex/hybrid-carry-on-suitcase?color=black"
+      "specSource": "https://www.quince.com/unisex/hybrid-carry-on-suitcase?color=black",
+      "photoChecked": "2026-12-24"
     },
     {
       "offerId": "offer-e3dd438a",
@@ -2418,13 +2420,14 @@
       "currency": "USD",
       "photoIds": [
         "quince-hybrid-large-black-reference-0",
+        "quince-hybrid-large-black-interior",
         "quince-hybrid-large-black-reference-1"
       ],
       "uncertainty": [
         "Launch and retailer listing dates unknown.",
-        "Gallery images retained as source references, not visually verified exterior/interior matches.",
         "Factory, repair tools and compatible spare parts unknown.",
-        "Manufacturer-labelled exterior dimensions; wheel/handle inclusion not separately stated. Airline acceptance not inferred. Interior depth omitted. Size & Fit includes an unrelated aluminum-model compatibility link; not adopted."
+        "Manufacturer-labelled exterior dimensions; wheel/handle inclusion not separately stated. Airline acceptance not inferred. Interior depth omitted. Size & Fit includes an unrelated aluminum-model compatibility link; not adopted.",
+        "Matched Black exterior/interior gallery reviewed; production revision unknown. Earlier lifestyle reference remains unaudited."
       ],
       "priceHistory": [
         {
@@ -2435,12 +2438,13 @@
         }
       ],
       "priceDate": "2026-11-29",
-      "checked": "2026-12-23",
+      "checked": "2026-12-24",
       "specChecked": "2026-12-23",
       "capacity": "85.5 L",
       "weight": "13 lb",
       "interiorDimensions": "25 × 18.9 in (H × W); depth not supplied",
-      "specSource": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black"
+      "specSource": "https://www.quince.com/unisex/hybrid-large-check-in-suitcase?color=black",
+      "photoChecked": "2026-12-24"
     },
     {
       "offerId": "offer-39ffa65f",

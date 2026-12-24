@@ -1,11 +1,11 @@
 {
-  "edition": "2026-12-23",
+  "edition": "2026-12-24",
   "periodStart": "2026-11-13",
-  "periodEnd": "2026-12-23",
+  "periodEnd": "2026-12-24",
   "baseline": false,
   "schedule": "Daily checks at 10:00 a.m. Shenzhen time; full review Mondays",
-  "nextScheduled": "2026-12-24",
-  "coverage": "Resolved exterior dimensions, capacity and weight for two saved Quince Hybrid offers. No new priced offers or verified launches. Monday coverage review retained; worldwide retailer and exact-photo coverage remain incomplete.",
+  "nextScheduled": "2026-12-25",
+  "coverage": "Two Quince Black Hybrid exterior/interior pairs verified; PETANCO general-sale announcement recorded with store availability unresolved. No new exact offers. Monday assortment review retained; worldwide coverage remains partial.",
   "items": [
     {
       "id": "thule-enroute-widebody-japan-2026-12-04",
@@ -345,19 +345,19 @@
     "note": "DTA / DTA Nova added; existing price and news brand references reconciled."
   },
   "latestBulletin": {
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "newsDate": "2026-12-23",
-    "title": "Quince Hybrid exterior dimensions recovered for both saved Black models",
-    "text": "Quince’s official embedded Size & Fit data supplies previously missing specifications. Hybrid Carry-On: 22.76 × 14.37 × 9.61 inches exterior (H × W × D), 35 L and 9.2 lb. Hybrid Large Check-In: 28.94 × 20.20 × 12.44 inches exterior, 85.5 L and 13 lb. Wheel/handle inclusion is not separately stated; interior depth is omitted. Unrelated carry-on/aluminum-model compatibility boilerplate is not used to infer airline acceptance. These are specification observations, not new launches or changed selling prices. Exact-color interior photos, launch dates and factory identities remain unverified.",
-    "source": "https://www.quince.com/unisex/hybrid-carry-on-suitcase?color=black",
+    "title": "PETANCO announces general sale; Quince photo gaps resolved",
+    "text": "PETANCO announces a 24 December general-sale date, but its store still shows Coming soon. See Latest news for evidence and availability limits. Two saved Quince Black Hybrid models now have matched exterior/interior photos. No new exact retail offers added.",
+    "source": "https://prtimes.jp/main/html/rd/p/000000109.000053318.html",
     "records": 2
   },
   "dailyReview": {
-    "checked": "2026-12-23",
-    "newVerifiedNews": 1,
+    "checked": "2026-12-24",
+    "newVerifiedNews": 2,
     "newExactOffers": 0,
-    "scope": "One specification evidence update covering two existing offers; no newly verified launch",
-    "log": "source-review-2026-12-23.csv",
-    "notes": "Canonical offer IDs and historical prices preserved. Photos remain unreviewed references. BINHAO remains unpriced. TRAVELIST news unchanged. Monday coverage audit retained."
+    "scope": "One dated release announcement and one photo evidence update; no verified live PETANCO listing",
+    "log": "source-review-2026-12-24.csv",
+    "notes": "Retained all 3,377 exact offers and price history. BINHAO returned HTTP 503; last working record retained. Next comprehensive Monday review 28 December."
   }
 }
