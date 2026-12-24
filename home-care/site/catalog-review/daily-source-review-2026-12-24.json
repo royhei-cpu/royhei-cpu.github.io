@@ -1,0 +1,5178 @@
+{
+  "checkedAt": "2026-12-24",
+  "canonicalCount": 10471,
+  "scope": "Daily sample. Category matrix reflects directory records, including cross-listings. It is not a count of retailer inventory.",
+  "coverageComplete": false,
+  "sources": [
+    {
+      "retailer": "Ace Hardware",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Products & Disinfectant Supplies - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants?pageSize=180",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Products & Disinfectant Supplies - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/departments/home-and-decor/kitchen-utensils-and-gadgets/tableware/6161186",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Solo Paper Mixed Garden Party Stripes and Flowers Design Plate 10 in. D 22 pk Mfr# RD10P - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/airworks-mango-madness-scent-air-freshener-7-oz-aerosol-12-pk/p/1561240",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "AirWorks Mango Madness Scent Air Freshener 7 oz Aerosol 12 pk Mfr# 07917 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/edfred-no-scent-basin-tub-and-tile-cleaner-1-gal-liquid/p/13975",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "EdFred No Scent Basin Tub and Tile Cleaner 1 gal Liquid Mfr# 63841 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/bissell-big-green-bagless-carpet-cleaner-12-amps-standard-green/p/1001008",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Bissell Big Green Bagless Carpet Cleaner 12 amps Standard Green Mfr# 86T3 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/blow-off-lens-cleaning-cloth-50-ct/p/1046400",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Blow Off Lens Cleaning Cloth 50 ct Mfr# IAWIPE60-9016 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/miele-autodos-powerdisk-no-scent-powder-dishwasher-detergent-1-pk/p/1046260",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Miele AutoDos PowerDisk No Scent Powder Dishwasher Detergent 1 pk Mfr# 12787440 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/lundmark-wax-remover-32-oz-liquid/p/1483114",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Lundmark Wax Remover 32 oz Liquid Mfr# 3209F32-6 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/lock--lock-easy-essentials-clear-food-storage-container-set-6-pk/p/6037309",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Lock & Lock Easy Essentials Clear Food Storage Container Set 6 pk Mfr# LLS131A12 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/miele-no-scent-washing-machine-cleaner-3-lb-liquid/p/1043629",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Miele No Scent Washing Machine Cleaner 3 lb Liquid Mfr# 11171450 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants/tile-cleaners-near-me",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Tile Cleaners Near Me - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/highmark-paper-towels-and-toilet-paper-2-ply-12-pk/p/1027015",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Highmark Paper Towels and Toilet Paper 2 ply 12 pk Mfr# 411809 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/departments/lawn-and-garden/insect-and-animal-control/insect-bait/7105786",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "TERRO Ant Bait 2.2 oz Mfr# T300 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/al-new-woodsy-scent-outdoor-furniture-cleaner-32-oz-liquid/p/1026902",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "AL-NEW Woodsy Scent Outdoor Furniture Cleaner 32 oz Liquid Mfr# 1014 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/blowze-tissues-sesame-street---oscar-124-ct-facial-tissue/p/6085852",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Blowze Tissues Sesame Street - Oscar 124 ct Facial Tissue Mfr# 850059578025 - Ace Hardware"
+        },
+        {
+          "url": "https://www.acehardware.com/jacent-13-gal-no-scent-trash-bags-flat-top-2-pk/p/6001719",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Jacent 1.3 gal No Scent Trash Bags Flat Top 2 pk Mfr# 19861 - Ace Hardware"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 259,
+          "visible": 50,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 189,
+          "visible": 42,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Cleaning Appliances": {
+          "canonical": 21,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Cleaning Tools": {
+          "canonical": 1963,
+          "visible": 405,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 101,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Disposable Tabletop": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 208,
+          "visible": 51,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 313,
+          "visible": 45,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 5,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 69,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 233,
+          "visible": 70,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Surface Cleaners": {
+          "canonical": 470,
+          "visible": 138,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 70,
+          "visible": 11,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Trash Bags": {
+          "canonical": 95,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Albertsons",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.albertsons.com/shop/mf/aisles/paper-cleaning-home?loc=33",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop for Paper, Cleaning & Home at your local albertsons Online or In-Store"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/signature-select-dish-soap-liquid-lemon-18-fl-oz/970591109",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature SELECT Dish Soap Liquid Lemon - 18 Fl. Oz. - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/product-details.960491455.html",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Glade Apple Cinnamon Fragrance Infused With Essential Oils 3 Wick Candle Air Freshener - 6.8 Oz - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/signature-select-cleaner-toilet-bowl-with-bleach-24-oz/960056277",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature SELECT Cleaner Toilet Bowl With Bleach - 24 Oz - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/clean-works-bowl-brush-ea/970322707",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Clean Works Bowl Brush - EA - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/product-details.130030382.html",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature SELECT Everyday Coated 9 Inch White Paper Plates - 100 Count - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/carbona-carpet-cleaner-oxy-powered-2-in-1-value-size-27-5-fl-oz/173200045",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Carbona Carpet Cleaner Oxy-Powered 2 in 1 Value Size - 27.5 Fl. Oz. - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/reynolds-wrap-aluminum-foil-200-sq-ft-each/130050222",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Reynolds Wrap Aluminum Foil 200 Sq. Ft. - Each - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/arm-and-hammer-clean-burst-105-loads-liquid-laundry-detergent-105-fl-oz/970505962",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "ARM & HAMMER Clean Burst 105 Loads Liquid Laundry Detergent - 105 Fl. Oz. - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/open-nature-cleaning-vinegar-64-fl-oz/960477485",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Open Nature Cleaning Vinegar - 64 Fl. Oz. - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/signature-select-brightly-variable-size-paper-towels-2-double-rolls/970586608",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature Select Brightly Variable Size Paper Towels - 2 Double Rolls - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/terro-spider-and-insect-trap-4-ct/970839173",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Terro Spider & Insect Trap - 4 CT - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/signature-select-glass-cleaner-with-ammonia-32-fl-oz/173100212",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature SELECT Glass Cleaner With Ammonia - 32 Fl. Oz. - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/signature-select-multi-purpose-lavender-cleaner-56-fl-oz/971312758",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature Select Multi Purpose Lavender Cleaner - 56 Fl. Oz. - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/pd/signature-select-softly-facial-tissue-box-4-pack-160-ct-4-160-ct/970490315",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature SELECT Softly Facial Tissue Box 4 Pack 160 Ct - 4-160 CT - albertsons"
+        },
+        {
+          "url": "https://www.albertsons.com/shop/product-details.960041853.html",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Value Corner Kitchen Bags Drawstring Tall 13 Gallon - 125 Count - albertsons"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 16,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 2,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 31,
+          "visible": 19,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 9,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Disposable Tabletop": {
+          "canonical": 4,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 5,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Naturals": {
+          "canonical": 3,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Paper Towels": {
+          "canonical": 2,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Surface Cleaners": {
+          "canonical": 8,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 3,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Trash Bags": {
+          "canonical": 5,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Amazon US",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.aboutamazon.com/stores-amazon-shopping-news",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Amazon shopping news: Prime, deals, stores, and more"
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0H69KGR4Y",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B086YYM4SZ",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B08RFCCBR1",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B07HRCDDL1",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09KTKYP9F",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B098D79MQB",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09TKM5J5B",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0GD7PYSS9",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0GQ332PR2",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0G4ZYK464",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0FSK54BJ8",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0H7WQWN4R",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0HH3V2YR4",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0FM312LHN",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B091D4D831",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B09R2B2YDW",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0HCNDZ16X",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0G1N4B5J9",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0DLXYZM42",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0DWRS3SKQ",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.amazon.com/dp/B0FBD3F3RL",
+          "status": 503,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 83,
+          "visible": 31,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 24,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 76,
+          "visible": 33,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 89,
+          "visible": 13,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Disposable Tabletop": {
+          "canonical": 34,
+          "visible": 15,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 25,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 64,
+          "visible": 23,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 80,
+          "visible": 11,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Naturals": {
+          "canonical": 6,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Paper Towels": {
+          "canonical": 42,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Pest Control": {
+          "canonical": 37,
+          "visible": 11,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Specialty Cleaners": {
+          "canonical": 21,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Surface Cleaners": {
+          "canonical": 55,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 65,
+          "visible": 12,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Trash Bags": {
+          "canonical": 36,
+          "visible": 9,
+          "added": 0,
+          "gap": "Partial"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "BJ’s Wholesale",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.bjs.com/category/household-essentials/cleaning-and-household-goods",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-household-disinfecting-wipes-340-ct/3000000000002556759/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-heavy-duty-cellulose-scrub-sponges-27-ct/3000000000004082287/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/febreze-air-freshener-spray-holiday-mix-4-ct81-oz/3000000000006389753/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/clorox-toilet-bowl-cleaner-with-bleach---rain-clean-scent-6-pk24-oz/3000000000000431124/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/name/3000000000005981756/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/chinet-classic-10375-dinner-plates-165-ct/3000000000000187659",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/mr-clean-all-purpose-mopping--antibacterial-cleaner---lemon-scent-101-oz/3000000000005371761/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-food-storage-variety-pack-340-ct/3000000000004643787/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/clorox-performance-bleach-121-fl-oz/3000000000002054759/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-choose-a-size-ultra-paper-towels-12-ct140-sheets/3000000000004479773/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/raid-ant-and-roach-killer-spray--3-pk--17-5-oz-/3000000000000157815",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/sprayway-foaming-action-glass-cleaner-4-pk19-oz/3000000000001690749/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-ultra-soft-bath-tissue-32-pk224-sheets-per-roll/3000000000005127289/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.bjs.com/product/berkley-jensen-trash-basket-liners-200-ct4-6-gal/3000000000005168757/",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 4,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 7,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Dishwashing": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Disposable Tabletop": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 2,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 3,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 1,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Pest Control": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Surface Cleaners": {
+          "canonical": 6,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 3,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Trash Bags": {
+          "canonical": 2,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "CVS",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/ty-d-bol-toilet-bowl-cleaner-tablets-lavender-3-ct-prodid-823262",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Ty‑D‑Bol Toilet Bowl Cleaner Tablets, Lavender, 3 ct - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/joyward-be-my-witch-4-wick-candle-midnight-marshmallow-14-oz-prodid-644842",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.cvs.com/shop/wiese-hanging-toilet-deodorizer-assorted-scents-prodid-694667",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Wiese Hanging Toilet Deodorizer, Assorted Scents - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/total-home-bamboo-dish-brush-prodid-820753",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Total Home Bamboo Dish Brush - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/total-home-ultra-liquid-dish-soap-clean-14-7-fl-oz-prodid-258358",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Total Home Ultra Liquid Dish Soap, Clean, 14.7 fl oz - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/total-home-decorated-paper-plates-8-75-in-48-ct-prodid-576397",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Total Home Decorated Paper Plates, 8.75 in, 48 ct - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies/floor-carpet-cleaners",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Carpet Cleaners & Floor Cleaners at CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/total-home-gallon-freezer-bags-18-ct-prodid-966523",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Total Home Gallon Freezer Bags, 18 ct - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/downy-rinse-out-odor-fabric-rinse-cool-cotton-36-7-fl-oz-prodid-309865",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Downy Rinse Out Odor Fabric Rinse, Cool Cotton, 36.7 fl oz - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/brand-shop/s/seventh-generation",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy Seventh Generation Products Online"
+        },
+        {
+          "url": "https://www.cvs.com/shop/total-home-size-select-paper-towels-6-big-rolls-prodid-433302",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Total Home Size Select Paper Towels, 6 Big Rolls - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/grant-s-liquid-ant-bait-prodid-424854",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Grant's Liquid Ant Bait - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/helping-hand-zip-it-drain-unclog-tool-prodid-849946",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Helping Hand Zip-It Drain Unclog Tool - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/fresquito-multi-use-cleaner-lemon-32-fl-oz-prodid-307020",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Fresquito Multi-Use Cleaner, Lemon, 32 fl oz - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/total-home-pocket-pack-facial-tissue-8-ct-80-total-tissues-prodid-265212",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Total Home Pocket Pack Facial Tissue, 8 ct (80 total tissues) - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/total-home-small-trash-liners-4-gal-30-ct-prodid-2310065",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Total Home Small Trash Liners, 4 Gal, 30 ct - CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=2",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=3",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=11",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=22",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=27",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies & Household Cleaning Products at CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=60",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies Page 60 at CVS Pharmacy"
+        },
+        {
+          "url": "https://www.cvs.com/shop/household/cleaning-supplies?page=64",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies Page 64 at CVS Pharmacy"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 56,
+          "visible": 14,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 22,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 41,
+          "visible": 12,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 31,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Disposable Tabletop": {
+          "canonical": 19,
+          "visible": 18,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 7,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 31,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 15,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Naturals": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 28,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Pest Control": {
+          "canonical": 19,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Specialty Cleaners": {
+          "canonical": 21,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Surface Cleaners": {
+          "canonical": 42,
+          "visible": 11,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 10,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Trash Bags": {
+          "canonical": 6,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Costco",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.costco.com/opt/home-cleaning-essentials",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Home Cleaning Essentials | Costco"
+        },
+        {
+          "url": "https://www.costco.com/opt/spring-cleaning-supplies",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Spring Cleaning Supplies | Costco"
+        },
+        {
+          "url": "https://www.costco.com/.product.100460596.html",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Nouvelle Legende Ribbed Microfiber Bar Towel, White with Green Stripe, 14 in x 18 in, 12-count | Costco"
+        },
+        {
+          "url": "https://www.costco.com/.product.4000117924.html",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Dr. Jacobs Naturals Pure Castile Soap, Variety Pack, 32 oz, 3-count | Costco"
+        },
+        {
+          "url": "https://www.costco.com/p/-/dreame-sh10-plus-steam-mop-13-in-1-steam-cleaner-with-multi-surface-tools/4201058122",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Dreame SH10 Plus Steam Mop 13-in-1 Steam Cleaner with Multi-Surface Tools | Costco"
+        },
+        {
+          "url": "https://www.costco.com/p/-/kirkland-signature-ultra-shine-liquid-dish-soap-fresh-90-fl-oz/4000247808",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Kirkland Signature Ultra Shine Liquid Dish Soap, Fresh, 90 fl. oz. | Costco"
+        },
+        {
+          "url": "https://www.costco.com/p/-/100352100",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Dixie Ultra 10-1/16\" Paper Plate, 186-count | Costco"
+        },
+        {
+          "url": "https://www.costco.com/paper-products-food-storage.html",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Paper & Plastic Products"
+        },
+        {
+          "url": "https://www.costco.com/.product.4201011110.html",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "FurMe Washing Machine Cleaner Max Tablets, 2-pack, 48 Count | Costco"
+        },
+        {
+          "url": "https://www.costco.com/p/-/bugmd-essential-pest-control-fast-acting-family-kit/4000375185",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Bugmd Essential Pest Control Fast Acting Family Kit | Costco"
+        },
+        {
+          "url": "https://www.costcobusinessdelivery.com/p/-/CAF-EXIMO-Waterless-Concrete-Cleaner,-3-lbs/4201097378",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "CAF EXIMO Waterless Concrete Cleaner, 3 lbs | Costco"
+        },
+        {
+          "url": "https://www.costco.com/p/-/odor-bully-odor-neutralizer-surface-cleaner-fresh-spray-concentrate-refill-bundle/4201015283",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Odor Bully Odor Neutralizer + Surface Cleaner, Fresh, Spray + Concentrate Refill Bundle | Costco"
+        },
+        {
+          "url": "https://www.costco.com/p/-/kirkland-signature-ultra-soft-bath-tissue-2-ply-231-sheets-36-rolls/4000206004",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Kirkland Signature Ultra Soft Bath Tissue, 2-Ply, 231 Sheets, 36 Rolls | Costco"
+        },
+        {
+          "url": "https://www.costco.com/p/-/kirkland-signature-18-gallon-compactor-kitchen-trash-bag-70-count/4000101585",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Kirkland Signature 18-Gallon Compactor & Kitchen Trash Bag, 70-count | Costco"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 6,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 4,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Appliances": {
+          "canonical": 16,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Cleaning Tools": {
+          "canonical": 33,
+          "visible": 13,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 9,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Disposable Tabletop": {
+          "canonical": 4,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 8,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 4,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 18,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Naturals": {
+          "canonical": 4,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Paper Towels": {
+          "canonical": 11,
+          "visible": 6,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Pest Control": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 2,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Surface Cleaners": {
+          "canonical": 18,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Trash Bags": {
+          "canonical": 3,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Dollar General",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.dollargeneral.com/c/household-essentials/cleaning-supplies",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop Cleaning Supplies at Dollar General"
+        },
+        {
+          "url": "https://www.dollargeneral.com/c/household-essentials",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop Household Essentials at Dollar General"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/True%20Living%20Solid%20Air%20Freshener,%20Apple%20Cinnamon,%207%20oz/430002197888",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy True Living Solid Air Freshener, Apple Cinnamon, 7 oz from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/Bissell-Featherweight-Lightweight-Vacuum/11120235944",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy Bissell Featherweight Lightweight Vacuum from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/heavy-duty-toilet-bowl-brush/812751006121",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy Heavy Duty Toilet Bowl Brush from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/ecos-dish-soap-pear-25-oz/749174097200",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy Ecos Dish Soap, Pear, 25 oz from Dollar General - available"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/Smart-&-Simple-Plastic-Party-Cups,-Red,-14-ct/651551022814",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy Smart & Simple Plastic Party Cups, Red, 14 ct from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/Quick-Shine-Multi-Surface-Floor-Finish,-16-fl-oz/78786777751",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy Quick Shine Multi-Surface Floor Finish, 16 fl oz from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/Wohler-Aluminum-Foil,-20-sq-ft/430002059674",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy Wohler Aluminum Foil, 20 sq ft from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/LA%27s-Totally-Awesome-Rain-Fresh-Laundry-Detergent-with-Stain-Lifter,-42-fl-oz/722429420053",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy LA's Totally Awesome Rain Fresh Laundry Detergent with Stain Lifter, 42 fl oz from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/ecos-all-purpose-cleaner-orange-plus-22-oz/749174097064",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy Ecos All-Purpose Cleaner, Orange Plus, 22 oz from Dollar General - available"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/dg-home-premium-paper-towels-giant-rolls-2-ct/26505101905",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy DG Home Premium Paper Towels Giant Rolls, 2 ct from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/hot-shot-bedbug-flea-fogger-3ct-2oz-ea/71121965479",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy Hot Shot® Bedbug & Flea Fogger, 3ct, 2oz ea from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/true-living-heavy-duty-oven-cleaner-lemon-scent-13-oz/849607068156",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy True Living Heavy Duty Oven Cleaner, Lemon Scent, 13 oz from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/true-living-all-purpose-cleaning-vinegar-64-fl-oz/850023763846",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy True Living All-Purpose Cleaning Vinegar, 64 fl oz from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/True-Living-Facial-Tissues,-70-ct/13100302509",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy True Living Facial Tissues, 70 ct from Dollar General - Instore"
+        },
+        {
+          "url": "https://www.dollargeneral.com/p/smart-simple-tall-kitchen-drawstring-trash-bags-17-ct/430000343102",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Buy Smart & Simple Tall Kitchen Drawstring Trash Bags, 17 ct from Dollar General - Instore"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 46,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 9,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Appliances": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Cleaning Tools": {
+          "canonical": 28,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Dishwashing": {
+          "canonical": 38,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Disposable Tabletop": {
+          "canonical": 29,
+          "visible": 11,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 8,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 24,
+          "visible": 8,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 31,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 20,
+          "visible": 8,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Pest Control": {
+          "canonical": 17,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Specialty Cleaners": {
+          "canonical": 3,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Surface Cleaners": {
+          "canonical": 47,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 4,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Trash Bags": {
+          "canonical": 24,
+          "visible": 6,
+          "added": 0,
+          "gap": "Partial"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Dollar Tree",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.dollartree.com/",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/17950911-la-s-totally-awesome-all-purpose-concentrated-cleaner-32-fl-oz",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "LA's Totally Awesome All Purpose Concentrated Cleaner Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/127126-air-wick-air-freshener-crisp-breeze-2-ea",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Air Wick Air Freshener, Crisp Breeze Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/21360083-la-s-totally-awesome-bathroom-cleaner-32-fl-oz",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "LA's Totally Awesome Fresh Scent Bathroom Cleaner Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://www.dollartree.com/scrub-buddies-2in-1-quick-eraser-sponges-2ct-packs/197184",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/51320919-brillo-dish-spray-10oz",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Brillo Dish Spray Fresh Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/17282513-dixie-ultra-paper-plates-8-5-inch-lunch-dinner-plate-designs-may-vary-30-0-ct",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "DIXIE Paper Plates, 8.5 Inch Lunch/Dinner Plate (Designs May Vary) Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/16950747-awesome-products-inc-floor-cleaner-lavender-48-oz",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "LA's Totally Awesome Lavender Floor Cleaner Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/2596972-glad-zipper-food-storage-plastic-bags-22-ct",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Glad Zipper Food Storage Plastic Bags, Snack Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/20271811-ajax-sbg-advanced-concentrated-stain-remover-linen-limon-134-fl-oz",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Ajax Laundry Detergent, Linen & Lemon Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/71320186-all-purpose-clnr-lemngrass-16z",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Rejoice All Purpose Cleaner Lemongrass & Citrus Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/47632835-bounty-essential-select-a-size-paper-towels-4-count-4-ct",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Bounty Essentials Paper Towels Select-A-Size, 4 Count Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/2585009-pic-roach-prison-2-ct",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Pic Roach Prison Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/24521181-la-s-totally-awesome-glass-multi-surface-cleaner-with-vinegar-in-bottle-40-fl-oz",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "LA’s Totally Awesome Glass & Surface Cleaner Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/30327107-multi-purpose-cleaning-paste-7-oz",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "LA's Totally Awesome Multi-Purpose Cleaning Paste Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/21933699-scott-comfortplus-regular-roll-toilet-paper-bath-tissue-4-ct",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Scott ComfortPlus Toilet Paper, 1-Ply Same-Day Delivery | Dollar Tree"
+        },
+        {
+          "url": "https://sameday.dollartree.com/store/dollar-tree/products/25336697-essentials-13-gallon-drawstring-trash-bags-10-ct",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Essentials 13-Gallon Drawstring Trash Bags Same-Day Delivery | Dollar Tree"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 1,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 1,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Dishwashing": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Disposable Tabletop": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Paper Towels": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Surface Cleaners": {
+          "canonical": 6,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Trash Bags": {
+          "canonical": 2,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "H-E-B",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.heb.com/category/shop/everyday-essentials/2863/490018",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/field-future-by-h-e-b-dishwashing-liquid-fragrance-free/5010074",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/field-future-by-h-e-b-dishwashing-liquid-refill-fragrance-free/6670502",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/febreze-trash-odor-fighter-freshener-starter-kit-fresh-clean/16292541",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/lysol-power-toilet-bowl-cleaner/78082",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/scrub-daddy-scrub-mommy-dual-sided-scrubber-sponge/2053023",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/field-future-by-h-e-b-dishwasher-detergent-pacs-fragrance-free/15891026",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/h-e-b-10-in-seasonal-winter-paper-plates/16351578",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/folex-carpet-spot-remover/206740",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/ziploc-storage-gallon-bags-mega-pack/16205514",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/h-e-b-mi-tienda-suavizante-liquid-fabric-softener-he-compatible-150-loads-country-sunrise/16627525",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/bounty-paper-towels-select-a-size-white/8928506",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/raid-double-control-large-roach-baits/141620",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/weiman-stainless-steel-cleaner-polish-spray/1389649",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/swiffer-heavy-duty-dusting-starter-kit/2196561",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/h-e-b-our-finest-ultra-strong-toilet-paper/2495052",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.heb.com/product-detail/h-e-b-texas-tough-large-multipurpose-flex-trash-bags-33-gallon/5524059",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 13,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Dishwashing": {
+          "canonical": 2,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Disposable Tabletop": {
+          "canonical": 1,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 6,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 1,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Naturals": {
+          "canonical": 3,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Paper Towels": {
+          "canonical": 4,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Surface Cleaners": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 2,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Trash Bags": {
+          "canonical": 2,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Home Depot",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Products - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning/Responsible-Chemistry/N-5yc1vZbqsiZ1z1wlfq",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Responsible Chemistry - Cleaning - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/Febreze-Fade-Defy-0-87-oz-Linen-and-Sky-Scented-Oil-Plug-In-Automatic-Air-Freshener-Refill-3-Count-003077213846/324082431",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Febreze Fade Defy 0.87 oz. Linen and Sky Scented Oil Plug-In Automatic Air Freshener Refill (3-Count) 003077213846 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/325607099",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX Solo Toilet Brush (1-Pack) HDXBASTBR - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/323273436",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 12 in. Extendable Microfiber Duster 6072-20 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/HDX-90oz-Ultra-Liquid-Dish-Soap-HDXDS90FS/338013945",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 90oz Ultra Liquid Dish Soap HDXDS90FS - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/Anqtovp-16-oz-Grey-Disposable-Paper-Double-Wall-Insulated-Corrugated-Coffee-Cups-with-Lids-To-Go-Hot-Drinks-100-Set-KC136PH033/341936005",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Anqtovp 16 oz. Grey Disposable Paper Double Wall Insulated Corrugated Coffee Cups with Lids To Go Hot Drinks 100 Set KC136PH033 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/ECOLAB-1-Gal-High-Traffic-Low-Maintenance-Non-Slip-Floor-Finish-for-Concrete-Vinyl-and-Epoxy-Flooring-2-Pack-7700426C2/335275023",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "ECOLAB 1 Gal. High Traffic Low Maintenance Non Slip Floor Finish for Concrete, Vinyl and Epoxy Flooring (2-Pack) 7700426C2 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/LAIFUCAM-Reusable-Aluminum-Foil-Food-Storage-Bags-20-Pack-Large-Freezer-Bags-with-Zipper-Seal-and-Labels-for-Kitchen-KG002SA11/344909855",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "LAIFUCAM Reusable Aluminum Foil Food Storage Bags, 20-Pack, Large Freezer Bags with Zipper Seal and Labels for Kitchen KG002SA11 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/338861455",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 68 qt. Clear Latching Vista Stack Storage Bin Tote 999-VS-68-HDX - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/HDX-Low-Splash-Liquid-Laundry-Bleach-81-fl-oz-11468949601/311964648",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX Low Splash Liquid Laundry Bleach, 81 fl. oz. 11468949601 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/202277708",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Method All Purpose 28 oz. Cleaner Spray Pink Grapefruit 00010 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/HDX-Adjust-A-Size-Strong-Absorbent-Paper-Towel-Roll-18-Rolls-Per-Bundle-F02-15-02/334791258",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX Adjust-A-Size Strong Absorbent Paper Towel Roll (18 Rolls Per Bundle) F02-15-02 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/TERRO-Indoor-Liquid-Ant-Killer-Baits-6-Count-T300/202532940",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "TERRO Indoor Liquid Ant Killer Baits (6-Count) T300 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/ECOLAB-1-Gal-Wood-Deck-and-Fence-Pressure-Wash-Concentrate-Outdoor-Cleaner-4-Pack-7700424C4/330866923",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "ECOLAB 1 Gal. Wood Deck and Fence Pressure Wash Concentrate Outdoor Cleaner (4-Pack) 7700424C4 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/308346117",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 35-Count Fresh Scent and Lemon Scent Disinfecting Wipes (3-Pack) HOMDE22 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/SKILCRAFT-2-Ply-Toilet-Tissue-Paper-550-Sheets-per-Roll-80-Rolls-per-Box-NSN3800690/313646696",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "SKILCRAFT 2-Ply Toilet Tissue Paper (550-Sheets per Roll, 80-Rolls per Box) NSN3800690 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/312759387",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX FlexPro 13 Gal. Reinforced Top Drawstring Kitchen Trash Bags (100-Count) HD13XHF100W - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=24",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Products - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=372",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Products - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/204357205",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": "404 Not Found"
+        },
+        {
+          "url": "https://www.homedepot.com/p/323273362",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 15 in. Microfiber Hardwood Wet-Dry Flat Mop Refill Pad 7019 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/reviews/HDX-1-Pair-Clear-Plastic-Shoe-Boxes-PC130704-001/204793071/1",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Reviews for HDX 1-Pair Clear Plastic Shoe Boxes | Pg 1 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/303050525?MERCH=REC-_-pipinstock-_-202504404-_-303050525-_-N",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX Heavy-Duty Scrub Sponge (9-Sponges) 807 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/335189277",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX Heavy Duty Scrub Sponges (18-Pack) 05711 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/321197107",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX Heavy-Duty Scrub Sponge (3-Sponges) 05705 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/335189280?emt=ppq_vfpd",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX Heavy Duty Scrub Sponges (9-Pack) 05707 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/319285723?MERCH=REC-_-pip_alternatives-_-319285735-_-7-_-n%2Fa-_-n%2Fa-_-n%2Fa-_-n%2Fa-_-n%2Fa",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX Yellow and Blue 11 mil L/XL Reusable Latex Kitchen and Bath Gloves (2-Pair) 24127-012 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/319285692?MERCH=REC-_-pip_alternatives-_-318999137-_-6-_-n%2Fa-_-n%2Fa-_-n%2Fa-_-n%2Fa-_-n%2Fa",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX Yellow 11 mil Reusable Latex Cleaning Glove - S/M 24140-012 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/307766539?ITC=AUC-109032-23-12070",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 2 Gallon Multi-Purpose Lawn and Garden Pump Sprayer 1502HDXA - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/307766754?MERCH=REC-_-rv_gm_pip_rr-_-300649005-_-307766754-_-N",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 1 Gallon Multi-Purpose Lawn and Garden Pump Sprayer 1501HDXA - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/319274503?MERCH=REC-_-fbr-_-203378700-_-2-_-n%2Fa-_-n%2Fa-_-n%2Fa-_-n%2Fa-_-n%2Fa",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 8 Gallon White Medium Trash Bag (100-Count) HDX8G50COMBO2 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/309864804",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 8 Gal. Flap Tie Medium Kitchen Trash Bags (50-Count) HD08WC050W - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/319287368?MERCH=REC-_-fbr-_-319287368-_-0-_-n%2Fa-_-n%2Fa-_-n%2Fa-_-n%2Fa-_-n%2Fa",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 10 Gallon Clear Waste Liner Trash Bags (2000 Count) HDX960428COMBO3 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/p/203672623",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "HDX 50-Count Disposable Nitrile Gloves SZM-909228 - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=12",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Products - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=24",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Products - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=36",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Products - The Home Depot"
+        },
+        {
+          "url": "https://www.homedepot.com/b/Cleaning-Cleaning-Products/N-5yc1vZcb33?Nao=48",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Products - The Home Depot"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 12,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 9,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 43,
+          "visible": 41,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 10,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Disposable Tabletop": {
+          "canonical": 22,
+          "visible": 18,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 18,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 4,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Home Organization": {
+          "canonical": 8,
+          "visible": 8,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Laundry Care": {
+          "canonical": 6,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 13,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 18,
+          "visible": 16,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Surface Cleaners": {
+          "canonical": 22,
+          "visible": 19,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 15,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Trash Bags": {
+          "canonical": 16,
+          "visible": 15,
+          "added": 0,
+          "gap": "Partial"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Kroger",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.kroger.com/pl/cleaning-and-household/26",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/pl/cleaning-household/18011",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/febreze-air-mist-air-freshener-spray-odor-fighting-room-spray-linen-sky-scent/0003077219938",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Febreze Air Mist Air Freshener Spray Odor Fighting Room Spray Linen & Sky Scent, 8.1 oz - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/kroger-foaming-bathroom-cleaner-with-bleach/0001111015848",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Kroger® Foaming Bathroom Cleaner with Bleach, 32 fl oz - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/scotch-brite-non-scratch-extendable-tub-tile-scrubber/0002120097856",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Scotch-Brite™ Non-Scratch Extendable Tub & Tile Scrubber, 1 ct - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/simple-truth-free-and-clear-bio-based-dishwasher-detergent-pods/0001111012514",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Simple Truth® Free and Clear Bio Based Dishwasher Detergent Pods, 20 ct - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/bona-hard-surface-floor-cleaner/0073702500027",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Bona® Hard-Surface Floor Cleaner, 22 fl oz - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/handi-foil-5-storage-containers-with-folded-lids/0005209200330",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Handi-foil® 5 Storage Containers with Folded Lids, 5 CT - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/simple-truth-organic-free-clear-liquid-laundry-detergent/0001111015218",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Simple Truth Organic® Free & Clear Liquid Laundry Detergent, 100 fl oz - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/kroger-ultra-paper-towels-with-absorbing-power-double-rolls/0001111014186",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Kroger® Ultra Paper Towels With Absorbing Power Double Rolls, 6 rolls - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/raid-ant-roach-killer-indoor-insecticide-residual-killing-power-17-5-oz-pack-of-2/0004650011952",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Raid Ant and Roach Killer Insecticide Aerosol Spray, Outdoor Fresh® Scent, 17.5 oz, 2 ct, 35.0 oz - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/easy-off-fume-free-oven-cleaner-destroys-tough-burnt-on-food-and-grease-14-5-oz/0006233887977",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Easy Off Fume Free Oven Cleaner, Destroys Tough Burnt on Food and Grease, 14.5 oz, 14.5 oz - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/mrs-meyer-s-clean-day-clementine-multi-surface-cleaner/0080812412065",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Mrs. Meyer's Clean Day ® Clementine Multi Surface Cleaner, 16 fl oz - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/kroger-soft-strong-toilet-paper-double-roll/0001111010491",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Kroger® Soft & Strong Toilet Paper Double Roll, 12 rolls - Kroger"
+        },
+        {
+          "url": "https://www.kroger.com/p/kroger-4-gallon-clean-linen-scent-small-cross-tie-trash-bags/0001111010236",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Kroger® 4 Gallon Clean Linen Scent Small Cross-Tie Trash Bags, 26 ct - Kroger"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 3,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 24,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Dishwashing": {
+          "canonical": 8,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Disposable Tabletop": {
+          "canonical": 3,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 24,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 39,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 40,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Pest Control": {
+          "canonical": 7,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Surface Cleaners": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 15,
+          "visible": 8,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Trash Bags": {
+          "canonical": 27,
+          "visible": 11,
+          "added": 0,
+          "gap": "Partial"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Lowe’s",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.lowes.com/pl/cleaning-supplies/all/4294599040-1501564859",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "all Cleaning Supplies at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/pl/floor-cleaning/floor-cleaners/simple-green/4294598979-4294955096",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Simple Green Floor Cleaners at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/best-sellers/cleaning-supplies/air-fresheners/4294386817",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Lowe's Best Sellers: Air Fresheners"
+        },
+        {
+          "url": "https://www.lowes.com/pd/Toter-96-Gallons-Black-Plastic-Wheeled-Trash-Can-with-Lid-Outdoor/5013921513",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Toter 96-Gallon Black Plastic Wheeled Indoor/Outdoor Hinged Lid Trash Can 79296-R2200 at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/pd/Dawn-Dawn-Ultra-Original-Dish-Soap-38oz/5012966125",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Dawn Ultra 38-fl oz Original Dish Soap 3077201158 at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/pd/WNA-WNA-Comet-Square-to-Round-Tumbler-10-fl-oz-Square-to-Round-16-Pack-Clear-Polystyrene-General-Purpose/1002703278",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "WNA 16-Count 10-oz Clear Plastic Disposable Cups WNARSMT10151 at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/pd/CYIKE-Reusable-Aluminum-Foil-Sealable-Storage-Bags-30-Pack-Small-Stand-Up-Resealable-Zipper-Pouches-for-Food-with-Label-and-Zip-Lock/106108350",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "CYIKE Reusable Aluminum Foil Sealable Storage Bags 30 Pack Small Stand Up Resealable Zipper Pouches for Food with Label and Zip Lock in the Stora"
+        },
+        {
+          "url": "https://www.lowes.com/pd/Tide-Tide-Pods-Original-112-Count/5013046217",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Tide 112-Pack Pods Original HE Laundry Detergent (93-oz) 3077203243 at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/pd/Clean-Shower-Fresh-Clean-Scent-Daily-Shower-Cleaner-60-oz-Liquid/105173091",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Clean Shower Fresh Clean Scent Daily Shower Cleaner 60 oz Liquid in the Shower & Bathtub Cleaners department at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/pd/MOXIE-Moxie-Ultra-2-5-Roll-SS-White-Paper-Towels-2-Count-Paper-Towels/5015563345",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "MOXIE Ultra Double Plus 2-Count Paper Towels | Lowe's"
+        },
+        {
+          "url": "https://www.lowes.com/pd/Stay-Away-2-Count-Ant-and-Roach-Natural-Deet-Free-Indoor-Outdoor-Pouch/5016185631",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Stay Away 2 Count Ant and Roach Natural Deet Free Indoor/Outdoor Pouch in the Insect Repellents department at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/pd/Easy-Off-24-Ounce-s-Foam-Oven-Cleaner/5016565187",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Easy Off Professional Heavy Duty 24 Ounce(s) Oven Cleaner Liquid in the Appliance Cleaners department at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/pd/Simple-Green-32-fl-oz-Sassafras-All-Purpose-Cleaner/50091978",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Simple Green 32-fl oz Sassafras Liquid All-Purpose Cleaner 2720000613033 at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/pd/Angel-Soft-16-Pack-2-ply-Toilet-Paper/5013223421",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Angel Soft AS Mega 16-Pack 2-ply Toilet Paper 79506 at Lowes.com"
+        },
+        {
+          "url": "https://www.lowes.com/pd/Contractor-s-Choice-Contractor-50-Pack-42-Gallon-Black-Plastic-Construction-Trash-Bag/3283632",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Contractor's Choice Contractor 42-Gallons Black Outdoor Plastic Construction Flap Tie Trash Bag (50-Count) LW42WC050B at Lowes.com"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 24,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 14,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 9,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Dishwashing": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Disposable Tabletop": {
+          "canonical": 15,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 13,
+          "visible": 10,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 2,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 4,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Naturals": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 7,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Pest Control": {
+          "canonical": 5,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Specialty Cleaners": {
+          "canonical": 8,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Surface Cleaners": {
+          "canonical": 40,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 3,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Trash Bags": {
+          "canonical": 3,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Meijer",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.meijer.com/shopping/departments/household-essentials/cleaners",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaners | Meijer"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-paper-plates-8-5-8-90-ct/70882074320",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-essential-paper-towels-6-double-rolls/70882099883",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/st-jude-candle-clear-white-drinking-1-ea-case-of-6/76719429727",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-toilet-bowl-cleaner-w-bleach-24oz/71928333062",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/powerfresh-deluxe-steam-mop/1112023087",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/cheer-collection-crevice-cleaning-brush-set-black-3-pack/81010271428",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-essential-lemon-automatic-dishwashing-gel-75-oz/70882026851",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/quick-shine-high-traffic-hardwood-floor-luster-27-oz/7878677773",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-re-closable-double-zipper-gallon-storage-bags-38-ct/70882096291",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/grandma-s-secret-laundry-spot-remover-spray-16-oz-/78492300005",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Grandma's Secret Laundry Spot Remover Spray, 16 oz."
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/true-goodness-liquid-dish-detergent-free-sensitive-25-oz/71928333784",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/terro-1-oz-liquid-ant-killer/7092300100",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-pro-strength-drain-opener-gel-80oz/70882090322",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-disinfecting-wipes-lemon-and-fresh-scent-4-pk-75-ct-each/71928394959",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-soft-facial-tissues-160-sheet-flat-box-4-pack/70882069785",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        },
+        {
+          "url": "https://www.meijer.com/shopping/product/meijer-tall-kitchen-drawstring-bags-13-gal-45-ct/71928301709",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Meijer home"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 158,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 32,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Appliances": {
+          "canonical": 5,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Cleaning Tools": {
+          "canonical": 151,
+          "visible": 28,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 116,
+          "visible": 13,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Disposable Tabletop": {
+          "canonical": 184,
+          "visible": 89,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 49,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 52,
+          "visible": 33,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 224,
+          "visible": 15,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Naturals": {
+          "canonical": 84,
+          "visible": 17,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Paper Towels": {
+          "canonical": 31,
+          "visible": 9,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Pest Control": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 40,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Surface Cleaners": {
+          "canonical": 143,
+          "visible": 31,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 89,
+          "visible": 22,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Trash Bags": {
+          "canonical": 51,
+          "visible": 17,
+          "added": 0,
+          "gap": "Partial"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Publix",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.publix.com/c/cleaning/ca9497ce-0bbd-43a5-b086-aafc26b22b50",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning | Publix Super Markets"
+        },
+        {
+          "url": "https://www.publix.com/pd/publix-bathroom-tissue-4-16-mega-rolls-super-soft/RIO-PCI-116575",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Publix Bathroom Tissue, Mega Rolls, Super Soft | Publix Super Markets"
+        },
+        {
+          "url": "https://www.publix.com/pd/airboss-odor-neutralizer-closet-fragrance-free/RIO-PCI-251676",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Airboss Odor Neutralizer, Closet, Fragrance Free | Publix Super Markets"
+        },
+        {
+          "url": "https://delivery.publix.com/store/publix/products/39485-clorox-toilet-bowl-cleaner-bleach-fresh-breeze-scent-24-fl-oz",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "403 Forbidden"
+        },
+        {
+          "url": "https://www.publix.com/pd/swiffer-sweeper-sweep-mop-wet-pads-refill-floor-cleaner-gain-12ct/RIO-PCI-138551",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Swiffer Sweeper Sweep + Mop, Wet Pads Refill, Floor Cleaner, Gain, 12ct | Publix Super Markets"
+        },
+        {
+          "url": "https://delivery.publix.com/store/publix/products/54401334-dawn-platinum-plus-powersuds-dishwashing-liquid-fresh-rain-17-4-fl-oz",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "403 Forbidden"
+        },
+        {
+          "url": "https://www.publix.com/pd/vanity-fair-everyday-napkins-everyday-casual-2-ply/RIO-PPR-116559",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Vanity Fair Everyday Napkins, Everyday Casual, 2-Ply | Publix Super Markets"
+        },
+        {
+          "url": "https://delivery.publix.com/store/publix/products/152266-swiffer-wet-mopping-cloths-with-gain-scent-12-ct",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "403 Forbidden"
+        },
+        {
+          "url": "https://delivery.publix.com/store/publix/products/74517491-ziploc-brand-seal-top-freezer-bags-with-stay-open-design-0-5-gal",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "403 Forbidden"
+        },
+        {
+          "url": "https://www.publix.com/pd/ecos-laundry-detergent-plant-powered-free-and-clear/RIO-PCI-169526",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Ecos Laundry Detergent, Plant Powered, Free & Clear | Publix Super Markets"
+        },
+        {
+          "url": "https://www.publix.com/pd/ecos-window-cleaner-vinegar/RIO-PCI-190861",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Ecos Window Cleaner, Vinegar | Publix Super Markets"
+        },
+        {
+          "url": "https://www.publix.com/pd/publix-ultra-paper-towels-12-24-double-rolls-multi-size-sheets-white/RIO-PCI-596630",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Publix Ultra Paper Towels, Double Rolls, Multi-Size Sheets, White | Publix Super Markets"
+        },
+        {
+          "url": "https://www.publix.com/pd/hot-shot-discreet-and-compact-flying-insect-trap/RIO-PCI-633612",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Hot Shot Discreet & Compact Flying Insect Trap | Publix Super Markets"
+        },
+        {
+          "url": "https://www.publix.com/pd/easy-off-oven-cleaner-fresh-scent-heavy-duty/RIO-PCI-117153",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Easy-Off Oven Cleaner, Fresh Scent, Heavy Duty | Publix Super Markets"
+        },
+        {
+          "url": "https://delivery.publix.com/store/publix/products/39743-clorox-disinfecting-wipes-150-ct",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "403 Forbidden"
+        },
+        {
+          "url": "https://www.publix.com/pd/greenwise-bath-tissue-double-roll-2-ply/RIO-PCI-166394",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "GreenWise Bath Tissue, Double Roll, 2-Ply | Publix Super Markets"
+        },
+        {
+          "url": "https://delivery.publix.com/store/publix/products/3321529-publix-trash-bags-with-flap-ties-closure-system-21-ct",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "403 Forbidden"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 35,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Dishwashing": {
+          "canonical": 6,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Disposable Tabletop": {
+          "canonical": 4,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 4,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 5,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 10,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Pest Control": {
+          "canonical": 2,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Surface Cleaners": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 31,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Trash Bags": {
+          "canonical": 3,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Quince",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "100% New Zealand Wool Dryer Balls"
+        },
+        {
+          "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls?color=natural",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "100% New Zealand Wool Dryer Balls in Natural"
+        },
+        {
+          "url": "https://www.quince.com/accessories/cashmere/cashmere-comb?color=natural-wood",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cashmere Comb in Natural Wood"
+        },
+        {
+          "url": "https://www.quince.com/home/handwoven-rattan-hamper?color=white-wash",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Handwoven Rattan Hamper in White Wash"
+        },
+        {
+          "url": "https://www.quince.com/home/handwoven-rattan-legal-size-storage-box?color=natural",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "1P Rattan Legal Size Storage Box in Natural"
+        },
+        {
+          "url": "https://www.quince.com/home/handwoven-rattan-storage-chest?color=white-wash",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Handwoven Rattan Storage Chest in White Wash"
+        },
+        {
+          "url": "https://www.quince.com/home/woven-leather-baskets?color=brown",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Woven Leather Baskets (Set of 3) in Brown"
+        },
+        {
+          "url": "https://www.quince.com/home/handwoven-rattan-legal-size-storage-box?color=white-wash",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "1P Rattan Legal Size Storage Box in White Wash"
+        },
+        {
+          "url": "https://www.quince.com/home/woven-leather-baskets?color=cognac",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Woven Leather Baskets (Set of 3) in Cognac"
+        },
+        {
+          "url": "https://www.quince.com/shop/home/boxes-and-storage",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Storage Baskets & Boxes - Handwoven"
+        },
+        {
+          "url": "https://www.quince.com/home/handwoven-seagrass-lidded-storage-baskets?color=natural",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Handwoven Rattan Lidded Storage Baskets in Natural"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Dishwashing": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Disposable Tabletop": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Home Organization": {
+          "canonical": 12,
+          "visible": 12,
+          "added": 6,
+          "gap": "Partial"
+        },
+        "Laundry Care": {
+          "canonical": 2,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Naturals": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Paper Towels": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Pest Control": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Surface Cleaners": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Trash Bags": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 6
+    },
+    {
+      "retailer": "Safeway",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.safeway.com/shop/mf/aisles/paper-cleaning-home?loc=3127",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop for Paper, Cleaning & Home at your local safeway Online or In-Store"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/signature-select-cleaner-toilet-bowl-with-bleach-24-oz/960056277",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature SELECT Cleaner Toilet Bowl With Bleach - 24 Oz - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/febreze-air-mist-air-freshener-original-gain-scent-8-1-oz-8-1-oz/971365550",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Febreze Air Mist Air Freshener, Original Gain Scent - 8.1 Oz. - 8.1 OZ - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/signature-select-no-scratch-multi-purpose-scrubber-sponges-handy-size-3-ct/960036198",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature SELECT No Scratch Multi Purpose Scrubber Sponges Handy Size - 3 Count - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/mrs-meyers-clean-day-lavender-dish-soap-16-fl-oz/960028968",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Mrs. Meyer’s Clean Day Lavender Dish Soap - 16 Fl. Oz. - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/dixie-to-go-paper-cups-and-lids-12-oz-26-ct/960064362",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Dixie To Go Paper Cups And Lids 12 Oz - 26 Count - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/mop-and-glo-multi-surface-floor-cleaner-32-oz/960090145",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Mop And Glo Multi Surface Floor Cleaner - 32 Oz - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/ziploc-storage-bags-gallon-22-ct/971127686",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Ziploc Storage Bags Gallon - 22 CT - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/arm-and-hammer-clean-burst-140-loads-liquid-laundry-detergent-140-fl-oz/970508134",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "ARM & HAMMER Clean Burst 140 Loads Liquid Laundry Detergent - 140 Fl. Oz. - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/open-nature-cleaning-vinegar-64-fl-oz/960477485",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Open Nature Cleaning Vinegar - 64 Fl. Oz. - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/bounty-regular-paper-towel-48-ct-rl/970461182",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Bounty Regular Paper Towel 48ct - RL - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/raid-max-ant-and-roach-killer-insecticide-aerosol-spray-14-5-oz/970063963",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Raid Max Ant And Roach Killer Insecticide Aerosol Spray - 14.5 Oz - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/signature-select-glass-cleaner-with-ammonia-32-fl-oz/173100212",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature SELECT Glass Cleaner With Ammonia - 32 Fl. Oz. - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/signature-select-multi-purpose-lavender-cleaner-56-fl-oz/971312758",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature Select Multi Purpose Lavender Cleaner - 56 Fl. Oz. - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/product-details.971076064.html",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Value Corner Bath Tissue 4 Roll - 4 RL - safeway"
+        },
+        {
+          "url": "https://www.safeway.com/shop/pd/signature-select-garbage-bags-medium-with-twist-tie-8-gallon-20-ct/130070022",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Signature SELECT Garbage Bags Medium With Twist Tie 8 Gallon - 20 Count - safeway"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 2,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 17,
+          "visible": 17,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 3,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Disposable Tabletop": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 4,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Naturals": {
+          "canonical": 4,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Paper Towels": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Pest Control": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 1,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Surface Cleaners": {
+          "canonical": 7,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 7,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Trash Bags": {
+          "canonical": 2,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Sam’s Club",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Commercial Janitorial Supplies for Sale Near Me & Online - Sam's Club"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/household-instant-savings2/1530117?offset=840&page=5&rootDimension=price%3A%5B20+TO+50%5D",
+          "status": 200,
+          "outcome": "No readable title",
+          "title": ""
+        },
+        {
+          "url": "https://www.samsclub.com/ip/Scrubbing-Bubbles-Bathroom-Grime-Fighter-Disinfectant-Aerosol-Rainshower-Scent-25oz-4-Count/2570000582",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Scrubbing Bubbles Bathroom Cleaner, Rainshower, 4 ct., 100 oz. - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/ePro-Select-Corded-Stick-Vacuum-with-HEPA-Filter-Attachments/18206766321",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "ePro Select Corded Stick Vacuum with HEPA Filter & Attachments - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/Falcon-Dust-Off-Compressed-Gas-Duster-10oz-4-Pack/8621611794",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Falcon Dust-Off Compressed Gas Duster, 10oz., 4 Pack - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/Dawn-Professional-Plus-Manual-Pot-Pan-Dish-Detergent-1-gal/20082624055",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Dawn Professional Plus Manual Pot & Pan Dish Detergent, 1 gal. - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/Artstyle-Birthday-Paper-Plates-and-Napkins-Kit-285-ct/13932069415",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Artstyle Birthday Paper Plates and Napkins Kit, 285 ct. - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/OdoBan-Neutral-pH-Floor-Cleaner-Concentrate-1-gal-4-pk/13862759144",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "OdoBan Neutral pH Floor Cleaner Concentrate 1 gal., 4 pk. - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/stretch-tite-Pro-Multi-Purpose-Professional-18-Food-Wrap-4500-sq-ft/16054973871",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "stretch-tite Pro Multi-Purpose Professional 18\" Food Wrap, 4500 sq. ft. - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/Era-Active-Stainfighter-Liquid-Laundry-Detergent-146-loads-200-fl-oz/3700076059",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Era Active Stainfighter Liquid Laundry Detergent, 146 loads, 200 fl. oz. - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/Marathon-Centerpull-Premium-1-Ply-White-Paper-Towels-6-rolls-300-sheets-roll/15386268178",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Marathon Centerpull Premium 1-Ply White Paper Towels, 6 rolls, 300 sheets/roll - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/Zevo-Flying-Insect-Trap-with-2-devices-6-Refill-Cartridges/13850722468",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Zevo Flying Insect Trap with 2 devices + 6 Refill Cartridges - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/DCT-Professional-Grade-Oven-Grill-Fryer-Cleaner-32-fl-oz-4-ct/14183824547",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "DCT Professional Grade Oven, Grill, & Fryer Cleaner (32 fl. oz., 4 ct.) - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/ePower-360-Evac-Rechargeable-Vacuum-Cleaner-and-Blower/15520922413",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "ePower 360 Evac Rechargeable Vacuum Cleaner and Blower - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/Marathon-2-Roll-Jumbo-Toilet-Paper-Dispenser-Smoke/13567466088",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Marathon 2-Roll Jumbo Toilet Paper Dispenser, Smoke - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/ip/Husky-55-Gallon-Clear-Flap-Tie-Drum-Liner-Trash-Bags-80-ct/7325701469",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Husky 55-Gallon Clear Flap Tie Drum Liner Trash Bags (80 ct.) - Samsclub.com"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=2",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Commercial Janitorial Supplies for Sale Near Me & Online - Sam's Club"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=3",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Commercial Janitorial Supplies for Sale Near Me & Online - Sam's Club"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=11",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Commercial Janitorial Supplies for Sale Near Me & Online - Sam's Club"
+        },
+        {
+          "url": "https://www.samsclub.com/browse/housekeeping-janitorial-supplies/2151?page=22",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Commercial Janitorial Supplies for Sale Near Me & Online - Sam's Club"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 83,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 9,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Cleaning Appliances": {
+          "canonical": 59,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Cleaning Tools": {
+          "canonical": 60,
+          "visible": 12,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 25,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Disposable Tabletop": {
+          "canonical": 88,
+          "visible": 20,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 9,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 57,
+          "visible": 6,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 80,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 11,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Pest Control": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Specialty Cleaners": {
+          "canonical": 18,
+          "visible": 6,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Surface Cleaners": {
+          "canonical": 29,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 14,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Trash Bags": {
+          "canonical": 24,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "TikTok Shop",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://shop.tiktok.com/us/k/house-cleaning-supplies",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "House Cleaning Supplies | TikTok Shop"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/shop/7496162220799920767",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": "404 Not Found"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/k/biodegradable-plates-and-cutlery",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "biodegradable plates and cutlery - TikTok Shop"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/rechargeable-refrigerator-odor-eliminator-portable-quiet/1732889661426143813",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/extendable-tub-tile-scrubber-with-long-handle-2-in-1/1732363714924548783",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/ezzomy-touchless-vacuum-26000pa-suction-pet-kitchen-use/1732417640570327323",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/56-extendable-cleaning-brush-3-pads-non-scratch-for-walls-bathroom-kitchen/1731961424259420404",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/kitchen-sink-organizer-caddy-stainless-steel-sponge-holder/1732026006389362806",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/100-piece-floor-cleaning-tablets-multi-surface-cleaner/1732312931844526906",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/sealpro-vacuum-sealer-fast-efficient-food-preservation/1732714019377287414",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/large-white-mesh-shoe-washing-bag-2-compartments-4-rings/1732895020910351140",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/k/blueland-all-purpose-cleaner",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "blueland all purpose cleaner - TikTok Shop"
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/1732612595510907639",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/dual-sided-yellow-sticky-traps-for-indoor-outdoor-plants/1732490072793649315",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/orientleaf-garbage-disposal-cleaner-deodorizer-tabs/1731950427392611215",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/clean-republic-heavy-duty-degreaser-natural-formula-no-residue/1732207436933993177",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/fuyanjie-flushable-wet-toilet-paper-gentle-for-sensitive-skin-40-count-biodegradable-and-septic-safe/1732519995920257850",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/simple-human-garbage-bag-practical-waste-management-solution/1732461290728689775",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/snapfixmate-6pcs-drill-brush-set-for-grout-surfaces/1732210374969889195",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/3-in-1-grout-cleaning-brush-set-v-shaped-head-durable/1732570598780998615",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/grout-brush-with-long-handle-crevice-cleaner-tool/1732905915154141450",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/2-pack-grout-cleaner-brushes-long-swivel-handles/1732905914468765962",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/crevice-cleaning-brush-set-3-durable-brushes-for-grout-non-slip-handle/1732557632170595185",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/15-pack-crevice-cleaning-brush-set-hard-bristles-for-grout-ideal-for-tight-spaces-cleaning/1732171728707031305",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/8-piece-stainless-steel-cleaning-brush-set-kitchen-bathroom/1732779834134139052",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/5-piece-crevice-cleaning-brush-set-hard-bristle-for-home/1732928424928055379",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/deep-cleaning-brush-set-with-ergonomic-grip-for-stubborn-dirt/1732828348411187628",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/6-pack-drill-brush-set-for-grout-tiles-extendable-design/1731911044674327126",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/3pc-triangular-brush-set-for-kitchen-bathroom-clean/1732783193060971049",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/triangular-kitchen-cleaning-brush-with-long-handle-crevice-scrubber/1732815195994558564",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/triangle-cleaning-brush-with-wooden-handle-multi-purpose/1732761825559351950",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/double-head-stainless-steel-gas-stove-brush-deep-cleaning-tool/1732879166940483927",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/gas-stove-cleaner-brush-dual-head-durable-versatile/1732838674453402235",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/dual-ended-wire-cleaning-brush-stove-gap-cleaner-deep-clean/1732704999248466350",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/2-pack-multi-purpose-kitchen-brushes-with-scraper-v-shaped/1732681795066761321",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/1731082971818267263",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        },
+        {
+          "url": "https://shop.tiktok.com/us/pdp/1732217727330194047",
+          "status": 200,
+          "outcome": "Challenge. No offer verified",
+          "title": ""
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 108,
+          "visible": 97,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 17,
+          "visible": 10,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Cleaning Appliances": {
+          "canonical": 23,
+          "visible": 23,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Cleaning Tools": {
+          "canonical": 122,
+          "visible": 93,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 22,
+          "visible": 18,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Disposable Tabletop": {
+          "canonical": 6,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 10,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 114,
+          "visible": 108,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 133,
+          "visible": 109,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Naturals": {
+          "canonical": 19,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 10,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Pest Control": {
+          "canonical": 126,
+          "visible": 123,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Specialty Cleaners": {
+          "canonical": 9,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Surface Cleaners": {
+          "canonical": 32,
+          "visible": 14,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 101,
+          "visible": 51,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Trash Bags": {
+          "canonical": 162,
+          "visible": 122,
+          "added": 0,
+          "gap": "Partial"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Walgreens",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.walgreens.com/store/store/category/productlist.jsp?N=20003487&Ns=Start_Date&Nso=1",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Household Essentials | Walgreens"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/complete-home-zipper-freezer-bags-quart/ID=prod6394143-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/promotion/offer-details",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Promotion Terms | Walgreens"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/febreze-air-mist,-odor-fighting-room-spray-gain-original/ID=300466487-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/lysol-power-bathroom-cleaner-spray-island-breeze/ID=prod6008194-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/libman-big-job-kitchen-brush/ID=prod6200979-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/walgreens-dish-soap-fresh/ID=300438313-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/productlist/walgreens-cash-rewards-disposable-plates/N%3D20000946-4294815983",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/swiffer-wet-jet-mop-refill-solution,-wood,-laminate,-tile,-floor-cleaner-lavender/ID=prod6145277-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/lysol-laundry-sanitizer-crisp-linen/ID=prod6370874-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/big-roll-custom-size-it-paper-towels/ID=300430719-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/hot-shot-maxattrax-ant-bait/ID=prod6143999-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/pledge-enhancing-polish,-furniture-&-wood-spray-lemon/ID=prod6105382-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/search/tier3/productlist/N%3D20007728-93-278",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/walgreens-pocket-facial-tissue-8-pack/ID=prod6376479-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        },
+        {
+          "url": "https://www.walgreens.com/store/c/walgreens-twist-tie-small-trash-bags-4-gallon,-white/ID=prod6376439-product",
+          "status": 403,
+          "outcome": "HTTP failure or timeout",
+          "title": "Access Denied"
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 8,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 17,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 40,
+          "visible": 10,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 14,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Disposable Tabletop": {
+          "canonical": 3,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 9,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 18,
+          "visible": 8,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 2,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Naturals": {
+          "canonical": 1,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Paper Towels": {
+          "canonical": 8,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Pest Control": {
+          "canonical": 3,
+          "visible": 1,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Specialty Cleaners": {
+          "canonical": 7,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Surface Cleaners": {
+          "canonical": 25,
+          "visible": 0,
+          "added": 0,
+          "gap": "No visible records"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 3,
+          "visible": 2,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Trash Bags": {
+          "canonical": 5,
+          "visible": 3,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        }
+      },
+      "pagination": "Unreconciled. Sampled routes only.",
+      "verifiedAdditions": 0
+    },
+    {
+      "retailer": "Walmart",
+      "checkedAt": "2026-12-24",
+      "attempts": [
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/Lysol-Air-Sanitizer-Spray-Bacterial-Odor-Elimination-Apple-Cinnamon-Scent-10-oz/18445371837",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Lysol Air Sanitizer Spray, Bacterial Odor Elimination, Apple Cinnamon Scent - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/Kaboom-Mold-Mildew-Stain-Remover-with-Bleach-No-Drip-Foam-30-oz-Pack-of-6/670021075",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Kaboom, Mold and Mildew Stain Remover, Foam, 30 oz. - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/SCRUBIT-Non-Scratch-Dish-Scrubbers-Reusable-Nylon-Kitchen-Scouring-Pads-Multicolor-5-Count/20886957405",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Scrubit Non-Scratch Dish Scrubbers, Reusable Nylon, 5ct - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/Dishwasher-Cleaner-Tablets-30-Count-Deep-Cleaning-Tablets-for-Dishwashers-Helps-Remove-Grease-Odors-and-Residue/20563352368",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Dishwasher Cleaner Tablets, 30 Count, Deep Cleaning Tablets for Dishwashers, Helps Remove Grease, Odors and Residue - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/Great-Value-8-5-Inch-Disposable-Paper-Plates-100-Count-Soak-Proof-and-Microwave-Safe/885116895",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Great Value Disposable Paper Plates, 8.5 inch, 100 Count, Microwave Safe - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/TRANQUIL-TOUCH-Holiday-Collection-Mop-Soap-Luxury-Floor-Cleaner-Hardwood-Tile-Laminate-Stone-LVP-Long-Lasting-Fragrance-No-Residue-32-oz/21187524978",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "TRANQUIL TOUCH Holiday Collection Mop Soap, Luxury Floor Cleaner, Hardwood, Tile, Laminate, Stone & LVP, Long-Lasting Fragrance, No Residue, 32 o"
+        },
+        {
+          "url": "https://www.walmart.com/ip/Great-Value-Aluminum-Foil-25-sq-ft/347036114",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Great Value Aluminum Foil, 25 sq ft, heavy duty, 12 inch wide roll - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/Tide-Washing-Machine-Cleaner-Tablets-with-Unstopables-Fresh-Scent-12-Count/20906004706",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Tide Washing Machine Cleaner Tablets with Unstopables Fresh Scent, 12 Count - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/Safely-Universal-Cleaner-Frasier-Fir-Scent-Plant-Based-Multi-Purpose-Spray-Bleach-Free-Safe-Family-Pet-Tough-Messes-Gentle-Surfaces-All-Purpose-Clean/18122613335",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Safely Universal Cleaner–Frasier Fir Scent-Plant-Based Multi-Purpose Spray|Bleach-Free,Safe for Family & Pet|Tough on Messes,Gentle on Surfaces|A"
+        },
+        {
+          "url": "https://www.walmart.com/ip/18099370104",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Caboo, Bamboo Paper Towels, 8 Rolls, 120 Sheets per Roll - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/DLMCUH-Outdoor-Rodent-Rat-Repellent-Pellet-Balls-Slow-Release-Long-Lasting-Squirrel-Deterrent-Pellets-with-Mesh-Storage-Bags/20771123166",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "DLMCUH Outdoor Rodent & Rat Repellent Pellet Balls, Slow Release Long-Lasting Squirrel Deterrent Pellets with Mesh Storage Bags - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/ZYNOR-Smart-Beads-Drain-Cleaner-Hair-and-Grease-Clog-Remover-5-Pre-Measured-Sachets-Chlorine-Free-Made-in-USA-8-8-oz/21036618614",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "ZYNOR Smart Beads Drain Cleaner, Hair and Grease Clog Remover, 5 Pre-Measured Sachets, 8.8 oz - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/2026-New-Electrolyzed-Ion-Kitchen-Cleaner-Electrolyzed-Ion-Kitchen-Cleaner-Spray-For-Kitchen-Home/19056616406",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "2026 New Electrolyzed Ion Kitchen Cleaner - Electrolyzed Ion Kitchen Cleaner Spray, For Kitchen & Home - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/Great-Value-Soothing-Lotion-Facial-Tissues-1-Cube-60-Tissues-per-Cube-3-Ply/15113201026",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Great Value Soothing Lotion Facial Tissues, 60 Tissues per Cube, 3-Ply, with Aloe and Vitamin E - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/ip/Great-Value-Strong-Flex-Tall-Kitchen-Drawstring-Trash-Bags-Island-Oasis-13-Gallon-90-Count/609214552",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=2",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=3",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=11",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=22",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=27",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=2",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=3",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Cleaning Supplies - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/cleaning?page=11",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=60",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com"
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=4",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 50
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=5",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 49
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=6",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 50
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=7",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 50
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=8",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 50
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=9",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 50
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=10",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 50
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=11",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 50
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=12",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 49
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=13",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 50
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=14",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 50
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=15",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 49
+        },
+        {
+          "url": "https://www.walmart.com/shop/household-essentials/new-arrivals?page=16",
+          "status": 200,
+          "outcome": "Source sample only",
+          "title": "Shop All Household Essentials New Arrivals - Walmart.com",
+          "structuredListingRows": 50
+        }
+      ],
+      "categoryMatrix": {
+        "Air Care": {
+          "canonical": 79,
+          "visible": 9,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Bathroom & Toilet Cleaning": {
+          "canonical": 51,
+          "visible": 22,
+          "added": 1,
+          "gap": "Partial"
+        },
+        "Cleaning Appliances": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Cleaning Tools": {
+          "canonical": 153,
+          "visible": 88,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Dishwashing": {
+          "canonical": 100,
+          "visible": 14,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Disposable Tabletop": {
+          "canonical": 28,
+          "visible": 13,
+          "added": 1,
+          "gap": "Partial"
+        },
+        "Floor & Carpet Care": {
+          "canonical": 23,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Food Wrap & Storage": {
+          "canonical": 19,
+          "visible": 7,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Home Organization": {
+          "canonical": 0,
+          "visible": 0,
+          "added": 0,
+          "gap": "No retained records"
+        },
+        "Laundry Care": {
+          "canonical": 46,
+          "visible": 7,
+          "added": 1,
+          "gap": "Partial"
+        },
+        "Naturals": {
+          "canonical": 14,
+          "visible": 8,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Paper Towels": {
+          "canonical": 14,
+          "visible": 5,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Pest Control": {
+          "canonical": 43,
+          "visible": 19,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Specialty Cleaners": {
+          "canonical": 46,
+          "visible": 17,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Surface Cleaners": {
+          "canonical": 146,
+          "visible": 55,
+          "added": 0,
+          "gap": "Partial"
+        },
+        "Toilet Paper & Tissues": {
+          "canonical": 15,
+          "visible": 4,
+          "added": 0,
+          "gap": "Fewer than five visible"
+        },
+        "Trash Bags": {
+          "canonical": 47,
+          "visible": 47,
+          "added": 5,
+          "gap": "Partial"
+        }
+      },
+      "pagination": "Unreconciled. New arrivals pages 4–16 returned 647 rows before deduplication. Additional pages sampled separately.",
+      "verifiedAdditions": 8
+    }
+  ],
+  "verifiedAdditions": 14,
+  "verifiedLaunches": 0,
+  "distinctNewExternalNewsEvents": 0,
+  "newsChecks": [
+    {
+      "url": "https://www.walgreens.com/promotion/offer-details",
+      "status": 200,
+      "outcome": "Source sample only",
+      "title": "Promotion Terms | Walgreens"
+    },
+    {
+      "url": "https://www.costco.com/warehouse-savings.html",
+      "status": 200,
+      "outcome": "Source sample only",
+      "title": "Member-Only Warehouse Savings"
+    },
+    {
+      "url": "https://www.cvs.com/extracare/weeklyad",
+      "status": 503,
+      "outcome": "HTTP failure or timeout",
+      "title": "Online Pharmacy for Prescription Drugs - CVS Pharmacy Drug Store"
+    },
+    {
+      "url": "https://us.pg.com/newsroom/",
+      "status": 200,
+      "outcome": "Source sample only",
+      "title": "Newsroom | P&G"
+    },
+    {
+      "url": "https://investors.thecloroxcompany.com/news/",
+      "status": 200,
+      "outcome": "Source sample only",
+      "title": "Investors | The Clorox Company"
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/retail",
+      "status": 200,
+      "outcome": "Source sample only",
+      "title": "Retail"
+    },
+    {
+      "url": "https://www.tiktok.com/shop/us",
+      "status": 200,
+      "outcome": "Source sample only",
+      "title": "TikTok"
+    }
+  ],
+  "notes": [
+    "Amazon US failures and TikTok challenges leave marketplace checks open. Source status does not establish stock.",
+    "Walmart selected packs only. Quince storage is adjacent. Two Quince offers marked out of stock. No new release or price change established."
+  ],
+  "targetOverlapAudit": "catalog-review/target-overlap-audit-2026-12-24.json",
+  "mondayAssortmentReview": "2026-12-21",
+  "candidateReview": [
+    {
+      "listing": {
+        "url": "https://www.quince.com/home/shagreen-decorative-boxes-set-of-2?color=blush",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "Shagreen Leather Decorative Boxes (Set of 2) in Blush"
+      },
+      "decision": "Added HC-a6cc477aa517",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/quince%2Bshagreen%2Bdecorative%2Bboxes%2Bset%2Bof%2B2%2Bblush",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince shagreen decorative boxes set of 2 blush\" : Target"
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=quince%20shagreen%20decorative%20boxes%20set%20of%202",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince shagreen decorative boxes set of 2\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.quince.com/home/handwoven-seagrass-lidded-storage-baskets?color=natural",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "Handwoven Rattan Lidded Storage Baskets in Natural"
+      },
+      "decision": "Added HC-64b85b77e72b",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/quince%2Bhandwoven%2Bseagrass%2Blidded%2Bstorage%2Bbaskets%2Bnatural",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince handwoven seagrass lidded storage baskets natural\" : Target"
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=quince%20handwoven%20seagrass%20lidded%20storage%20baskets",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince handwoven seagrass lidded storage baskets\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.quince.com/home/handwoven-round-palm-baskets-set-of-2?color=natural",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "Handwoven Round Palm Baskets (Set of 2) in Natural"
+      },
+      "decision": "Added HC-e4afaaf4757d",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/quince%2Bhandwoven%2Bround%2Bpalm%2Bbaskets%2Bset%2Bof%2B2%2Bnatural",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince handwoven round palm baskets set of 2 natural\" : Target"
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=quince%20handwoven%20round%20palm%20baskets%20set%20of%202",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince handwoven round palm baskets set of 2\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.quince.com/home/shagreen-decorative-boxes-set-of-2?color=cream",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "Shagreen Leather Decorative Boxes (Set of 2) in Cream"
+      },
+      "decision": "Added HC-55349fc498a8",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/quince%2Bshagreen%2Bdecorative%2Bboxes%2Bset%2Bof%2B2%2Bcream",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince shagreen decorative boxes set of 2 cream\" : Target"
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=quince%20shagreen%20decorative%20boxes%20set%20of%202",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince shagreen decorative boxes set of 2\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.quince.com/home/handwoven-round-palm-baskets-set-of-3?color=natural",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "Handwoven Round Palm Baskets (Set of 3) in Natural"
+      },
+      "decision": "Unverified page or variant",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/quince%2Bhandwoven%2Bround%2Bpalm%2Bbaskets%2Bset%2Bof%2B3%2Bnatural",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince handwoven round palm baskets set of 3 natural\" : Target"
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=quince%20handwoven%20round%20palm%20baskets%20set%20of%203",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince handwoven round palm baskets set of 3\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.quince.com/home/rattan-storage-box-with-lid?color=black",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "Rattan Storage Box with Lid in Black"
+      },
+      "decision": "Unverified page or variant",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/quince%2Brattan%2Bstorage%2Bbox%2Bwith%2Blid%2Bblack",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince rattan storage box with lid black\" : Target"
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=quince%20rattan%20storage%20box%20with%20lid",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince rattan storage box with lid\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.quince.com/home/handwoven-seagrass-lidded-storage-baskets?color=white-wash",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "Handwoven Rattan Lidded Storage Baskets in White Wash"
+      },
+      "decision": "Added HC-eb29579bf992",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/quince%2Bhandwoven%2Bseagrass%2Blidded%2Bstorage%2Bbaskets%2Bwhite%2Bwash",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince handwoven seagrass lidded storage baskets white wash\" : Target"
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=quince%20handwoven%20seagrass%20lidded%20storage%20baskets",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince handwoven seagrass lidded storage baskets\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.quince.com/home/handwoven-rattan-storage-chest?color=natural",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "Handwoven Rattan Storage Chest in Natural"
+      },
+      "decision": "Added HC-7dae7ab9387f",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/quince%2Bhandwoven%2Brattan%2Bstorage%2Bchest%2Bnatural",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince handwoven rattan storage chest natural\" : Target"
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=quince%20handwoven%20rattan%20storage%20chest",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"quince handwoven rattan storage chest\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/Hyper-Tough-0-4-Quart-Pink-Valentine-s-Mini-Bucket-Small-Utility-Pail-for-Crafts-Treats-Storage/20411457513?classType=VARIANT",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "Hyper Tough 0.4 Quart Pink Valentine’s Mini Bucket, Small Utility Pail for Crafts, Treats & Storage - Walmart.com"
+      },
+      "decision": "Craft pail outside scope",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/hyper%2Btough%2B0.4%2Bquart%2Bpink%2Bvalentine%E2%80%99s%2Bmini%2Bbucket%2C%2Bsmall%2Butility%2Bpail%2Bfor%2Bcrafts%2C%2Btreats%2B%26%2Bstorage",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=Hyper%20Tough%200%204%20Quart%20Pink%20Valentine%20s%20Mini%20Bucket%20%20Small%20Utilit",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"Hyper Tough 0 4 Quart Pink Valentine s Mini Bucket Small Utilit\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/4-pack-Great-Value-Multi-Purpose-Drawstring-Trash-Bags-30-Gallon-40-Count/20679655802?classType=VARIANT",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "(4 pack) Great Value Multi-Purpose Drawstring Trash Bags, 30 Gallon, 40 Count - Walmart.com"
+      },
+      "decision": "Added HC-83e8f13de2a6",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/%284%2Bpack%29%2Bgreat%2Bvalue%2Bmulti-purpose%2Bdrawstring%2Btrash%2Bbags%2C%2B30%2Bgallon%2C%2B40%2Bcount",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=4%20pack%20%20Great%20Value%20Multi%20Purpose%20Drawstring%20Trash%20Bags%20%2030%20Gall",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"4 pack Great Value Multi Purpose Drawstring Trash Bags 30 Gall\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/6-pack-Great-Value-30-Gallon-Drawstring-Multi-Purpose-Trash-Bags-20-Bags/20665002277?classType=VARIANT",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "(6 pack) Great Value 30-Gallon Drawstring Multi-Purpose Large Trash Bags, 20 Bags - Walmart.com"
+      },
+      "decision": "Added HC-3ed916edfd1e",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/%286%2Bpack%29%2Bgreat%2Bvalue%2B30-gallon%2Bdrawstring%2Bmulti-purpose%2Blarge%2Btrash%2Bbags%2C%2B20%2Bbags",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=6%20pack%20%20Great%20Value%2030%20Gallon%20Drawstring%20Multi%20Purpose%20Large%20Tra",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"6 pack Great Value 30 Gallon Drawstring Multi Purpose Large Tra\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/2-pack-Great-Value-33-Gallon-Strong-Flex-Tall-Kitchen-Trash-Bags-Mint-Scent-40-Bags/20676768405?classType=VARIANT",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "(2 pack) Great Value Strong Flex 33-Gallon Tall Kitchen Trash Bags, Mint Scent, 40 Bags - Walmart.com"
+      },
+      "decision": "Added HC-c26a6252ebc1",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/%282%2Bpack%29%2Bgreat%2Bvalue%2Bstrong%2Bflex%2B33-gallon%2Btall%2Bkitchen%2Btrash%2Bbags%2C%2Bmint%2Bscent%2C%2B40%2Bbags",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=2%20pack%20%20Great%20Value%20Strong%20Flex%2033%20Gallon%20Tall%20Kitchen%20Trash%20Bag",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"2 pack Great Value Strong Flex 33 Gallon Tall Kitchen Trash Bag\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/4-pack-Great-Value-Toilet-Cleaning-Kit-Refills-with-Bleach-Fresh-Scent-20-Count/20622972231?classType=VARIANT",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "(4 pack) Great Value Toilet Cleaning Kit Refills with Bleach, Fresh Scent, 20 Count - Walmart.com"
+      },
+      "decision": "Added HC-a4443c72cd03",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/%284%2Bpack%29%2Bgreat%2Bvalue%2Btoilet%2Bcleaning%2Bkit%2Brefills%2Bwith%2Bbleach%2C%2Bfresh%2Bscent%2C%2B20%2Bcount",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=4%20pack%20%20Great%20Value%20Toilet%20Cleaning%20Kit%20Refills%20with%20Bleach%20%20Fre",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"4 pack Great Value Toilet Cleaning Kit Refills with Bleach Fre\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/6-pack-Great-Value-Ultimate-Fresh-Dryer-Sheets-Original-Clean-180-Count-Compare-to-Gain/20649258937?classType=REGULAR",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "(6 pack) Great Value Ultimate Fresh Dryer Sheets, Original Clean, 180 Count - Walmart.com"
+      },
+      "decision": "Added HC-ed22fdb6b765",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/%286%2Bpack%29%2Bgreat%2Bvalue%2Bultimate%2Bfresh%2Bdryer%2Bsheets%2C%2Boriginal%2Bclean%2C%2B180%2Bcount",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=6%20pack%20%20Great%20Value%20Ultimate%20Fresh%20Dryer%20Sheets%20%20Original%20Clean%20",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"6 pack Great Value Ultimate Fresh Dryer Sheets Original Clean\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/3-pack-Great-Value-13-Gallon-Tall-Kitchen-Drawstring-Trash-Bags-80-Count/20666561184?classType=VARIANT",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "(3 pack) Great Value 13-Gallon Tall Kitchen Drawstring Trash Bags, 80 Count - Walmart.com"
+      },
+      "decision": "Existing Walmart ID",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/%283%2Bpack%29%2Bgreat%2Bvalue%2B13-gallon%2Btall%2Bkitchen%2Bdrawstring%2Btrash%2Bbags%2C%2B80%2Bcount",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=3%20pack%20%20Great%20Value%2013%20Gallon%20Tall%20Kitchen%20Drawstring%20Trash%20Bags",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"3 pack Great Value 13 Gallon Tall Kitchen Drawstring Trash Bags\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/Great-Value-Disposable-Paper-Bowls-and-Plates-Mealtime-Cleanup-Bundle/21418924082?classType=REGULAR",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "Great Value Disposable Paper Bowls and Plates Mealtime Cleanup Bundle - Walmart.com"
+      },
+      "decision": "Added HC-7d59a2960009",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/great%2Bvalue%2Bdisposable%2Bpaper%2Bbowls%2Band%2Bplates%2Bmealtime%2Bcleanup%2Bbundle",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"great value disposable paper bowls and plates mealtime cleanup bundle\" : Target"
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=Great%20Value%20Disposable%20Paper%20Bowls%20and%20Plates%20Mealtime%20Cleanup%20B",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"Great Value Disposable Paper Bowls and Plates Mealtime Cleanup B\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/3-pack-Great-Value-13-Gallon-Drawstring-Kitchen-Wastebasket-Liners-White-Unscented-80-Count/20665464347?classType=VARIANT",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "(3 pack) Great Value 13 Gallon Drawstring Kitchen Wastebasket Liners, White, Unscented, 80 Count - Walmart.com"
+      },
+      "decision": "Added HC-2d5165145d3a",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/%283%2Bpack%29%2Bgreat%2Bvalue%2B13%2Bgallon%2Bdrawstring%2Bkitchen%2Bwastebasket%2Bliners%2C%2Bwhite%2C%2Bunscented%2C%2B80%2Bcount",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=3%20pack%20%20Great%20Value%2013%20Gallon%20Drawstring%20Kitchen%20Wastebasket%20Lin",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"3 pack Great Value 13 Gallon Drawstring Kitchen Wastebasket Lin\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/6-pack-Great-Value-Strong-Flex-13-Gallon-Drawstring-Tall-Kitchen-Trash-Bags-Island-Oasis-40-Count/20612201591?classType=VARIANT",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "(6 pack) Great Value Strong Flex 13-Gallon Drawstring Tall Kitchen Trash Bags, Island Oasis, 40 Count - Walmart.com"
+      },
+      "decision": "Existing Walmart ID",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/%286%2Bpack%29%2Bgreat%2Bvalue%2Bstrong%2Bflex%2B13-gallon%2Bdrawstring%2Btall%2Bkitchen%2Btrash%2Bbags%2C%2Bisland%2Boasis%2C%2B40%2Bcount",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=6%20pack%20%20Great%20Value%20Strong%20Flex%2013%20Gallon%20Drawstring%20Tall%20Kitche",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"6 pack Great Value Strong Flex 13 Gallon Drawstring Tall Kitche\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    },
+    {
+      "listing": {
+        "url": "https://www.walmart.com/ip/2-pack-Great-Value-Strong-Flex-Multi-Purpose-Drawstring-Trash-Bags-Pine-Scent-33-gal-40-Count/20614959749?classType=VARIANT",
+        "status": 200,
+        "outcome": "Source sample only",
+        "title": "(2 pack) Great Value 33-Gallon Pine Scent Strong Flex Multi-Purpose Drawstring Trash Bags, 40 Count - Walmart.com"
+      },
+      "decision": "Added HC-370a35c02e6f",
+      "targetSearches": [
+        {
+          "url": "https://www.target.com/s/%282%2Bpack%29%2Bgreat%2Bvalue%2B33-gallon%2Bpine%2Bscent%2Bstrong%2Bflex%2Bmulti-purpose%2Bdrawstring%2Btrash%2Bbags%2C%2B40%2Bcount",
+          "status": 404,
+          "outcome": "HTTP failure or timeout",
+          "title": ""
+        },
+        {
+          "url": "https://www.target.com/s?searchTerm=2%20pack%20%20Great%20Value%2033%20Gallon%20Pine%20Scent%20Strong%20Flex%20Multi%20Purpo",
+          "status": 200,
+          "outcome": "Search inconclusive. No clearance",
+          "title": "\"2 pack Great Value 33 Gallon Pine Scent Strong Flex Multi Purpo\" : Target"
+        }
+      ],
+      "targetStatus": "Unresolved. No negative inference."
+    }
+  ]
+}

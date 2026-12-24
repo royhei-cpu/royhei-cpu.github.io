@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-24",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
@@ -24,7 +24,8 @@
       "matchingRecordIds": [
         "HC-16fbbc3473a3",
         "HC-b999a3fb8075",
-        "HC-9f4504026239"
+        "HC-9f4504026239",
+        "HC-44d3930f495b"
       ]
     },
     {
@@ -42,7 +43,8 @@
       "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
       "matchingRecordIds": [
         "HC-c8c353e07e0c",
-        "HC-b77133810aee"
+        "HC-b77133810aee",
+        "HC-672cbb058c0f"
       ]
     },
     {
@@ -123,7 +125,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/household-essentials/-/N-5xsz1",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-8bd5c3fadf53"
+      ]
     },
     {
       "brand": "Charmin",
@@ -132,7 +137,9 @@
       "checkedAt": "2026-11-24",
       "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
       "matchingRecordIds": [
-        "HC-8f19d1f06a51"
+        "HC-8f19d1f06a51",
+        "HC-ef49e40b76cd",
+        "HC-057d7cbfe014"
       ]
     },
     {
@@ -422,7 +429,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/s/cleaning%2Bliquid",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-0d8545f357ac"
+      ]
     },
     {
       "brand": "Pine-Sol",
@@ -533,7 +543,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/b/scott/-/N-4ylci",
       "checkedAt": "2026-11-25",
-      "evidence": "Target public page displays branded product listings. Brand-level exclusion; not a claim of identical packs or local stock. Pagination not exhaustively reconciled."
+      "evidence": "Target public page displays branded product listings. Brand-level exclusion; not a claim of identical packs or local stock. Pagination not exhaustively reconciled.",
+      "matchingRecordIds": [
+        "HC-08116ca28a2a"
+      ]
     },
     {
       "brand": "Palmolive",
@@ -830,14 +843,20 @@
       "sourceUrl": "https://www.target.com/b/harris/-/N-q643le7g1en",
       "evidence": "Target brand page opened on 25 November 2026 and displayed branded product offers. Brand-level overlap, including marketplace offers; no identical-pack, current stock or current-price claim.",
       "aliases": [],
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-11-25",
+      "matchingRecordIds": [
+        "HC-2928973719fa"
+      ]
     },
     {
       "brand": "ACTIVE",
       "sourceUrl": "https://www.target.com/p/active-washing-machine-appliance-cleaners-tablets-6ct/-/A-95292970",
       "evidence": "Target lists ACTIVE washing machine cleaner tablets, 6ct. User-reported Amazon pet-owner variant is excluded by brand, not an asserted identical pack.",
       "aliases": [],
-      "checkedAt": "2026-11-25"
+      "checkedAt": "2026-11-25",
+      "matchingRecordIds": [
+        "HC-daa3bb4bb34c"
+      ]
     },
     {
       "brand": "Affresh",
@@ -1449,7 +1468,10 @@
       ],
       "sourceUrl": "https://www.target.com/p/-/A-1002649371",
       "checkedAt": "2026-12-03",
-      "evidence": "Exact Target Plus product page opened 3 December 2026 for Iron-Hold 30 gal twist-tie kitchen trash bags, case of six; the page identifies Shop all Iron-Hold and a Target Plus partner offer. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical packs, current stock, price or first-listing date."
+      "evidence": "Exact Target Plus product page opened 3 December 2026 for Iron-Hold 30 gal twist-tie kitchen trash bags, case of six; the page identifies Shop all Iron-Hold and a Target Plus partner offer. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical packs, current stock, price or first-listing date.",
+      "matchingRecordIds": [
+        "HC-e89331e2c778"
+      ]
     },
     {
       "brand": "Member's Mark",
@@ -2034,7 +2056,9 @@
       "evidence": "Target lists Karat 16oz Translucent PP Plastic U-Rim Disposable Cups, 95mm for Sealing Films, 2,000 Count (C1011) sold by dj direct inc. Brand evidence only.",
       "checkedAt": "2026-12-17",
       "matchingRecordIds": [
-        "HC-ea0c19b55cc8"
+        "HC-ea0c19b55cc8",
+        "HC-8ab9cfbd9293",
+        "HC-8b18b9ae5fcd"
       ]
     },
     {
@@ -3547,7 +3571,8 @@
       "checkedAt": "2026-12-22",
       "evidence": "Everyday Goods lists Diversey Glance Original glass cleaner in a 12-bottle carton on Target Plus. Brand evidence only. Other packs, variants and availability are unverified.",
       "matchingRecordIds": [
-        "HC-9782a74c269d"
+        "HC-9782a74c269d",
+        "HC-4159e6491f36"
       ]
     },
     {
@@ -3627,6 +3652,38 @@
       "sourceUrl": "https://www.target.com/p/-/A-81642089",
       "checkedAt": "2026-12-23",
       "evidence": "Target Mint Chill 144ct. Meijer unscented and TikTok Shea variants name DUDE Wipes or DUDE Flushable Wipes. Brand only. Exact pack equivalence and stock unverified."
+    },
+    {
+      "brand": "Spectracide",
+      "aliases": [],
+      "checkedAt": "2026-12-24",
+      "sourceUrl": "https://www.target.com/p/-/A-94713900",
+      "evidence": "Target names Spectracide on a wasp and hornet trap. Walmart Bug Stop uses that brand. Brand-level exclusion only."
+    },
+    {
+      "brand": "Coleman",
+      "aliases": [
+        "Coleman Repellents"
+      ],
+      "checkedAt": "2026-12-24",
+      "sourceUrl": "https://www.target.com/p/-/A-85767129",
+      "evidence": "Target carries Coleman outdoor chairs. Walmart names Coleman on the citronella candle. Different product types. Brand-level exclusion only."
+    },
+    {
+      "brand": "McKesson",
+      "aliases": [],
+      "checkedAt": "2026-12-24",
+      "sourceUrl": "https://www.target.com/p/-/A-88837449",
+      "evidence": "Target Plus lists McKesson gauze sold by Simply Medical. Amazon washcloths explicitly name McKesson. Brand-level exclusion only."
+    },
+    {
+      "brand": "Goodwipes",
+      "aliases": [
+        "Good Wipes"
+      ],
+      "checkedAt": "2026-12-24",
+      "sourceUrl": "https://www.target.com/p/-/A-94661640",
+      "evidence": "Target lists Goodwipes Rosewater 100ct/2pk. Meijer titles include Rosewater wipes. Other packs are not assumed identical. Brand-level exclusion only."
     }
   ],
   "items": [
@@ -4660,5 +4717,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-23.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-24.json"
 }

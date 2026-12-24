@@ -389,3 +389,15 @@ test('22 December photo matches and exact napkin exclusion preserve unrelated va
  assert.equal(filter.reason({name:'Compatible with simplehuman bins',brand:'Independent'}),null);
  assert.equal(filter.reason({name:'Other print lunch napkin',id:'other-print'}),null);
 });
+
+test('Dec 24 package identities survive missing brand fields across all retailers',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-24.json'));
+ assert.equal(evidence.requireClearance,false);
+ assert.equal(filter.reason({id:'HC-daa3bb4bb34c',brand:'',name:'Washing Machine Cleaner Descaler 24 Pack'}),'ACTIVE');
+ for(const {id,brand} of audit.titleReview.bindings)assert.equal(filter.reason({id}),brand);
+ for(const row of audit.affectedRecords)assert.ok(filter.reason(row));
+ for(const {retailer} of audit.retailers){
+  for(const brand of ['ACTIVE',"Mrs. Meyer's",...audit.confirmedBrands.map(x=>x.brand)])assert.ok(filter.reason({brand,retailer}));
+  assert.equal(filter.reason({retailer,name:'Filter compatible with McKesson equipment',brand:'Unrelated'}),null);
+ }
+});
