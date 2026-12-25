@@ -1,11 +1,11 @@
 {
-  "edition": "2026-12-24",
+  "edition": "2026-12-25",
   "periodStart": "2026-11-13",
-  "periodEnd": "2026-12-24",
+  "periodEnd": "2026-12-25",
   "baseline": false,
   "schedule": "Daily checks at 10:00 a.m. Shenzhen time; full review Mondays",
-  "nextScheduled": "2026-12-25",
-  "coverage": "Two Quince Black Hybrid exterior/interior pairs verified; PETANCO general-sale announcement recorded with store availability unresolved. No new exact offers. Monday assortment review retained; worldwide coverage remains partial.",
+  "nextScheduled": "2026-12-26",
+  "coverage": "Two sourced updates: PETANCO public-store availability observation and RAWROW Japan store/collection announcement. No exact offers added; comprehensive Monday review retained.",
   "items": [
     {
       "id": "thule-enroute-widebody-japan-2026-12-04",
@@ -345,19 +345,19 @@
     "note": "DTA / DTA Nova added; existing price and news brand references reconciled."
   },
   "latestBulletin": {
-    "checked": "2026-12-24",
-    "newsDate": "2026-12-23",
-    "title": "PETANCO announces general sale; Quince photo gaps resolved",
-    "text": "PETANCO announces a 24 December general-sale date, but its store still shows Coming soon. See Latest news for evidence and availability limits. Two saved Quince Black Hybrid models now have matched exterior/interior photos. No new exact retail offers added.",
-    "source": "https://prtimes.jp/main/html/rd/p/000000109.000053318.html",
+    "checked": "2026-12-25",
+    "newsDate": "2026-12-25",
+    "title": "PETANCO store opens to browsing; RAWROW announces Shibuya debut",
+    "text": "PETANCO’s public product page now supplies color-level availability. RAWROW’s dated Japan store and collection announcement is recorded with promotional limits. See Latest news for sources and date distinctions; neither update proves complete retailer stock.",
+    "source": "https://petanco.jp/products/petanco",
     "records": 2
   },
   "dailyReview": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "newVerifiedNews": 2,
     "newExactOffers": 0,
-    "scope": "One dated release announcement and one photo evidence update; no verified live PETANCO listing",
-    "log": "source-review-2026-12-24.csv",
-    "notes": "Retained all 3,377 exact offers and price history. BINHAO returned HTTP 503; last working record retained. Next comprehensive Monday review 28 December."
+    "scope": "Targeted daily primary-source review, not a worldwide assortment census",
+    "log": "source-review-2026-12-25.csv",
+    "notes": "BINHAO HTTP 503 persists. PETANCO catalog integration and exact-photo review pending. Monday 21 December audit retained; next full review 28 December."
   }
 }

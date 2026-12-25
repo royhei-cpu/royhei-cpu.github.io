@@ -1,5 +1,52 @@
 [
   {
+    "id": "petanco-storefront-observation-2026-12-25",
+    "date": "2026-12-25",
+    "dateLabel": "First Atlas public-store observation; exact opening time unknown",
+    "announcementDate": "2026-12-23",
+    "launchDate": "2026-12-24",
+    "listingDate": null,
+    "checked": "2026-12-25",
+    "added": "2026-12-25",
+    "type": "Availability observation",
+    "title": "PETANCO store becomes public; color availability differs",
+    "summary": "The official store is accessible after yesterday’s Coming soon/password page. Its product payload lists five colors at JPY 26,400 each: Black/Orange, Black and Ivory marked available; Orange and Blue Gray unavailable. This is a 25 December source observation, not a verified transaction or restock timestamp. Backend published_at is 22 December, which predates public access and is not treated as the first retail listing date. The announced general-sale date remains 24 December. Exact-offer catalog integration, visual photo review and checkout availability remain pending. The product page says dispatch begins progressively from 26 December and specifies approximately 55 cm height including casters, 47 cm width and 26 cm depth (bag body height 45 cm).",
+    "sources": [
+      {
+        "label": "Official product page",
+        "url": "https://petanco.jp/products/petanco"
+      },
+      {
+        "label": "Official variant payload, checked 25 December",
+        "url": "https://petanco.jp/products/petanco.js"
+      }
+    ]
+  },
+  {
+    "id": "rawrow-shibuya-nasa-2026-12-25",
+    "date": "2026-12-24",
+    "dateLabel": "Company announcement; announced store opening 25 December",
+    "announcementDate": "2026-12-24",
+    "launchDate": null,
+    "listingDate": null,
+    "eventDate": "2026-12-25",
+    "checked": "2026-12-25",
+    "added": "2026-12-25",
+    "type": "Retailer and collection announcement",
+    "title": "RAWROW announces Shibuya opening and Japan NASA collection",
+    "summary": "Plaza Style announces RAWROW SHIBUYA for 25 December, including the NASA collaboration’s Japan debut. Announced tax-inclusive prices: R TRUNK FUSION 108 L / 28 inch JPY 112,200; 69 L / 26 inch JPY 102,300; CONVERTIBLE 42 L / 16 inch JPY 78,100. Alū ep.1 has a store-only 30% offer limited to the first ten customers. An owner customization service is announced for 25 December–14 January. These are announcement terms, not verified inventory, transaction prices or a worldwide launch date. Exact dimensions, colors, interior photos and remaining promotional allocation are unresolved.",
+    "sources": [
+      {
+        "label": "Plaza Style official release dated 24 December",
+        "url": "https://prtimes.com/main/html/rd/p/000001119.000003436.html"
+      },
+      {
+        "label": "Official Japan storefront; collection pages reviewed separately from launch claims",
+        "url": "https://jp.rawrow.com/"
+      }
+    ]
+  },
+  {
     "id": "quince-hybrid-photo-audit-2026-12-24",
     "date": "2026-12-24",
     "dateLabel": "Atlas photo verification; not a product launch",
