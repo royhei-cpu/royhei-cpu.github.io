@@ -249,6 +249,7 @@
     const age=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?(Date.parse(asOf)-Date.parse(d))/86400000:Infinity;
     const date=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)?new Date(d+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}):'Unknown';
     const profiles=[
+      ["HC-d8ca18dbdf0d", "One order for kitchen and bath", "Pack format", "2 double rolls of paper towels and 12 mega rolls of toilet paper", "1007821193", "up&up Soft & Strong, 12 mega rolls", "Walmart’s $17.42 bundle cost the same as the two packs separately on Dec 25, 2026. The benefit to test is one-click restocking.", "Would households run out of both at the same time? Test a customizable pair of packs against a fixed bundle."],
       ["HC-ed22fdb6b765", "Six boxes of dryer sheets", "Pack value", "6 boxes × 180 sheets", "77678337", "up&up Fresh Linen, 250 sheets", "Walmart lists 1,080 sheets for $29.59. Target already offers 250 for $7.99. The scents differ. Both prices were checked on Dec 24, 2026.", "Would households have space for six boxes? Test a smaller bundle against a single box for storage and upfront cost."],
       ['HC-65874e15e72e','Tear-off microfiber','Format','50 washable cloths on a roll','90377949','up&up microfiber cloths, 3-pack','A roll lets guests pull a clean cloth at the point of use. Would a smaller roll fit a kitchen drawer?','Test whether a damp cloth tears cleanly and holds up after washing.'],
       ['HC-8cac8435eecf','Two-bottle bleach pack','Pack value','Two 81 fl oz bottles','76536622','up&up regular bleach, 81 fl oz','A two-pack can reduce the price per bottle for households with room to store it.','Compare the formulas and shelf space before requesting a quote.'],
@@ -333,7 +334,8 @@
         <h2>${esc(title)}</h2><p>${ext(x.url,x.name)}</p>
         <p class="hw-value">${esc(cost)}</p>
         ${bleach?'<p><b>16% less per bottle</b> than the '+ext(single.url,'$4.75 HDX single')+'. Both are 81 fl oz per bottle. One retailer’s pack options.</p>':''}
-        <p><b>Target comparison</b> &nbsp;${ext('https://www.target.com/p/-/A-'+ref,benchmark)}${bleach?' ($4.99 on Dec 23, 2026). Compare pack sizes only. Formulas differ.':''}</p>
+        ${id==='HC-d8ca18dbdf0d'?'<p>'+ext('https://www.walmart.com/ip/Great-Value-Ultra-Strong-Paper-Towels-White-2-Double-Rolls/2299739407','Paper towels · $4.14')+' + '+ext('https://www.walmart.com/ip/Great-Value-Ultra-Strong-Toilet-Paper-12-Mega-Rolls/2738621981','Toilet paper · $13.28')+'</p>':''}
+        <p><b>Target comparison</b> &nbsp;${ext('https://www.target.com/p/-/A-'+ref,benchmark)}${id==='HC-d8ca18dbdf0d'?' and '+ext('https://www.target.com/p/-/A-79727134','up&up paper towels, 2 triple rolls')+'. Roll sizes differ.':''}${bleach?' ($4.99 on Dec 23, 2026). Compare pack sizes only. Formulas differ.':''}</p>
         <p>${esc(benefit)}</p><p><b>Next check</b> &nbsp;${esc(next)}</p>
         <div class="hw-buttons"><button data-go="select"></button><button data-go="seen"></button><button data-go="follow"></button></div>
         <div class="hw-info">Added ${esc(date(x.datePosted))} · ${launch?ext(launch.source,'Launched '+date(launch.date)):'Launch date unknown'}<br>Listing checked ${esc(date(x.sourceCheckDate))} · ${/in stock/i.test(x.availabilityStatus||'')?'Check stock for your location':'Local stock unverified'}

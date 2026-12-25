@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-25",
+    "firstObserved": "2026-12-25",
+    "checked": "2026-12-25",
+    "eventDate": null,
+    "publicationDate": null,
+    "id": "home-care-daily-review-2026-12-25",
+    "title": "Walmart pairs kitchen and bath paper at the same price as buying separately",
+    "type": "Directory and Target overlap update",
+    "dateLabel": "Daily checks on 25 December",
+    "summary": "Walmart listed a Great Value bundle for $17.42. The same two double rolls of paper towels ($4.14) and 12 mega rolls of toilet paper ($13.28) cost $17.42 separately. Store and checkout prices may vary. Would shoppers want to reorder both together? The directory added nine Walmart offers, including one out-of-stock holiday pack, and hid 19 listings tied to Target-carried brands. Target checks remain partial. Launch dates are unverified.",
+    "sources": [
+      {
+        "label": "Walmart bundle",
+        "url": "https://www.walmart.com/ip/Great-Value-Ultra-Strong-Paper-Towels-and-Toilet-Paper-Household-Essentials-Bundle/21767274281?classType=REGULAR"
+      },
+      {
+        "label": "Paper towels",
+        "url": "https://www.walmart.com/ip/Great-Value-Ultra-Strong-Paper-Towels-White-2-Double-Rolls/2299739407"
+      },
+      {
+        "label": "Toilet paper",
+        "url": "https://www.walmart.com/ip/Great-Value-Ultra-Strong-Toilet-Paper-12-Mega-Rolls/2738621981"
+      },
+      {
+        "label": "Target overlap audit",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-12-25.json"
+      },
+      {
+        "label": "Retailer checks",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/daily-source-review-2026-12-25.json"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "firstObserved": "2026-12-24",
     "checked": "2026-12-24",

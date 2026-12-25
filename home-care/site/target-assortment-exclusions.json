@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
@@ -25,7 +25,10 @@
         "HC-16fbbc3473a3",
         "HC-b999a3fb8075",
         "HC-9f4504026239",
-        "HC-44d3930f495b"
+        "HC-44d3930f495b",
+        "HC-2fd4171ff810",
+        "HC-86c518a9d945",
+        "HC-4f1248860238"
       ]
     },
     {
@@ -63,7 +66,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/household-essentials/-/N-5xsz1",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-a8d668a260bf"
+      ]
     },
     {
       "brand": "Comet",
@@ -127,7 +133,8 @@
       "checkedAt": "2026-11-24",
       "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
       "matchingRecordIds": [
-        "HC-8bd5c3fadf53"
+        "HC-8bd5c3fadf53",
+        "HC-6fdb96db368a"
       ]
     },
     {
@@ -195,7 +202,10 @@
       "aliases": [],
       "sourceUrl": "https://www.target.com/c/cleaning-supplies-household-essentials/-/N-5xsyy",
       "checkedAt": "2026-11-24",
-      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock."
+      "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
+      "matchingRecordIds": [
+        "HC-e4672319deb2"
+      ]
     },
     {
       "brand": "All",
@@ -224,7 +234,8 @@
         "HC-55a4cfee18fa",
         "HC-72d64e3608b6",
         "HC-96464d74bd03",
-        "HC-c7d3082539bd"
+        "HC-c7d3082539bd",
+        "HC-d6aab2705418"
       ]
     },
     {
@@ -234,7 +245,8 @@
       "checkedAt": "2026-11-24",
       "evidence": "Target public page displays branded product listings; brand-level exclusion does not assert identical packs or local stock.",
       "matchingRecordIds": [
-        "HC-abbca1049bb7"
+        "HC-abbca1049bb7",
+        "HC-b9a8a223810b"
       ]
     },
     {
@@ -393,7 +405,8 @@
         "HC-91e71d506ec6",
         "HC-93e000d480bd",
         "HC-d6365571aca0",
-        "HC-b488d835aad5"
+        "HC-b488d835aad5",
+        "HC-3ee2ab0d0da9"
       ]
     },
     {
@@ -545,7 +558,9 @@
       "checkedAt": "2026-11-25",
       "evidence": "Target public page displays branded product listings. Brand-level exclusion; not a claim of identical packs or local stock. Pagination not exhaustively reconciled.",
       "matchingRecordIds": [
-        "HC-08116ca28a2a"
+        "HC-08116ca28a2a",
+        "HC-695cb2fb1469",
+        "HC-b63750831c6f"
       ]
     },
     {
@@ -569,7 +584,8 @@
       "checkedAt": "2026-11-25",
       "evidence": "Target product page identifies Rubbermaid Power Scrubber and TCIN 15107705. Brand-level exclusion across retailers, not identical pack or stock verification.",
       "matchingRecordIds": [
-        "HC-210694e2262a"
+        "HC-210694e2262a",
+        "HC-a5f6f881678b"
       ]
     },
     {
@@ -710,7 +726,10 @@
       "checkedAt": "2026-11-25",
       "matchingRecordIds": [
         "HC-a7440a113e79",
-        "HC-199656516d9a"
+        "HC-199656516d9a",
+        "HC-a5664583de61",
+        "HC-d7d0adea8491",
+        "HC-85e1dc72452a"
       ]
     },
     {
@@ -1096,7 +1115,10 @@
       "sourceUrl": "https://www.target.com/p/-/A-79762902",
       "evidence": "Exact Target product page opened 28 November 2026 for Angel Soft Toilet Paper, 32 Mega Rolls. Brand-level exclusion applies across retailers and Target Plus; this does not assert identical packs, current stock, price or first-listing date.",
       "aliases": [],
-      "checkedAt": "2026-11-28"
+      "checkedAt": "2026-11-28",
+      "matchingRecordIds": [
+        "HC-4cc72a014ee6"
+      ]
     },
     {
       "brand": "Drano",
@@ -2329,7 +2351,8 @@
       "checkedAt": "2026-12-18",
       "matchingRecordIds": [
         "HC-97929b3aefbe",
-        "HC-d0133a527202"
+        "HC-d0133a527202",
+        "HC-0e68210abbc1"
       ]
     },
     {
@@ -3684,6 +3707,22 @@
       "checkedAt": "2026-12-24",
       "sourceUrl": "https://www.target.com/p/-/A-94661640",
       "evidence": "Target lists Goodwipes Rosewater 100ct/2pk. Meijer titles include Rosewater wipes. Other packs are not assumed identical. Brand-level exclusion only."
+    },
+    {
+      "brand": "Top Cup",
+      "aliases": [
+        "TopCup"
+      ],
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.target.com/p/-/A-95024887",
+      "evidence": "Target lists 16 oz aluminum cups, 12 count, UPC 810198260212. Meijer item 81019826021 has matching logo, volume and count. Brand confirmed. The Meijer page returned a generic shell."
+    },
+    {
+      "brand": "Safer Home",
+      "aliases": [],
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.target.com/p/-/A-87519208",
+      "evidence": "Target starter kit shows one indoor fly trap and two refills. Amazon retained title and package identify Safer Home. Amazon returned 503, so current offer details remain unverified."
     }
   ],
   "items": [
@@ -4717,5 +4756,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-24.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-25.json"
 }

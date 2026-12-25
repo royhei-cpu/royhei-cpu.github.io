@@ -401,3 +401,14 @@ test('Dec 24 package identities survive missing brand fields across all retailer
   assert.equal(filter.reason({retailer,name:'Filter compatible with McKesson equipment',brand:'Unrelated'}),null);
  }
 });
+
+test('Dec 25 brandless packs and co-brands are excluded without suppressing unrelated packs',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-25.json'));
+ for(const {id,brand} of audit.titleReview.bindings)assert.equal(filter.reason({id}),brand);
+ for(const row of audit.affectedRecords)assert.ok(filter.reason(row));
+ for(const {retailer} of audit.retailers){
+  for(const brand of ['ACTIVE',"Mrs. Meyer's",'Top Cup','Safer Home'])assert.ok(filter.reason({brand,retailer}));
+  assert.equal(filter.reason({retailer,name:'Xtra laundry detergent',brand:'Xtra'}),null);
+  assert.equal(filter.reason({retailer,name:'MOXIE Select-a-size paper towels'}),null);
+ }
+});
