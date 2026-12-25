@@ -4,7 +4,7 @@
   "requested_brands": [
     {
       "brand": "POP MART",
-      "records": 233,
+      "records": 234,
       "status": "Partial assortment"
     },
     {
@@ -14,7 +14,7 @@
     },
     {
       "brand": "52TOYS",
-      "records": 152,
+      "records": 165,
       "status": "Partial assortment"
     },
     {
@@ -211,7 +211,6 @@
       "records": 98,
       "product_ids": [
         "af9b85a45ced5ebb",
-        "c96ab02514afe555",
         "57983d21cc4b5071",
         "a98433cebf8b5b77",
         "d5df6b862618c182",
@@ -224,6 +223,7 @@
         "2d8a3a3a0df39451",
         "1059f64f52f80037",
         "8fa1806ae1d0a5f2",
+        "7a69cfa5315bac14",
         "dafccb9924d02f21",
         "adaf1f8ba51048ae",
         "eb50851409fb4178",
@@ -294,10 +294,10 @@
         "ebe4377834f128cd",
         "c695dd2c7a4289f7",
         "bb4961c84498f50b",
+        "c96ab02514afe555",
         "fe05c4e324ba91df",
         "deaca35d9fca4ca1",
         "99aa08485814ee5b",
-        "7a69cfa5315bac14",
         "9c50c3e10a0762b9",
         "31c24946c9045ad9",
         "e4ff163f88e9b373",
@@ -524,7 +524,6 @@
       "records": 98,
       "product_ids": [
         "af9b85a45ced5ebb",
-        "c96ab02514afe555",
         "57983d21cc4b5071",
         "a98433cebf8b5b77",
         "d5df6b862618c182",
@@ -537,6 +536,7 @@
         "2d8a3a3a0df39451",
         "1059f64f52f80037",
         "8fa1806ae1d0a5f2",
+        "7a69cfa5315bac14",
         "dafccb9924d02f21",
         "adaf1f8ba51048ae",
         "eb50851409fb4178",
@@ -607,10 +607,10 @@
         "ebe4377834f128cd",
         "c695dd2c7a4289f7",
         "bb4961c84498f50b",
+        "c96ab02514afe555",
         "fe05c4e324ba91df",
         "deaca35d9fca4ca1",
         "99aa08485814ee5b",
-        "7a69cfa5315bac14",
         "9c50c3e10a0762b9",
         "31c24946c9045ad9",
         "e4ff163f88e9b373",
@@ -838,11 +838,8 @@
       "name": "PANDA ROLL",
       "records": 14,
       "product_ids": [
-        "964cc65e8f2b5448",
         "a55d276a9d05f442",
         "35ae8b2af9083992",
-        "90e0c325957990d4",
-        "e54e29a64658d819",
         "b79cf520f7ea573a",
         "9928a28af90454b9",
         "c7a0673558b9dbe2",
@@ -851,7 +848,10 @@
         "80ea224a24d97820",
         "f1e913cadaeb562f",
         "1cddfe9359f5b67b",
-        "e2566afe146baa4c"
+        "e2566afe146baa4c",
+        "964cc65e8f2b5448",
+        "90e0c325957990d4",
+        "e54e29a64658d819"
       ],
       "status": "Partial assortment"
     },
@@ -862,13 +862,13 @@
       "product_ids": [
         "fe6d450d84541113",
         "031e15d47d319ea4",
-        "efd4d63cffbe307c",
         "3ea3a3acb7015d39",
+        "8dd9089579f9baf4",
+        "4feeab81f41855df",
+        "efd4d63cffbe307c",
         "089dc2b0893d5e17",
         "912318a5cc8ab64d",
         "cf43d8d20ed188d0",
-        "8dd9089579f9baf4",
-        "4feeab81f41855df",
         "c5302dab9c5c6152"
       ],
       "status": "Partial assortment"
@@ -879,12 +879,12 @@
       "records": 7,
       "product_ids": [
         "7d6e68f9737cd815",
-        "e8fb205f2183b9ad",
         "4c67db70598a348b",
         "bde8ff0b6f98fc03",
         "3a707cb3769f9059",
         "74edd5b3c5289125",
-        "3becb0253d1a9763"
+        "3becb0253d1a9763",
+        "e8fb205f2183b9ad"
       ],
       "status": "Partial assortment"
     },
@@ -1130,14 +1130,13 @@
     {
       "id": "lulu",
       "name": "LuLu the Piggy",
-      "records": 118,
+      "records": 121,
       "product_ids": [
         "c8e3b1c5c0c907d7",
         "ccd30b3897e21a97",
         "d9618e73071d2426",
         "859a8b044c244a28",
         "a270265fb3940a5c",
-        "b40e33a801c3dc90",
         "82d560852a0d5ad6",
         "d0915f623441e4ea",
         "e43c8648ee5e5354",
@@ -1147,6 +1146,9 @@
         "7591f1ece3e00d72",
         "ff367838b6938153",
         "3f181fff6e811572",
+        "39045ec0795ffa1c",
+        "fec431e72b6b3e46",
+        "d8a18cb12f01fe32",
         "f7107c73f9051936",
         "d7d4cb13b61874a4",
         "c971b21e8767bc4b",
@@ -1231,6 +1233,7 @@
         "8e3cf9439db2d1b4",
         "48b675576d07b6de",
         "47d6d376b388accd",
+        "b40e33a801c3dc90",
         "0fa7ab530514b8ec",
         "33a6fa51fe3181f9",
         "f7adce80ede61d99",
@@ -1613,10 +1616,11 @@
     {
       "id": "ninnic",
       "name": "NINNIC",
-      "records": 4,
+      "records": 5,
       "product_ids": [
         "73760c86705de3ef",
         "fa32c8dffb5d0266",
+        "0b66e2e665a2435e",
         "4aaec3a38d701df9",
         "6bae0c5e79b8fc39"
       ],
@@ -1625,14 +1629,17 @@
     {
       "id": "poukapouka",
       "name": "POUKAPOUKA",
-      "records": 6,
+      "records": 9,
       "product_ids": [
         "801c54f6a486d5c4",
-        "cad6f77e9d246855",
         "9cb4822614cbb76c",
         "0ec0ff760949d3f8",
         "c7c701328890ecb7",
-        "3b198a6769637c47"
+        "0cc968d430a63541",
+        "00994473c7322b51",
+        "36ba64fa69ea3fcd",
+        "3b198a6769637c47",
+        "cad6f77e9d246855"
       ],
       "status": "Partial assortment"
     },
@@ -1702,16 +1709,16 @@
       "name": "LAPLLY",
       "records": 3,
       "product_ids": [
+        "1475ce36ad3095a1",
         "bedc58fc3f5fdd8b",
-        "9aef990ac3af1a86",
-        "1475ce36ad3095a1"
+        "9aef990ac3af1a86"
       ],
       "status": "Partial assortment"
     },
     {
       "id": "crayon-shin-chan",
       "name": "Crayon Shin-chan",
-      "records": 42,
+      "records": 44,
       "product_ids": [
         "fae769cd9be06f0a",
         "adf6211df055e71d",
@@ -1733,27 +1740,29 @@
         "1ee58069fb81e798",
         "ed18d38031a2b72b",
         "63e5c69107a28e89",
-        "4d4aea68ae064374",
         "c59405d72ec1aedb",
         "be1e27cdd0ba7fbc",
-        "ca719166d65f1156",
         "f553db3d55fb076b",
         "e07194de1645c71f",
         "a520d4c8ed635f2d",
-        "e41fbc2ea865bb5e",
         "9e4c5f76ee28d8ea",
         "e4584d4db5c585ab",
         "076988c6daae55eb",
         "a5d5c2aa02286100",
         "8c2bc5fdeda897fa",
-        "9fb2f8d80f45898d",
+        "8148158b3b5a8a57",
+        "ee66a2902cd7db89",
         "af718971cd4d6746",
         "8bba72ff2988f5bd",
         "49f7699d04017f8e",
         "4031d0495c28c1c6",
+        "4d4aea68ae064374",
         "292c63cafc5ea0e2",
         "85442db7595632ce",
+        "ca719166d65f1156",
         "a5fb96ebc198f36f",
+        "e41fbc2ea865bb5e",
+        "9fb2f8d80f45898d",
         "miniso-cn-shinchan-surprise-bear"
       ],
       "status": "Partial assortment"
@@ -1761,12 +1770,13 @@
     {
       "id": "minions",
       "name": "Minions",
-      "records": 4,
+      "records": 5,
       "product_ids": [
         "4591f5c03a8681d5",
         "1b98d613e50ba469",
         "23d11410d5e889e9",
-        "3905cf4514b2b8cd"
+        "3905cf4514b2b8cd",
+        "45fa579d54415eec"
       ],
       "status": "Partial assortment"
     },
@@ -1805,8 +1815,9 @@
     {
       "id": "nyota",
       "name": "NYOTA",
-      "records": 3,
+      "records": 4,
       "product_ids": [
+        "69824f3e955f72a2",
         "7c022ee16fe9da66",
         "0fc54180d16e8f9a",
         "437b628fcd03d069"
