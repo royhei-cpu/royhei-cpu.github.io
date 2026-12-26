@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
@@ -663,11 +663,20 @@
       "brand": "Wet-It!",
       "aliases": [
         "wet-it!",
-        "Wet It!"
+        "Wet It!",
+        "Swedish Treasures Wet-It",
+        "Swedish Treasures FishKiss",
+        "Swedish Treasures Pippa"
       ],
       "sourceUrl": "https://www.target.com/p/-/A-1004659150",
-      "checkedAt": "2026-11-25",
-      "evidence": "Flower Bouquet dish cloth, one pack; Target Plus seller Everyday Goods. Brand-level exclusion across competitors; no identical-pack, current price, stock or first-listing claim."
+      "checkedAt": "2026-12-26",
+      "evidence": "Flower Bouquet dish cloth, one pack; Target Plus seller Everyday Goods. Brand-level exclusion across competitors; no identical-pack, current price, stock or first-listing claim. Rechecked Dec 26. Ace lists the Wet-It line under Swedish Treasures. The retained FishKiss map and Pippa dishcloth photos show the Wet-It logo. Match these named lines only.",
+      "identitySources": [
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants/cleaning-cloths-and-wipes/6010162",
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants/cleaning-cloths-and-wipes/1024196",
+        "https://wetcloths.com/collections/pippa-collection",
+        "https://wetcloths.com/products/hospitality-swedish-cloth"
+      ]
     },
     {
       "brand": "Ettore",
@@ -3723,6 +3732,23 @@
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://www.target.com/p/-/A-87519208",
       "evidence": "Target starter kit shows one indoor fly trap and two refills. Amazon retained title and package identify Safer Home. Amazon returned 503, so current offer details remain unverified."
+    },
+    {
+      "brand": "Stretch-Tite",
+      "aliases": [
+        "StretchTite",
+        "Stretch Tite Pro"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-93961131",
+      "checkedAt": "2026-12-26",
+      "evidence": "Target identifies Stretch-Tite on 250 sq ft plastic wrap. Brand match only for the two professional Sam’s Club rolls."
+    },
+    {
+      "brand": "Miele",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003056900",
+      "checkedAt": "2026-12-26",
+      "evidence": "Target labels the licensed Triflex HX2 Pro toy vacuum as Miele, sold and shipped by VentiMarket LLC. Brand-level marketplace evidence only. This does not establish carriage of Miele cleaners or full-size appliances."
     }
   ],
   "items": [
@@ -4756,5 +4782,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-25.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-26.json"
 }

@@ -107,7 +107,7 @@ test('28 November queue continuation excludes 18 confirmed brands while unresolv
  assert.equal(audit.visibleAfter,4479);
  for(const {retailer} of audit.retailers){
   for(const brand of ['Angel Soft','Drano','Hoover','iRobot',"Nature's Miracle",'Woolite','Fantastik','Mold Armor','Easy-Off','Combat','iDesign','Little Trees','RMR Solutions','Sterilite',"Dr. Bronner's",'Lemi Shine','Joseph Joseph','Stasher'])assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
-  for(const brand of ['Simple Green','Minwax','Dirty Labs','Miele'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
+  for(const brand of ['Simple Green','Minwax','Dirty Labs','Puracy'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
  }
  for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
  assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
@@ -187,12 +187,12 @@ test('1 December queue continuation applies six confirmed brands across every re
  assert.equal(audit.visibleAfter,4163);
  for(const {retailer} of audit.retailers){
   for(const brand of ['Umbra',"Aunt Fannie's",'Lodge','Formula 409','Suavitel','Rain-X'])assert.equal(filter.isEligible({retailer,brand,name:brand+' example'}),false,retailer+' '+brand);
-  for(const brand of ['Miele','Puracy','Spontex','Simple Green','Rug Doctor','Superio Brand','Venom Steel','Betco'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
+  for(const brand of ['Dirty Labs','Puracy','Spontex','Simple Green','Rug Doctor','Superio Brand','Venom Steel','Betco'])assert.equal(filter.isEligible({retailer,brand,name:brand+' retained identity'}),true,retailer+' unresolved '+brand);
  }
  for(const item of audit.affectedRecords)assert.equal(filter.isEligible(item),false,item.id);
  assert.equal(filter.isEligible({retailer:'Amazon US',brand:'ACTIVE',name:'Washing Machine Cleaner for Pet Owners'}),false);
  assert.equal(filter.isEligible({retailer:'Walmart',brand:"Mrs. Meyer's",name:'Clean Day soap'}),false);
- const html=addTargetExclusions('<head></head><script>const ITEMS='+JSON.stringify([{id:'suavitel-saved',brand:'Suavitel',name:'Fabric softener'},{id:'keep',brand:'Miele',name:'Appliance accessory'}])+';\nconst COVERAGE={};const byId=new Map(ITEMS.map(d=>[d.id,d]));const picks=new Set(["suavitel-saved","keep"].filter(id=>byId.has(id)));window.result={canonical:CANONICAL_ITEMS.length,visible:ITEMS.length,selected:[...picks]};</script><div class="grid" id="product-grid">','home-care/site');
+ const html=addTargetExclusions('<head></head><script>const ITEMS='+JSON.stringify([{id:'suavitel-saved',brand:'Suavitel',name:'Fabric softener'},{id:'keep',brand:'Independent',name:'Appliance accessory'}])+';\nconst COVERAGE={};const byId=new Map(ITEMS.map(d=>[d.id,d]));const picks=new Set(["suavitel-saved","keep"].filter(id=>byId.has(id)));window.result={canonical:CANONICAL_ITEMS.length,visible:ITEMS.length,selected:[...picks]};</script><div class="grid" id="product-grid">','home-care/site');
  const c=vm.createContext({window:{}});for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))vm.runInContext(m[1],c);
  assert.deepEqual(JSON.parse(JSON.stringify(c.window.result)),{canonical:2,visible:1,selected:['keep']});
  assert.equal(audit.remainingQueue.visibleBrandLabels,641);
@@ -410,5 +410,23 @@ test('Dec 25 brandless packs and co-brands are excluded without suppressing unre
   for(const brand of ['ACTIVE',"Mrs. Meyer's",'Top Cup','Safer Home'])assert.ok(filter.reason({brand,retailer}));
   assert.equal(filter.reason({retailer,name:'Xtra laundry detergent',brand:'Xtra'}),null);
   assert.equal(filter.reason({retailer,name:'MOXIE Select-a-size paper towels'}),null);
+ }
+});
+
+test('Dec 26 verified cloth lines and marketplace brands apply at every retailer',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-26.json'));
+ const adds=JSON.parse(fs.readFileSync('home-care/site/catalog-review/daily-2026-12-26.json'));
+ assert.equal(evidence.requireClearance,false);
+ for (const {retailer} of audit.retailers) {
+  for(const brand of ['ACTIVE',"Mrs. Meyer's",'Stretch-Tite','Miele','Wet It!'])assert.ok(filter.reason({brand,retailer}));
+  for (const line of ['Pippa','Wet-It','FishKiss'])assert.equal(filter.reason({name:'Swedish Treasures '+line+' Cotton Cloth',retailer}),'Wet-It!');
+  assert.equal(filter.reason({name:'Filter compatible with Miele',brand:'Independent',retailer}),null);
+  assert.equal(filter.reason({name:'Swedish Treasures other collection',retailer}),null);
+ }
+ for (const row of audit.affectedRecords)assert.ok(filter.reason(row),row.id);
+ for (const x of adds) {
+  assert.equal(x.datePosted,'2026-12-26');
+  assert.ok(!x.retailerListedDate && !x.launchDate && x.image && x.photoSource);
+  assert.ok(x.targetAssortmentSource.startsWith('https://www.target.com/'));
  }
 });

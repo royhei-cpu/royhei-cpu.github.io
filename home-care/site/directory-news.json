@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-26",
+    "firstObserved": "2026-12-26",
+    "checked": "2026-12-26",
+    "eventDate": null,
+    "publicationDate": null,
+    "id": "home-care-daily-review-2026-12-26",
+    "title": "Six boxes of dryer sheets cost $6.05 less together at Walmart",
+    "type": "Directory and Target overlap update",
+    "dateLabel": "Price comparison on 26 December",
+    "summary": "Walmart listed Great Value Original Clean at $5.94 for 180 sheets. Six separate boxes cost $35.64 compared with $29.59 for the same 1,080 sheets in a bundle. Local prices can vary. The directory added 51 Walmart offers and one Costco spray kit with conflicting stock information. It hid 81 existing listings under the Target brand rule. Launch dates remain unknown. Target checks are ongoing.",
+    "sources": [
+      {
+        "label": "Walmart single box",
+        "url": "https://www.walmart.com/ip/Great-Value-Ultimate-Fresh-Dryer-Sheets-Original-Clean-180-Count/3883506013?classType=REGULAR"
+      },
+      {
+        "label": "Walmart six-pack",
+        "url": "https://www.walmart.com/ip/6-pack-Great-Value-Ultimate-Fresh-Dryer-Sheets-Original-Clean-180-Count-Compare-to-Gain/20649258937?classType=REGULAR"
+      },
+      {
+        "label": "Costco spray kit",
+        "url": "https://www.costco.com/p/-/package-free-multi-purpose-cleaning-spray-rosemary-eucalyptus-1-16-fl-oz-spray-3-16-fl-oz-refills/4000394420"
+      },
+      {
+        "label": "Target overlap audit",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/target-overlap-audit-2026-12-26.json"
+      },
+      {
+        "label": "Retailer checks",
+        "url": "https://royhei-cpu.github.io/home-care/catalog-review/daily-source-review-2026-12-26.json"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "firstObserved": "2026-12-25",
     "checked": "2026-12-25",
