@@ -80,7 +80,7 @@
       "url": "https://toybeta.com",
       "status": "complete",
       "checked": "2026-12-26",
-      "raw_products_read": 1282,
+      "raw_products_read": 1284,
       "currency": "USD"
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://didapop.com",
       "status": "complete",
       "checked": "2026-12-26",
-      "raw_products_read": 1967,
+      "raw_products_read": 1968,
       "currency": "USD"
     },
     {
@@ -270,12 +270,6 @@
     },
     {
       "id": "b21a78b68168ad0e",
-      "from": "DidaPop",
-      "to": "Brand not disclosed",
-      "type": "brand label"
-    },
-    {
-      "id": "cdced3eb6e7f60a1",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -1116,6 +1110,12 @@
     },
     {
       "id": "5fee445f082d2089",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "4e5d1c15ae0554b7",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -5629,8 +5629,8 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
-      "id": "77fd4e04cba7ca35",
-      "name": "DISNEY OVERFLOWING TEARS SERIES SQUISHY PLUSH BLIND BOX",
+      "id": "effd38b7c3b1dcfd",
+      "name": "DISNEY OVERFLOWING TEARS SERIES SQUISHY PLUSH KEYCHAIN BLIND BOX",
       "source": "https://hi52toys.com/products/disney-overflowing-tears-series-plush-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
@@ -6835,6 +6835,12 @@
       "reason": "Store supplies an image for the selected price variant"
     },
     {
+      "id": "0702f254c31d75c4",
+      "name": "Nyota Like a Cat Series - Soft-Face Plush Pendant Blind Box",
+      "source": "https://toybeta.com/products/nyota-like-a-cat-series-soft-face-plush-pendant-blind-box",
+      "reason": "Store supplies an image for the selected price variant"
+    },
+    {
       "id": "8501d5ff04feace9",
       "name": "Ruby Once There Was A lilliput Series Beans Blind Bag",
       "source": "https://toybeta.com/products/ruby-once-there-was-a-lilliput-series-beans-blind-bag",
@@ -6910,12 +6916,6 @@
       "id": "c6f50deb24a688ae",
       "name": "SKULLPANDA CONNECTING NOW Series Figures Blind Box",
       "source": "https://toybeta.com/products/skullpanda-connecting-now-series-figures-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "d5a55b1da01e8720",
-      "name": "Ambusher Nano,Cuteness Overload Series Beans Blind Bag",
-      "source": "https://toybeta.com/products/ambusher-nano-cuteness-overload-series-beans-blind-bag",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12776,27 +12776,27 @@
     }
   ],
   "image_failures": [],
-  "before_products": 5016,
-  "after_products": 4987,
+  "before_products": 5019,
+  "after_products": 4990,
   "stats": {
-    "products": 4985,
+    "products": 4988,
     "brands": 816,
     "squishy": 551,
-    "with_images": 4985,
+    "with_images": 4988,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4960,
+    "with_source_prices": 4962,
     "image_research_queue": 0,
     "with_trend_signals": 3,
-    "with_specifications": 2683,
-    "with_dimensions": 1429,
-    "with_variant_options": 4640,
-    "source_linked_images": 4647,
+    "with_specifications": 2685,
+    "with_dimensions": 1431,
+    "with_variant_options": 4643,
+    "source_linked_images": 4650,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
-    "with_shop_descriptions": 4147
+    "with_shop_descriptions": 4149
   },
   "checklist": [
     {
@@ -12804,8 +12804,8 @@
       "group": "Core blind-box brands and stores",
       "basis": "Cross-checked editorial and market-reference coverage; no ordinal sales ranking implied.",
       "source": "https://t.cj.sina.com.cn/articles/view/5893582170/15f48ed5a00101b6ec",
-      "records": 235,
-      "with_details": 148,
+      "records": 236,
+      "with_details": 149,
       "with_china_price": 6,
       "with_release": 27,
       "status": "Partial — more series and China evidence needed"
