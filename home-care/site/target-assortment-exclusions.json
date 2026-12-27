@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
@@ -3749,6 +3749,39 @@
       "sourceUrl": "https://www.target.com/p/-/A-1003056900",
       "checkedAt": "2026-12-26",
       "evidence": "Target labels the licensed Triflex HX2 Pro toy vacuum as Miele, sold and shipped by VentiMarket LLC. Brand-level marketplace evidence only. This does not establish carriage of Miele cleaners or full-size appliances."
+    },
+    {
+      "brand": "NFL",
+      "aliases": [
+        "National Football League"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-81616745",
+      "evidence": "Target labels Green Bay Packers football napkins, 48 count, as NFL. Two NFL party packs and a Green Bay Packers 20-count napkin share the license. Pack sizes differ.",
+      "checkedAt": "2026-12-27",
+      "matchingRecordIds": [
+        "HC-844a9eeb62cf"
+      ]
+    },
+    {
+      "brand": "Bayer",
+      "aliases": [
+        "Bayer Advanced"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-15111331",
+      "evidence": "Target labels its 120-count aspirin listing Bayer. The retained CVS home pest spray bears the Bayer cross. This is a brand match only. It does not establish a Target offer for the spray or for BioAdvanced.",
+      "checkedAt": "2026-12-27",
+      "matchingRecordIds": []
+    },
+    {
+      "brand": "Unique Industries",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1010247242",
+      "evidence": "Target Plus identifies Unique Industries on Star Wars beverage napkins sold by Shopperella LLC. Meijer Minnie Mouse and Frozen luncheon napkins match Unique Industries codes 79232 and 77302. Different designs and formats. See the dated audit for UPC sources.",
+      "checkedAt": "2026-12-27",
+      "matchingRecordIds": [
+        "HC-929f74925089",
+        "HC-59153a096471"
+      ]
     }
   ],
   "items": [
@@ -4782,5 +4815,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-26.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-27.json"
 }

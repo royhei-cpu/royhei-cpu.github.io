@@ -430,3 +430,24 @@ test('Dec 26 verified cloth lines and marketplace brands apply at every retailer
   assert.ok(x.targetAssortmentSource.startsWith('https://www.target.com/'));
  }
 });
+
+test('Dec 27 licensed tabletop and Bayer rules distinguish unrelated identities',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-27.json'));
+ assert.equal(evidence.requireClearance,false);
+ assert.equal(audit.retailers.length,20);
+ for(const {retailer} of audit.retailers){
+  for(const brand of ['ACTIVE',"Mrs. Meyer's",'NFL','National Football League','Bayer Advanced','Unique Industries']){
+   assert.ok(filter.reason({retailer,brand}));
+   assert.ok(filter.reason({retailer,name:brand+' sample pack'}));
+  }
+  for(const name of ['Unique Natural Products Clean Scent','BioAdvanced Home Pest Control','Party plates for NFL fans']){
+   assert.equal(filter.reason({name,retailer}),null);
+  }
+ }
+ for(const row of audit.affectedRecords)assert.equal(filter.reason(row),row.matchedBrand,row.id);
+ for(const row of JSON.parse(fs.readFileSync('home-care/site/catalog-review/daily-2026-12-27.json'))){
+  assert.equal(row.datePosted,'2026-12-27');
+  assert.ok(!row.launchDate && !row.retailerListedDate && row.photoSource && row.targetAssortmentSource);
+  assert.ok(fs.existsSync('home-care/site/'+row.image.slice('/home-care/'.length)));
+ }
+});
