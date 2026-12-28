@@ -1,65 +1,65 @@
 {
-  "reviewedAt": "2026-12-21",
-  "scope": "Monday primary-source review across all seven standing areas. Retailer assortment, checkout and pagination remain partial.",
-  "summary": "Keep the current priorities. Test whether shoppers can refill a bottle without guessing the dose and tell a pet spray from a laundry additive at a glance.",
-  "whatChanged": "Target already lists a Pursonic power scrubber. The new TikTok Shop references suggest two narrower tests, handling sticky traps and drying tools in a sink basket. Neither establishes a gap in Target’s assortment.",
+  "reviewedAt": "2026-12-28",
+  "scope": "Monday review of seven areas using US retailer listings and brand pages. The Cleanery range is a New Zealand format reference. Prices reflect the specified channel and pack.",
+  "summary": "Keep refill usability, odor care and pet care as the three highest research priorities. Test whether users can measure a refill, avoid spills and choose the right bottle. The evidence supports these tests, with no verified new launch or sales growth.",
+  "whatChanged": "The barebird pair costs $14.99 less than its two single bottles. Azuna sells both one large pouch and four small ones. Target Plus already lists a sink organizer with a sloped tray, so drainage alone offers little differentiation.",
   "newLaunchesVerifiedThisReview": 0,
-  "limitations": "Seven areas reviewed. The Kitchen Gem and Mozi TikTok pages could not be verified again. Amazon access, retailer pagination and Target checks remain incomplete. Earlier offers retain their snapshot dates. No sales growth or new launch was established.",
+  "limitations": "Target and Target Plus screening is ongoing. The old Costco Wand page and Henkel announcement could not be verified again. TikTok product challenges and Amazon errors leave marketplace offers unresolved. Stock, shipping and checkout vary.",
   "sources": {
     "barebird-announcement": {
       "label": "BioLargo announcement · 28 October 2026",
       "url": "https://www.biolargo.com/post/biolargo-introduces-barebird-a-company-owned-brand-reuniting-key-teams-behind-pooph-s-consumer-mar",
       "eventDate": "2026-10-28",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Announcement; Amazon and TikTok rollout planned, not verified live listings"
     },
     "barebird-pet": {
       "label": "barebird Pet · 32 fl oz · direct U.S. offer",
       "url": "https://barebird.com/products/pet-odor-eliminator",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Direct 32 fl oz page reopened. Prior US$29.99 one-time and US$25.49 subscription observations were recorded in the 7 December review. Current comparable checkout not verified."
     },
     "barebird-laundry": {
       "label": "barebird Laundry · 32 fl oz / 16 loads",
       "url": "https://barebird.com/products/laundry-odor-eliminator",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Direct product page observed; original first-sale date unknown"
     },
     "azuna": {
       "label": "Azuna · 24 oz refill pouch",
       "url": "https://azunafresh.com/products/24oz-refill-pouch",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Current format observation; not a new launch or independently validated odor-performance claim"
     },
     "cleanery": {
       "label": "Cleanery · official powder refill range",
       "url": "https://www.cleaneryonline.com/pages/our-range",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "New Zealand/NZD site: format evidence only; no U.S. price inferred"
     },
     "walmart-cleanery": {
       "label": "Walmart · Cleanery assortment and advertised offers",
       "url": "https://www.walmart.com/browse/0?facet=brand%3ACleanery",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Category evidence, not exact seller/variant checkout verification; Black Friday promotional prices are not permanent price changes"
     },
     "quince": {
       "label": "Quince · three wool dryer balls + cotton bag",
       "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "MPN LB20455; official U.S. page displayed US$12.90 on 3 December after US$10.50 on 30 November and US$12.90 on 15 November. Page-price snapshots only, not a launch or growth signal; checkout and performance claims were not independently verified; care text remains inconsistent."
     },
     "hoto": {
       "label": "HOTO · Flexi spin scrubber",
       "url": "https://hototools.com/products/hoto-flexi-cordless-spin-scrubber",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Official format reference; brand excluded from candidate products because Target carries HOTO"
     },
     "costco-hoto": {
@@ -67,13 +67,14 @@
       "url": "https://www.costco.com/p/-/hoto-wand-cordless-spin-scrubber/4000360679",
       "eventDate": null,
       "checkedAt": "2026-12-21",
-      "scope": "Different model from Flexi; no pack, specification or price transfer between models"
+      "scope": "Different model from Flexi; no pack, specification or price transfer between models",
+      "lastAttempt": "2026-12-28"
     },
     "target-hoto": {
       "label": "Target overlap evidence · HOTO",
       "url": "https://www.target.com/p/-/A-90646804",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Target carries the brand; does not establish that Target carries every HOTO scrubber model"
     },
     "target-souper": {
@@ -81,34 +82,35 @@
       "url": "https://www.target.com/b/souper-cubes/-/N-q643lea7bnb",
       "eventDate": null,
       "checkedAt": "2026-12-21",
-      "scope": "Actual branded freezing-tray listings; not an assortment gap"
+      "scope": "Actual branded freezing-tray listings; not an assortment gap",
+      "lastAttempt": "2026-12-28"
     },
     "target-stem": {
       "label": "Target overlap evidence · STEM",
       "url": "https://www.target.com/p/-/A-89812153",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Exact STEM one-device plus one-cartridge Target listing; not a new-to-Target brand or a new launch"
     },
     "target-simplehuman": {
       "label": "Target overlap evidence · simplehuman",
       "url": "https://www.target.com/p/-/A-1004457643",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Exact sensor pump/caddy listing; brand excluded from candidate products"
     },
     "target-fresh-wave": {
       "label": "Target · Fresh Wave 11 oz gel",
       "url": "https://www.target.com/p/-/A-17482535",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Confirmed brand overlap; not an Azuna match or a new launch. Current checkout availability unverified."
     },
     "mozi-aqua-splash": {
       "label": "MOZI x PANTONE Aqua Splash · 32 fl oz / 50+ loads",
       "url": "https://www.moziwash.com/products/aqua-splash",
       "eventDate": "2026-12-01",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Earlier U.S. direct single-bottle price snapshot of US$42.99 retained. Current comparable checkout unverified; exact TikTok two-pack evidence is separate."
     },
     "tiktok-kitchen-gem-spin-scrubber-2026-12-06": {
@@ -116,13 +118,14 @@
       "url": "https://shop.tiktok.com/us/pdp/9-in-1-cordless-electric-spin-scrubber-extensible-design/1732312790602650065",
       "eventDate": null,
       "checkedAt": "2026-12-14",
-      "scope": "Cached exact retailer item and seller evidence reopened. US$22.47 and 5.4K sold remain the 6 December platform observations; first listing and launch unknown."
+      "scope": "Cached exact retailer item and seller evidence reopened. US$22.47 and 5.4K sold remain the 6 December platform observations; first listing and launch unknown.",
+      "lastAttempt": "2026-12-28"
     },
     "sams-december-2026": {
       "label": "Sam’s Club December 2026 Instant Savings",
       "url": "https://www.samsclub.com/browse/instant-savings/15660127",
       "eventDate": "2026-12-02",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-28",
       "scope": "Official event pricing stated for 2–29 December 2026; channel/member promotion, not a launch, growth signal or permanent price change"
     },
     "mozi-tiktok-two-pack": {
@@ -130,20 +133,21 @@
       "url": "https://shop.tiktok.com/us/pdp/1732911161903845940",
       "eventDate": null,
       "checkedAt": "2026-12-14",
-      "scope": "Cached retailer item and seller. Photograph matched 12 December. No current checkout claims."
+      "scope": "Cached retailer item and seller. Photograph matched 12 December. No current checkout claims.",
+      "lastAttempt": "2026-12-28"
     },
     "shop-vac-december": {
       "label": "Shop-Vac · December 10 announcement",
       "url": "https://www.prnewswire.com/news-releases/shop-vac-introduces-bluetooth-wall-mounted-and-pet-grooming-vacuums-for-holiday-cleanup-302963188.html",
       "eventDate": "2026-12-10",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Manufacturer announcement; exact Amazon offers unresolved, and the pet tool is adjacent."
     },
     "target-dreame": {
       "label": "Target · Dreame D30 Ultra T",
       "url": "https://www.target.com/p/-/A-1011658916",
       "eventDate": null,
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Confirmed brand overlap; no exact Costco model equivalence."
     },
     "henkel-free-clear": {
@@ -151,49 +155,145 @@
       "url": "https://www.henkel-northamerica.com/press/press-releases-and-kits/2026-02-12-all-free-clear-declares-clear-its-2027-color-of-the-year-2282888",
       "eventDate": "2026-12-02",
       "checkedAt": "2026-12-21",
-      "scope": "Manufacturer rollout announcement; shelf transition and exact performance unverified. The brand is excluded from competitor recommendations."
+      "scope": "Manufacturer rollout announcement; shelf transition and exact performance unverified. The brand is excluded from competitor recommendations.",
+      "lastAttempt": "2026-12-28"
     },
     "tt9-dec21": {
       "label": "CEO Home-Bathroom · Matte white, 12 oz / 350 ml",
       "url": "https://shop.tiktok.com/us/pdp/automatic-touchless-soap-dispenser-350ml-refillable-usb-c/1732879827316347271",
       "checkedAt": "2026-12-21",
-      "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred."
+      "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred.",
+      "lastAttempt": "2026-12-28"
     },
     "tt94-dec21": {
       "label": "Strawberry berries · Black, 1 drain basket and 2 adhesive patches",
       "url": "https://shop.tiktok.com/us/pdp/sink-caddy-for-sponge-dish-soap-abs-kitchen-organizer/1732828592345748391",
       "checkedAt": "2026-12-21",
-      "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred."
+      "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred.",
+      "lastAttempt": "2026-12-28"
     },
     "tt115-dec21": {
       "label": "PerfectNest3134 · Yellow, 8 pieces, one size",
       "url": "https://shop.tiktok.com/us/pdp/28-18-8-piece-hanging-fly-roll-eco-friendly-pest-control/1732516129663980175",
       "checkedAt": "2026-12-21",
-      "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred."
+      "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred.",
+      "lastAttempt": "2026-12-28"
     },
     "tt116-dec21": {
       "label": "Sulguy Store · 1 box, 10 strips",
       "url": "https://shop.tiktok.com/us/pdp/fly-strips-indoor-sticky-10pk-non-toxic-outdoor-trap-sulguy-easy-setup-long-lasting-super-sticky-glue/1732400260826763461",
       "checkedAt": "2026-12-21",
-      "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred."
+      "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred.",
+      "lastAttempt": "2026-12-28"
     },
     "HDX32102": {
       "label": "Home Depot · HDX32102",
       "url": "https://www.homedepot.com/p/320063601",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "32 oz bottle. Formula compatibility unknown."
     },
     "HDX32101": {
       "label": "Home Depot · HDX32101",
       "url": "https://www.homedepot.com/p/305884969",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "32 oz bottle. Formula compatibility unknown."
     },
     "pursonic-power": {
       "label": "Target Plus · Pursonic power scrubber",
       "url": "https://www.target.com/p/-/A-1001930296",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-28",
       "scope": "Brand and item overlap benchmark. Sold and shipped by Pursonic."
+    },
+    "wand": {
+      "label": "HOTO Wand · 12 magnetic heads, direct offer",
+      "url": "https://hototools.com/products/hoto-wand-cordless-spin-scrubber",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "t92750626": {
+      "label": "Target · Everspring Lemon & Mint concentrate, 32 fl oz",
+      "url": "https://www.target.com/p/-/A-92750626",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "soup2": {
+      "label": "Target · Souper Cubes 2-cup tray",
+      "url": "https://www.target.com/p/-/A-91576642",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "soup10": {
+      "label": "Target · Souper Cubes 10 oz tray",
+      "url": "https://www.target.com/p/-/A-91576639",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "t14730777": {
+      "label": "Target · up&up 280 sandwich bags",
+      "url": "https://www.target.com/p/-/A-14730777",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "azbundle": {
+      "label": "Azuna · four 8 oz refill pouches",
+      "url": "https://azunafresh.com/products/fresh-take-refill-bundle",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "duo": {
+      "label": "barebird · pet and laundry pair, US$44.99",
+      "url": "https://barebird.com/products/the-duo",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "t50631447": {
+      "label": "Target · up&up enzymatic pet cleaner, 32 fl oz",
+      "url": "https://www.target.com/p/-/A-50631447",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "t89085844": {
+      "label": "Target Plus · Zero Odor laundry additive, 16 oz",
+      "url": "https://www.target.com/p/-/A-89085844",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "t94670017": {
+      "label": "Target · STEM three cartridges",
+      "url": "https://www.target.com/p/-/A-94670017",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "t89812151": {
+      "label": "Target · STEM two cartridges",
+      "url": "https://www.target.com/p/-/A-89812151",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "t1005116014": {
+      "label": "Target Plus · Cheer Collection sloped tray",
+      "url": "https://www.target.com/p/-/A-1005116014",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
+    },
+    "t94253451": {
+      "label": "Target · Brightroom suction caddy",
+      "url": "https://www.target.com/p/-/A-94253451",
+      "eventDate": null,
+      "checkedAt": "2026-12-28",
+      "scope": "Format comparison only. No launch date or sales trend established."
     }
   },
   "areas": [
@@ -201,118 +301,548 @@
       "id": "electric-cleaning",
       "title": "Electric cleaning tools",
       "priority": "Medium",
-      "decision": "Refine before prioritizing",
-      "finding": "Costco lists five magnetic heads for the HOTO Wand. HOTO Flexi is a different model. Target Plus already offers a Pursonic power brush, so attachment count alone gives a weak reason to switch.",
-      "concept": "Evaluate a compact scrubber system with an easy-to-clean head mount, clear replacement-head compatibility and a drying holder.",
-      "next": "Test wet head removal, effort in corners and drying time in a compact holder. Can users identify the correct replacement head?",
+      "decision": "Test replacement and storage",
+      "finding": "HOTO advertises 12 magnetic heads with the Wand on its own site. The older Costco five-head reference remains unconfirmed this week. Target carries HOTO and lists a Pursonic scrubber. Head count alone says little about ease of use.",
+      "concept": "Test a smaller set of labeled heads with a washable mount and ventilated holder.",
+      "next": "Can users swap wet heads, choose a replacement and store the set without pooling water?",
       "sources": [
+        "wand",
         "hoto",
-        "costco-hoto",
         "target-hoto",
+        "pursonic-power",
         "target-dreame",
-        "shop-vac-december",
-        "pursonic-power"
+        "shop-vac-december"
       ],
-      "lastScopedCheckAt": "2026-12-21",
-      "scopedUpdate": "Costco lists five magnetic heads for the HOTO Wand. HOTO Flexi is a different model. Target Plus already offers a Pursonic power brush, so attachment count alone gives a weak reason to switch."
+      "lastScopedCheckAt": "2026-12-28",
+      "scopedUpdate": "HOTO advertises 12 magnetic heads with the Wand on its own site. The older Costco five-head reference remains unconfirmed this week. Target carries HOTO and lists a Pursonic scrubber. Head count alone says little about ease of use."
     },
     {
       "id": "sustainable-formats",
       "title": "Refill and reusable cleaning",
       "priority": "High",
-      "decision": "Focus on refill usability",
-      "finding": "Cleanery pairs refills with reusable spray hardware. Home Depot lists two 32 oz HDX bottles. Capacity alone tells us little about the ease of mixing or replacing a worn trigger.",
-      "concept": "Evaluate a reusable bottle with premeasured refills, unambiguous fill marks and a replaceable trigger; compare a separate reusable laundry-care accessory.",
-      "next": "Compare fill-line errors, trigger life and drips after repeated refills. Validate each formula separately. Keep the Quince wool accessory as a separate laundry reference.",
+      "decision": "Make the dose easier to get right",
+      "finding": "Target already sells Everspring Lemon & Mint concentrate in 32 fl oz. Cleanery shows powder refills mixed with water. Quince still marks its natural three-ball laundry accessory sold out.",
+      "concept": "Compare a premeasured refill and a marked reusable bottle with a replaceable trigger against a liquid concentrate.",
+      "next": "Measure fill errors, unused residue and trigger failures across repeated refills. Verify formula compatibility separately.",
       "sources": [
         "cleanery",
         "walmart-cleanery",
-        "quince",
-        "mozi-aqua-splash",
-        "henkel-free-clear",
+        "t92750626",
         "HDX32101",
-        "HDX32102"
+        "HDX32102",
+        "quince",
+        "mozi-aqua-splash"
       ],
-      "lastScopedCheckAt": "2026-12-21",
-      "scopedUpdate": "Cleanery pairs refills with reusable spray hardware. Home Depot lists two 32 oz HDX bottles. Capacity alone tells us little about the ease of mixing or replacing a worn trigger."
+      "lastScopedCheckAt": "2026-12-28",
+      "scopedUpdate": "Target already sells Everspring Lemon & Mint concentrate in 32 fl oz. Cleanery shows powder refills mixed with water. Quince still marks its natural three-ball laundry accessory sold out."
     },
     {
       "id": "food-storage",
       "title": "Food storage",
       "priority": "Medium",
-      "decision": "Generic freezer-tray proposal deprioritized",
-      "finding": "Target already offers lidded Souper Cubes trays in 2-cup and 10 oz formats. A different portion size alone is a weak reason to add another tray.",
-      "concept": "Only progress a portion-storage system if it improves labeling, lid replacement or transfer between storage and reheating.",
-      "next": "Freeze and stack several similar meals. Can users identify the contents and find the matching replacement lid without opening each tray?",
+      "decision": "Keep generic bulk packs and trays low on the list",
+      "finding": "Target lists a 280-count up&up sandwich bag box and lidded Souper Cubes trays in 2-cup and 10 oz formats. Large counts and portion choices already exist.",
+      "concept": "Test a shallow drawer dispenser and freezer labels readable when stacked.",
+      "next": "Can users pull one bag at a time and identify a frozen meal without lifting the stack?",
       "sources": [
-        "target-souper"
+        "soup2",
+        "soup10",
+        "t14730777"
       ],
-      "lastScopedCheckAt": "2026-12-21",
-      "scopedUpdate": "Target already offers lidded Souper Cubes trays in 2-cup and 10 oz formats. A different portion size alone is a weak reason to add another tray."
+      "lastScopedCheckAt": "2026-12-28",
+      "scopedUpdate": "Target lists a 280-count up&up sandwich bag box and lidded Souper Cubes trays in 2-cup and 10 oz formats. Large counts and portion choices already exist."
     },
     {
       "id": "air-care",
       "title": "Air care and refill systems",
       "priority": "High",
-      "decision": "Separate odor treatment from fragrance",
-      "finding": "Azuna shows a 24 oz refill pouch. Target lists an 11 oz Fresh Wave gel. These are separate systems with different formats and no established cost-per-use comparison.",
-      "concept": "Evaluate a refillable odor-care holder with clear fill levels, spill control and an understandable refill schedule.",
-      "next": "Measure spills and residual gel after pouring. Can users tell when to refill without opening the holder?",
+      "decision": "Compare the cost of smaller refills",
+      "finding": "Azuna lists a 24 oz pouch for $79.99 and four 8 oz pouches for $89.96. That works out to $3.33 versus $2.81 per ounce at the displayed one-time prices. The variety bundle has different scents and costs $9.97 more upfront. Target lists a separate Fresh Wave 11 oz gel.",
+      "concept": "Test a smaller resealable refill with a clear fill mark and a stable holder.",
+      "next": "Weigh spills and leftover gel. Does a smaller pouch simplify refilling enough to justify extra packaging? Cost per use is unknown.",
       "sources": [
         "azuna",
+        "azbundle",
         "target-fresh-wave"
       ],
-      "lastScopedCheckAt": "2026-12-21",
-      "scopedUpdate": "Azuna shows a 24 oz refill pouch. Target lists an 11 oz Fresh Wave gel. These are separate systems with different formats and no established cost-per-use comparison."
+      "lastScopedCheckAt": "2026-12-28",
+      "scopedUpdate": "Azuna lists a 24 oz pouch for $79.99 and four 8 oz pouches for $89.96. That works out to $3.33 versus $2.81 per ounce at the displayed one-time prices. The variety bundle has different scents and costs $9.97 more upfront. Target lists a separate Fresh Wave 11 oz gel."
     },
     {
       "id": "pet-odor",
       "title": "Pet and laundry odor control",
       "priority": "High",
-      "decision": "Advance a two-task concept to validation",
-      "finding": "The barebird pet spray and laundry additive have separate uses. The October announcement does not confirm a marketplace launch. A useful design question is whether people distinguish the bottles at a glance.",
-      "concept": "Evaluate distinct fragrance-free pet-surface and laundry-additive products with unmistakable dosing and application instructions.",
-      "next": "Show both packs without instructions first. Record wrong-bottle choices, then test dose clarity and fabric compatibility before making claims.",
+      "decision": "Validate the pair before developing a kit",
+      "finding": "The brand lists barebird Pet and Laundry at $29.99 each or $44.99 together. Each bottle holds 32 fl oz. Target already has an up&up pet cleaner and Target Plus offers a Zero Odor laundry additive. The October announcement remains separate from this direct price check.",
+      "concept": "Give the surface spray and laundry booster distinct bottle shapes and task labels. Offer separate replenishment.",
+      "next": "Can users distinguish the bottles without reading the back? Track which runs out first and whether the bundle saves money at actual usage rates.",
       "sources": [
-        "barebird-announcement",
+        "duo",
         "barebird-pet",
         "barebird-laundry",
-        "shop-vac-december"
+        "barebird-announcement",
+        "t50631447",
+        "t89085844"
       ],
-      "lastScopedCheckAt": "2026-12-21",
-      "scopedUpdate": "The barebird pet spray and laundry additive have separate uses. The October announcement does not confirm a marketplace launch. A useful design question is whether people distinguish the bottles at a glance."
+      "lastScopedCheckAt": "2026-12-28",
+      "scopedUpdate": "The brand lists barebird Pet and Laundry at $29.99 each or $44.99 together. Each bottle holds 32 fl oz. Target already has an up&up pet cleaner and Target Plus offers a Zero Odor laundry additive. The October announcement remains separate from this direct price check."
     },
     {
       "id": "pest-formats",
       "title": "Pest control",
       "priority": "Medium",
-      "decision": "No new differentiated direction verified",
-      "finding": "Target’s STEM starter kit uses a device and a refill. TikTok sellers also show hanging rolls and boxed fly strips. Handling exposed adhesive is a more specific question than adding another trap.",
-      "concept": "Hold a generic trap launch proposal; investigate easier refill handling only if it solves a demonstrated customer problem.",
-      "next": "Compare a grip tab and a fold-over cover with the existing formats. Record adhesive contact during setup and disposal. Evaluate trapping performance separately.",
+      "decision": "Test handling before adding another pack size",
+      "finding": "Target lists a STEM starter device and separate packs of two and three cartridges. The older TikTok strip listings could not be reopened.",
+      "concept": "Compare a grip tab and a fold-over cover for handling sticky refills.",
+      "next": "Do users avoid adhesive contact during removal and disposal? Check device compatibility and trapping performance independently.",
       "sources": [
         "target-stem",
-        "tt115-dec21",
-        "tt116-dec21"
+        "t89812151",
+        "t94670017"
       ],
-      "lastScopedCheckAt": "2026-12-21",
-      "scopedUpdate": "Target’s STEM starter kit uses a device and a refill. TikTok sellers also show hanging rolls and boxed fly strips. Handling exposed adhesive is a more specific question than adding another trap."
+      "lastScopedCheckAt": "2026-12-28",
+      "scopedUpdate": "Target lists a STEM starter device and separate packs of two and three cartridges. The older TikTok strip listings could not be reopened."
     },
     {
       "id": "home-organization",
       "title": "Home organization · adjacent",
       "priority": "Medium",
-      "decision": "Require a specific storage benefit",
-      "finding": "Target already lists a simplehuman sensor pump with caddy. TikTok Shop shows a separate adhesive basket and a 350 ml dispenser. The design choice is how easily the sink area can dry.",
-      "concept": "Evaluate a compact cleaning caddy with removable drainage and separate drying positions only if it outperforms existing options.",
-      "next": "After ten minutes, measure water left beneath a sponge in a removable basket versus an integrated caddy. Test mounting stability and cleaning time.",
+      "decision": "Require measurable drying improvement",
+      "finding": "Target lists a simplehuman pump with caddy and a Brightroom suction caddy. Target Plus seller Cheer Collection already offers a sloped drain tray. A slope by itself adds little.",
+      "concept": "Test a removable, reversible drain tray that fits either side of a sink and keeps the sponge above collected water.",
+      "next": "Compare water left after ten minutes and time to clean the tray. Does it drain on both sides without overhanging the counter?",
       "sources": [
         "target-simplehuman",
-        "tt94-dec21",
-        "tt9-dec21"
+        "t1005116014",
+        "t94253451"
       ],
-      "lastScopedCheckAt": "2026-12-21",
-      "scopedUpdate": "Target already lists a simplehuman sensor pump with caddy. TikTok Shop shows a separate adhesive basket and a 350 ml dispenser. The design choice is how easily the sink area can dry."
+      "lastScopedCheckAt": "2026-12-28",
+      "scopedUpdate": "Target lists a simplehuman pump with caddy and a Brightroom suction caddy. Target Plus seller Cheer Collection already offers a sloped drain tray. A slope by itself adds little."
+    }
+  ],
+  "history": [
+    {
+      "reviewedAt": "2026-12-21",
+      "scope": "Monday primary-source review across all seven standing areas. Retailer assortment, checkout and pagination remain partial.",
+      "summary": "Keep the current priorities. Test whether shoppers can refill a bottle without guessing the dose and tell a pet spray from a laundry additive at a glance.",
+      "whatChanged": "Target already lists a Pursonic power scrubber. The new TikTok Shop references suggest two narrower tests, handling sticky traps and drying tools in a sink basket. Neither establishes a gap in Target’s assortment.",
+      "newLaunchesVerifiedThisReview": 0,
+      "limitations": "Seven areas reviewed. The Kitchen Gem and Mozi TikTok pages could not be verified again. Amazon access, retailer pagination and Target checks remain incomplete. Earlier offers retain their snapshot dates. No sales growth or new launch was established.",
+      "sources": {
+        "barebird-announcement": {
+          "label": "BioLargo announcement · 28 October 2026",
+          "url": "https://www.biolargo.com/post/biolargo-introduces-barebird-a-company-owned-brand-reuniting-key-teams-behind-pooph-s-consumer-mar",
+          "eventDate": "2026-10-28",
+          "checkedAt": "2026-12-28",
+          "scope": "Announcement; Amazon and TikTok rollout planned, not verified live listings"
+        },
+        "barebird-pet": {
+          "label": "barebird Pet · 32 fl oz · direct U.S. offer",
+          "url": "https://barebird.com/products/pet-odor-eliminator",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Direct 32 fl oz page reopened. Prior US$29.99 one-time and US$25.49 subscription observations were recorded in the 7 December review. Current comparable checkout not verified."
+        },
+        "barebird-laundry": {
+          "label": "barebird Laundry · 32 fl oz / 16 loads",
+          "url": "https://barebird.com/products/laundry-odor-eliminator",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Direct product page observed; original first-sale date unknown"
+        },
+        "azuna": {
+          "label": "Azuna · 24 oz refill pouch",
+          "url": "https://azunafresh.com/products/24oz-refill-pouch",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Current format observation; not a new launch or independently validated odor-performance claim"
+        },
+        "cleanery": {
+          "label": "Cleanery · official powder refill range",
+          "url": "https://www.cleaneryonline.com/pages/our-range",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "New Zealand/NZD site: format evidence only; no U.S. price inferred"
+        },
+        "walmart-cleanery": {
+          "label": "Walmart · Cleanery assortment and advertised offers",
+          "url": "https://www.walmart.com/browse/0?facet=brand%3ACleanery",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Category evidence, not exact seller/variant checkout verification; Black Friday promotional prices are not permanent price changes"
+        },
+        "quince": {
+          "label": "Quince · three wool dryer balls + cotton bag",
+          "url": "https://www.quince.com/home/100-new-zealand-wool-dryer-balls",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "MPN LB20455; official U.S. page displayed US$12.90 on 3 December after US$10.50 on 30 November and US$12.90 on 15 November. Page-price snapshots only, not a launch or growth signal; checkout and performance claims were not independently verified; care text remains inconsistent."
+        },
+        "hoto": {
+          "label": "HOTO · Flexi spin scrubber",
+          "url": "https://hototools.com/products/hoto-flexi-cordless-spin-scrubber",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Official format reference; brand excluded from candidate products because Target carries HOTO"
+        },
+        "costco-hoto": {
+          "label": "Costco · HOTO Wand · 4000360679",
+          "url": "https://www.costco.com/p/-/hoto-wand-cordless-spin-scrubber/4000360679",
+          "eventDate": null,
+          "checkedAt": "2026-12-21",
+          "scope": "Different model from Flexi; no pack, specification or price transfer between models",
+          "lastAttempt": "2026-12-28"
+        },
+        "target-hoto": {
+          "label": "Target overlap evidence · HOTO",
+          "url": "https://www.target.com/p/-/A-90646804",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Target carries the brand; does not establish that Target carries every HOTO scrubber model"
+        },
+        "target-souper": {
+          "label": "Target overlap evidence · Souper Cubes",
+          "url": "https://www.target.com/b/souper-cubes/-/N-q643lea7bnb",
+          "eventDate": null,
+          "checkedAt": "2026-12-21",
+          "scope": "Actual branded freezing-tray listings; not an assortment gap",
+          "lastAttempt": "2026-12-28"
+        },
+        "target-stem": {
+          "label": "Target overlap evidence · STEM",
+          "url": "https://www.target.com/p/-/A-89812153",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Exact STEM one-device plus one-cartridge Target listing; not a new-to-Target brand or a new launch"
+        },
+        "target-simplehuman": {
+          "label": "Target overlap evidence · simplehuman",
+          "url": "https://www.target.com/p/-/A-1004457643",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Exact sensor pump/caddy listing; brand excluded from candidate products"
+        },
+        "target-fresh-wave": {
+          "label": "Target · Fresh Wave 11 oz gel",
+          "url": "https://www.target.com/p/-/A-17482535",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Confirmed brand overlap; not an Azuna match or a new launch. Current checkout availability unverified."
+        },
+        "mozi-aqua-splash": {
+          "label": "MOZI x PANTONE Aqua Splash · 32 fl oz / 50+ loads",
+          "url": "https://www.moziwash.com/products/aqua-splash",
+          "eventDate": "2026-12-01",
+          "checkedAt": "2026-12-28",
+          "scope": "Earlier U.S. direct single-bottle price snapshot of US$42.99 retained. Current comparable checkout unverified; exact TikTok two-pack evidence is separate."
+        },
+        "tiktok-kitchen-gem-spin-scrubber-2026-12-06": {
+          "label": "Kitchen Gem 9-in-1 cordless spin scrubber · exact TikTok Shop item",
+          "url": "https://shop.tiktok.com/us/pdp/9-in-1-cordless-electric-spin-scrubber-extensible-design/1732312790602650065",
+          "eventDate": null,
+          "checkedAt": "2026-12-14",
+          "scope": "Cached exact retailer item and seller evidence reopened. US$22.47 and 5.4K sold remain the 6 December platform observations; first listing and launch unknown.",
+          "lastAttempt": "2026-12-28"
+        },
+        "sams-december-2026": {
+          "label": "Sam’s Club December 2026 Instant Savings",
+          "url": "https://www.samsclub.com/browse/instant-savings/15660127",
+          "eventDate": "2026-12-02",
+          "checkedAt": "2026-12-28",
+          "scope": "Official event pricing stated for 2–29 December 2026; channel/member promotion, not a launch, growth signal or permanent price change"
+        },
+        "mozi-tiktok-two-pack": {
+          "label": "TikTok Shop · Mozi Wash Aqua Splash two-pack",
+          "url": "https://shop.tiktok.com/us/pdp/1732911161903845940",
+          "eventDate": null,
+          "checkedAt": "2026-12-14",
+          "scope": "Cached retailer item and seller. Photograph matched 12 December. No current checkout claims.",
+          "lastAttempt": "2026-12-28"
+        },
+        "shop-vac-december": {
+          "label": "Shop-Vac · December 10 announcement",
+          "url": "https://www.prnewswire.com/news-releases/shop-vac-introduces-bluetooth-wall-mounted-and-pet-grooming-vacuums-for-holiday-cleanup-302963188.html",
+          "eventDate": "2026-12-10",
+          "checkedAt": "2026-12-28",
+          "scope": "Manufacturer announcement; exact Amazon offers unresolved, and the pet tool is adjacent."
+        },
+        "target-dreame": {
+          "label": "Target · Dreame D30 Ultra T",
+          "url": "https://www.target.com/p/-/A-1011658916",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Confirmed brand overlap; no exact Costco model equivalence."
+        },
+        "henkel-free-clear": {
+          "label": "Henkel · all free clear reformulation",
+          "url": "https://www.henkel-northamerica.com/press/press-releases-and-kits/2026-02-12-all-free-clear-declares-clear-its-2027-color-of-the-year-2282888",
+          "eventDate": "2026-12-02",
+          "checkedAt": "2026-12-21",
+          "scope": "Manufacturer rollout announcement; shelf transition and exact performance unverified. The brand is excluded from competitor recommendations.",
+          "lastAttempt": "2026-12-28"
+        },
+        "tt9-dec21": {
+          "label": "CEO Home-Bathroom · Matte white, 12 oz / 350 ml",
+          "url": "https://shop.tiktok.com/us/pdp/automatic-touchless-soap-dispenser-350ml-refillable-usb-c/1732879827316347271",
+          "checkedAt": "2026-12-21",
+          "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred.",
+          "lastAttempt": "2026-12-28"
+        },
+        "tt94-dec21": {
+          "label": "Strawberry berries · Black, 1 drain basket and 2 adhesive patches",
+          "url": "https://shop.tiktok.com/us/pdp/sink-caddy-for-sponge-dish-soap-abs-kitchen-organizer/1732828592345748391",
+          "checkedAt": "2026-12-21",
+          "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred.",
+          "lastAttempt": "2026-12-28"
+        },
+        "tt115-dec21": {
+          "label": "PerfectNest3134 · Yellow, 8 pieces, one size",
+          "url": "https://shop.tiktok.com/us/pdp/28-18-8-piece-hanging-fly-roll-eco-friendly-pest-control/1732516129663980175",
+          "checkedAt": "2026-12-21",
+          "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred.",
+          "lastAttempt": "2026-12-28"
+        },
+        "tt116-dec21": {
+          "label": "Sulguy Store · 1 box, 10 strips",
+          "url": "https://shop.tiktok.com/us/pdp/fly-strips-indoor-sticky-10pk-non-toxic-outdoor-trap-sulguy-easy-setup-long-lasting-super-sticky-glue/1732400260826763461",
+          "checkedAt": "2026-12-21",
+          "scope": "Indexed TikTok Shop US offer. No launch date, live price or sales inferred.",
+          "lastAttempt": "2026-12-28"
+        },
+        "HDX32102": {
+          "label": "Home Depot · HDX32102",
+          "url": "https://www.homedepot.com/p/320063601",
+          "checkedAt": "2026-12-28",
+          "scope": "32 oz bottle. Formula compatibility unknown."
+        },
+        "HDX32101": {
+          "label": "Home Depot · HDX32101",
+          "url": "https://www.homedepot.com/p/305884969",
+          "checkedAt": "2026-12-28",
+          "scope": "32 oz bottle. Formula compatibility unknown."
+        },
+        "pursonic-power": {
+          "label": "Target Plus · Pursonic power scrubber",
+          "url": "https://www.target.com/p/-/A-1001930296",
+          "checkedAt": "2026-12-28",
+          "scope": "Brand and item overlap benchmark. Sold and shipped by Pursonic."
+        },
+        "wand": {
+          "label": "HOTO Wand · 12 magnetic heads, direct offer",
+          "url": "https://hototools.com/products/hoto-wand-cordless-spin-scrubber",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "t92750626": {
+          "label": "Target · Everspring Lemon & Mint concentrate, 32 fl oz",
+          "url": "https://www.target.com/p/-/A-92750626",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "soup2": {
+          "label": "Target · Souper Cubes 2-cup tray",
+          "url": "https://www.target.com/p/-/A-91576642",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "soup10": {
+          "label": "Target · Souper Cubes 10 oz tray",
+          "url": "https://www.target.com/p/-/A-91576639",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "t14730777": {
+          "label": "Target · up&up 280 sandwich bags",
+          "url": "https://www.target.com/p/-/A-14730777",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "azbundle": {
+          "label": "Azuna · four 8 oz refill pouches",
+          "url": "https://azunafresh.com/products/fresh-take-refill-bundle",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "duo": {
+          "label": "barebird · pet and laundry pair, US$44.99",
+          "url": "https://barebird.com/products/the-duo",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "t50631447": {
+          "label": "Target · up&up enzymatic pet cleaner, 32 fl oz",
+          "url": "https://www.target.com/p/-/A-50631447",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "t89085844": {
+          "label": "Target Plus · Zero Odor laundry additive, 16 oz",
+          "url": "https://www.target.com/p/-/A-89085844",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "t94670017": {
+          "label": "Target · STEM three cartridges",
+          "url": "https://www.target.com/p/-/A-94670017",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "t89812151": {
+          "label": "Target · STEM two cartridges",
+          "url": "https://www.target.com/p/-/A-89812151",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "t1005116014": {
+          "label": "Target Plus · Cheer Collection sloped tray",
+          "url": "https://www.target.com/p/-/A-1005116014",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        },
+        "t94253451": {
+          "label": "Target · Brightroom suction caddy",
+          "url": "https://www.target.com/p/-/A-94253451",
+          "eventDate": null,
+          "checkedAt": "2026-12-28",
+          "scope": "Format comparison only. No launch date or sales trend established."
+        }
+      },
+      "areas": [
+        {
+          "id": "electric-cleaning",
+          "title": "Electric cleaning tools",
+          "priority": "Medium",
+          "decision": "Test replacement and storage",
+          "finding": "HOTO advertises 12 magnetic heads with the Wand on its own site. The older Costco five-head reference remains unconfirmed this week. Target carries HOTO and lists a Pursonic scrubber. Head count alone says little about ease of use.",
+          "concept": "Test a smaller set of labeled heads with a washable mount and ventilated holder.",
+          "next": "Can users swap wet heads, choose a replacement and store the set without pooling water?",
+          "sources": [
+            "wand",
+            "hoto",
+            "target-hoto",
+            "pursonic-power",
+            "target-dreame",
+            "shop-vac-december"
+          ],
+          "lastScopedCheckAt": "2026-12-28",
+          "scopedUpdate": "HOTO advertises 12 magnetic heads with the Wand on its own site. The older Costco five-head reference remains unconfirmed this week. Target carries HOTO and lists a Pursonic scrubber. Head count alone says little about ease of use."
+        },
+        {
+          "id": "sustainable-formats",
+          "title": "Refill and reusable cleaning",
+          "priority": "High",
+          "decision": "Make the dose easier to get right",
+          "finding": "Target already sells Everspring Lemon & Mint concentrate in 32 fl oz. Cleanery shows powder refills mixed with water. Quince still marks its natural three-ball laundry accessory sold out.",
+          "concept": "Compare a premeasured refill and a marked reusable bottle with a replaceable trigger against a liquid concentrate.",
+          "next": "Measure fill errors, unused residue and trigger failures across repeated refills. Verify formula compatibility separately.",
+          "sources": [
+            "cleanery",
+            "walmart-cleanery",
+            "t92750626",
+            "HDX32101",
+            "HDX32102",
+            "quince",
+            "mozi-aqua-splash"
+          ],
+          "lastScopedCheckAt": "2026-12-28",
+          "scopedUpdate": "Target already sells Everspring Lemon & Mint concentrate in 32 fl oz. Cleanery shows powder refills mixed with water. Quince still marks its natural three-ball laundry accessory sold out."
+        },
+        {
+          "id": "food-storage",
+          "title": "Food storage",
+          "priority": "Medium",
+          "decision": "Keep generic bulk packs and trays low on the list",
+          "finding": "Target lists a 280-count up&up sandwich bag box and lidded Souper Cubes trays in 2-cup and 10 oz formats. Large counts and portion choices already exist.",
+          "concept": "Test a shallow drawer dispenser and freezer labels readable when stacked.",
+          "next": "Can users pull one bag at a time and identify a frozen meal without lifting the stack?",
+          "sources": [
+            "soup2",
+            "soup10",
+            "t14730777"
+          ],
+          "lastScopedCheckAt": "2026-12-28",
+          "scopedUpdate": "Target lists a 280-count up&up sandwich bag box and lidded Souper Cubes trays in 2-cup and 10 oz formats. Large counts and portion choices already exist."
+        },
+        {
+          "id": "air-care",
+          "title": "Air care and refill systems",
+          "priority": "High",
+          "decision": "Compare the cost of smaller refills",
+          "finding": "Azuna lists a 24 oz pouch for $79.99 and four 8 oz pouches for $89.96. That works out to $3.33 versus $2.81 per ounce at the displayed one-time prices. The variety bundle has different scents and costs $9.97 more upfront. Target lists a separate Fresh Wave 11 oz gel.",
+          "concept": "Test a smaller resealable refill with a clear fill mark and a stable holder.",
+          "next": "Weigh spills and leftover gel. Does a smaller pouch simplify refilling enough to justify extra packaging? Cost per use is unknown.",
+          "sources": [
+            "azuna",
+            "azbundle",
+            "target-fresh-wave"
+          ],
+          "lastScopedCheckAt": "2026-12-28",
+          "scopedUpdate": "Azuna lists a 24 oz pouch for $79.99 and four 8 oz pouches for $89.96. That works out to $3.33 versus $2.81 per ounce at the displayed one-time prices. The variety bundle has different scents and costs $9.97 more upfront. Target lists a separate Fresh Wave 11 oz gel."
+        },
+        {
+          "id": "pet-odor",
+          "title": "Pet and laundry odor control",
+          "priority": "High",
+          "decision": "Validate the pair before developing a kit",
+          "finding": "The brand lists barebird Pet and Laundry at $29.99 each or $44.99 together. Each bottle holds 32 fl oz. Target already has an up&up pet cleaner and Target Plus offers a Zero Odor laundry additive. The October announcement remains separate from this direct price check.",
+          "concept": "Give the surface spray and laundry booster distinct bottle shapes and task labels. Offer separate replenishment.",
+          "next": "Can users distinguish the bottles without reading the back? Track which runs out first and whether the bundle saves money at actual usage rates.",
+          "sources": [
+            "duo",
+            "barebird-pet",
+            "barebird-laundry",
+            "barebird-announcement",
+            "t50631447",
+            "t89085844"
+          ],
+          "lastScopedCheckAt": "2026-12-28",
+          "scopedUpdate": "The brand lists barebird Pet and Laundry at $29.99 each or $44.99 together. Each bottle holds 32 fl oz. Target already has an up&up pet cleaner and Target Plus offers a Zero Odor laundry additive. The October announcement remains separate from this direct price check."
+        },
+        {
+          "id": "pest-formats",
+          "title": "Pest control",
+          "priority": "Medium",
+          "decision": "Test handling before adding another pack size",
+          "finding": "Target lists a STEM starter device and separate packs of two and three cartridges. The older TikTok strip listings could not be reopened.",
+          "concept": "Compare a grip tab and a fold-over cover for handling sticky refills.",
+          "next": "Do users avoid adhesive contact during removal and disposal? Check device compatibility and trapping performance independently.",
+          "sources": [
+            "target-stem",
+            "t89812151",
+            "t94670017"
+          ],
+          "lastScopedCheckAt": "2026-12-28",
+          "scopedUpdate": "Target lists a STEM starter device and separate packs of two and three cartridges. The older TikTok strip listings could not be reopened."
+        },
+        {
+          "id": "home-organization",
+          "title": "Home organization · adjacent",
+          "priority": "Medium",
+          "decision": "Require measurable drying improvement",
+          "finding": "Target lists a simplehuman pump with caddy and a Brightroom suction caddy. Target Plus seller Cheer Collection already offers a sloped drain tray. A slope by itself adds little.",
+          "concept": "Test a removable, reversible drain tray that fits either side of a sink and keeps the sponge above collected water.",
+          "next": "Compare water left after ten minutes and time to clean the tray. Does it drain on both sides without overhanging the counter?",
+          "sources": [
+            "target-simplehuman",
+            "t1005116014",
+            "t94253451"
+          ],
+          "lastScopedCheckAt": "2026-12-28",
+          "scopedUpdate": "Target lists a simplehuman pump with caddy and a Brightroom suction caddy. Target Plus seller Cheer Collection already offers a sloped drain tray. A slope by itself adds little."
+        }
+      ]
     }
   ]
 }

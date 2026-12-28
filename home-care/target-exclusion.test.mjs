@@ -451,3 +451,25 @@ test('Dec 27 licensed tabletop and Bayer rules distinguish unrelated identities'
   assert.ok(fs.existsSync('home-care/site/'+row.image.slice('/home-care/'.length)));
  }
 });
+
+test('Dec 28 Evergrace identity and known Target aliases across all retailers',()=>{
+ const audit=JSON.parse(fs.readFileSync('home-care/site/catalog-review/target-overlap-audit-2026-12-28.json'));
+ assert.equal(evidence.requireClearance,false);
+ assert.equal(audit.completed,false);
+ assert.equal(audit.retailers.length,20);
+ for(const {retailer} of audit.retailers){
+  for(const brand of ['Evergrace','EVERGRACE HOME INC','Evergrace Home','ACTIVE',"Mrs. Meyer's Clean Day"]){
+   assert.ok(filter.reason({brand,retailer}));
+   assert.ok(filter.reason({retailer,name:brand+' sample'}));
+  }
+  for(const name of ['Era Active Stainfighter','Independent towels for Evergrace holders','NUAN Active Spray']){
+   assert.equal(filter.reason({name,retailer}),null);
+  }
+ }
+ for(const x of audit.affectedRecords)assert.equal(filter.reason(x),x.matchedBrand);
+ for(const x of JSON.parse(fs.readFileSync('home-care/site/catalog-review/daily-2026-12-28.json'))){
+  assert.equal(x.datePosted,'2026-12-28');
+  assert.ok(!x.retailerListedDate && !x.launchDate && x.photoSource && x.targetAssortmentSource);
+  assert.ok(fs.existsSync('home-care/site/'+x.image.slice('/home-care/'.length)));
+ }
+});
