@@ -1,3 +1,4 @@
+import {dailyReviews} from './daily-opportunities.mjs';
 import {addTargetExclusions} from './target-exclusion-build.mjs';
 import {createTargetFilter} from './target-exclusion-model.mjs';
 import fs from 'node:fs';
@@ -111,7 +112,9 @@ for(const name of fs.readdirSync(reviewDir).filter(n=>/^feature-checks-\d{4}-\d{
   featureChecks.push({id,sourceCheckDate,targetAssortmentSource,targetAssortmentCheckDate,price,currency});
  }
 }
-html=html.replace(/(<script[^>]*id="weekly-data"[^>]*>)([\s\S]*?)(<\/script>)/,(_,a,j,b)=>{const w=JSON.parse(j);w.checkedAt=checkedAt;w.since=since;w.featureChecks=featureChecks;w.recordedToday=items.filter(d=>d.datePosted===checkedAt).map(d=>d.id);w.newItemIds=additions.filter(d=>d.datePosted>=since&&d.datePosted<=checkedAt).map(d=>d.id);return a+JSON.stringify(w)+b});
+const ledger=JSON.parse(fs.readFileSync(path.join(path.dirname(file),'daily-opportunities.json'),'utf8'));
+const opportunityReviews=dailyReviews(ledger,items,targetFilter,checkedAt);
+html=html.replace(/(<script[^>]*id="weekly-data"[^>]*>)([\s\S]*?)(<\/script>)/,(_,a,j,b)=>{const w=JSON.parse(j);w.checkedAt=checkedAt;w.since=since;w.featureChecks=featureChecks;w.opportunityReviews=opportunityReviews;w.recordedToday=items.filter(d=>d.datePosted===checkedAt).map(d=>d.id);w.newItemIds=additions.filter(d=>d.datePosted>=since&&d.datePosted<=checkedAt).map(d=>d.id);return a+JSON.stringify(w).replaceAll('<','\\u003c')+b});
 html=html.replace('Checked 27 October 2026.',"Checked '+esc(d.checkedDate||'2026-10-27')+'.");
 html=html.replace('const COVERAGE=', 'const COVERAGE=');
 const covStart=html.indexOf('const COVERAGE=')+15,covEnd=html.indexOf(';\n',covStart);

@@ -66,3 +66,25 @@ test('patterns distinguish empty bottles, appliance cleaners and dish detergent'
  const groups=model.patterns(items,first.datePosted);
  assert.deepEqual(groups.map(g=>g.matches.map(x=>x.id)).flat().sort(),['0','3']);
 });
+
+test('daily decisions have dated sources, respect the cutoff and never restore excluded references',async()=>{
+ const {dailyReviews}=await import('./daily-opportunities.mjs');
+ const mk=id=>({id,url:'https://retailer.example/'+id,image:'offer.jpg',evidenceLevel:'Individual item link'});
+ const row=mk('a'),other=mk('b'),date='2026-12-29';
+ const reference=x=>({id:x.id,listing:x.url,url:x.url,checkedAt:date,label:x.id});
+ const idea={title:'Task',signal:'Observed',decision:'Test',difference:'Idea',test:'Test first',context:'Conditions',limitation:'Partial',references:[row,other].map(reference),benchmarks:[{url:'https://www.target.com/p/-/A-123456',label:'Benchmark',checkedAt:date}]};
+ const review={date,status:'reviewed',scope:'US',ideas:[idea]};
+ const render=(reviews,items=[row,other],blocked='')=>dailyReviews({reviews},items,{isEligible:x=>x.id!==blocked},date);
+ assert.equal(render([review])[0].ideas.length,1);
+ assert.equal(render([review],[row,other],'b')[0].ideas.length,0);
+ for(const changes of [{globalReference:true},{url:other.url+'2'},{availability:'Sold out'}]){
+   assert.equal(render([review],[row,{...other,...changes}])[0].ideas.length,0);
+ }
+ assert.equal(render([{...review,date:'2026-12-30',ideas:[],status:'no-change',checks:[{...reference(row),checkedAt:'2026-12-30'}]}]).length,0);
+ assert.throws(()=>render([review,review]));
+ assert.throws(()=>render([{...review,date:'2026-12-28'}]));
+ assert.throws(()=>render([{...review,ideas:[],status:'no-change'}]));
+ const quiet={...review,ideas:[],status:'no-change',checks:[reference(row)]};
+ assert.equal(render([quiet])[0].status,'no-change');
+});
+

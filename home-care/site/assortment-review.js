@@ -364,7 +364,7 @@
     const arrow=icon('M4 12h16m-6-6 6 6-6 6');
     const desk=document.createElement('div');
     desk.id='hc-week';
-    const tabs=[['features','Features to test'],['packs','Pack & price'],['patterns','Retailer patterns']];
+    const tabs=[['daily','Daily whitespace'],['features','Features to test'],['packs','Pack & price'],['patterns','Retailer patterns']];
     const intent=new URLSearchParams(location.search);
     desk.innerHTML=`
       <div class="hw-hero">
@@ -492,9 +492,66 @@
       }
       for(const b of desk.querySelectorAll('[data-go="watch"] span'))b.textContent=model.watches.size?'Watching '+model.watches.size+' · Manage':'Watch categories';
     }
+    const reviews=weeklyUpdates.opportunityReviews||[];
+    function showDaily(requested){
+      const issue=reviews.find(r=>r.date===requested)||reviews[0];
+      if(!issue){
+        feed.innerHTML='<p class="hw-note">No dated opportunity review is available. Browse features or pack comparisons above.</p>';
+        return;
+      }
+      const history=reviews.length>1?`<label>Review date <select id="hw-review-day">${reviews.map(r=>`<option value="${esc(r.date)}" ${r===issue?'selected':''}>${esc(date(r.date))}</option>`).join('')}</select></label>`:'';
+      const sources=rows=>rows.map(s=>`<li>${ext(s.url,s.label)} <small>Checked ${esc(date(s.checkedAt))}</small></li>`).join('');
+      const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date());
+      const tag=issue!==reviews[0]?'Past review':issue.date<today?'Last published review':'Reviewed';
+      const cards=issue.ideas.map(idea=>{
+        const rows=idea.references.map(ref=>byId.get(ref.id));
+        if(!rows.every((x,i)=>x && x.url===idea.references[i].listing && !x.globalReference &&
+            window.HCTargetExclusions.isEligible(x)))return '';
+        const ids=rows.map(x=>x.id);
+        const pictures=rows.map((x,i)=>`<a class="hw-photo" href="${esc(idea.references[i].url)}" target="_blank" rel="noopener noreferrer"><img src="${esc(x.image)}" alt="${esc(x.name)}"><span>${esc(idea.references[i].label)}</span></a>`).join('');
+        const controlsRow=`<div class="hw-controls" data-item="${esc(ids[0])}" data-group="${esc(ids.join(','))}"><button data-go="select"></button><button data-go="seen"></button><button data-go="follow"></button></div>`;
+        return `<article class="hw-card">
+          <div class="hw-pictures">${pictures}</div>
+          <div class="hw-body"><div class="hw-k">${esc(idea.decision)}</div>
+            <h2>${esc(idea.title)}</h2>
+            <p>${esc(idea.signal)}</p>
+            <div class="hw-proposal"><b>Own-brand idea</b> ${esc(idea.difference)}</div>
+            <details><summary>Test &amp; sources</summary><div class="hw-proof">
+              <p><b>How to decide</b> ${esc(idea.test)}</p>
+              <p>${esc(idea.context)}</p><p>${esc(idea.limitation)}</p>
+              <b>Retailer evidence</b><ul>${sources(idea.references)}</ul>
+              <b>Target comparisons</b><ul>${sources(idea.benchmarks)}</ul>
+              ${rows.map(x=>`<div class="hw-evidence"><b>${esc(x.retailer)} · ${esc(x.name)}</b>${dates(x)}</div>${rows.length>1?controls(x):''}`).join('')}
+            </div></details>
+            ${controlsRow}
+          </div></article>`;
+      }).join('');
+      const fallback=issue.status==='no-change'
+        ?`<p>No material change found in the sources reviewed. Choose an earlier date to revisit previous ideas.</p><ul>${sources(issue.checks)}</ul>`
+        :'<p>No reference set from this review passes the current product checks. See the other views above.</p>';
+      feed.innerHTML=`<section aria-labelledby="hw-daily-heading">
+        <div class="hw-daily-head"><div><h2 id="hw-daily-heading">Daily whitespace opportunities</h2>
+          <p>${esc(tag)} ${esc(date(issue.date))} &nbsp;·&nbsp; ${esc(issue.scope)}</p></div>${history}
+          <span>Ideas to validate. Target and Target Plus checks are partial.</span>
+        </div>
+        ${cards?`<div class="hw-grid hw-daily">${cards}</div>`:fallback}
+        <p class="hw-note">Select competitor items to compare or export. Target links are benchmarks only. The review date records when we assessed the idea. Each source keeps its own date.</p>
+        </section>`;
+    }
+    feed.addEventListener('change',event=>{
+      if(event.target.id!=='hw-review-day')return;
+      const url=new URL(location.href);
+      url.searchParams.set('edit','daily');
+      url.searchParams.set('issue',event.target.value);
+      history.replaceState(history.state,'',url);
+      showDaily(event.target.value);sync();$('hw-review-day')?.focus({preventScroll:true});
+    });
+
     function display(edit){
       for(const b of desk.querySelectorAll('[data-edit]'))b.setAttribute('aria-pressed',String(b.dataset.edit===edit));
-      if(edit==='patterns'){
+      if(edit==='daily'){
+        showDaily(new URLSearchParams(location.search).get('issue'));
+      }else if(edit==='patterns'){
         feed.innerHTML=`<section id="hw-patterns"><p>Themes with this week’s additions appear first. Open a row for one example per retailer or browse all matching listings. Counts reflect catalog coverage. Sales growth and launch timing remain unknown.</p>${patterns.map(pattern).join('')}</section>`;
       }else{
         const isPack=edit==='packs',list=isPack?packs:features;
@@ -526,13 +583,13 @@
         (action==='watch'?watchButton:action==='unseen'?status:focus).focus({preventScroll:true});
       });
     }
-    const validEdit=value=>tabs.some(([key])=>key===value)?value:'features';
+    const validEdit=value=>tabs.some(([key])=>key===value)?value:'daily';
     const actions=['all','watch','unseen','features','added','launch','packs'];
     desk.addEventListener('click',e=>{
       const btn=e.target.closest('button');if(!btn)return;
       if(btn.dataset.edit){
         const url=new URL(location.href);
-        url.searchParams.set('edit',btn.dataset.edit);
+        url.searchParams.set('edit',btn.dataset.edit);url.searchParams.delete('issue');
         history.replaceState(history.state,'',url);
         display(btn.dataset.edit);return;
       }
