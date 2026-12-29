@@ -39,11 +39,17 @@ function productReviewModel(items, reviewDate, state = {}, sameDay = []) {
     });
   }
 
+  // A migration timestamp is useful history, never a new-product signal.
+  function added(product) {
+    return dates.test(product.datePosted) && !/^Baseline/i.test(product.catalogDateBasis || '')
+      && product.datePosted <= reviewDate ? product.datePosted : null;
+  }
+
   function launch(product) {
-    if (product.dateEvidenceType === 'Confirmed product launch' && product.dateEvidenceDate && product.dateEvidenceSource) {
+    if (product.dateEvidenceType === 'Confirmed product launch' && dates.test(product.dateEvidenceDate) && /^https?:\/\//.test(product.dateEvidenceSource)) {
       return {date: product.dateEvidenceDate, source: product.dateEvidenceSource};
     }
-    if (product.launchDate && product.launchSource) {
+    if (dates.test(product.launchDate) && /^https?:\/\//.test(product.launchSource)) {
       return {date: product.launchDate, source: product.launchSource};
     }
     return null;
@@ -51,13 +57,13 @@ function productReviewModel(items, reviewDate, state = {}, sameDay = []) {
 
   function packExample(product) {
     const label = [product.name, product.pack, product.size].filter(Boolean).join(' ');
-    if (/\b(?:multi[ -]?pack|(?:[2-9]|[1-9]\d+)[ -]?(?:pack|pk)\b|(?:pack|case) of (?:[2-9]|[1-9]\d+)|(?:[2-9]|[1-9]\d+)\s+(?:packs|rolls|boxes|bottles|cartons))\b/i.test(label)) return true;
+    if (/\b(?:bundles?|multi[ -]?pack|(?:[2-9]|[1-9]\d+)[ -]?(?:pack|pk)\b|(?:pack|case) of (?:[2-9]|[1-9]\d+)|(?:[2-9]|[1-9]\d+)[ -]+(?:(?:mega|triple|double|jumbo|giant|family|extra|large)[ -]+)*(?:pairs?|packs|rolls|boxes|bottles|cartons))\b/i.test(label)) return true;
     if (/^\s*\((?:[2-9]|[1-9]\d+) pack\)/i.test(label)) return true;
     if (product.category !== 'Trash Bags' && product.category !== 'Food Wrap & Storage') return false;
     return /\b(?:[1-9]\d{2,})[ -]?(?:ct|count|bags)\b/i.test(label);
   }
 
-  return {seen, watches, follow, isAlert, serialize, launch, packExample};
+  return {seen, watches, follow, isAlert, serialize, added, launch, packExample};
 }
 
 if (typeof module !== 'undefined') module.exports = productReviewModel;
@@ -66,12 +72,16 @@ if (typeof module !== 'undefined') module.exports = productReviewModel;
 // Each series uses one capacity and closure where those details are available.
 function hcPatternReview(items, asOf) {
   const groups = [
+    ['Bathroom', 'Toilet brushes with a holder or caddy', /\btoilet\b/i, /\bbrush(es)?\b/i, /\b(holder|caddy)\b/i],
+    ['Dishwasher packs', 'Single-dose dishwasher detergent', /\bdishwasher\b/i, /\b(pacs?|pods?|tablets?|detergent packs?)\b/i, /^(?!.*\b(dishwasher cleaner|descal\w*|detergent powder)\b)/i],
+    ['Dusting', 'Dusters with extendable handles', /\bdusters?\b/i, /\b(extendable|extender|telescop(?:ic|ing))\b/i],
+    ['Refill bottles', '32 oz spray bottles and sprayers', /\b32\s*(?:fl\.?\s*)?oz\b/i, /\bspray(?:er)?\s+bottle\b/i, /^(?!.*\b(cleaner|ready to use|disinfectant)\b)/i],
     ['Kitchen bags', '13-gallon drawstring packs of 100 or more', /(?:13\s*[- ]?gal(?:lon)?s?\b)/i, /draw\s*string/i, /(?:\b[1-9]\d{2,}\s*[- ]?(?:ct|count|bags)\b)/i],
     ['Food storage', 'Stand-up or stand-and-fill bags and pouches', /\b(?:bags?|pouches?)\b/i, /stand[- ]?(?:up|and[- ]fill)|stand.?n.?(?:fill|stuff)/i, /freezer|sandwich|food|snack|kitchen|pouch/i],
-    ['Dishwashing', 'Soap-dispensing dish brushes and wands', /\b(?:dish|dishwashing|dishwand|dishwands)\b/i, /brush|wand/i, /soap|dispens|refillable/i],
+    ['Dishwashing', 'Dish brushes and wands with soap or refill features', /\b(?:dish|dishwashing|dishwand|dishwands)\b/i, /brush|wand/i, /soap|dispens|refillable/i],
     ['Microfiber', 'Cloths dispensed from a roll', /microfiber/i, /roll|tear[- ]?(?:away|off)/i, /cloth|towel/i],
     ['Laundry', 'Multi-bottle bleach packs', /\bbleach\b/i, /\b(?:2|3|4|6)\s*[- ]?(?:pack|bottles|pk)\b|pack of [2346]\b/i, /laundry|disinfect|liquid|germicid/i],
-    ['Surface care', 'Concentrates and tablets for spray bottles', /concentrate|tablets?/i, /all[- ]?purpose|multi[- ]?surface/i, /cleaner|cleaning/i]
+    ['Surface care', 'All-purpose and multi-surface concentrates or tablets', /concentrate|tablets?/i, /all[- ]?purpose|multi[- ]?surface/i, /cleaner|cleaning/i]
   ];
   return groups.map(([label,description,...tests])=>{
     const merchants=new Map();
@@ -85,8 +95,9 @@ function hcPatternReview(items, asOf) {
       if(!group.some(t=>t.url===x.url))group.push(x);
     }
     const reps=[...merchants.values()].map(rows=>rows.sort((a,b)=>String(b.datePosted||'').localeCompare(a.datePosted||''))[0]);
-    const dates=reps.map(x=>x.datePosted).filter(d=>d&&d<=asOf);
-    return {label,description,reps,dates};
+    const matches=[...merchants.values()].flat();
+    const dates=reps.filter(x=>!/^Baseline/i.test(x.catalogDateBasis||'')).map(x=>x.datePosted).filter(d=>d&&d<=asOf);
+    return {label,description,reps,dates,matches};
   }).filter(g=>g.reps.length).sort((a,b)=>b.reps.length-a.reps.length);
 }
 if(typeof module!=='undefined')module.exports.patterns=hcPatternReview;

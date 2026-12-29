@@ -100,7 +100,18 @@ html=html.replace('</head>','<link rel="stylesheet" href="/home-care/weekly-dash
 const counts=Object.fromEntries([...new Set(items.map(d=>d.retailer))].map(r=>[r,items.filter(d=>d.retailer===r).length]));
 html=html.replace('U.S. HOME CARE · 27 OCTOBER 2026','U.S. HOME CARE · UPDATED '+checkedAt);
 html=html.replace(/6,265 items/g,items.length.toLocaleString('en-US')+' records');
-html=html.replace(/(<script[^>]*id="weekly-data"[^>]*>)([\s\S]*?)(<\/script>)/,(_,a,j,b)=>{const w=JSON.parse(j);w.checkedAt=checkedAt;w.recordedToday=items.filter(d=>d.datePosted===checkedAt).map(d=>d.id);w.newItemIds=additions.filter(d=>d.datePosted>=since&&d.datePosted<=checkedAt).map(d=>d.id);return a+JSON.stringify(w)+b});
+// Dated homepage follow-ups are separate from the underlying item and price history.
+const featureChecks=[];
+for(const name of fs.readdirSync(reviewDir).filter(n=>/^feature-checks-\d{4}-\d{2}-\d{2}\.json$/.test(n)).sort()){
+ const notes=JSON.parse(fs.readFileSync(path.join(reviewDir,name),'utf8'));
+ for(const check of notes.featureChecks){
+  const item=items.find(row=>row.id===check.id && row.url===check.listing);
+  if(!item) continue;
+  const {id,sourceCheckDate,targetAssortmentSource,targetAssortmentCheckDate,price,currency}=check;
+  featureChecks.push({id,sourceCheckDate,targetAssortmentSource,targetAssortmentCheckDate,price,currency});
+ }
+}
+html=html.replace(/(<script[^>]*id="weekly-data"[^>]*>)([\s\S]*?)(<\/script>)/,(_,a,j,b)=>{const w=JSON.parse(j);w.checkedAt=checkedAt;w.since=since;w.featureChecks=featureChecks;w.recordedToday=items.filter(d=>d.datePosted===checkedAt).map(d=>d.id);w.newItemIds=additions.filter(d=>d.datePosted>=since&&d.datePosted<=checkedAt).map(d=>d.id);return a+JSON.stringify(w)+b});
 html=html.replace('Checked 27 October 2026.',"Checked '+esc(d.checkedDate||'2026-10-27')+'.");
 html=html.replace('const COVERAGE=', 'const COVERAGE=');
 const covStart=html.indexOf('const COVERAGE=')+15,covEnd=html.indexOf(';\n',covStart);
@@ -120,14 +131,14 @@ assert.ok(html.includes('esc(d.categoryLabel)'));
 html=html.replaceAll('esc(d.categoryLabel)', "esc(d.categoryLabel+(d.secondaryCategories?.length?' · Also: '+d.secondaryCategories.join(', '):''))");
 html=html.replace("esc(d.photoVerification)", "esc(d.photoVerification)+(d.categoryEvidenceNote?'<br>Category evidence checked '+esc(d.coverageVerifiedDate)+': '+esc(d.categoryEvidenceNote)+' '+link(d.categoryEvidenceSource,'Category source'):'')");
 // Keep the native sort, retailer filters, paging and selection. Review filters apply
-// before sorting and pagination, including sales ranking. Saved items always show the complete shortlist.
+// before sorting and pagination, including sales ranking. Opening Selected clears the review filters. Later changes narrow the shortlist.
 const filterAnchor=" return rows.sort((a,b)=>";
 assert.ok(html.includes(filterAnchor), 'Review filter integration changed');
-html=html.replace(filterAnchor, " if(window.HCReview&&!savedOnly)rows=rows.filter(window.HCReview.accepts);\n"+filterAnchor);
+html=html.replace(filterAnchor, " if(window.HCReview)rows=rows.filter(window.HCReview.accepts);\n"+filterAnchor);
 html=html.replace("badge.textContent='New this week'", "badge.textContent='Added to catalog this week'");
 html=html.replace("textContent='Export selected CSV'", "textContent='Export Excel or CSV'");
 html=html.replace('Weekly review: Mondays, Shenzhen time · New additions highlighted above',
-  'Weekly assortment review on Mondays, Shenzhen time. Weekly badges use the date we added the item.');
+  'Weekly assortment review on Mondays, Shenzhen time. Weekly badges show when we added a listing, even if the product has been on sale for years.');
 html=html.replace('Retailer listing dates only; unverified dates appear last in date order.',
   'Retailer dates show when the retailer first offered an item. Older products can be added this week. Open Details for the catalog date and any launch evidence.');
 html=html.replace("d.evidenceLevel==='Individual item link'?' · availability varies':' · current offer unverified'",

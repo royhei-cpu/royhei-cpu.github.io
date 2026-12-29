@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-29",
+  "previousAudit": "target-overlap-audit-2026-12-29.json",
+  "scope": "US feature and pack examples only. Retain the original catalog observations and use dated comparisons on Home. No listings added or restored. No new brand or exact-item exclusions. Target and Target Plus coverage remains partial.",
+  "featureChecks": [
+    {
+      "id": "HC-a59e52333872",
+      "listing": "https://www.homedepot.com/p/LAIFUCAM-Reusable-Aluminum-Foil-Sealable-Storage-Bags-30-Pack-3-Sizes-Stand-Up-Zipper-Pouches-with-Labels-for-Food-Storage-KG036SA11/344909931",
+      "source": "https://www.homedepot.com/p/344909931",
+      "sourceCheckDate": "2026-12-29",
+      "match": "LAIFUCAM KG036SA11, 30 stand-up bags in three sizes with write-on labels.",
+      "targetAssortmentCheckDate": "2026-12-29",
+      "targetAssortmentSource": "https://www.target.com/s?searchTerm=LAIFUCAM%20household",
+      "otherSearches": [
+        "https://www.target.com/s?searchTerm=LAIFUCAM",
+        "https://www.target.com/s?searchTerm=KG036SA11"
+      ],
+      "status": "Unresolved. The household search did not establish identity. Direct brand and model searches were inaccessible. Indexed searches did not verify a matching item.",
+      "benchmark": "https://www.target.com/p/-/A-1006166315",
+      "benchmarkScope": "Target Plus, Unique Bargains. 30 foil zipper pouches, one selected size per pack. A comparable format from a different brand."
+    },
+    {
+      "id": "HC-4a7f59637e15",
+      "listing": "https://www.homedepot.com/p/305884969",
+      "source": "https://www.homedepot.com/p/305884969",
+      "sourceCheckDate": "2026-12-29",
+      "match": "HDX32101, one 32 oz all-purpose sprayer with dilution scale and contents checklist.",
+      "price": "$2.68",
+      "currency": "USD",
+      "benchmark": "https://www.target.com/p/-/A-90377851",
+      "benchmarkScope": "up&up 32 oz spray bottle, USD 2.99. Adjustable nozzle. Markings still need physical comparison.",
+      "status": "Unresolved brand overlap. The benchmark is a different brand."
+    }
+  ],
+  "packCheck": {
+    "id": "HC-1cfbdf0b9af3",
+    "source": "https://www.walmart.com/ip/837765035",
+    "market": "US",
+    "currency": "USD",
+    "observed": "2026-12-27",
+    "pack": "Great Value 40 half-gallon freezer slider bags",
+    "price": 4.67,
+    "benchmark": "https://www.target.com/p/-/A-89977333",
+    "benchmarkChecked": "2026-12-29",
+    "benchmarkScope": "Hefty 27 half-gallon freezer sliders, USD 3.99. Different brand and count."
+  },
+  "retainedExclusion": {
+    "id": "US-003",
+    "brand": "9 Elements",
+    "source": "https://www.walmart.com/ip/719159398",
+    "status": "The direct page could not be reopened. Current stock of the 18 oz eucalyptus all-purpose spray remains unknown.",
+    "evidence": "https://www.target.com/p/-/A-84130807",
+    "scope": "Target lists 92 fl oz eucalyptus laundry detergent. Brand evidence only. The spray stays excluded."
+  }
+}
