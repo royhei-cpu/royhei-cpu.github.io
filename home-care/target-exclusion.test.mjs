@@ -473,3 +473,26 @@ test('Dec 28 Evergrace identity and known Target aliases across all retailers',(
   assert.ok(fs.existsSync('home-care/site/'+x.image.slice('/home-care/'.length)));
  }
 });
+
+test('Dec 29 title matches, scoped bath aliases and price comparisons',()=>{
+ const read=file=>JSON.parse(fs.readFileSync('home-care/site/catalog-review/'+file+'-2026-12-29.json'));
+ const audit=read('target-overlap-audit'),additions=read('daily');
+ assert.equal(audit.completed,false);
+ assert.equal(audit.retailers.length,20);
+ assert.equal(audit.newlyExcludedCount,audit.affectedRecords.length);
+ assert.equal(audit.visibleBefore+additions.length-audit.newlyExcludedCount,audit.visibleAfter);
+ for(const row of audit.affectedRecords)assert.equal(filter.reason(row),row.matchedBrand);
+ for(const {retailer} of audit.retailers){
+  for(const name of ['Who Gives a Crap Bamboo','HoldOn Compostable Kitchen Bags','Sweetcrispy Mop','Grove Co. Bags','GARVEE jars','Hygea Natural spray','Premier Z-Pro cloth','Spectrum Tissue Roller','ACTIVE washing machine cleaner',"Mrs. Meyer’s Clean Day"]){
+   assert.ok(filter.reason({name,retailer}),name);
+  }
+  for(const name of ['Spectrum Essentials Oil','Premier League Cups','Era Active Stainfighter','Storage for HoldOn bags','NUAN Active Spray']){
+   assert.equal(filter.reason({name,retailer}),null,name);
+  }
+ }
+ for(const row of additions){
+  assert.equal(row.datePosted,audit.checkedAt);
+  assert.ok(!row.launchDate&&!row.retailerListedDate&&row.photoSource&&row.targetAssortmentSource);
+  assert.ok(fs.existsSync('home-care/site/'+row.image.slice('/home-care/'.length)));
+ }
+});

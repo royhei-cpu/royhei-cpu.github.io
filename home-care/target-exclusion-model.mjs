@@ -14,6 +14,10 @@ export function createTargetFilter(evidence){
   const brands=[item.brand,item.coverageBrand].map(normalize).filter(Boolean),name=normalize(title);
   for(const {key,rule} of rules){
    // Match explicit brands or a title-leading brand, not compatibility mentions.
+   // A title can start with an unrelated name, e.g. Spectrum Essentials.
+   // Use the recorded brand, a verified binding or the observed product family.
+   if(key==='spectrum'&&!brands.includes(key)&&!/^spectrum (?:toilet (?:paper|tissue)|tissue roller)\b/.test(name))continue;
+   if(key==='premier'&&!brands.includes(key)&&!/^premier (?:brooklyn|z pro|paint|.*extension pole|.*cheese cloth)\b/.test(name))continue;
    // Solo cups and SOLO EN IBIZA fragrance are unrelated. Require tableware
    // context when Solo appears only in a title.
    if(key==='solo'&&!brands.includes(key)&&!/^solo (?!en ibiza |stove ).*\b(?:cups?|plates?|bowls?|cutlery|napkins?|straws?|lids?|forks?|knives|spoons?)\b/.test(name))continue;

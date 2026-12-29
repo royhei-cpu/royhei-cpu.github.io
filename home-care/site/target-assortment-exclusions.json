@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28",
+  "checkedAt": "2026-12-29",
   "policy": "Exclude source-confirmed Target-carried brands and exact items across every retailer, discovery, recommendation, comparison and export. Do not hide retained records solely because a Target check is unfinished.",
   "coverage": "Partial Target.com and Target Plus review of brands, aliases and listing titles. Unfinished matches remain visible. Visibility does not establish absence from Target.",
   "brands": [
@@ -2457,7 +2457,8 @@
     {
       "brand": "Spectrum Diversified",
       "aliases": [
-        "Spectrum Euro"
+        "Spectrum Euro",
+        "Spectrum"
       ],
       "sourceUrl": "https://www.target.com/p/-/A-89909959",
       "evidence": "Target lists Spectrum Diversified Scoop Medium Basket Silver. Brand evidence only.",
@@ -2465,7 +2466,26 @@
       "aliasSources": [
         "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants/toilet-paper/6462055",
         "https://eshop-spectrum-qa-44.d365eshop.com/bath"
-      ]
+      ],
+      "matchingRecordIds": [
+        "HC-2731b65c836e",
+        "HC-358a0e3daab5",
+        "HC-cb85632f5f90"
+      ],
+      "aliasReview": {
+        "checkedAt": "2026-12-29",
+        "sourceUrl": "https://www.target.com/p/-/A-1010135034",
+        "evidence": "Lehman’s Home and Garden lists the Spectrum Diversified Grid tray on Target Plus. Ace uses Spectrum for tissue holders 62370 and 63470 and roller 52700. Model numbers correspond to Spectrum Diversified bath accessories. The comparison establishes the brand only.",
+        "supportingUrls": [
+          "https://www.target.com/p/-/A-89909932",
+          "https://www.acehardware.com/spectrum-toilet-paper-holder-33-in/p/6462048",
+          "https://www.acehardware.com/spectrum-toilet-paper-holder-3-in/p/6462030",
+          "https://www.acehardware.com/spectrum-tissue-roller-09-in/p/6463616",
+          "https://eshop-spectrum-qa-44.d365eshop.com/over-the-tank-tissue-reserve-ch",
+          "https://eshop-spectrum-qa-44.d365eshop.com/bath?pagenumber=2",
+          "https://doczz.net/doc/5476229/2015-spectrum-catalog---rtsales"
+        ]
+      }
     },
     {
       "brand": "Rebel Green",
@@ -3797,6 +3817,116 @@
         "https://www.costco.com/opt/spring-cleaning-supplies",
         "https://www.target.com/p/-/A-79556721"
       ]
+    },
+    {
+      "brand": "Who Gives a Crap",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003236835",
+      "checkedAt": "2026-12-29",
+      "evidence": "Natural Commerce lists a 48-roll recycled toilet paper case. The retained TikTok Shop title identifies the bamboo range. Material and pack differ or are unknown. Brand evidence only. Exact offer and local availability unverified.",
+      "matchingRecordIds": [
+        "HC-4896db2435f7"
+      ],
+      "supportingUrls": [
+        "https://shop.tiktok.com/us/pdp/eco-friendly-bamboo-toilet-paper-soft-absorbent-sustainable/1729492678943609637"
+      ]
+    },
+    {
+      "brand": "Sweetcrispy",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1002781391",
+      "checkedAt": "2026-12-29",
+      "evidence": "Dumos Home Inc lists Sweetcrispy folding chairs and a weight bench. The TikTok Shop steam mop names the same brand. The pet grooming listing names JIONJOY in its brand field and was not used. Brand evidence only. Exact offer and local availability unverified.",
+      "matchingRecordIds": [
+        "HC-ecf9ca8db434"
+      ],
+      "supportingUrls": [
+        "https://www.target.com/p/-/A-1001004420",
+        "https://shop.tiktok.com/us/pdp/sweetcrispy-dual-head-steam-mop-fast-dry-gentle-cleaning/1732427474500489229"
+      ]
+    },
+    {
+      "brand": "HoldOn Bags",
+      "aliases": [
+        "HoldOn"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-87737980",
+      "checkedAt": "2026-12-29",
+      "evidence": "Target lists compostable tall kitchen bags in 13 gallon, 25 count and small space bags in 4 gallon, 30 count. The TikTok Shop tall bag title does not establish an identical count. Brand evidence only. Exact offer and local availability unverified.",
+      "matchingRecordIds": [
+        "HC-3f180ab1f22b"
+      ],
+      "supportingUrls": [
+        "https://www.target.com/p/-/A-87737978",
+        "https://shop.tiktok.com/us/pdp/holdon-compostable-tall-kitchen-trash-bags-durable-leakproof/1731820248593567812"
+      ]
+    },
+    {
+      "brand": "Grove Co.",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-86459392",
+      "checkedAt": "2026-12-29",
+      "evidence": "Target names Grove Co. on a 5.5 oz Sugar Plum Twilight Wonder candle. The retained TikTok Shop listing names Grove Co. on 13 gallon trash bags. Brand evidence only. Exact offer and local availability unverified.",
+      "matchingRecordIds": [
+        "HC-7f8d0371b8ac"
+      ],
+      "supportingUrls": [
+        "https://shop.tiktok.com/us/pdp/grove-co-100-recycled-13-gallon-trash-bags-eco-friendly/1732129554802840077"
+      ]
+    },
+    {
+      "brand": "Garvee",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1012026083",
+      "checkedAt": "2026-12-29",
+      "evidence": "Garvee sells a cordless pool vacuum and a slide on Target Plus. The retained TikTok Shop title names GARVEE storage jars. Brand evidence only. Exact offer and local availability unverified.",
+      "matchingRecordIds": [
+        "HC-504994bcfd18"
+      ],
+      "supportingUrls": [
+        "https://www.target.com/p/-/A-92304797",
+        "https://shop.tiktok.com/us/pdp/garvee-6-piece-airtight-storage-jars-stackable-bpa-free/1732650591669031929"
+      ]
+    },
+    {
+      "brand": "Hygea Natural",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-89520061",
+      "checkedAt": "2026-12-29",
+      "evidence": "CLS Brands LLC lists Hygea Natural mattress and pillow covers on Target Plus. The retained TikTok Shop title names the brand on a bed bug spray. Brand evidence only. Exact offer and local availability unverified.",
+      "matchingRecordIds": [
+        "HC-b7402129ae5a"
+      ],
+      "supportingUrls": [
+        "https://www.target.com/p/-/A-88195819",
+        "https://shop.tiktok.com/us/pdp/hygea-natural-bed-bug-killer-24-fl-oz-safe-effective/1732755566690078739"
+      ]
+    },
+    {
+      "brand": "Premier",
+      "aliases": [
+        "Premier Paint Roller",
+        "Premier Z-Pro"
+      ],
+      "sourceUrl": "https://www.target.com/p/-/A-93439216",
+      "checkedAt": "2026-12-29",
+      "evidence": "Everyday Goods lists Premier paint brushes on Target Plus. Ace names Premier on cheesecloth 60903 and extension poles 3PCWP, 83048 and 84048. The Premier Paint Roller catalog confirms the model numbers. Brand evidence only. Exact offer and local availability unverified.",
+      "matchingRecordIds": [
+        "HC-5454ff4bdadd",
+        "HC-2135f49565ae",
+        "HC-6099786e28e5",
+        "HC-9944b85b5db5"
+      ],
+      "supportingUrls": [
+        "https://www.target.com/p/-/A-1002812521",
+        "https://premierpaintroller.com/extension-poles/adjustableextensionpoles/",
+        "https://premierpaintroller.com/product/paint-protection-accessories/",
+        "https://assets.paintsupply.com/wp-content/uploads/2024/07/Catalog-Premier-044359055007-115520-12.pdf",
+        "https://www.acehardware.com/premier-z-pro-cotton-cheese-cloth-2-yd-w-x-2-yd-l-1-pk/p/1803253",
+        "https://www.acehardware.com/premier-42-in-l-x-1-1-8-in-d-wood-extension-pole/p/1803378",
+        "https://www.acehardware.com/premier-telescoping-8-ft-l-x-1-1-2-in-d-fiberglass-extension-pole-yellow/p/1803352",
+        "https://www.acehardware.com/premier-telescoping-8-ft-l-x-1-1-2-in-d-fiberglass-extension-pole-yellow/p/1803360"
+      ]
     }
   ],
   "items": [
@@ -4830,5 +4960,5 @@
       ]
     }
   ],
-  "lastAudit": "catalog-review/target-overlap-audit-2026-12-28.json"
+  "lastAudit": "catalog-review/target-overlap-audit-2026-12-29.json"
 }
