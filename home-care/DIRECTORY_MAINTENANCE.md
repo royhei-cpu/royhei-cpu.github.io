@@ -48,3 +48,9 @@ Keep site/daily-opportunities.json as append-only editorial history (one issue p
 
 On a completed review with no material change, record status "no-change", a specific scope, empty ideas and a checks list of reviewed URLs with label and checkedAt, including at least one from that day. Never manufacture a new recommendation or increment the review date after a failed check. Preserve prior dates, show the last published review if research is pending and report access failures. Keep the full ledger. The browser shows the last 31 issued reviews. Validate with the Home Care tests, inspect the deployed daily view, its archive selector and links, and verify the ledger and app bytes. Retain comprehensive Monday research and the seven-area trend review.
 
+
+## Home Care product references and tutorial (29 December 2026)
+
+Keep US-003 (9 Elements Eucalyptus, U.S. 18 fl oz) accessible as a separate factual reference via /home-care/?view=catalog&reference=US-003#hc-cleaner and relevant searches. Retain its original Walmart observation and photo. Keep the separately dated Kroger check distinct from Walmart availability. The Target brand rule still applies to every competitive listing, selection, recommendation and export. The detergent evidence does not establish an exact spray match.
+
+Keep the 44-second navigation guide in sync with the native controls. Update its MP4, poster, captions, transcript, chapters, guide verification and help copy together. Test /home-care/tutorial.html#quick-tour on Pages after publishing.

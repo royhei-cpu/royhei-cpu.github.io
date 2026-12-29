@@ -198,3 +198,21 @@
   #hc-week .hw-daily-head p,#hc-week .hw-daily-head span{font-size:13px}
   #hc-week .hw-daily .hw-pictures{height:157px}
 }
+
+/* Leave keyboard focus above the sticky shortlist on narrow screens. */
+#hc-week :is(button,summary,a,select){scroll-margin-block-end:128px}
+.product-details .date-history p:first-child>strong:first-child{display:block;margin-bottom:4px}
+#analysis-view .hc-trend-review>p:first-child a{color:#fff}
+#homecare-start .hc-start-steps p,#homecare-start .hc-start-steps li p,
+#retailer-coverage,body .card-meta,body .card-category,body .hc-sales-unavailable,body footer,
+#analysis-view :is(.ma-kicker,.ma-kpi>small,.ma-filter-status,.ma-sales-foot,.ma-method-note,.ma-small-note,.ma-footer-note,.ma-price-examples small,.ma-method-details,.ma-availability-bars strong small,.ma-reading-note,.ma-empty),
+#executive-view :is(.exec-rank td:first-child,.opp-category,.exec-note,.scope-tag){color:#53634f}
+
+#hc-cleaner:not([hidden]){display:flex;align-items:center;gap:24px;max-width:1000px;background:#fff;border:1px solid #cbd9ca;border-radius:18px;padding:22px;margin:20px 0;color:#21483a;font-size:15px;line-height:1.5}
+#hc-cleaner img{object-fit:contain;max-width:100%}
+#hc-cleaner h2{font:700 27px/1.1 Georgia,serif;margin:8px 0}
+#hc-cleaner strong{color:#894221;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+#hc-cleaner a{color:#1b5243;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+#hc-cleaner p{margin:9px 0}
+#hc-cleaner small{font-size:13px;color:#47584f}
+@media(max-width:660px){#hc-cleaner:not([hidden]){display:block;padding:16px}#hc-cleaner img{display:block;margin:auto;height:146px}}

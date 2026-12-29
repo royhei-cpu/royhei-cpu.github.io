@@ -144,3 +144,15 @@ test('the actual textured GLB keeps complete bag assemblies together, restores v
  }finally{model.dispose();}
  assert.equal(workshopPath('../bad-path'),'/home-care/workshop/laundry-sorter.html');
 });
+
+test('global listings keep product links distinct from category observations',()=>{
+ const item={id:'example',retailer:'TikTok Shop',name:'Brush',url:'https://shop.tiktok.com/us/pdp/brush/123',currentSource:'https://shop.tiktok.com/us/k/brush',verificationStatus:'Public retailer category card checked'};
+ const [product,verified,fallback]=catalogRows([item,
+  {...item,id:'checked',verificationStatus:'Product page checked',url:item.currentSource,currentSource:item.url},
+  {...item,id:'missing',url:''}]);
+ assert.equal(product.link,item.url);
+ assert.equal(product.native.currentSource,item.currentSource);
+ assert.equal(product.sourceScope,item.verificationStatus);
+ assert.equal(verified.link,item.url);
+ assert.equal(fallback.link,item.currentSource);
+});

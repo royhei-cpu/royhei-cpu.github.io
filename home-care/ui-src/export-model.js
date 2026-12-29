@@ -2,6 +2,10 @@ export const summaryColumns=[
  ['retailer','Retailer',22],['brand','Brand',22],['name','Product',65],['categoryLabel','Category',25],['pack','Size / pack',24],['displayPrice','Saved price (as listed)',24],['priceObservedDate','Price observation date',23],['displaySales','Published sales signal',30],['salesPeriodNormalized','Sales reporting period',25],['salesSnapshotDate','Sales snapshot date',22],['retailerListedDate','Retailer first available',23],['datePosted','Catalog date',20],['catalogDateBasis','Catalog date basis',35],['verifiedLaunch','Verified product launch',23],['launchEvidenceLink','Product launch source',24],['checkedDate','Source checked',22],['url','Product link',24],['photoUrl','Photo link',24],['salesEvidenceSource','Sales source',24],['id','Item ID',30]
 ];
 export function absoluteUrl(value){if(!value||typeof value!=='string')return '';try{const u=new URL(value,'https://royhei-cpu.github.io/home-care/');return ['https:','http:'].includes(u.protocol)?u.href:''}catch{return ''}}
+// The global catalog can use either of two pending-image SVGs for display.
+export function photoPending(url){
+ return !url || /(?:^|\/)(?:global-)?photo-pending\.svg(?:[?#]|$)/i.test(url);
+}
 export function summaryValue(item,key,value,photo){
  if(key==='catalogDateBasis' && !item.catalogDateBasis && item.datePosted) return 'Added to catalog';
  if(key==='verifiedLaunch'||key==='launchEvidenceLink'){
@@ -9,7 +13,7 @@ export function summaryValue(item,key,value,photo){
   return key==='verifiedLaunch' ? launch?.date||'Not verified' : absoluteUrl(launch?.source);
  }
  if(key==='pack')return item.packSize||item.pack||item.size||item.coverageSize||item.packageSize||'See product name';
- if(key==='photoUrl')return absoluteUrl(photo(item));
+ if(key==='photoUrl'){const url=absoluteUrl(photo(item));return photoPending(url)?'':url;}
  if(key==='url')return absoluteUrl(item.url||item.listingSource);
  const v=value(item,key);return v===null||v===undefined||v===''?(['displayPrice','displaySales','retailerListedDate'].includes(key)?'Not verified':''):v;
 }

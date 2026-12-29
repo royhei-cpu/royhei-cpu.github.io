@@ -126,6 +126,53 @@
   let currentPage = [];
   let recentPage = [];
 
+  // A reference can be opened directly without granting eligibility to the original listing.
+  let updateReference;
+  const spray=CANONICAL_ITEMS.find(p=>p.id==='US-003' && p.url==='https://www.walmart.com/ip/719159398');
+  if(spray && !byId.has(spray.id)){
+    const note=document.createElement('aside');
+    note.id='hc-cleaner';note.hidden=true;note.setAttribute('aria-labelledby','hc-cleaner-name');
+    note.innerHTML=`<img width="202" height="202" loading="lazy" src="/home-care/photos/97f702e04008f2716fdf0175.jpg" alt="9 Elements Eucalyptus 18 fl oz multi-purpose cleaner with black trigger">
+      <div><strong>Home Care · Product reference</strong>
+      <h2 id="hc-cleaner-name">9 Elements Eucalyptus Multi-Purpose Cleaner</h2>
+      <p>18 fl oz (532 mL) · U.S. · Vinegar-based cleaning spray</p>
+      <p>Walmart item 719159398 could not be verified for purchase. Kroger lists the 18 oz spray, UPC 0003700095086. Pickup and delivery showed as unavailable in the Dec 29, 2026 check. Local availability may vary.</p>
+      <p><a href="https://www.kroger.com/p/9-elements-eucalyptus-multi-surface-all-purpose-cleaner-vinegar-spray/0003700095086" target="_blank" rel="noopener noreferrer">View product details at Kroger ↗</a> &nbsp; <a href="/home-care/?view=catalog&amp;reference=US-003#hc-cleaner">Direct reference link</a></p>
+      <small>Target lists <a href="https://www.target.com/p/-/A-84130807" target="_blank" rel="noopener noreferrer">9 Elements detergent</a>. The brand stays outside competitor picks and exports. This exact spray’s Target status is unknown.</small></div>`;
+    $('search').closest('.search-row').after(note);
+    const search=$('search');
+    function match(){
+      const q=search.value.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/^(9|nine)\s*elements?\b/,'9 elements');
+      if(['0003700095086','719159398','9 elements','eucalyptus'].includes(q))return true;
+      return /\b(9 elements|eucalyptus)\b/.test(q) && q.split(/ +/).every(w=>['9','elements','all','purpose','cleaner','multi','multipurpose','surface','spray','eucalyptus','vinegar','18','oz','fl','532','ml','trigger','bottle','cleaning'].includes(w));
+    }
+    function linked(){return new URLSearchParams(location.search).get('reference')===spray.id;}
+    function refreshReference(){
+      const inScope=!savedOnly && focus.value==='all' && status.value==='all' &&
+        ['all','Home Care'].includes($('scope').value) && ['all','Walmart','Kroger'].includes($('retailer').value) &&
+        ['all',spray.category,'Surface Cleaners'].includes($('category').value) &&
+        filters.every(id=>id==='sort'||$(id).value==='all') &&
+        ['since','catalog-since','launch-since'].every(id=>!$(id).value);
+      note.hidden=!inScope || !(linked() || match());
+    }
+    function releaseReference(){
+      if(linked()){
+        const url=new URL(location.href);url.searchParams.delete('reference');
+        if(url.hash==='#hc-cleaner')url.hash='';
+        history.replaceState(history.state,'',url);
+      }
+      refreshReference();
+    }
+    updateReference=refreshReference;
+    search.addEventListener('input',releaseReference);
+    for(const el of ['reset','empty-reset','saved'])$(el).addEventListener('click',releaseReference);
+    $('retailer').addEventListener('change',releaseReference);
+    document.addEventListener('homecare:viewchange',()=>queueMicrotask(()=>{
+      refreshReference();
+      if(linked() && document.body.dataset.homecareView==='catalog')requestAnimationFrame(()=>note.scrollIntoView({block:'center'}));
+    }));
+    refreshReference();
+  }
   function save() {
     try {
       localStorage.setItem(storageKey, model.serialize());
@@ -153,6 +200,7 @@
   watchButton.onclick = () => {
     watchList.hidden = !watchList.hidden;
     watchButton.setAttribute('aria-expanded', String(!watchList.hidden));
+    updateReviewAddress();
   };
   watchList.addEventListener('change', event => {
     model.follow(event.target.value, event.target.checked);
@@ -185,13 +233,19 @@
       note.innerHTML += '<p>'+(model.watches.size ? 'Showing unseen additions for '+esc([...model.watches.keys()].join(', '))+'.' : 'Choose Watch categories to start receiving alerts here.')+'</p>';
     }
   }
+  // Keep a link reproducible even when a theme, watch panel and status are combined.
+  function updateReviewAddress(){
+    const address=new URL(location.href),q=address.searchParams;
+    if(q.get('view')!=='catalog')return;
+    const primary=focus.value!=='all'?focus.value:!watchList.hidden?'watch':status.value;
+    q.delete('review');q.delete('status');q.delete('watch');
+    if(primary!=='all')q.set('review',primary);
+    if(status.value!=='all' && status.value!==primary)q.set('status',status.value);
+    if(!watchList.hidden && primary!=='watch')q.set('watch','1');
+    if(address.href!==location.href)history.replaceState(history.state,'',address);
+  }
   function refresh() {
-    const address=new URL(location.href);
-    if(address.searchParams.get('view')==='catalog' && address.searchParams.has('review')){
-      if(focus.value==='all')address.searchParams.delete('review');
-      else address.searchParams.set('review',focus.value);
-      history.replaceState(history.state,'',address);
-    }
+    updateReviewAddress();
     page = 1;
     recentPage = [];
     focusNote();
@@ -207,7 +261,12 @@
     recentPage = [];
     focusNote();
   }
-  for (const id of ['reset', 'empty-reset', 'saved']) $(id).addEventListener('click', clear, true);
+  for (const id of ['reset', 'empty-reset', 'saved']) $(id).addEventListener('click', () => {
+    clear();
+    watchList.hidden=true;
+    watchButton.setAttribute('aria-expanded','false');
+    updateReviewAddress();
+  }, true);
   function accepts(product) {
     if (status.value === 'seen' && !model.seen.has(product.id)) return false;
     if (status.value === 'unseen' && model.seen.has(product.id)) return false;
@@ -224,6 +283,7 @@
   }
   let syncWeekly;
   function render(shown) {
+    updateReference?.();
     syncWeekly?.();
     currentPage = shown.filter(d => !d.globalReference);
     count.textContent = picks.size ? picks.size === 1 ? '1 selected · Add another to compare or export this item' : picks.size.toLocaleString() + ' selected' : 'Select items to compare or export';
@@ -292,6 +352,18 @@
     draw();
   };
   window.addEventListener('storage', event => {
+    if(event.key==='hc-merchant-picks'||event.key===null){
+      // Other open tabs must use this page's screened identities, including global references.
+      try{
+        const savedIds=JSON.parse(localStorage.getItem('hc-merchant-picks')||'[]');
+        if(Array.isArray(savedIds)){
+          picks.clear();
+          for(const id of savedIds)if(byId.has(id))picks.add(id);
+          draw();
+          document.dispatchEvent(new CustomEvent('hc-selection-change',{detail:{selectedCount:picks.size}}));
+        }
+      }catch{}
+    }
     if (event.key !== storageKey && event.key !== null) return;
     try { model = productReviewModel(ITEMS, weeklyUpdates.checkedAt, JSON.parse(event.newValue || '{}') || {}, weeklyUpdates.recordedToday); }
     catch { return; }
@@ -562,29 +634,48 @@
       sync();
     }
 
+    const validEdit=value=>tabs.some(([key])=>key===value)?value:'daily';
+    const statuses=['unseen','seen','alerts'];
+    const actions=['all','watch',...statuses,...Array.from(focus.options,o=>o.value)];
+    function applyReview(action,params){
+      const chosen=action==='watch'||statuses.includes(action)?'all':action;
+      focus.value=actions.includes(chosen)?chosen:'all';
+      const selected=statuses.includes(action)?action:params?.get('status');
+      status.value=statuses.includes(selected)?selected:'all';
+      watchList.hidden=action!=='watch' && params?.get('watch')!=='1';
+      watchButton.setAttribute('aria-expanded',String(!watchList.hidden));
+    }
     function browse(action,initial=false){
       const nav=window.HCHomecareUpgradeController;
-      if(!nav){location.href='/home-care/?view=catalog&review='+action+'#category-directory';return;}
-      nav.navigate('catalog',{history:initial?'none':'push',scroll:false});
+      if(!nav){location.href='/home-care/?view=catalog&review='+encodeURIComponent(action)+'#category-directory';return;}
+      if(!initial)nav.navigate('catalog',{history:'push',scroll:false});
       clear();reset('all','all');
-      watchList.hidden=action!=='watch';
-      watchButton.setAttribute('aria-expanded',String(!watchList.hidden));
-      if(!initial && (patternMap.has(action) || ['features','packs','launch','added'].includes(action))){
-        const url=new URL(location.href);
-        url.searchParams.set('review',action);
-        history.replaceState(history.state,'',url);
-      }
-      if(action==='unseen')status.value='unseen';
-      else if(action!=='watch')focus.value=action;
+      applyReview(action,initial?intent:null);
       refresh();
       requestAnimationFrame(()=>{
         const dest=action==='all'?directory:panel;
         dest.scrollIntoView({block:'start'});
-        (action==='watch'?watchButton:action==='unseen'?status:focus).focus({preventScroll:true});
+        (action==='watch'?watchButton:statuses.includes(action)?status:focus).focus({preventScroll:true});
       });
     }
-    const validEdit=value=>tabs.some(([key])=>key===value)?value:'daily';
-    const actions=['all','watch','unseen','features','added','launch','packs'];
+    // Let native navigation finish before reading the destination and restoring its filters.
+    window.addEventListener('popstate',()=>queueMicrotask(()=>{
+      const params=new URLSearchParams(location.search);
+      if(params.get('view')==='catalog'){
+        const action=params.get('review');
+        applyReview(action,params);
+        if(actions.includes(action))reset('all','all');
+        page=1; recentPage=[]; focusNote(); draw();
+      }
+    }));
+    document.addEventListener('homecare:viewchange',({detail})=>{
+      if(detail.view!=='home')return;
+      queueMicrotask(()=>{
+        const params=new URLSearchParams(location.search);
+        const edit=validEdit(params.get('edit'));
+        if(edit==='daily'||desk.querySelector('[data-edit][aria-pressed=true]')?.dataset.edit!==edit)display(edit);
+      });
+    });
     desk.addEventListener('click',e=>{
       const btn=e.target.closest('button');if(!btn)return;
       if(btn.dataset.edit){
@@ -600,7 +691,7 @@
       }
       if(action==='compare'){$('compare-selected').click();return;}
       if(action==='export'){$('export').click();return;}
-      if(actions.includes(action) || patternMap.has(action)){browse(action);return;}
+      if(actions.includes(action)){browse(action);return;}
       const row=btn.closest('[data-item]');
       if(!row)return;
       const ids=(row.dataset.group||row.dataset.item).split(',');
@@ -637,7 +728,7 @@
     document.addEventListener('hc-selection-change',sync);
     document.addEventListener('homecare:viewchange',sync);
     display(validEdit(intent.get('edit')));
-    if(actions.includes(intent.get('review')) || patternMap.has(intent.get('review'))){
+    if(intent.get('view')==='catalog' && actions.includes(intent.get('review'))){
       const open=()=>queueMicrotask(()=>browse(intent.get('review'),true));
       if(window.HCHomecareUpgradeController)open();
       else document.addEventListener('homecare:viewchange',open,{once:true});

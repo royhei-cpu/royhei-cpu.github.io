@@ -28,7 +28,8 @@ export function GlobalListings({rows,picks,toggle,compare,initialCountry='All co
 function Workspace({controller,context,rows,initialMode,initialCountry}){
  const [mode,setMode]=useState(initialMode==='global'?'global':null),[country,setCountry]=useState(initialCountry),[seenGlobal,setSeenGlobal]=useState(initialMode==='global'),[,refresh]=useState(0);
  controller.renderMode=(value,nextCountry)=>{setMode(value==='global'?'global':null);if(value==='global')setSeenGlobal(true);if(nextCountry)setCountry(nextCountry);};
- useEffect(()=>{const changed=()=>refresh(v=>v+1);document.addEventListener('click',changed);return()=>document.removeEventListener('click',changed);},[]);
+ useEffect(()=>{const changed=()=>refresh(v=>v+1);document.addEventListener('click',changed);document.addEventListener('hc-selection-change',changed);
+  return()=>{document.removeEventListener('click',changed);document.removeEventListener('hc-selection-change',changed);};},[]);
  const toggle=id=>{context.picks.has(id)?context.picks.delete(id):context.picks.add(id);try{localStorage.setItem('hc-merchant-picks',JSON.stringify([...context.picks]));}catch{}context.redraw();refresh(v=>v+1);};
  return <><AudioControls/><div className="hc-upgrade-panel" hidden={!mode} id="homecare-workspace">{seenGlobal&&<GlobalListings key={country} rows={rows} picks={context.picks} toggle={toggle} compare={()=>controller.navigate('compare',{history:'push',scroll:true})} initialCountry={country} referenceError={context.referencesError}/>}</div></>;
 }

@@ -3394,10 +3394,20 @@
     },
     {
       "brand": "PaperChef",
-      "aliases": [],
+      "aliases": [
+        "Paper Chef"
+      ],
       "sourceUrl": "https://www.target.com/p/-/A-1001726804",
       "evidence": "Target lists PaperChef Parchment Paper Multipurpose - Count of 12 - 1 each sold by Everyday Goods. Brand or product line evidence only. No claim of identical packs or stock.",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-20",
+      "matchingRecordIds": [
+        "HC-afead4ed6455"
+      ],
+      "supportingUrls": [
+        "https://www.meijer.com/shopping/product/paper-chef-100-unbleached-compostable-parchment-paper-41sqft/62868910041"
+      ],
+      "aliasCheckedAt": "2026-12-29",
+      "aliasEvidence": "Meijer names PAPER CHEF on the 41 sq ft unbleached compostable parchment. The Everyday Goods Target Plus listing names PaperChef on a multipurpose parchment case and describes 41 sq ft packs. Brand alias only. Keep the original Meijer variant separate from the case."
     },
     {
       "brand": "Miller",
@@ -3926,6 +3936,51 @@
         "https://www.acehardware.com/premier-42-in-l-x-1-1-8-in-d-wood-extension-pole/p/1803378",
         "https://www.acehardware.com/premier-telescoping-8-ft-l-x-1-1-2-in-d-fiberglass-extension-pole-yellow/p/1803352",
         "https://www.acehardware.com/premier-telescoping-8-ft-l-x-1-1-2-in-d-fiberglass-extension-pole-yellow/p/1803360"
+      ]
+    },
+    {
+      "brand": "Manna",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-90174379",
+      "checkedAt": "2026-12-29",
+      "evidence": "Target identifies Manna on its Good Vibes six-piece straw topper set. Ace Hardware names Manna on drinkware accessory AC20639, a bottle brush. This establishes a carried brand only. The product types differ.",
+      "matchingRecordIds": [
+        "HC-b27819e83a40"
+      ],
+      "supportingUrls": [
+        "https://www.target.com/b/manna/-/N-1njuj",
+        "https://www.acehardware.com/departments/home-and-decor/cleaning-and-disinfectants/cleaning-brushes/6601199"
+      ]
+    },
+    {
+      "brand": "UST Brands",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1003087950",
+      "checkedAt": "2026-12-29",
+      "evidence": "The Everyday Goods Target Plus offer names UST Brands on an orange nylon guy line. Its shop link says RST Brands. The exact UPC 661120262749 resolves this conflict through UST model 1146757 and the matching UST Brands rope at Ace. Retained Ace records are FlexWare buckets, so this is a carried-brand match only. RST is not an alias.",
+      "matchingRecordIds": [
+        "HC-30270dee99e9",
+        "HC-766e71a9d26b"
+      ],
+      "supportingUrls": [
+        "https://www.batteryjunction.com/products/ust-1146757",
+        "https://www.maxwarehouse.com/products/ust-brands-1-4-in-dia-x-13-in-l-x-0-25-in-h-x-0-25-in-w-guy-line-orange-4-pk",
+        "https://www.acehardware.com/departments/hardware/chain-and-rope/ropes/8964157",
+        "https://www.ustgear.com/camp/kitchen/flexware/flexware-bucket-2.0/1147242.html"
+      ]
+    },
+    {
+      "brand": "Cogit",
+      "aliases": [],
+      "sourceUrl": "https://www.target.com/p/-/A-1011296492",
+      "checkedAt": "2026-12-29",
+      "evidence": "The Target Plus offer from SleekShop names Cogit Cassa Lift Plate in its title and description. Cogit Japan confirms かっさリフトプレート and LOHACO identifies コジット on its three silicone drain sticks. The Target shop link says COGITO. That navigation label is not an alias. Brand-level match only, different products and markets.",
+      "matchingRecordIds": [
+        "asia-lohaco-e694138"
+      ],
+      "supportingUrls": [
+        "https://www.cogit.co.jp/news/3919/",
+        "https://lohaco.yahoo.co.jp/store/h-lohaco/item/e694138/"
       ]
     }
   ],

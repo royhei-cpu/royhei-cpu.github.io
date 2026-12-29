@@ -1,40 +1,56 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-29",
   "website": "https://royhei-cpu.github.io/home-care/",
-  "duration": 42.791992,
+  "duration": 43.6,
   "resolution": [
-    1440,
+    1920,
     1080
   ],
-  "voice": "en-US-GuyNeural",
-  "visuals": "Actual browser captures of the live Homecare interface, 24 November 2026",
-  "sourceCommit": "3893d8331618ad3f4cd583993ca4c51a8e396098",
+  "voice": "US English narration",
+  "visuals": "Browser captures of the staged Homecare website with the navigation and export fixes in this release.",
+  "baseCommit": "36f6db6efe38b86331631767f0cdfa15e6564b2a",
   "chapters": [
     {
       "start": 0,
-      "label": "Homecare | Quick navigation"
+      "label": "Daily whitespace"
     },
     {
-      "start": 3.544,
-      "label": "Products | Search and filters"
+      "start": 4.55,
+      "label": "Features, packs and retailer patterns"
     },
     {
-      "start": 14.888,
-      "label": "Compare | Select and export"
+      "start": 10,
+      "label": "Browse and search"
     },
     {
-      "start": 24.72,
-      "label": "News & updates | Open the news page"
+      "start": 16.35,
+      "label": "Compare selected items"
     },
     {
-      "start": 28.96,
-      "label": "Insights | Target inspiration"
+      "start": 19.95,
+      "label": "Export with photos"
     },
     {
-      "start": 37.136,
-      "label": "Home | Return to the start"
+      "start": 24.65,
+      "label": "Watch categories"
+    },
+    {
+      "start": 29.45,
+      "label": "Mark items seen"
+    },
+    {
+      "start": 33.95,
+      "label": "News and updates"
+    },
+    {
+      "start": 37.45,
+      "label": "Target inspiration"
+    },
+    {
+      "start": 40.3,
+      "label": "Return Home"
     }
   ],
-  "sha256": "9b8b23d2b0e24b6ae37ee279ddd04a4821c6a8e166995cb3d496f562c5cbfe98",
-  "scope": "Tutorial refresh only; catalog and source-check dates unchanged."
+  "sha256": "1b854db6bdd187f100d3e5329539bc5eb31a57d31bbce6014d16a61452f6ea1c",
+  "scope": "Site navigation only. Each product retains its own observation dates."
 }

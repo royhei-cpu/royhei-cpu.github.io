@@ -496,3 +496,12 @@ test('Dec 29 title matches, scoped bath aliases and price comparisons',()=>{
   assert.ok(fs.existsSync('home-care/site/'+row.image.slice('/home-care/'.length)));
  }
 });
+
+test('Dec 29 follow-up covers all stores without blocking similar names',()=>{
+ for(const brand of ['Manna','UST Brands','Paper Chef','PaperChef','Cogit','9 Elements']){
+  for(const retailer of ['Amazon US','Walmart','Costco','TikTok Shop','Quince','LOHACO']){
+   assert.equal(filter.isEligible({id:'other-variant',brand,retailer,name:'Other pack'}),false,brand);
+  }
+ }
+ for(const brand of ['Cogito','RST','Mannara']) assert.equal(filter.isEligible({id:'other-brand',brand,name:'Other pack'}),true,brand);
+});
