@@ -77,6 +77,18 @@
   let saved;
   try { saved = JSON.parse(localStorage.getItem(storageKey) || '{}'); } catch {}
   let model = productReviewModel(ITEMS, weeklyUpdates.checkedAt, saved || {}, weeklyUpdates.recordedToday);
+  // Show merchant-visible screened coverage, not the retained raw collection.
+  const screened=ITEMS.filter(item=>!item.globalReference);
+  const screenedRetailers=new Set(screened.map(item=>item.retailer).filter(Boolean)).size;
+  const heading=document.querySelector('.hc-catalog-header h1') || [...document.querySelectorAll('h1')].find(n=>n.textContent.trim()==='U.S. products');
+  const retained=typeof CANONICAL_ITEMS!=='undefined'?CANONICAL_ITEMS.length:null;
+  if(heading?.nextElementSibling)heading.nextElementSibling.textContent=screened.length.toLocaleString('en-US')+' screened competitor listings · '+screenedRetailers+' retailers';
+  const coverageNote=$('target-assortment-note');
+  if(coverageNote&&retained!==null)coverageNote.textContent='Visible catalog: '+screened.length.toLocaleString('en-US')+' screened listings across '+screenedRetailers+' retailers. '+retained.toLocaleString('en-US')+' source records retained for audit. Confirmed Target and Target Plus overlaps are excluded; unchecked listings may still overlap. Coverage is collected evidence, not full retailer inventories.';
+  const numericPrice=item=>[item.followupPrice,item.observedPrice,item.displayPrice,item.price].find(value=>value!==undefined&&value!==null&&/\d/.test(String(value))&&!/unknown|not (?:recorded|verified|available)|unverified/i.test(String(value)));
+  const hasPrice=item=>numericPrice(item)!==undefined;
+  const hasSales=item=>Boolean(item.hasSales&&item.displaySales)||Number(window.HomeCareSalesRanking?.exportValue?.(item,'salesCountValue')||0)>0;
+  const setFreshSort=()=>{if($('sort')?.querySelector('option[value="newest"]'))$('sort').value='newest';};
   const panel = document.createElement('section');
   panel.className = 'hc-review';
   panel.setAttribute('aria-label', 'Review products');
@@ -89,6 +101,8 @@
           <option value="packs">Pack &amp; price</option>
           <option value="added">Catalog additions this week</option>
           <option value="launch">Verified product launches</option>
+          <option value="price-evidence">With recorded price</option>
+          <option value="sales-evidence">With published sales signal</option>
           <optgroup label="Reviewed themes">${options.map(t => '<option value="'+t.id+'">'+esc(t.name)+'</option>').join('')}</optgroup>
           <optgroup label="Retailer patterns">${patterns.map(g => '<option value="'+g.key+'">'+esc(g.description)+'</option>').join('')}</optgroup>
         </select>
@@ -209,11 +223,13 @@
     refresh();
   });
   const text = {
-    all: 'Choose Features to investigate for a shortlist grouped by customer task. Use Pack & price to compare pack sizes separately.',
+    all: 'Search or choose a category and retailer. Use evidence filters to find recorded prices or published sales signals.',
     features: 'These examples suggest questions to test against existing Target offers. They do not establish assortment gaps or sales growth.',
     packs: 'Compare bundles, multipacks, large bag counts and reviewed price examples. Products featured for their design appear under Features to investigate.',
     added: 'Catalog additions are dated when we record them. Older products can appear here.',
-    launch: 'A verified launch needs a dated source for the exact product. A catalog addition, a family announcement or a retailer listing alone does not qualify.'
+    launch: 'A verified launch needs a dated source for the exact product. A catalog addition, a family announcement or a retailer listing alone does not qualify.',
+    'price-evidence':'Only listings with a saved numeric price or observed price. Check the source and date; current checkout prices may differ.',
+    'sales-evidence':'Only listings with a published purchase or sold-count signal. Do not combine unlike retailers, metrics or periods.'
   };
   function focusNote() {
     const active = options.filter(t => t.id === focus.value || (focus.value === 'features' && t.feature));
@@ -278,6 +294,8 @@
       case 'packs': return !group?.feature && (group?.id === 'packvalue' || model.packExample(product));
       case 'added': return newItemIds.has(product.id);
       case 'launch': return Boolean(model.launch(product));
+      case 'price-evidence': return hasPrice(product);
+      case 'sales-evidence': return hasSales(product);
       default: return patternMap.get(focus.value)?.members.has(product.id) ?? (group?.id === focus.value);
     }
   }
@@ -295,6 +313,14 @@
     for (const product of currentPage) {
       const card = cached.get(product.id);
       if (!card) continue;
+      const facts=card.querySelector('.card-facts');
+      if(facts&&!facts.querySelector('.price')&&!facts.querySelector('.hc-merchant-price')){
+        const price=document.createElement('div');
+        price.className='hc-merchant-price';
+        const candidate=numericPrice(product);
+        price.textContent=candidate!==undefined?'Recorded price: '+String(candidate)+' · Verify source':'Price not recorded';
+        facts.prepend(price);
+      }
       let toggle = card.querySelector('[data-seen]');
       if (!toggle) {
         toggle = document.createElement('button');
@@ -441,8 +467,8 @@
     desk.innerHTML=`
       <div class="hw-hero">
         <div class="hw-k">Home care &nbsp; / &nbsp; ${esc(date(asOf))}</div>
-        <h1 id="hc-start-title">What’s different?</h1>
-        <p>Compare product features with Target’s range. See pack changes separately.</p>
+        <h1 id="hc-start-title">Home Care opportunities</h1>
+        <p>Find competitor ideas worth testing, compare features and prices, then build a shortlist for your next assortment review.</p>
         <div class="hw-stats">
           <button data-go="added"><b>${added.length}</b> catalog additions this week</button>
           <button data-go="launch"><b>${launches.length}</b> verified launches</button>
@@ -453,6 +479,18 @@
         <p><b>First seen</b> means we added the listing to this catalog. It may have been on sale for years. This week runs from ${esc(date(weeklyUpdates.since))} through ${esc(date(asOf))}, Shenzhen time. An import date cannot tell us when we first saw a product.</p>
         <p><b>First listed</b> needs a retailer source. <b>Launch</b> needs a dated source for the exact product. The launch count covers the full U.S. catalog. <b>Checked</b> dates a source review. It does not confirm local stock.</p>
       </div>
+      <section class="hw-merchant-search" aria-label="Quick merchant search">
+        <form id="hw-quick-search" role="search">
+          <label for="hw-search-term">Find a product or feature</label>
+          <div><input id="hw-search-term" type="search" placeholder="Try spray bottle, refill, microfiber or dish brush" autocomplete="off"><button type="submit">Search catalog</button></div>
+        </form>
+        <div class="hw-quick-actions" aria-label="Quick actions">
+          <button type="button" data-go="added">New this week</button>
+          <button type="button" data-go="price-evidence">With recorded price</button>
+          <button type="button" data-go="sales-evidence">With sales evidence</button>
+          <a href="/home-care/?edit=daily&amp;history=1#hw-feed">Whitespace history</a>
+        </div>
+      </section>
       <div class="hw-tools">
         <div class="hw-tabs" role="group" aria-label="Explore the assortment">${tabs.map(([key,label])=>`<button data-edit="${key}" aria-controls="hw-feed">${esc(label)}</button>`).join('')}</div>
         <div class="hw-links"><button data-go="watch">${bell}<span>Watch categories</span></button>
@@ -614,8 +652,9 @@
             <h2>${esc(idea.title)}</h2>
             <p>${esc(idea.signal)}</p>
             <div class="hw-proposal"><b>Own-brand idea</b> ${esc(idea.difference)}</div>
-            <details ${requested===issue.date?'open':''}><summary>Test &amp; sources</summary><div class="hw-proof">
-              <p><b>How to decide</b> ${esc(idea.test)}</p>
+             <div class="hw-next-test"><b>What to test next</b> ${esc(idea.test)}</div>
+            <details ${requested===issue.date?'open':''}><summary>Retailer evidence &amp; Target comparisons</summary><div class="hw-proof">
+              
               <p>${esc(idea.context)}</p><p>${esc(idea.limitation)}</p>
               <b>Retailer evidence</b><ul>${sources(idea.references)}</ul>
               <b>Target comparisons</b><ul>${sources(idea.benchmarks)}</ul>
@@ -678,17 +717,18 @@
       watchList.hidden=action!=='watch' && params?.get('watch')!=='1';
       watchButton.setAttribute('aria-expanded',String(!watchList.hidden));
     }
-    function browse(action,initial=false){
+    function browse(action,initial=false,searchTerm=''){
       const nav=window.HCHomecareUpgradeController;
       if(!nav){location.href='/home-care/?view=catalog&review='+encodeURIComponent(action)+'#category-directory';return;}
       if(!initial)nav.navigate('catalog',{history:'push',scroll:false});
-      clear();reset('all','all');
+      clear();reset('all','all');setFreshSort();
       applyReview(action,initial?intent:null);
+       if(searchTerm)$('search').value=searchTerm;
       refresh();
       requestAnimationFrame(()=>{
-        const dest=action==='all'?directory:panel;
+        const dest=searchTerm?$('search'):action==='all'?directory:panel;
         dest.scrollIntoView({block:'start'});
-        (action==='watch'?watchButton:statuses.includes(action)?status:focus).focus({preventScroll:true});
+        (searchTerm?$('search'):action==='watch'?watchButton:statuses.includes(action)?status:focus).focus({preventScroll:true});
       });
     }
     // Let native navigation finish before reading the destination and restoring its filters.
@@ -698,7 +738,7 @@
       if(params.get('view')==='catalog'){
         const action=params.get('review');
         applyReview(action,params);
-        if(actions.includes(action))reset('all','all');
+        if(actions.includes(action)){reset('all','all');setFreshSort();}
         page=1; recentPage=[]; focusNote(); draw();
       }
     }));
@@ -710,6 +750,7 @@
         if(edit==='daily'||desk.querySelector('[data-edit][aria-pressed=true]')?.dataset.edit!==edit)display(edit);
       });
     });
+    $('hw-quick-search').addEventListener('submit',e=>{e.preventDefault();browse('all',false,$('hw-search-term').value.trim());});
     desk.addEventListener('click',e=>{
       const btn=e.target.closest('button');if(!btn)return;
       if(btn.dataset.edit){
@@ -774,6 +815,8 @@
   window.HCReview = {accepts, render, launch: model.launch};
   showWatches();
   focusNote();
+  setFreshSort();
   draw();
+  for(const id of ['reset','empty-reset'])$(id)?.addEventListener('click',()=>queueMicrotask(()=>{setFreshSort();draw();}));
   syncWeekly=weeklyDesk();
 })();
