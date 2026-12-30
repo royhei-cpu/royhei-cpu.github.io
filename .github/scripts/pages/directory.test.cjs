@@ -28,7 +28,7 @@ test('Every in-scope toy and exact retailer option remains available',()=>{const
 test('All data payloads have unique IDs and retain numeric price semantics',()=>{for(const d of Object.values(data)){assert.equal(new Set(d.items.map(p=>p.id)).size,d.items.length);for(const p of d.items){assert(p.name);assert(p.amount==null||typeof p.amount==='number');assert(!p.url||/^https?:\/\//.test(p.url),p.id);}}});
 test('Each site retains its own original interface and excludes development tools',()=>{
  const home=fs.readFileSync('_site/home-care/index.html','utf8'),toy=fs.readFileSync('_site/china-toys/index.html','utf8'),luggage=fs.readFileSync('_site/luggage-atlas/index.html','utf8');
- assert(home.includes('hc-site-brand')&&home.includes('White-label recommendations'));
+ assert(home.includes('hc-site-brand')&&home.includes('White space</title>')&&!home.includes('White-label recommendations</title>'));
  assert(toy.includes('simple-navigation.js')&&toy.includes('styles.css'));
  assert(luggage.includes('simple-welcome')&&luggage.includes('Start browsing products')&&luggage.includes('Luggage Atlas'));
  assert(luggage.includes('data-nav-group="products"')&&luggage.includes('data-nav-group="insights"'));

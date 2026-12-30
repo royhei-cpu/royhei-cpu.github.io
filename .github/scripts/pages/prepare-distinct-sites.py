@@ -21,7 +21,7 @@ for sid in ['home-care','luggage-atlas','china-toys']:
    allowed=set(manifest['assets'])|{'manifest.json'}
    for asset in (site/'ui-assets').iterdir():
     if asset.is_file() and asset.name not in allowed:asset.unlink()
-  for p in (site/'workshop').glob('*.html'):p.write_text(redirect('Homecare white-label recommendations',target))
+  for p in (site/'workshop').glob('*.html'):p.write_text(redirect('Homecare white space',target))
  if sid=='china-toys':
   for stem in ['retail-pack-data','planogram','retail-data','retail-brand-data','retail-artwork','retail-studio','workshop-flow']:
    for ext in ['.js','.css']:(site/(stem+ext)).unlink(missing_ok=True)

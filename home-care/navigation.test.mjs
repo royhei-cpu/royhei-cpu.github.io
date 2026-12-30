@@ -69,6 +69,7 @@ test('Target and legacy recommendation links open the existing Home Care rendere
    if(name==='react-dom')return{flushSync:callback=>callback()};
    if(name==='./navigation-model.js')return{readView,viewAddress};
    if(name==='./audio-ui.jsx')return{AudioControls(){}};
+   if(name==='./export-model.js')return{photoPending:url=>!url||url.endsWith('photo-pending.svg')};
    if(name==='./upgrade-model.js')return{catalogRows:()=>[],reorderNavigation(){}};
    throw Error('Unexpected test import: '+name);
   }});
