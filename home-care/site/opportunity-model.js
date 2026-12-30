@@ -113,7 +113,7 @@
       concept: 'Evaluate a discreet indoor trap with replaceable capture cards, subject to technical and regulatory review.',
       next: 'Validate efficacy, applicable requirements, electrical safety where relevant, refill cost, seasonal need and Target assortment overlap.',
       matchRule: 'Pest Control with whole-word trap, bait, capture-card or insect-refill wording; substring matches such as “strap” are excluded.',
-      caveat: 'Trap, bait and chemical treatments are comparison formats, not interchangeable products or confirmed white-label opportunities.'
+      caveat: 'Trap, bait and chemical treatments are comparison formats, not interchangeable products or confirmed white space opportunities.'
     },
     {
       id: 'home-organization', title: 'Home Organization', priority: 'Medium',

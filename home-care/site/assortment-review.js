@@ -480,22 +480,22 @@
     const arrow=icon('M4 12h16m-6-6 6 6-6 6');
     const desk=document.createElement('div');
     desk.id='hc-week';
-    const tabs=[['daily','Daily whitespace'],['features','Features to test'],['packs','Pack & price'],['patterns','Retailer patterns']];
+    const tabs=[['daily','Daily white space'],['features','Features to test'],['packs','Pack & price'],['patterns','Retailer patterns']];
     const intent=new URLSearchParams(location.search);
     desk.innerHTML=`
       <div class="hw-hero">
         <div class="hw-k">Home care &nbsp; / &nbsp; ${esc(date(asOf))}</div>
-        <h1 id="hc-start-title">Home Care opportunities</h1>
-        <p>Find competitor ideas worth testing, compare features and prices, then build a shortlist for your next assortment review.</p>
+        <h1 id="hc-start-title">Home Care white space</h1>
+        <p>See what launched, what Target already offers and which guest needs are worth testing.</p>
         <div class="hw-stats">
           <button data-go="added"><b>${added.length}</b> catalog additions this week</button>
-          <button data-go="launch"><b>${launches.length}</b> verified launches</button>
+          <button data-go="launch"><b>${launches.length}</b> verified catalog launches</button>
           <button data-go="dates" aria-expanded="false" aria-controls="hw-dates">How dates work</button>
         </div>
       </div>
       <div id="hw-dates" hidden>
         <p><b>First seen</b> means we added the listing to this catalog. It may have been on sale for years. This week runs from ${esc(date(weeklyUpdates.since))} through ${esc(date(asOf))}, Shenzhen time. An import date cannot tell us when we first saw a product.</p>
-        <p><b>First listed</b> needs a retailer source. <b>Launch</b> needs a dated source for the exact product. The launch count covers the full U.S. catalog. <b>Checked</b> dates a source review. It does not confirm local stock.</p>
+        <p><b>First listed</b> needs a retailer source. <b>Launch</b> needs a dated source for the exact product. The launch count covers U.S. catalog records only. Market research below includes independent launches and announcements. <b>Checked</b> dates a source review. It does not confirm local stock.</p>
       </div>
       <section class="hw-merchant-search" aria-label="Quick merchant search">
         <form id="hw-quick-search" role="search">
@@ -506,7 +506,7 @@
           <button type="button" data-go="added">New this week</button>
           <button type="button" data-go="price-evidence">With recorded price</button>
           <button type="button" data-go="sales-evidence">With sales evidence</button>
-          <a href="/home-care/?edit=daily&amp;history=1#hw-feed">Whitespace history</a>
+          <a href="/home-care/?edit=daily&amp;history=1#hw-feed">White space history</a>
         </div>
       </section>
       <div class="hw-tools">
@@ -525,7 +525,7 @@
       <div id="hw-tray" hidden><strong aria-live="polite"></strong><button data-go="compare">Compare selected</button><button data-go="export">Excel with photos / CSV</button></div>`;
     hero.replaceWith(desk);
     const feed=$('hw-feed'),tray=$('hw-tray');
-    const price=x=>x.followupPrice?x.followupPrice+' · follow-up '+date(x.sourceCheckDate):x.displayPrice || x.price || 'Price unverified';
+    const price=x=>priceEvidence(x)?.kind==='Observed price'?priceEvidence(x).label+' · observed '+date(x.priceObservedDate):x.followupPrice?x.followupPrice+' · follow-up '+date(x.sourceCheckDate):x.displayPrice || x.price || 'Price unverified';
     function dates(x) {
       const launch=model.launch(x);
       return `<div class="hw-dates">
@@ -624,25 +624,45 @@
     const dayHref=r=>'/home-care/?edit=daily&issue='+r.date+'#hw-feed';
     const historyHref='/home-care/?edit=daily&history=1#hw-feed';
     function showHistory(){
+      const newsByDay=new Map();
+      for(const n of (window.ATLAS_DAILY_NEWS||[])){
+        if(!/^\d{4}-\d\d-\d\d$/.test(n.date)||n.date>asOf)continue;
+        if(!newsByDay.has(n.date))newsByDay.set(n.date,[]);
+        newsByDay.get(n.date).push(n);
+      }
+      const news=[...newsByDay].sort(([a],[b])=>b.localeCompare(a));
+      const newsHTML=news.map(([d,list])=>`<details class="hw-past-day"><summary>${esc(date(d))} · ${list.length} update${list.length===1?'':'s'}<small>${esc(list.map(n=>n.type).filter((v,i,a)=>a.indexOf(v)===i).join(' · '))}</small></summary>${list.map(n=>`<article><h4>${esc(n.title)}</h4><p>${esc(n.summary)}</p><small>${n.checked?'Checked '+esc(date(n.checked))+' · ':''}${(n.sources||[]).filter(s=>/^https:\/\//.test(s.url)).map(s=>ext(s.url,s.label||'Source')).join(' · ')}</small></article>`).join('')}</details>`).join('');
       feed.innerHTML=`<section class="hw-archive" aria-labelledby="hw-history-title">
-        <div class="hw-record-nav"><h2 id="hw-history-title">Whitespace history</h2>
+        <div class="hw-record-nav"><h2 id="hw-history-title">White space history</h2>
         <a href="/home-care/?edit=daily#hw-feed">Latest review</a></div>
-        <p>Open a date for the original findings, retailer links, Target comparisons and decision tests. Live offers can change. Current exclusions apply throughout.</p>
+        <p>Open a date to revisit launches, decisions and sources. Search by date, brand or guest need. Prices reflect the review date. Current exclusions still apply.</p>
         <label>Find a review <input id="hw-find" type="search" placeholder="Topic, retailer or date" autocomplete="off"></label>
         <p role="status" id="hw-found"></p>
-        <ol>${reviews.map(r=>`<li>
+        <h3 id="hw-decisions">White space decisions</h3><ol>${reviews.map(r=>`<li>
           <a href="${dayHref(r)}"><time datetime="${r.date}">${esc(date(r.date))}</time>
           <b>${esc(r.scope)}</b><span>View evidence →</span></a>
-          <p>${r.status==='no-change'?'No actionable assortment whitespace qualified in the sources checked':r.ideas.map(i=>esc(i.title)).join(' · ')}
+          <p>${r.status==='no-change'?'No confirmed assortment gap':r.ideas.map(i=>esc(i.title)).join(' · ')}
+          ${r.signals?.length?' · '+r.signals.length+' market update'+(r.signals.length===1?'':'s'):''}
           ${r.withheld?' · '+r.withheld+' withheld by current checks':''}</p>
-        </li>`).join('')}</ol></section>`;
+          <div class="hw-recap">${[...(r.signals||[]),...r.ideas].map(x=>{
+            const item=x.image?x:byId.get(x.references[0].id);
+            return item?.image?`<a href="${dayHref(r)}"><img alt="${esc(item.name)}" src="${esc(item.image)}" loading="lazy"><span>${esc(x.name||x.title)}<small>${esc(x.decision)}</small></span></a>`:'';
+          }).join('')}</div>
+        </li>`).join('')}</ol>
+        <div id="hw-market-log"><h3>Market updates by date</h3><p>These source notes record news, offer changes and coverage checks. Dates may refer to the original event. Only the reviews above record white space decisions.</p>${newsHTML}</div></section>`;
       const rows=[...feed.querySelectorAll('.hw-archive li')];
-      const terms=reviews.map((r,i)=>[rows[i].textContent,r.date,...r.ideas.flatMap(x=>[x.signal,x.difference,...x.references.map(y=>byId.get(y.id)?.retailer),...x.references.map(y=>y.label),...x.benchmarks.map(y=>y.label)]),...r.checks.map(y=>y.label)].join(' ').toLowerCase());
+      const log=[...feed.querySelectorAll('.hw-past-day')];
+      const logTerms=log.map((x,i)=>(news[i][0]+' '+x.textContent).toLowerCase());
+      const terms=reviews.map((r,i)=>[rows[i].textContent,r.date,...(r.signals||[]).flatMap(x=>[x.title,x.brand,x.event,x.stage,x.signal,x.difference,x.rationale,x.test,...x.benchmarks.map(y=>y.label)]),...(r.rejected||[]).map(x=>x.title),...r.ideas.flatMap(x=>[x.signal,x.difference,...x.references.map(y=>byId.get(y.id)?.retailer),...x.references.map(y=>y.label),...x.benchmarks.map(y=>y.label)]),...r.checks.map(y=>y.label)].join(' ').toLowerCase());
       function find(){
         const words=$('hw-find').value.trim().toLowerCase().split(/\s+/);
         rows.forEach((row,i)=>row.hidden=!words.every(w=>terms[i].includes(w)));
         const total=rows.filter(row=>!row.hidden).length;
-        $('hw-found').textContent=total?total+' review'+(total===1?'':'s'):'No matching reviews. Try another search.';
+        log.forEach((el,i)=>el.hidden=!words.every(w=>logTerms[i].includes(w)));
+        const days=log.filter(el=>!el.hidden).length;
+        $('hw-decisions').hidden=!total;
+        $('hw-market-log').hidden=!days;
+        $('hw-found').textContent=total||days?total+' decision review'+(total===1?'':'s')+' · '+days+' market update date'+(days===1?'':'s'):'No matching reviews. Try another search.';
       }
       $('hw-find').oninput=find;find();
     }
@@ -669,7 +689,7 @@
           <div class="hw-body"><div class="hw-k">${esc(idea.decision)}</div>
             <h2>${esc(idea.title)}</h2>
             <p>${esc(idea.signal)}</p>
-            <div class="hw-proposal"><b>Own-brand idea</b> ${esc(idea.difference)}</div>
+            <div class="hw-proposal"><b>White space</b> ${esc(idea.difference)}</div>
              <div class="hw-next-test"><b>What to test next</b> ${esc(idea.test)}</div>
             <details ${requested===issue.date?'open':''}><summary>Retailer evidence &amp; Target comparisons</summary><div class="hw-proof">
               
@@ -681,24 +701,39 @@
             ${controlsRow}
           </div></article>`;
       }).join('');
+      const dayIndex=reviews.indexOf(issue),previous=reviews[dayIndex+1],next=reviews[dayIndex-1];
+      const market=(issue.signals||[]).map(x=>`<article class="hw-market-item">
+        <div class="hw-market-photo"><a href="${esc(x.image)}" target="_blank" rel="noopener noreferrer" aria-label="Enlarge photo of ${esc(x.name)}"><img src="${esc(x.image)}" alt="${esc(x.name)}"></a></div>
+        <div class="hw-market-info"><div class="hw-stage"><b class="${x.stage==='Launched'?'hw-tested':''}">${esc(x.decision)}</b><span>${esc(x.event)}</span></div>
+          <h3>${esc(x.title)}</h3>
+          <p><strong>${esc(x.name)}</strong> · ${esc(x.signal)}</p>
+          <p><b>White space</b> ${esc(x.difference)}</p>
+          <p><b>Why it matters</b> ${esc(x.rationale)}</p>
+          <div class="hw-next-test"><b>What to test next</b>${esc(x.test)}</div>
+          <details><summary>Evidence &amp; Target comparisons</summary><div class="hw-proof"><p>${esc(x.limitation)}</p><b>Market sources</b><ul>${sources(x.sources)}</ul><b>Target comparisons</b><ul>${sources(x.benchmarks)}</ul>${ext(x.photoSource,'Original photo · '+x.brand)}</div></details>
+        </div></article>`).join('');
       const fallback=issue.status==='no-change'
-        ?`<div class="hw-no-qualified"><h3>No qualified assortment opportunity today</h3><p>None of the ideas in this review demonstrated meaningful assortment differentiation from Target. View earlier reviews for format opportunities.</p><details><summary>Evidence reviewed (${issue.checks.length} sources)</summary><ul>${sources(issue.checks)}</ul></details></div>`
+        ?`<div class="hw-no-qualified"><h3>No confirmed assortment gap in this review</h3><p>Keep potential opportunities under review until the guest need and the difference from existing Target products are clear.</p><details><summary>Evidence reviewed (${issue.checks.length} sources)</summary><ul>${sources(issue.checks)}</ul></details></div>`
         :'<p>No reference set from this review passes the current product checks. See the other views above.</p>';
       feed.innerHTML=`<section aria-labelledby="hw-daily-heading">
-        <div class="hw-daily-head"><div><h2 id="hw-daily-heading">Daily whitespace opportunities</h2>
+        <div class="hw-daily-head"><div><h2 id="hw-daily-heading">Daily white space</h2>
           <p>${esc(tag)} ${esc(date(issue.date))} &nbsp;·&nbsp; ${esc(issue.scope)}</p></div>${history}
-          <span>Ideas to validate. Target and Target Plus checks are partial.</span>
+          <span>Target and Target Plus checks are partial.</span>
         </div>
-        <nav class="hw-record-nav" aria-label="Whitespace reviews">
-          <a class="hw-history-link" href="${historyHref}">Whitespace history (${reviews.length})</a>
+        <nav class="hw-record-nav" aria-label="White space reviews">
+          <a class="hw-history-link" href="${historyHref}">White space history</a>
+          ${previous?'<a href="'+dayHref(previous)+'">← Earlier review</a>':''}
           <a href="${dayHref(issue)}">Link to this review</a>
+          ${next?'<a href="'+dayHref(next)+'">Newer review →</a>':''}
           ${issue===reviews[0]?'':'<a href="/home-care/?edit=daily#hw-feed">Latest review</a>'}
         </nav>
         ${requested && requested!==issue.date?'<p>That date has no published review. Showing the latest.</p>':''}
-        ${issue.withheld?'<p>'+issue.withheld+' idea(s) withheld by current product checks.</p>':''}
-        ${cards?`<div class="hw-grid hw-daily">${cards}</div>`:fallback}
-        ${issue.rejected?.length?`<details class="hw-rejected"><summary>${issue.rejected.length} idea(s) not promoted as whitespace</summary><ul>${issue.rejected.map(x=>`<li><b>${esc(x.title)}</b> — ${esc(x.reason)}</li>`).join('')}</ul></details>`:''}
-        <p class="hw-note">Select competitor items to compare or export. Target links are benchmarks only. The review date records when we assessed the idea. Each source keeps its own date.</p>
+        ${issue.withheld?'<p>'+issue.withheld+' findings withheld by current product checks.</p>':''}
+        ${cards?`<div class="hw-grid hw-daily">${cards}</div>`:''}
+        ${market?`<div class="hw-market-heading"><h3>New in the market</h3><p>Launches and announcements to investigate. Demand and assortment gaps still need validation.</p></div><div class="hw-market-grid">${market}</div>`:''}
+        ${!cards?fallback:''}
+        ${issue.rejected?.length?`<details class="hw-rejected"><summary>${issue.rejected.length} ideas ruled out</summary><ul>${issue.rejected.map(x=>`<li><b>${esc(x.title)}</b> — ${esc(x.reason)}</li>`).join('')}</ul></details>`:''}
+        <p class="hw-note">Select catalog items to compare or export. Market updates are research only. Target links are benchmarks. The review date records when we assessed the idea. Each source keeps its own date.</p>
         </section>`;
     }
     feed.addEventListener('change',event=>{

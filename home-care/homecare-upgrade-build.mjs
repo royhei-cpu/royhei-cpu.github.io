@@ -8,7 +8,7 @@ export function addHomecareUpgrade(html,siteDir){
  const manifest=JSON.parse(fs.readFileSync(path.join(siteDir,'ui-assets/manifest.json'),'utf8'));
  const version=crypto.createHash('sha256').update(JSON.stringify(manifest)).digest('hex').slice(0,12);
  assert.ok(html.includes('<nav class="view-nav"'),'Catalog navigation anchor changed');
- html=html.replace('<title>Home Care market catalog</title>','<title>Homecare | Catalog, global retailers & White-label recommendations</title><meta name="application-name" content="Homecare"><meta property="og:site_name" content="Homecare"><meta property="og:title" content="Homecare | Global home-care research">');
+ html=html.replace('<title>Home Care market catalog</title>','<title>Homecare | Catalog, global retailers & White space</title><meta name="application-name" content="Homecare"><meta property="og:site_name" content="Homecare"><meta property="og:title" content="Homecare | Global home-care research">');
  html=html.replace('<h1>Home Care market catalog</h1>','<h1>U.S. products</h1>').replace('<header>','<header class="hc-catalog-header">');
  html=html.replace('<body>','<body data-homecare-view="home"><script>var hcRequestedView=new URLSearchParams(location.search).get("view");document.body.dataset.homecareView=hcRequestedView==="retailers"?"global":["home","catalog","global","analysis","target","compare","opportunities"].includes(hcRequestedView)?hcRequestedView:(location.hash==="#category-directory"?"catalog":"home");</script>');
  html=decoratePage(html,siteDir,'home');

@@ -94,3 +94,18 @@ test('daily decisions have dated sources, respect the cutoff and never restore e
  assert.equal(render([review],[row,other],'b')[0].withheld,1);
 });
 
+
+test('market research keeps launch status, local photos, sources and Target screening separate',async()=>{
+ const {dailyReviews}=await import('./daily-opportunities.mjs');
+ const sample=JSON.parse(require('node:fs').readFileSync(require('node:path').join(__dirname,'site/daily-opportunities.json'),'utf8')).reviews.find(r=>r.date==='2026-12-30');
+ const run=(signals,skip)=>dailyReviews({reviews:[{...sample,signals}]},[],{isEligible:x=>x.id!==skip},sample.date)[0];
+ const [launch,watch]=sample.signals;
+ assert.equal(run(sample.signals).signals.length,2);
+ assert.equal(run(sample.signals,launch.id).signals[0].stage,'Announced');
+ assert.equal(run(sample.signals,launch.id).withheld,1);
+ for(const change of [{image:'market-photos/placeholder.png'},{image:'https://example.org/1.png'},{launchDate:'2027-01-01'},{benchmarks:[]},{sources:[]},{test:''}]){
+  assert.throws(()=>run([{...launch,...change}]));
+ }
+ assert.throws(()=>run([{...watch,launchDate:sample.date}]));
+ assert.throws(()=>run([launch,launch]));
+});

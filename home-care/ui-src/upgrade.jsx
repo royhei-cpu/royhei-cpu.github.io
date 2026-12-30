@@ -1,3 +1,4 @@
+import {photoPending} from './export-model.js';
 import React,{useEffect,useMemo,useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {flushSync} from 'react-dom';
@@ -9,17 +10,19 @@ const nativeViewIds=['catalog-view','executive-view','analysis-view','compare-vi
 
 export function GlobalListings({rows,picks,toggle,compare,initialCountry='All countries',referenceError=''}){
  const [country,setCountry]=useState(initialCountry),[retailer,setRetailer]=useState('All retailers'),[query,setQuery]=useState(''),[limit,setLimit]=useState(24);
+ const [failedPhotos,setFailedPhotos]=useState(new Set());
  const countries=useMemo(()=>[...new Set(rows.flatMap(p=>p.countries))].sort(),[rows]);
  const countryRows=useMemo(()=>matchingRows(rows,{country}),[rows,country]);
  const retailers=useMemo(()=>[...new Set(countryRows.map(p=>p.retailer))].sort(),[countryRows]);
- const shown=useMemo(()=>matchingRows(rows,{country,retailer,query}),[rows,country,retailer,query]);
+ const shown=useMemo(()=>matchingRows(rows,{country,retailer,query}).filter(p=>!failedPhotos.has(p.id)),[rows,country,retailer,query,failedPhotos]);
  const totals=useMemo(()=>globalCounts(rows),[rows]);
  function chooseCountry(value){setCountry(value);setRetailer('All retailers');setLimit(24);}
  return <section className="hc-global" aria-label="Global retailer product listings"><p className="eyebrow">GLOBAL RETAILERS & ITEMS</p><h2>Find the product. See the source.</h2><p>{totals.records.toLocaleString()} recorded catalog and international reference records · {totals.countries} countries · {totals.retailers} retailer labels. Coverage is partial; records can include different snapshots of the same listing.</p>
+  {failedPhotos.size>0&&<p role="status" className="hc-global-note">{failedPhotos.size} item photo(s) could not load. These listings are hidden. Reload to try again.</p>}
   {referenceError&&<p role="alert" className="hc-global-note">{referenceError}</p>}<div className="hc-global-filters"><label>Country / market<select aria-label="Global country" value={country} onChange={e=>chooseCountry(e.target.value)}><option>All countries</option>{countries.map(c=><option key={c}>{c}</option>)}</select></label><label>Retailer<select aria-label="Global retailer" value={retailer} onChange={e=>{setRetailer(e.target.value);setLimit(24);}}><option>All retailers</option>{retailers.map(r=><option key={r}>{r}</option>)}</select></label><label>Find an item<input aria-label="Global product search" type="search" placeholder="Brand, product or category" value={query} onChange={e=>{setQuery(e.target.value);setLimit(24);}}/></label></div>
   <div className="hc-global-shortcuts"><button onClick={()=>chooseCountry('China')}>China listings</button><button onClick={()=>chooseCountry('Japan')}>Japan</button><button onClick={()=>chooseCountry('United Kingdom')}>United Kingdom</button><button onClick={()=>{chooseCountry('All countries');setQuery('');}}>Clear filters</button><button onClick={compare} disabled={!picks.size}>Compare selected ({picks.size})</button></div>
   <p className="hc-global-result" role="status">{shown.length.toLocaleString()} matching listings{country==='All countries'?'':` · ${country}`}. Prices and evidence dates remain as originally recorded.</p>
-  <div className="hc-global-grid">{shown.slice(0,limit).map(p=><article className="hc-global-card" key={p.listingKey} data-record-id={p.id}><a href={p.link} {...extra}><img src={p.image} alt={p.name} loading="lazy" onError={e=>{if(!e.currentTarget.src.endsWith('/global-photo-pending.svg'))e.currentTarget.src='/home-care/global-photo-pending.svg';}}/></a><div><p className="hc-global-meta">{p.retailer} · {p.market}</p><h3>{p.brand&&<span>{p.brand} · </span>}{p.name}</h3><p>{p.category}</p><strong>{p.priceLabel}</strong><p className="hc-global-evidence">{p.sourceDate?`${p.sourceDateKind==='Discovered'?'Source discovered':'Source checked'} ${p.sourceDate}`:'Source date not recorded'} · {p.sourceScope}</p><div className="hc-global-actions"><a href={p.link} {...extra}>Source listing ↗</a><button aria-pressed={picks.has(p.id)} onClick={()=>toggle(p.id)}>{picks.has(p.id)?'Selected ✓':'Select to compare'}</button></div></div></article>)}</div>
+  <div className="hc-global-grid">{shown.slice(0,limit).map(p=><article className="hc-global-card" key={p.listingKey} data-record-id={p.id}><a href={p.link} {...extra}><img src={p.image} alt={p.name} loading="lazy" onError={e=>{setFailedPhotos(ids=>new Set(ids).add(p.id));}}/></a><div><p className="hc-global-meta">{p.retailer} · {p.market}</p><h3>{p.brand&&<span>{p.brand} · </span>}{p.name}</h3><p>{p.category}</p><strong>{p.priceLabel}</strong><p className="hc-global-evidence">{p.sourceDate?`${p.sourceDateKind==='Discovered'?'Source discovered':'Source checked'} ${p.sourceDate}`:'Source date not recorded'} · {p.sourceScope}</p><div className="hc-global-actions"><a href={p.link} {...extra}>Source listing ↗</a><button aria-pressed={picks.has(p.id)} onClick={()=>toggle(p.id)}>{picks.has(p.id)?'Selected ✓':'Select to compare'}</button></div></div></article>)}</div>
   {!shown.length&&<p>No records match these filters. An empty result is a research gap, not proof of retailer absence.</p>}{shown.length>limit&&<button onClick={()=>setLimit(v=>v+24)}>Show 24 more listings ({Math.min(limit,shown.length)} of {shown.length.toLocaleString()})</button>}
   <p className="hc-global-note">Select items to compare them or export Excel with photos or CSV with links. The U.S. catalog and its saved sales analysis retain their original records and evidence. A reference price does not confirm current stock, delivery, a matched pack or a Target assortment gap.</p>
  </section>;
@@ -38,6 +41,7 @@ export function mount(context){
  const nav=document.querySelector('.view-nav'),opportunities=document.getElementById('nav-opportunities');
  if(!nav||!opportunities||document.getElementById('homecare-upgrade-root'))return;
  const params=new URLSearchParams(location.search),requested=readView(location.search,location.hash);
+ context.references=context.references.filter(p=>!photoPending(p.image)&&!/placeholder|\.svg\b/i.test(p.image));
  const rows=catalogRows(context.items,id=>context.cached.get(id)?.querySelector('img')?.getAttribute('src')||'',context.references);
  for(const p of context.references)if(!context.byId.has(p.id))context.byId.set(p.id,asNativeReference(p));
  try{const saved=JSON.parse(localStorage.getItem('hc-merchant-picks')||'[]');if(Array.isArray(saved))for(const id of saved)if(context.byId.has(id))context.picks.add(id);}catch{}

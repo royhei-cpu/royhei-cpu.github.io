@@ -3,7 +3,7 @@
     {
       "date": "2026-12-30",
       "status": "no-change",
-      "scope": "US cleaning tools · assortment whitespace qualification review",
+      "scope": "U.S. cleaning tools · launches and assortment gaps",
       "ideas": [],
       "notPromoted": [
         {
@@ -128,6 +128,99 @@
           "checkedAt": "2026-12-30",
           "observation": "Target already offers standing dustpans and rubber-edged alternatives. Shipping support is a potential quality or packaging fix, not a distinct assortment opportunity."
         }
+      ],
+      "signals": [
+        {
+          "id": "safiee-case",
+          "name": "Safiee sponge case",
+          "brand": "Safiee",
+          "stage": "Launched",
+          "event": "U.S. launch · Aug 22, 2026",
+          "launchDate": "2026-08-22",
+          "url": "https://www.safiee.com/products/safiee",
+          "image": "market-photos/safiee.png",
+          "photoSource": "https://www.safiee.com/cdn/shop/files/1000028949_Large_75b0d0ff-b71f-4fdf-8b7e-8c50172cf58a.jpg?v=1770153887&width=1200",
+          "decision": "Test demand",
+          "title": "Carry a damp sponge without soaking the rest of the kit",
+          "signal": "Safiee sells a ventilated case that clips to a cleaning kit and holds a round sponge. The starting price is $14.99.",
+          "difference": "Target lists a stationary OXO sponge holder for $13.99. The extra $1 buys a different use case if guests regularly move wet tools between rooms.",
+          "rationale": "A clip-on case could sell alongside a cleaning caddy. The key question is whether households share the problem professional cleaners describe.",
+          "test": "Compare a case, a loose sponge and a basic pouch on a room-to-room cleaning trip. Measure leaks and willingness to pay $14.99. Drop the idea if a pouch works just as well.",
+          "limitation": "Early volume was reported by the founder. Household demand and Target-wide assortment coverage are unverified.",
+          "sources": [
+            {
+              "label": "Safiee · product and price",
+              "url": "https://www.safiee.com/products/safiee",
+              "checkedAt": "2026-12-30",
+              "observation": "Direct sale starting at $14.99. Check the selected variant."
+            },
+            {
+              "label": "Midland Daily News · Sep 16, 2026",
+              "url": "https://www.ourmidland.com/news/article/midland-inventor-brings-safiee-cleaning-tool-22435719.php",
+              "checkedAt": "2026-12-30",
+              "observation": "Reported an August 22 launch and the professional cleaning use case."
+            }
+          ],
+          "benchmarks": [
+            {
+              "label": "Target · OXO sink sponge holder",
+              "url": "https://www.target.com/p/-/A-54341068",
+              "checkedAt": "2026-12-30",
+              "observation": "Stationary holder at $13.99."
+            },
+            {
+              "label": "Target Plus · Home Mart Goods",
+              "url": "https://www.target.com/p/-/A-1006998533",
+              "checkedAt": "2026-12-30",
+              "observation": "Draining sink holder at $14.99."
+            }
+          ]
+        },
+        {
+          "id": "futureclean-theflipr",
+          "brand": "FutureClean",
+          "name": "TheFlipr mop",
+          "stage": "Announced",
+          "event": "Planned · Q1 2027",
+          "url": "https://futureclean.com/",
+          "image": "market-photos/theflipr.png",
+          "photoSource": "https://images.squarespace-cdn.com/content/v1/6112e1cfa1b89c4c37735b90/5f4b2d0b-046f-4e22-89a9-d500d8fa69d0/main%2Bflipr%2Bpic%2B1.jpg",
+          "decision": "Watch launch",
+          "title": "Release the dirty mop pad without touching it",
+          "signal": "FutureClean shows a two-sided mop with a trigger that releases the used sleeve. The brand expects a Q1 2027 launch. No shelf price is verified.",
+          "difference": "Target’s $26.49 O-Cedar ProMist MAX already flips. The feature worth testing is hands-free removal of the dirty sleeve.",
+          "rationale": "Easier cleanup could justify a starter-kit premium. A higher refill cost per room could erase that benefit and discourage repeat purchases.",
+          "test": "Wait for a purchasable sample. Compare hand contact, pad changes and cost per room against a washable pad. Stop if removal fails or guests reject the refill cost.",
+          "limitation": "The maker’s planned timing and demonstration do not establish availability, performance or demand.",
+          "sources": [
+            {
+              "label": "FutureClean · product demonstration",
+              "url": "https://futureclean.com/",
+              "checkedAt": "2026-12-30",
+              "observation": "Manufacturer forecast for Q1 2027."
+            },
+            {
+              "label": "TheFlipr · reservations",
+              "url": "https://theflipr.com/",
+              "checkedAt": "2026-12-30",
+              "observation": "Advance interest only. No observed in-store price."
+            }
+          ],
+          "benchmarks": [
+            {
+              "label": "Target · O-Cedar ProMist MAX",
+              "url": "https://www.target.com/p/-/A-76198629",
+              "checkedAt": "2026-12-30",
+              "observation": "Two-sided washable mop at $26.49."
+            },
+            {
+              "label": "Target Plus · VEVOR flat mop",
+              "url": "https://www.target.com/p/-/A-1009097052",
+              "checkedAt": "2026-12-30",
+              "observation": "Self-wringing alternative listed at $24.99, out of stock when checked."
+            }
+          ]
+        }
       ]
     },
     {
@@ -141,7 +234,7 @@
           "signal": "Target Plus has stand-up foil pouches in one size per pack. LAIFUCAM combines three sizes and write-on date labels in a 30-pack.",
           "difference": "Try a consistent date field across sizes. A larger count alone would offer little distinction.",
           "test": "Give households the same number of pouches in mixed and single sizes. Time how long it takes to find the oldest portion and count unused sizes.",
-          "context": "The comparison holds pack count at 30. Verify label legibility after freezing and confirm food-contact requirements before pursuing an own-brand sample.",
+          "context": "The comparison holds pack count at 30. Verify label legibility after freezing and confirm food-contact requirements before pursuing a sample for this white space idea.",
           "limitation": "The Target Plus listing shows a single selected size. Other Target offers may also combine sizes.",
           "references": [
             {
@@ -233,7 +326,7 @@
               }
             ]
           },
-          "reason": "Target already offers refillable spray bottles. Bolder markings need sample validation and are a feature refinement, not currently qualified assortment whitespace."
+          "reason": "Target already offers refillable spray bottles. Bolder markings need sample validation and are a feature refinement, not currently qualified assortment white space."
         }
       ]
     }

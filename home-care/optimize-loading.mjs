@@ -89,7 +89,30 @@ const original=html.match(/<template id="original-cards">([\s\S]*?)<\/template>/
 const images=new Map([...original.matchAll(/<article[^>]*data-id="([^"]+)"[^>]*>[\s\S]*?<img[^>]*src="([^"]+)"/g)].map(m=>[m[1],m[2]]));
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const targetFilter=createTargetFilter(JSON.parse(fs.readFileSync(path.join(path.dirname(file),'target-assortment-exclusions.json'),'utf8')));
-const first=items.filter(d=>targetFilter.isEligible(d)&&d.merchantScope==='Home Care').sort((a,b)=>(b.retailerListedDate||'').localeCompare(a.retailerListedDate||'')||(a.brand||'\uffff').localeCompare(b.brand||'\uffff')||a.name.localeCompare(b.name)).slice(0,48);
+// Keep the source records. Never surface a missing file, an external hotlink or a pending drawing as an item photograph.
+const photoRoot=path.resolve(path.dirname(file)),photoCache=new Map();
+function localPhoto(value){
+ if(typeof value!=='string'||!value||/placeholder|photo-pending|\.svg\b/i.test(value))return false;
+ if(photoCache.has(value))return photoCache.get(value);
+ try{
+  const url=new URL(value,'https://royhei-cpu.github.io/home-care/');
+  if(url.origin!=='https://royhei-cpu.github.io'||!url.pathname.startsWith('/home-care/'))return false;
+  const absolute=path.resolve(photoRoot,decodeURIComponent(url.pathname.slice(11)));
+  if(!absolute.startsWith(photoRoot+path.sep)||!fs.existsSync(absolute)||!fs.statSync(absolute).isFile())return false;
+  const bytes=fs.readFileSync(absolute),head=bytes.subarray(0,32).toString('hex');
+  const valid=bytes.length>256&&(/^(ffd8ff|89504e470d0a1a0a|47494638|52494646.{8}57454250)/.test(head)||head.slice(8).startsWith('6674797061766966'));
+  photoCache.set(value,valid);
+  return valid;
+ }catch{return false;}
+}
+const noPhoto=items.filter(d=>!localPhoto(d.image||images.get(d.id))).map(d=>d.id);
+const hiddenPhotos=new Set(noPhoto);
+const photoAudit={asOf:checkedAt,records:items.length,withLocalPhoto:items.length-noPhoto.length,withheld:noPhoto};
+console.log('Home Care image audit',JSON.stringify({...photoAudit,withheld:noPhoto.slice(0,8)}));
+if(noPhoto.length)console.log('First photo check failures',items.filter(x=>hiddenPhotos.has(x.id)).slice(0,4).map(x=>[x.id,(x.image||images.get(x.id)||'').slice(0,110)]));
+assert.ok(noPhoto.length<items.length/10,'Unexpected loss of catalog photos. Check asset paths.');
+fs.writeFileSync(path.join(photoRoot,'item-photo-audit.json'),JSON.stringify(photoAudit));
+const first=items.filter(d=>!hiddenPhotos.has(d.id)&&targetFilter.isEligible(d)&&d.merchantScope==='Home Care').sort((a,b)=>(b.retailerListedDate||'').localeCompare(a.retailerListedDate||'')||(a.brand||'\uffff').localeCompare(b.brand||'\uffff')||a.name.localeCompare(b.name)).slice(0,48);
 const cards=first.map(d=>'<article class="card" data-id="'+escape(d.id)+'" data-retailer="'+escape(d.retailer)+'"><div class="photo"><img loading="lazy" decoding="async" src="'+escape(images.get(d.id)||d.image)+'" alt="'+escape(d.name)+'"></div><div class="body"><div class="card-meta">'+escape(d.retailer)+(d.brand?' · '+escape(d.brand):'')+'</div><h3>'+escape(d.name)+'</h3><p class="card-category">'+escape(d.categoryLabel)+'</p><div class="card-facts">'+(d.displayPrice?'<div class="price">'+escape(d.displayPrice)+'</div>':'')+(d.hasSales?'<div class="sales-count">'+escape(d.displaySales)+'</div>':'')+'</div><div class="actions"><a class="view" href="'+escape(d.url)+'" target="_blank" rel="noopener noreferrer">View item</a><button type="button" disabled>Select</button><button type="button" disabled>Details</button></div></div></article>').join('');
 const loading='<p id="catalog-loading" role="status" style="padding:12px 16px;background:#fff7e6;border-radius:10px">Loading filters for all products… You can browse the products below while they load.</p><noscript><p>Enable JavaScript to filter all products and export selections.</p></noscript>';
 html=html.replace('<div class="grid" id="product-grid"></div>',loading+'<div class="grid" id="product-grid">'+cards+'</div>');
@@ -113,7 +136,8 @@ for(const name of fs.readdirSync(reviewDir).filter(n=>/^feature-checks-\d{4}-\d{
  }
 }
 const ledger=JSON.parse(fs.readFileSync(path.join(path.dirname(file),'daily-opportunities.json'),'utf8'));
-const opportunityReviews=dailyReviews(ledger,items,targetFilter,checkedAt);
+for(const entry of ledger.reviews)for(const signal of entry.signals||[])assert.ok(localPhoto(signal.image),'Missing market photo '+signal.id);
+const opportunityReviews=dailyReviews(ledger,items.filter(d=>!hiddenPhotos.has(d.id)),targetFilter,checkedAt);
 html=html.replace(/(<script[^>]*id="weekly-data"[^>]*>)([\s\S]*?)(<\/script>)/,(_,a,j,b)=>{const w=JSON.parse(j);w.checkedAt=checkedAt;w.since=since;w.featureChecks=featureChecks;w.opportunityReviews=opportunityReviews;w.recordedToday=items.filter(d=>d.datePosted===checkedAt).map(d=>d.id);w.newItemIds=additions.filter(d=>d.datePosted>=since&&d.datePosted<=checkedAt).map(d=>d.id);return a+JSON.stringify(w).replaceAll('<','\\u003c')+b});
 html=html.replace('Checked 27 October 2026.',"Checked '+esc(d.checkedDate||'2026-10-27')+'.");
 html=html.replace('const COVERAGE=', 'const COVERAGE=');
@@ -174,6 +198,11 @@ html=addReadableExport(html);
 const exportVersion=crypto.createHash('sha256').update(fs.readFileSync(path.join(path.dirname(file),'readable-export.js'))).digest('hex').slice(0,12);
 html=html.replace('</head>','<script defer src="/home-care/readable-export.js?v='+exportVersion+'"></script></head>');
 html=addTargetExclusions(html,path.dirname(file));
+if(noPhoto.length){
+ const marker='const ITEMS=CANONICAL_ITEMS.filter(window.HCTargetExclusions.isEligible)';
+ assert.ok(html.includes(marker));
+ html=html.replace(marker,'const HC_NO_PHOTO=new Set('+JSON.stringify(noPhoto)+');\n'+marker+'.filter(d=>!HC_NO_PHOTO.has(d.id))');
+}
 fs.writeFileSync(file,html);
 console.log(JSON.stringify({factoryStats}));
 console.log(JSON.stringify({records:items.length,initialCards:first.length,bytes:Buffer.byteLength(html),originalDataBytes:end-start,packedDataBytes:Buffer.byteLength(expression),lossless:true}));

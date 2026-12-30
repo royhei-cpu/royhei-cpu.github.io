@@ -62,7 +62,7 @@ function renderOpportunityDetail(){
   <p class="opp-portfolio-role">${oppEsc(o.portfolioRole||(o.original?'Umbrella direction':'Specific concept'))}</p>
   <h2>${oppEsc(o.title)}</h2><p class="opp-category">${oppEsc((o.categories||[]).join(' · '))}</p>
   ${need?'<h4>Customer need</h4><p>'+oppEsc(need)+'</p>':''}
-  <div class="concept"><h4>Proposed own-brand concept</h4><p>${oppEsc(o.concept)}</p></div>
+  <div class="concept"><h4>White space</h4><p>${oppEsc(o.concept)}</p></div>
   ${difference&&!sameBrief?'<h4>What should make it different</h4><p>'+oppEsc(difference)+'</p>':''}
   ${window.HCTrendReview?.areaHTML(o.id)||''}
   <h4>What the saved evidence shows</h4><p>${oppEsc(evidenceSummary)}</p>
@@ -116,8 +116,8 @@ function setupOpportunities(){
  const definitions=window.HCOpportunityModel?.definitions||[],categories=[...new Set(definitions.flatMap(o=>o.categories||[]))].sort();
  const retailers=[...new Set(ITEMS.map(d=>d.retailer))].sort();
  const platforms=[...new Map(definitions.map(o=>[o.platformId||opportunityPlatform(o),opportunityPlatform(o)])).entries()];
- const section=$('executive-view');section.removeAttribute('aria-labelledby');section.setAttribute('aria-label','White-label recommendations');
- section.innerHTML=`<div class="exec-intro"><p>Choose a product direction to review the customer need, proposed own-brand concept and supporting competitor products.</p></div>
+ const section=$('executive-view');section.removeAttribute('aria-labelledby');section.setAttribute('aria-label','White space');
+ section.innerHTML=`<div class="exec-intro"><p>Choose a product direction to review the customer need, proposed white space and supporting competitor products.</p></div>
   ${window.HCTrendReview?.panelHTML()||''}
   <details class="opp-review-history"><summary>Review history &amp; evidence notes</summary>
   <p class="opp-review"><strong>Targeted evidence follow-up 12 November 2026.</strong> Three exact Costco/TikTok listings broaden pack and cleaning-format references. No rank changes; the seven-area review date below remains unchanged. Price, sales, availability and first-listing dates are unverified. <a href="/home-care/catalog-review/daily-source-check-2026-11-12.json">Dated sources and remaining gaps ↗</a></p>
@@ -137,7 +137,7 @@ function setupOpportunities(){
   <div id="opportunity-layout" class="exec-layout"><div class="exec-rank"><div class="opp-rank-heading"><h3>Opportunity pipeline</h3><p>Programme briefs followed by concrete product concepts</p></div><div class="opp-rank-scroll"><table><thead><tr><th>#</th><th>Direction & evidence</th><th>Priority</th></tr></thead><tbody id="opportunity-rows"></tbody></table></div><p class="exec-note">The first seven retain the original review order. High and Medium reflect the dated review above; they are research judgments. Explore means further prioritization is needed. Evidence counts do not measure market size or determine the order.</p></div><section id="opportunity-detail" aria-live="polite"></section></div>
   <section id="opportunity-examples"><div class="opp-comparison-toolbar"><p id="opportunity-selection" aria-live="polite"></p><div><button type="button" id="opportunity-select-set" aria-pressed="false">Select references</button><button type="button" id="opportunity-compare">Compare selected</button><button type="button" id="opportunity-export">Export selected CSV</button></div></div><h2 id="opportunity-example-title" class="exec-products-title">Supporting products</h2><p id="opportunity-example-note" class="exec-note"></p><p id="opportunity-product-empty" class="opp-empty" hidden>No matching references from this competitor are collected for this direction yet. This is a research gap, not proof of an assortment gap.</p><div id="opportunity-products" class="exec-products"></div><button type="button" id="opportunity-more" class="opp-more">Show more supporting products</button></section>
   <details class="score-method"><summary>How to turn a hypothesis into a merchant proposal</summary><p>1. Check the current Target assortment and exact competing pack. 2. Establish the differentiated customer benefit and price architecture. 3. Check supplier capability, landed cost, margin, testing and claims. 4. Agree merchant ownership, then validate demand through an appropriate test. No numerical opportunity score is assigned before that evidence is available.</p><p>Matching rules use category and product-name evidence, with retained curated examples. New records automatically expand the comparison set; new concepts and rule changes still require a merchant research review. Missing sales remain unknown. Prices are unnormalized saved offers. Matching counts are neither unique market SKUs nor market share.</p></details>`;
- $('nav-opportunities').textContent='White-label recommendations';
+ $('nav-opportunities').textContent='White space';
  $('opportunity-retailer').onchange=()=>{opportunityExampleLimit=6;renderOpportunities(true);};
  for(const id of ['opportunity-category','opportunity-platform','opportunity-role'])$(id).onchange=()=>{opportunityExampleLimit=6;renderOpportunities();};
  $('opportunity-search').oninput=()=>{opportunityExampleLimit=6;renderOpportunities();};

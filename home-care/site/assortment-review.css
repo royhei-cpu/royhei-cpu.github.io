@@ -255,3 +255,38 @@
 #hc-week .hw-rejected{margin:18px 0;padding:9px 14px;border:1px solid #ccd9ca;border-radius:10px;background:#f4f7f0}#hc-week .hw-rejected ul{padding-left:22px;margin:0 0 12px;color:#435b52}#hc-week .hw-rejected li{margin:6px 0;font-size:14px;line-height:1.5}
 
 #hc-week .hw-no-qualified{border:1px solid #d1dacb;border-radius:14px;padding:18px;background:#fff}#hc-week .hw-no-qualified h3{font:700 22px/1.3 Georgia,serif;margin:0 0 8px;color:#153f34}#hc-week .hw-no-qualified details{margin-top:11px;border-top:1px solid #d1dacb}#hc-week .hw-no-qualified li{margin:7px 0;font-size:14px;line-height:1.4}
+
+#hc-week .hw-market-heading{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;margin:22px 0 12px}
+#hc-week .hw-market-heading h3{margin:0;font:700 24px/1.2 Georgia,serif;color:#153f34}
+#hc-week .hw-market-heading p{font:14px/1.5 Arial,sans-serif;color:#4f6257;margin:0}
+#hc-week .hw-market-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start;margin:0 0 20px}
+#hc-week .hw-market-item{border:1px solid #ccd9ca;border-radius:16px;overflow:hidden;background:#fff;color:#264638}
+#hc-week .hw-market-photo{background:#f2f5ed;border-bottom:1px solid #e2e8dd}
+#hc-week .hw-market-photo a{display:block}
+#hc-week .hw-market-photo img{display:block;width:100%;height:218px;object-fit:contain;cursor:zoom-in}
+#hc-week .hw-market-info{padding:18px 21px 12px}
+#hc-week .hw-stage{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;color:#4b6258;font:600 13px/1.4 Arial,sans-serif}
+#hc-week .hw-stage b{background:#fbecd2;color:#75491b;border-radius:24px;padding:5px 11px}
+#hc-week .hw-stage b.hw-tested{background:#d6efde;color:#14533d}
+#hc-week .hw-market-info h3{color:#133f34;font:700 clamp(22px,2vw,28px)/1.18 Georgia,serif;margin:13px 0}
+#hc-week .hw-market-info p{font-size:15px;line-height:1.5;margin:10px 0}
+#hc-week .hw-market-info p b{display:block;color:#153f34}
+#hc-week .hw-market-info details{margin-top:14px;border-top:1px solid #d2dbce}
+#hc-week .hw-market-info li{margin-block:8px;line-height:1.5}
+#hc-week .hw-market-info .hw-proof{overflow-wrap:anywhere}
+#hc-week .hw-archive .hw-recap{display:flex;flex-wrap:wrap;gap:10px}
+#hc-week .hw-archive .hw-recap a{margin-top:12px;padding:6px 12px 6px 6px;border:1px solid #d9e3d4;border-radius:10px;gap:10px;align-items:center;flex-wrap:nowrap;font:600 14px/1.4 Arial,sans-serif}
+#hc-week .hw-archive .hw-recap a:hover{background:#eef5e9}
+#hc-week .hw-recap img{width:68px;height:62px;object-fit:contain;background:#f4f7f0;border-radius:6px}
+#hc-week .hw-recap small{display:block;font-weight:400;color:#4c675a}
+#hc-week .hw-archive .hw-recap span{text-decoration:none}
+@media(max-width:800px){#hc-week .hw-market-grid{grid-template-columns:minmax(0,1fr)}#hc-week .hw-market-photo img{height:190px}#hc-week .hw-market-info{padding:15px}}
+
+#hc-week .hw-archive h3{font:700 23px/1.25 Georgia,serif;margin:22px 0 8px}
+#hc-week .hw-past-day{border-bottom:1px solid #cad9cf;margin:0}
+#hc-week .hw-past-day[hidden],#hc-week #hw-market-log[hidden],#hc-week #hw-decisions[hidden]{display:none}
+#hc-week .hw-past-day summary{font-size:16px;line-height:1.45;padding:15px 0;cursor:pointer}
+#hc-week .hw-past-day small{display:block;color:#456153;font:14px/1.5 Arial,sans-serif;margin-top:6px}
+#hc-week .hw-past-day article{background:#fff;padding:16px 18px;border-radius:12px;margin:0 0 12px;line-height:1.5;overflow-wrap:anywhere}
+#hc-week .hw-past-day article p{font-size:15px;margin:6px 0}
+#hc-week .hw-past-day h4{font-size:17px;margin:0}
