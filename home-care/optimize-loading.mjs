@@ -16,6 +16,12 @@ let html=fs.readFileSync(file,'utf8');
 html=html.replace(/^  const p=document\.createElement\('p'\);p\.className='merchant-review';.*;details\.append\(p\)\r?\n/m,'');
 if(html.includes('id="catalog-loading"')){console.log('Loading optimization already applied');process.exit(0)}
 html=html.replace('</head>','<link rel="stylesheet" href="/home-care/daily-news.css"><script src="/home-care/daily-news-data.js"></script><script src="/home-care/daily-news.js"></script></head>');
+html=html.replace('White-label assessment','White space assessment')
+ .replace('Competitor brands are references for developing a distinct own-brand concept.','Use competitor evidence to test a potential gap in the assortment.')
+ .replace(/<strong>National brands:<\/strong> Listed products are market references\.[^<]*<\/p>/,
+          '<strong>White space</strong> Compare the guest need and the closest Target offer. Check pricing, availability and demand before proposing an assortment change.</p>')
+ .replace('A scheduled Monday review checks accessible public retailer and brand sources. Coverage is partial, not a continuous or complete retailer inventory feed. Existing items retain their catalog dates; new additions receive their own catalog addition dates.',
+          'Daily reviews check launches, retailer offers and Target comparisons. Monday adds a broader assortment review. Coverage is partial. Each item keeps its original catalog date.');
 const start=html.indexOf('const ITEMS=')+12,end=html.indexOf(';\nconst COVERAGE=',start);
 if(start<12||end<start)throw Error('Original catalog dataset not found');
 const items=JSON.parse(html.slice(start,end));
@@ -54,12 +60,6 @@ for(const d of items){
 }
 assert.ok(items.length>=6265, "Existing catalog records must be preserved");
 // Normalize the wording of generated merchant explanations. Keep raw evidence and URLs intact.
-html=html.replace('White-label assessment','White space assessment')
- .replace('Competitor brands are references for developing a distinct own-brand concept.','Use competitor evidence to test a potential gap in the assortment.')
- .replace(/<strong>National brands:<\/strong> Listed products are market references\.[^<]*<\/p>/,
-          '<strong>White space</strong> Compare the guest need and the closest Target offer. Check pricing, availability and demand before proposing an assortment change.</p>')
- .replace('A scheduled Monday review checks accessible public retailer and brand sources. Coverage is partial, not a continuous or complete retailer inventory feed. Existing items retain their catalog dates; new additions receive their own catalog addition dates.',
-          'Daily reviews check launches, retailer offers and Target comparisons. Monday adds a broader assortment review. Coverage is partial. Each item keeps its original catalog date.');
 for(const d of items){
  if(d.targetReviewRoute)d.targetReviewRoute=d.targetReviewRoute.replace('Market benchmark; national-brand assortment or differentiated white-label concept requires merchant review','Market benchmark. Validate the white space opportunity before an assortment decision.');
  if(d.merchantScopeBasis)d.merchantScopeBasis=d.merchantScopeBasis.replace('; market reference, not an approved own-brand proposal','. Market reference only. White space needs validation.');
