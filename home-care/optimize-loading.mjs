@@ -53,6 +53,17 @@ for(const d of items){
  d.evidenceLevel=d.evidenceLevel||(broad?'Search / category reference':/indexed|access issue|metadata/i.test(d.verificationStatus||'')?'Indexed / limited evidence':'Individual item link');
 }
 assert.ok(items.length>=6265, "Existing catalog records must be preserved");
+// Normalize the wording of generated merchant explanations. Keep raw evidence and URLs intact.
+html=html.replace('White-label assessment','White space assessment')
+ .replace('Competitor brands are references for developing a distinct own-brand concept.','Use competitor evidence to test a potential gap in the assortment.')
+ .replace(/<strong>National brands:<\/strong> Listed products are market references\.[^<]*<\/p>/,
+          '<strong>White space</strong> Compare the guest need and the closest Target offer. Check pricing, availability and demand before proposing an assortment change.</p>')
+ .replace('A scheduled Monday review checks accessible public retailer and brand sources. Coverage is partial, not a continuous or complete retailer inventory feed. Existing items retain their catalog dates; new additions receive their own catalog addition dates.',
+          'Daily reviews check launches, retailer offers and Target comparisons. Monday adds a broader assortment review. Coverage is partial. Each item keeps its original catalog date.');
+for(const d of items){
+ if(d.targetReviewRoute)d.targetReviewRoute=d.targetReviewRoute.replace('Market benchmark; national-brand assortment or differentiated white-label concept requires merchant review','Market benchmark. Validate the white space opportunity before an assortment decision.');
+ if(d.merchantScopeBasis)d.merchantScopeBasis=d.merchantScopeBasis.replace('; market reference, not an approved own-brand proposal','. Market reference only. White space needs validation.');
+}
 const factoryStats=addBrandFactories(items,path.dirname(file));
 const keys=[...new Set(items.flatMap(Object.keys))],pool=[],lookup=new Map();
 const rows=items.map(item=>keys.map(k=>{if(!Object.hasOwn(item,k))return -1;const v=item[k],signature=JSON.stringify(v);if(!lookup.has(signature)){lookup.set(signature,pool.length);pool.push(v)}return lookup.get(signature)}));

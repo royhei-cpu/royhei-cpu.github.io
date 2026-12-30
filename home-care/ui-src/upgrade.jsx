@@ -41,7 +41,7 @@ export function mount(context){
  const nav=document.querySelector('.view-nav'),opportunities=document.getElementById('nav-opportunities');
  if(!nav||!opportunities||document.getElementById('homecare-upgrade-root'))return;
  const params=new URLSearchParams(location.search),requested=readView(location.search,location.hash);
- context.references=context.references.filter(p=>!photoPending(p.image)&&!/placeholder|\.svg\b/i.test(p.image));
+ context.references=context.references.filter(p=>!photoPending(p.image)&&!/placeholder|\.svg\b/i.test(p.image)).map(p=>p.whyTest?{...p,whyTest:p.whyTest.replace('an own-brand test','a white space test').replace('Useful owned-brand benchmark','Useful benchmark')}:p);
  const rows=catalogRows(context.items,id=>context.cached.get(id)?.querySelector('img')?.getAttribute('src')||'',context.references);
  for(const p of context.references)if(!context.byId.has(p.id))context.byId.set(p.id,asNativeReference(p));
  try{const saved=JSON.parse(localStorage.getItem('hc-merchant-picks')||'[]');if(Array.isArray(saved))for(const id of saved)if(context.byId.has(id))context.picks.add(id);}catch{}

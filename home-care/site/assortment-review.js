@@ -472,6 +472,7 @@
 
     const added=ITEMS.filter(x=>newItemIds.has(x.id) && model.added(x));
     const launches=ITEMS.filter(x=>model.launch(x));
+    const latestMarket=weeklyUpdates.opportunityReviews?.[0]?.signals||[];
     const ext=(url,label)=>/^https:\/\//.test(url)
       ? `<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(label)}</a>` : esc(label);
     const target=(ref,name)=>ext('https://www.target.com/p/-/A-'+ref,name);
@@ -489,7 +490,7 @@
         <p>See what launched, what Target already offers and which guest needs are worth testing.</p>
         <div class="hw-stats">
           <button data-go="added"><b>${added.length}</b> catalog additions this week</button>
-          <button data-go="launch"><b>${launches.length}</b> verified catalog launches</button>
+          ${latestMarket.length?'<button data-go="market"><b>'+latestMarket.length+'</b> market updates to review ↓</button>':launches.length?'<button data-go="launch"><b>'+launches.length+'</b> verified catalog launches</button>':'<button data-go="market">Latest white space review ↓</button>'}
           <button data-go="dates" aria-expanded="false" aria-controls="hw-dates">How dates work</button>
         </div>
       </div>
@@ -814,6 +815,17 @@
         display(btn.dataset.edit);return;
       }
       const action=btn.dataset.go;
+      if(action==='market'){
+        const address=new URL(location.href);
+        address.searchParams.set('edit','daily');
+        address.searchParams.delete('history');
+        address.searchParams.delete('issue');
+        address.hash='hw-feed';
+        history.pushState(history.state,'',address);
+        display('daily');
+        feed.scrollIntoView({block:'start'});
+        return;
+      }
       if(action==='dates'){
         const info=$('hw-dates');
         info.hidden=!info.hidden;btn.setAttribute('aria-expanded',String(!info.hidden));return;
