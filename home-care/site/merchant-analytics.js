@@ -87,11 +87,13 @@
       [dateLabel(latest.dates.records.last),'Latest record check',latest.dates.sales.last?'Sales observations through '+dateLabel(latest.dates.sales.last):'No sales observation date recorded']
     ].map(([value,label,note])=>'<div class="ma-kpi"><strong>'+esc(value)+'</strong><span>'+esc(label)+'</span><small>'+esc(note)+'</small></div>').join('');
     $('analysis-filter-status').textContent=t.records ? number(t.records)+' Home Care records match this analysis.' : 'No captured records match these filters. Source coverage remains partial.';
+    latest.groups=latest.groups.filter(g=>g.entries.length>=2);
     const selected=$('analysis-sales-group').value;
-    $('analysis-sales-group').replaceChildren(...latest.groups.map(group=>{const option=document.createElement('option');option.value=group.key;option.textContent=group.label+' · '+number(group.entries.length)+' listings';return option;}));
+    $('analysis-sales-group').closest('label').hidden=!latest.groups.length;
+    $('analysis-sales-group').replaceChildren(...latest.groups.map(group=>{const option=document.createElement('option');option.value=group.key;option.textContent=group.retailer+(group.kind==='tracker'?' tracker':'')+' · '+dateLabel(group.observedAt)+' ('+number(group.entries.length)+')';option.title=group.label;return option;}));
     $('analysis-sales-group').disabled=!latest.groups.length;
     if(!latest.groups.length){const option=document.createElement('option');option.value='';option.textContent='No comparable sales group in this selection';$('analysis-sales-group').append(option);}
-    if(latest.groups.some(group=>group.key===selected))$('analysis-sales-group').value=selected;
+    if(latest.groups.length)$('analysis-sales-group').selectedIndex=Math.max(0,latest.groups.findIndex(g=>g.key===selected));
     renderSales();renderPrices();renderAvailability();
     $('analysis-category-bars').innerHTML=coverageBars(latest.categoryBars,'category');
     $('analysis-retailer-bars').innerHTML=coverageBars(latest.retailerBars,'retailer');
@@ -102,12 +104,12 @@
     const group=latest.groups.find(entry=>entry.key===$('analysis-sales-group').value);
     if(!group) {
       activeSalesGroup=null;salesRanks.clear();
-      $('analysis-sales-caption').textContent='No comparable published sales counts are captured for these filters. Choose another retailer or category.';
+      $('analysis-sales-caption').textContent='Ranking needs two comparable listings. Clear the filters or choose another retailer or category.';
       $('analysis-sales-bars').replaceChildren();return;
     }
     const ranked=salesModel.rankGroup(group),shown=ranked.slice(0,10),maximum=shown[0]?.metric.value||0;
     activeSalesGroup=group;salesRanks=new Map(ranked.map(entry=>[entry.item.id,entry]));
-    $('analysis-sales-caption').textContent='Saved snapshot: '+dateLabel(group.observedAt)+' · '+group.retailer+' · '+group.period+'. Showing '+shown.length+' of '+number(ranked.length)+' eligible listings; ties share the same displayed-value rank.';
+    $('analysis-sales-caption').textContent=group.label+'. Showing '+shown.length+' of '+number(ranked.length)+' eligible listings; ties share the same displayed-value rank.';
     $('analysis-sales-bars').innerHTML=shown.map(entry=>{
       const {item,metric,rank,tied}=entry;
       const exact=metric.itemUrl && metric.itemUrl!==metric.sourceUrl ? sourceLink(metric.itemUrl,'Exact listing') : '';

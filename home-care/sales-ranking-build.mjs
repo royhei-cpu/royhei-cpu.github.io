@@ -8,7 +8,7 @@ export function addSalesRanking(source) {
     html = html.replace(before, () => after);
   }
 
-  replaceOnce('<option value="brand">Brand A–Z</option>', '<option value="sales">Units sold / purchases: high–low</option><option value="brand">Brand A–Z</option>');
+  replaceOnce('<option value="brand">Brand A–Z</option>', '<option value="sales">Sales high–low</option><option value="brand">Brand A–Z</option>');
   replaceOnce(' return rows.sort((a,b)=>', " if($('sort').value==='sales')return window.HomeCareSalesRanking.rankRows(rows);\n return rows.sort((a,b)=>");
   replaceOnce('COVERAGE[r].note;\n}', 'COVERAGE[r].note;\n window.HomeCareSalesRanking.afterDraw(rows,shown);\n}');
   replaceOnce("$('retailer').addEventListener('change',()=>reset($('retailer').value,$('scope').value));", "$('retailer').addEventListener('change',()=>{const ranking=$('sort').value==='sales';reset($('retailer').value,$('scope').value);if(ranking){$('sort').value='sales';draw()}});");

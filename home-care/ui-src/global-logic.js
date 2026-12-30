@@ -46,7 +46,7 @@ export function buildRetailListings(catalog) {
       if(!regions.length&&product.region)regions.push(product.region);
       const isPrimary=retailer===product.retailer&&market===product.market&&link===product.link;
       const sourceDate=offer.evidence?.checkedAt||(isPrimary?(product.evidence?.checkedAt||product.sourceDiscoveredAt):null)||null;
-      rows.push({...product,product,listingKey,retailer,market,link,countries,regions,
+      rows.push({...product,product,listingKey,retailer,market,link,countries,regions,alternateOffer:!isPrimary,evidence:offer.evidence||product.evidence,
         region:regions[0]||'Market not recorded',
         priceLabel:offer.priceLabel||(isPrimary?product.priceLabel:null)||'Price not recorded',
         referencePrice:offer.referencePrice||(isPrimary?product.referencePrice:undefined),
@@ -75,7 +75,7 @@ export function filterGlobalProducts(products, { region = 'All regions', country
   return products.filter(p => (region === 'All regions' || (p.regions||[p.region]).includes(region))
     && (country === 'All countries' || (p.countries||countriesFor(p.market)).includes(country))
     && (retailer === 'All retailers' || p.retailer === retailer)
-    && tokens.every(token => `${p.name||''} ${p.brand||''} ${p.category||''} ${p.market||''} ${p.retailer||''} ${p.description||''} ${(p.tags||[]).join(' ')} ${(p.countries||countriesFor(p.market)).includes('China')?'中国 中国大陆 mainland China':''}`.normalize('NFKD').toLocaleLowerCase().includes(token)));
+    && tokens.every(token => `${p.name||''} ${p.brand||''} ${p.category||''} ${p.packLabel||''} ${p.photoMatch?.sku||''} ${p.photoMatch?.title||''} ${p.market||''} ${p.retailer||''} ${p.description||''} ${(p.tags||[]).join(' ')} ${(p.countries||countriesFor(p.market)).includes('China')?'中国 中国大陆 mainland China':''}`.normalize('NFKD').toLocaleLowerCase().includes(token)));
 }
 
 export function csvCell(value) {

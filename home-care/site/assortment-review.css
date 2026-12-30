@@ -290,3 +290,99 @@
 #hc-week .hw-past-day article{background:#fff;padding:16px 18px;border-radius:12px;margin:0 0 12px;line-height:1.5;overflow-wrap:anywhere}
 #hc-week .hw-past-day article p{font-size:15px;margin:6px 0}
 #hc-week .hw-past-day h4{font-size:17px;margin:0}
+
+/* Keep the date picker and long choices inside their tracks in Safari. */
+:is(.search-row,.quick-filters,.extra-filters,.hc-global-filters,.ma-filter-bar,.opp-controls,.ti-filter-fields,#sales-ranking-controls,#hw-dates) > * {
+  min-width:0;
+  max-width:100%;
+}
+main :is(input[type=date],select,input[type=search]) {
+  box-sizing:border-box;
+  min-width:0;
+  max-width:100%;
+}
+main input[type=date] {
+  display:block;
+  width:100%;
+  -webkit-appearance:none;
+  appearance:none;
+}
+main input[type=date]::-webkit-date-and-time-value {min-width:0;text-align:left}
+#product-grid .actions,.results-bar,.header-inner {flex-wrap:wrap}
+#product-grid .actions :is(button,a),#compare-selected,#export,#rank-by-sales {
+  max-width:100%;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+:is(.card,.hc-global-grid,.ma-chart-grid,.hc-compare-view,#hc-week) {overflow-wrap:anywhere}
+#coverage {max-width:100%;overflow-x:auto}
+@media screen and (max-width:1000px) {
+  #catalog-view :is(.search-row,.quick-filters,.extra-filters) {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+  }
+  #catalog-view .quick-filters label {min-width:0}
+  #catalog-view .quick-filters label:last-child {grid-column:1/-1}
+  main :is(.search-row,.quick-filters,.extra-filters,.hc-global-filters,.ma-filter-bar,.opp-controls,.ti-filter-fields,#sales-ranking-controls,#hw-dates) :is(select,input:not([type=checkbox]):not([type=radio])) {
+    width:100%;
+    min-height:46px;
+    font-size:16px;
+  }
+  #catalog-view .quick-filters label,#catalog-view .extra-filters label,
+  #sales-ranking-controls label,.hc-sales-heading p,.hc-sales-explainer {font-size:14px}
+  #target-inspiration-view .ti-filter-fields select,.ma-group-label select,#sales-comparison-group {font-size:16px;min-width:0;max-width:100%}
+  #sales-ranking-controls {min-width:0}
+  #more-filters>summary,#catalog-guide>summary {padding-block:12px;min-height:44px}
+  #categories button,.tools button,#pagination button,#rank-by-sales,#compare-selected,#export,
+  #product-grid .actions :is(a,button),.hc-compare-view button,.hc-global-grid button,
+  .wl-quick-categories button,.hc-review-actions button,#hc-week .hw-tabs button,#hc-week .hw-links button,.hc-sales-back {
+    min-height:44px;
+    min-width:44px;
+  }
+  /* Reserve layout space for Sound. Only its open dialog floats. */
+  #homecare-upgrade-root .sound-control {
+    position:relative;
+    inset:auto;
+    z-index:auto;
+    width:fit-content;
+    max-width:100%;
+    margin:0 0 12px auto;
+  }
+  #homecare-upgrade-root .sound-capsule {box-shadow:none}
+  #homecare-upgrade-root .sound-capsule button {min-width:44px;min-height:44px}
+  #homecare-upgrade-root .sound-panel {
+    position:fixed;
+    inset:12px 12px auto auto;
+    max-width:calc(100vw - 24px);
+    max-height:calc(100vh - 24px);
+    max-height:calc(100dvh - 24px);
+    overflow:auto;
+    overscroll-behavior:contain;
+    z-index:130;
+  }
+}
+@media screen and (max-width:700px) {
+  #catalog-view :is(.search-row,.quick-filters,.extra-filters),
+  .hc-global-filters,.ti-filter-fields,.ma-filter-bar,.opp-controls {
+    grid-template-columns:minmax(0,1fr);
+  }
+  #catalog-view .quick-filters label {grid-column:1}
+  #hc-week .hw-links {flex-wrap:wrap}
+  .hc-compare-actions,.hc-compare-header-actions,.hc-compare-heading>* {min-width:0;max-width:100%}
+  /* Compare sets a desktop minimum inline. Keep labels pinned and one full item visible. */
+  .hc-compare-table-scroll {scroll-snap-type:x proximity;scroll-padding-left:28vw}
+  .hc-compare-table-scroll .hc-compare-table {width:max-content;min-width:100%!important;table-layout:fixed}
+  .hc-compare-table-scroll .hc-compare-table :is(th,td) {width:60vw;min-width:60vw;max-width:60vw;padding:10px}
+  .hc-compare-table-scroll .hc-compare-table th:first-child {width:28vw;min-width:28vw;max-width:28vw;padding-inline:8px}
+  .hc-compare-table thead th:not(:first-child) {scroll-snap-align:start}
+  .hc-nav-menu>div {max-height:60vh;max-height:60dvh;overflow-y:auto;overscroll-behavior:contain}
+}
+
+.hc-sales-panel [hidden] {display:none!important}
+.hc-global-card details{margin-block:10px;overflow-wrap:anywhere}
+.hc-global-card summary{font-weight:600;cursor:pointer;padding:8px 0}
+.hc-global-card details p{font-size:14px;line-height:1.55}
+
+#analysis-view .ma-group-label[hidden]{display:none!important}
+#sales-reset-filters {white-space:normal;text-align:left;margin-top:8px}

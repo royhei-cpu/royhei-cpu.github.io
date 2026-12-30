@@ -16,7 +16,7 @@ export function summaryValue(item,key,value,photo){
  if(key==='observedPrice')return item.observedPrice??'';
  if(key==='pack')return item.packSize||item.pack||item.size||item.coverageSize||item.packageSize||'See product name';
  if(key==='photoUrl'){const url=absoluteUrl(photo(item));return photoPending(url)?'':url;}
- if(key==='url')return absoluteUrl(item.url||item.listingSource);
+ if(key==='url')return absoluteUrl(item.salesItemSource||item.itemPage||item.url||item.listingSource);
  const v=value(item,key);return v===null||v===undefined||v===''?(['displayPrice','displaySales','retailerListedDate'].includes(key)?'Not verified':''):v;
 }
 export function csvText(columns,items,value){const quote=v=>{v=String(v??'').replace(/\r?\n/g,' ');if(/^[\s]*[=+@-]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'};return '\ufeff'+[columns.map(c=>quote(c[1])).join(','),...items.map(item=>columns.map(c=>quote(value(item,c[0]))).join(','))].join('\r\n')}

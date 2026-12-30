@@ -8,7 +8,7 @@ import {catalogRows,globalCounts,matchingRows,asNativeReference,reorderNavigatio
 const extra={target:'_blank',rel:'noopener noreferrer'};
 const nativeViewIds=['catalog-view','executive-view','analysis-view','compare-view','target-inspiration-view'];
 
-export function GlobalListings({rows,picks,toggle,compare,initialCountry='All countries',referenceError=''}){
+export function GlobalListings({rows,picks,toggle,compare,onCountry,initialCountry='All countries',referenceError=''}){
  const [country,setCountry]=useState(initialCountry),[retailer,setRetailer]=useState('All retailers'),[query,setQuery]=useState(''),[limit,setLimit]=useState(24);
  const [failedPhotos,setFailedPhotos]=useState(new Set());
  const countries=useMemo(()=>[...new Set(rows.flatMap(p=>p.countries))].sort(),[rows]);
@@ -16,13 +16,13 @@ export function GlobalListings({rows,picks,toggle,compare,initialCountry='All co
  const retailers=useMemo(()=>[...new Set(countryRows.map(p=>p.retailer))].sort(),[countryRows]);
  const shown=useMemo(()=>matchingRows(rows,{country,retailer,query}).filter(p=>!failedPhotos.has(p.id)),[rows,country,retailer,query,failedPhotos]);
  const totals=useMemo(()=>globalCounts(rows),[rows]);
- function chooseCountry(value){setCountry(value);setRetailer('All retailers');setLimit(24);}
+ function chooseCountry(value){setCountry(value);setRetailer('All retailers');setQuery('');setLimit(24);onCountry?.(value);}
  return <section className="hc-global" aria-label="Global retailer product listings"><p className="eyebrow">GLOBAL RETAILERS & ITEMS</p><h2>Find the product. See the source.</h2><p>{totals.records.toLocaleString()} recorded catalog and international reference records · {totals.countries} countries · {totals.retailers} retailer labels. Coverage is partial; records can include different snapshots of the same listing.</p>
   {failedPhotos.size>0&&<p role="status" className="hc-global-note">{failedPhotos.size} item photo(s) could not load. These listings are hidden. Reload to try again.</p>}
-  {referenceError&&<p role="alert" className="hc-global-note">{referenceError}</p>}<div className="hc-global-filters"><label>Country / market<select aria-label="Global country" value={country} onChange={e=>chooseCountry(e.target.value)}><option>All countries</option>{countries.map(c=><option key={c}>{c}</option>)}</select></label><label>Retailer<select aria-label="Global retailer" value={retailer} onChange={e=>{setRetailer(e.target.value);setLimit(24);}}><option>All retailers</option>{retailers.map(r=><option key={r}>{r}</option>)}</select></label><label>Find an item<input aria-label="Global product search" type="search" placeholder="Brand, product or category" value={query} onChange={e=>{setQuery(e.target.value);setLimit(24);}}/></label></div>
+  {referenceError&&<p role="alert" className="hc-global-note">{referenceError}</p>}<div className="hc-global-filters"><label>Country / market<select aria-label="Global country" value={country} onChange={e=>chooseCountry(e.target.value)}><option>All countries</option>{countries.map(c=><option key={c}>{c}</option>)}</select></label><label>Retailer<select aria-label="Global retailer" value={retailer} onChange={e=>{setRetailer(e.target.value);setLimit(24);}}><option>All retailers</option>{retailers.map(r=><option key={r}>{r}</option>)}</select></label><label>Find an item<input aria-label="Global product search" type="search" placeholder="Brand, product, SKU or category" value={query} onChange={e=>{setQuery(e.target.value);setLimit(24);}}/></label></div>
   <div className="hc-global-shortcuts"><button onClick={()=>chooseCountry('China')}>China listings</button><button onClick={()=>chooseCountry('Japan')}>Japan</button><button onClick={()=>chooseCountry('United Kingdom')}>United Kingdom</button><button onClick={()=>{chooseCountry('All countries');setQuery('');}}>Clear filters</button><button onClick={compare} disabled={!picks.size}>Compare selected ({picks.size})</button></div>
   <p className="hc-global-result" role="status">{shown.length.toLocaleString()} matching listings{country==='All countries'?'':` · ${country}`}. Prices and evidence dates remain as originally recorded.</p>
-  <div className="hc-global-grid">{shown.slice(0,limit).map(p=><article className="hc-global-card" key={p.listingKey} data-record-id={p.id}><a href={p.link} {...extra}><img src={p.image} alt={p.name} loading="lazy" onError={e=>{setFailedPhotos(ids=>new Set(ids).add(p.id));}}/></a><div><p className="hc-global-meta">{p.retailer} · {p.market}</p><h3>{p.brand&&<span>{p.brand} · </span>}{p.name}</h3><p>{p.category}</p><strong>{p.priceLabel}</strong><p className="hc-global-evidence">{p.sourceDate?`${p.sourceDateKind==='Discovered'?'Source discovered':'Source checked'} ${p.sourceDate}`:'Source date not recorded'} · {p.sourceScope}</p><div className="hc-global-actions"><a href={p.link} {...extra}>Source listing ↗</a><button aria-pressed={picks.has(p.id)} onClick={()=>toggle(p.id)}>{picks.has(p.id)?'Selected ✓':'Select to compare'}</button></div></div></article>)}</div>
+  <div className="hc-global-grid">{shown.slice(0,limit).map(p=><article className="hc-global-card" key={p.listingKey} data-record-id={p.id}><a href={p.link} {...extra}><img src={p.image} alt={p.name} loading="lazy" onError={e=>{setFailedPhotos(ids=>new Set(ids).add(p.id));}}/></a><div><p className="hc-global-meta">{p.retailer} · {p.market}</p><h3>{p.brand&&<span>{p.brand} · </span>}{p.name}</h3><p>{p.category}{p.photoMatch&&p.packLabel?' · '+p.packLabel:''}</p><strong>{p.priceLabel}</strong><p className="hc-global-evidence">{p.sourceDate?`${p.sourceDateKind==='Discovered'?'Source discovered':'Source checked'} ${p.sourceDate}`:'Source date not recorded'} · {p.sourceScope}</p>{p.photoMatch&&<details><summary>Photo &amp; item details</summary><p>{p.photoMatch.title} · {p.photoMatch.sku}</p><p>{p.photoMatch.evidence}</p>{p.photoMatch.note&&<p>{p.photoMatch.note}</p>}<p>Photo checked {p.photoMatch.reviewed} · <a href={p.photoMatch.source} {...extra}>Check source ↗</a></p></details>}<div className="hc-global-actions"><a href={p.link} {...extra}>Source listing ↗</a><button aria-pressed={picks.has(p.pickId||p.id)} onClick={()=>toggle(p.pickId||p.id)}>{picks.has(p.pickId||p.id)?'Selected ✓':'Select to compare'}</button></div></div></article>)}</div>
   {!shown.length&&<p>No records match these filters. An empty result is a research gap, not proof of retailer absence.</p>}{shown.length>limit&&<button onClick={()=>setLimit(v=>v+24)}>Show 24 more listings ({Math.min(limit,shown.length)} of {shown.length.toLocaleString()})</button>}
   <p className="hc-global-note">Select items to compare them or export Excel with photos or CSV with links. The U.S. catalog and its saved sales analysis retain their original records and evidence. A reference price does not confirm current stock, delivery, a matched pack or a Target assortment gap.</p>
  </section>;
@@ -30,11 +30,11 @@ export function GlobalListings({rows,picks,toggle,compare,initialCountry='All co
 
 function Workspace({controller,context,rows,initialMode,initialCountry}){
  const [mode,setMode]=useState(initialMode==='global'?'global':null),[country,setCountry]=useState(initialCountry),[seenGlobal,setSeenGlobal]=useState(initialMode==='global'),[,refresh]=useState(0);
- controller.renderMode=(value,nextCountry)=>{setMode(value==='global'?'global':null);if(value==='global')setSeenGlobal(true);if(nextCountry)setCountry(nextCountry);};
+ controller.renderMode=(value,nextCountry)=>{setMode(value==='global'?'global':null);if(value==='global')setSeenGlobal(true);if(value==='global')setCountry(nextCountry||'All countries');};
  useEffect(()=>{const changed=()=>refresh(v=>v+1);document.addEventListener('click',changed);document.addEventListener('hc-selection-change',changed);
   return()=>{document.removeEventListener('click',changed);document.removeEventListener('hc-selection-change',changed);};},[]);
  const toggle=id=>{context.picks.has(id)?context.picks.delete(id):context.picks.add(id);try{localStorage.setItem('hc-merchant-picks',JSON.stringify([...context.picks]));}catch{}context.redraw();refresh(v=>v+1);};
- return <><AudioControls/><div className="hc-upgrade-panel" hidden={!mode} id="homecare-workspace">{seenGlobal&&<GlobalListings key={country} rows={rows} picks={context.picks} toggle={toggle} compare={()=>controller.navigate('compare',{history:'push',scroll:true})} initialCountry={country} referenceError={context.referencesError}/>}</div></>;
+ return <><AudioControls/><div className="hc-upgrade-panel" hidden={!mode} id="homecare-workspace">{seenGlobal&&<GlobalListings key={country} onCountry={value=>controller.navigate('global',{country:value,history:'push'})} rows={rows} picks={context.picks} toggle={toggle} compare={()=>controller.navigate('compare',{history:'push',scroll:true})} initialCountry={country} referenceError={context.referencesError}/>}</div></>;
 }
 
 export function mount(context){
@@ -43,7 +43,7 @@ export function mount(context){
  const params=new URLSearchParams(location.search),requested=readView(location.search,location.hash);
  context.references=context.references.filter(p=>!photoPending(p.image)&&!/placeholder|\.svg\b/i.test(p.image)).map(p=>p.whyTest?{...p,whyTest:p.whyTest.replace('an own-brand test','a white space test').replace('Useful owned-brand benchmark','Useful benchmark')}:p);
  const rows=catalogRows(context.items,id=>context.cached.get(id)?.querySelector('img')?.getAttribute('src')||'',context.references);
- for(const p of context.references)if(!context.byId.has(p.id))context.byId.set(p.id,asNativeReference(p));
+ for(const p of rows)if(!context.byId.has(p.pickId))context.byId.set(p.pickId,asNativeReference({...p,id:p.pickId}));
  try{const saved=JSON.parse(localStorage.getItem('hc-merchant-picks')||'[]');if(Array.isArray(saved))for(const id of saved)if(context.byId.has(id))context.picks.add(id);}catch{}
  // Prune stale selections only after international references have loaded.
  if(!context.referencesError){
@@ -66,6 +66,7 @@ export function mount(context){
  }
  function navigate(view,{country='All countries',history:historyKind='none',scroll=false}={}){
   if(view==='workshop'||view==='opportunities')view='target';
+  if(view==='global'&&(!country||country!=='All countries'&&!rows.some(p=>p.countries.includes(country))))country='All countries';
   controller.switching=true;
   if(['home','global','news'].includes(view))for(const id of nativeViewIds){const n=document.getElementById(id);if(n)n.hidden=true;}
   else if(view==='compare')window.HCProductCompare.show();

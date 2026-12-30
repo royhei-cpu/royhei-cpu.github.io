@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homecare · Mobile layout preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#173d33;background:#ebece5;font:15px system-ui}
+header{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:12px;padding:10px}
+select,a{color:inherit;background:#fff;font:inherit;padding:9px 12px;border:1px solid #9aa999;border-radius:9px}
+iframe{display:block;margin:0 auto;border:0;background:white;max-width:100%;height:calc(100dvh - 75px);min-height:550px;box-shadow:0 6px 30px #193e3222}
+output{font-variant-numeric:tabular-nums}a{text-decoration:none}
+</style></head><body>
+<header><b>Homecare</b><label>Preview width <select id="width">
+<option>320</option><option>375</option><option>390</option><option selected>430</option><option>768</option><option>1024</option></select></label>
+<label>Page <select id="page"><option value="catalog">U.S. products</option><option value="home">Home</option><option value="global">Global</option><option value="analysis">Sales &amp; analysis</option><option value="compare">Compare</option><option value="news">News</option><option value="target">White space</option><option value="help">Help</option><option value="tutorial">Tutorial</option></select></label>
+<output id="size"></output><a href="./">Open site</a></header>
+<iframe width="430" title="Live Homecare page" src="./?view=catalog#category-directory"></iframe>
+<script>
+const frame=document.querySelector('iframe'),width=document.getElementById('width'),page=document.getElementById('page');
+width.onchange=()=>frame.width=width.value;
+page.onchange=()=>{frame.src=['help','tutorial'].includes(page.value)?'./'+page.value+'.html':'./?view='+page.value+(page.value==='catalog'?'#category-directory':'')};
+function measure(){
+ const doc=frame.contentDocument;
+ if(doc?.documentElement){
+ const root=doc.documentElement;
+ const report=root.clientWidth+' px · '+Math.max(0,root.scrollWidth-root.clientWidth)+' px overflow';
+ const size=document.getElementById('size');if(size.value!==report)size.value=report;
+ }
+}
+frame.onload=measure;setInterval(measure,750);
+</script></body></html>

@@ -171,3 +171,31 @@ test('model functions leave catalogue records and group order unchanged', () => 
   assert.deepEqual(rows, original);
   assert.deepEqual(groups[0].entries.map(e => e.item.id), order);
 });
+
+test('filters with no comparison keep their products and never claim ranking is on', () => {
+  const fs = require('node:fs'), vm = require('node:vm');
+  const nodes = {};
+  function node(id){
+    return nodes[id] ||= { value:'', hidden:false, classList:{toggle(){}},
+      closest(){return this}, before(){}, setAttribute(k,v){this[k]=v},
+      addEventListener(){}, replaceChildren(...children){this.options=children} };
+  }
+  const document={getElementById:node,createElement:()=>({classList:{toggle(){}}})};
+  const window={HCSalesModel:{parseMetric,groupRows,rankGroup}};
+  vm.runInNewContext(fs.readFileSync(require.resolve('./site/sales-ranking.js'),'utf8'),{document,window});
+  const ui=window.HomeCareSalesRanking;
+  const items=[amazon('1'),amazon('2'),{id:'no-count'}];
+  ui.mount(items,()=>{});
+  for(const rows of [[],items.slice(-1),items.slice(0,1),items,items.slice(-1),items]){
+    node('sort').value='sales';
+    const result=ui.rankRows(rows);
+    ui.afterDraw(result,[]);
+    const ready=rows===items;
+    assert.equal(result.length,ready?2:rows.length);
+    assert.equal(node('sales-ranking-controls').hidden,!ready);
+    assert.equal(node('rank-by-sales')['aria-pressed'],String(ready));
+    assert.equal(node('sales-reset-filters').hidden,ready);
+    assert.equal(node('sort').value,ready?'sales':'newest');
+    if(ready)assert.equal(node('sales-comparison-group').selectedIndex,0);
+  }
+});

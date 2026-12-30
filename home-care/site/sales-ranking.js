@@ -3,9 +3,9 @@
   const model = window.HCSalesModel;
   const metrics = new Map();
   let refresh = () => {};
+  let unavailable = false, selectedKey = '', savedSort = 'newest';
   let panel, groupSelect, summary, rankButton, rankControls;
   let groups = [], activeGroup = null, rankById = new Map();
-  let baseCount = 0, countWithEvidence = 0, excludedCount = 0;
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const dateLabel = date => /^\d{4}-\d{2}-\d{2}$/.test(date || '') ? new Date(date + 'T00:00:00Z').toLocaleDateString('en-GB', {day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}) : 'Not recorded';
@@ -20,30 +20,59 @@
     panel = document.createElement('div');
     panel.className = 'hc-sales-panel';
     panel.id = 'sales-ranking';
-    panel.innerHTML = '<div class="hc-sales-heading"><div><strong>Units sold & purchase counts</strong><p id="sales-ranking-summary" aria-live="polite">Compare the published counts collected for this catalogue.</p></div><button type="button" id="rank-by-sales" aria-pressed="false">Rank by sales ↓</button></div><div id="sales-ranking-controls" hidden><label for="sales-comparison-group">Compare the same retailer, period and snapshot<select id="sales-comparison-group"></select></label><p class="hc-sales-explainer">Ranks use the displayed count. Purchase badges are approximate; “+” means at least that many. Sold totals with no stated period are not monthly sales. These are saved snapshots, not a live retailer bestseller list.</p><button type="button" id="sales-browse-all" class="hc-sales-back">Back to all products</button></div>';
+    panel.innerHTML = '<div class="hc-sales-heading"><div><strong>Units sold & purchase counts</strong><p id="sales-ranking-summary" aria-live="polite">Compare the published counts collected for this catalogue.</p></div><button type="button" id="rank-by-sales" aria-pressed="false">Rank by sales ↓</button></div><button type="button" class="hc-sales-back" id="sales-reset-filters" hidden>Clear filters and show sales groups</button><div id="sales-ranking-controls" hidden><label for="sales-comparison-group">Choose a sales group<select id="sales-comparison-group"></select></label><p class="hc-sales-explainer">Each group uses one retailer, period and snapshot. “+” means at least that many. A total with no stated period cannot be treated as monthly sales.</p><button type="button" id="sales-browse-all" class="hc-sales-back">Return to matching products</button></div>';
     const moreFilters = $('more-filters').closest('.filter-line');
     moreFilters.before(panel);
     groupSelect = $('sales-comparison-group');
     rankControls = $('sales-ranking-controls');
     summary = $('sales-ranking-summary');
     rankButton = $('rank-by-sales');
-    rankButton.addEventListener('click', () => { $('sort').value = $('sort').value === 'sales' ? 'listed' : 'sales'; refresh(); });
-    $('sales-browse-all').addEventListener('click', () => { $('sort').value = 'listed'; refresh(); });
-    groupSelect.addEventListener('change', () => refresh());
+    rankButton.addEventListener('click', () => {
+      if ($('sort').value !== 'sales') savedSort = $('sort').value || 'newest';
+      $('sort').value = $('sort').value === 'sales' ? savedSort : 'sales';
+      refresh();
+    });
+    $('sales-reset-filters').addEventListener('click', () => {
+      $('reset').click();
+      $('scope').value = 'all';
+      $('scope').dispatchEvent(new Event('change',{bubbles:true}));
+      queueMicrotask(() => {
+        selectedKey = '';
+        $('sort').value = 'sales';
+        refresh();
+        (activeGroup ? groupSelect : rankButton).focus({preventScroll:true});
+      });
+    });
+    $('sales-browse-all').addEventListener('click', () => { $('sort').value = savedSort; refresh(); });
+    groupSelect.addEventListener('change', () => { selectedKey = groupSelect.value; refresh(); });
   }
 
   function rankRows(rows) {
-    baseCount = rows.length;
-    countWithEvidence = rows.filter(item => metricFor(item)).length;
-    excludedCount = rows.filter(item => { const metric = metricFor(item); return metric && !metric.eligible; }).length;
-    groups = model.groupRows(rows);
-    const chosen = groupSelect.value;
-    const options = groups.map(group => { const option = document.createElement('option'); option.value = group.key; option.textContent = group.label + ' · ' + group.entries.length.toLocaleString() + ' listings'; return option; });
+    groups = model.groupRows(rows).filter(group => group.entries.length >= 2);
+    // Resolve the selection from data. Mobile browsers can restore a stale select value.
+    activeGroup = groups.find(group => group.key === selectedKey) || groups[0] || null;
+    unavailable = !activeGroup;
+    if (!activeGroup) {
+      rankById.clear();
+      selectedKey = '';
+      groupSelect.replaceChildren();
+      $('sort').value = 'newest';
+      return [...rows].sort((a,b) => (b.datePosted || '').localeCompare(a.datePosted || ''));
+    }
+    selectedKey = activeGroup.key;
+    const options = groups.map(group => {
+      const option = document.createElement('option');
+      const when = dateLabel(group.observedAt).replace(' 20', ' ’');
+      const kind = group.kind === 'tracker' ? ' tracker' : '';
+      option.value = group.key;
+      option.textContent = group.retailer + kind + ' · ' + when + ' (' + group.entries.length + ')';
+      option.title = group.label;
+      return option;
+    });
     groupSelect.replaceChildren(...options);
-    groupSelect.disabled = !groups.length;
-    if (groups.some(group => group.key === chosen)) groupSelect.value = chosen;
-    activeGroup = groups.find(group => group.key === groupSelect.value) || null;
-    const ranked = activeGroup ? model.rankGroup(activeGroup) : [];
+    groupSelect.disabled = false;
+    groupSelect.selectedIndex = groups.indexOf(activeGroup);
+    const ranked = model.rankGroup(activeGroup);
     rankById = new Map(ranked.map(entry => [entry.item.id, entry]));
     return ranked.map(entry => entry.item);
   }
@@ -53,7 +82,7 @@
     if (!card) return;
     const metric = metricFor(item), body = card.querySelector('.body');
     const viewLink = card.querySelector('a.view');
-    if (viewLink) viewLink.href = ranking && metric?.itemUrl ? metric.itemUrl : item.url;
+    if (viewLink) viewLink.href = metric?.itemUrl || item.itemPage || item.url;
     let badge = card.querySelector('.hc-sales-rank');
     const ranked = ranking && rankById.get(item.id);
     if (ranked) {
@@ -83,21 +112,23 @@
   }
 
   function afterDraw(rows, shown) {
-    const ranking = $('sort').value === 'sales';
+    const ranking = $('sort').value === 'sales' && Boolean(activeGroup && rows.length);
+    const explain = unavailable && !ranking;
+    unavailable = false;
+    const comparable = ranking || (!explain && model.groupRows(rows.filter(d=>metricFor(d)?.eligible)).some(group=>group.entries.length>=2));
+    $('sales-reset-filters').hidden = comparable;
+    rankButton.hidden = !comparable;
     panel.classList.toggle('is-ranking', ranking);
     rankControls.hidden = !ranking;
     rankButton.setAttribute('aria-pressed', String(ranking));
-    rankButton.textContent = ranking ? 'Sales ranking on ✓' : 'Rank by sales ↓';
+    rankButton.textContent = ranking ? 'Exit sales ranking' : 'Rank by sales ↓';
     if (!ranking) {
-      rankById.clear(); activeGroup = null;
+      rankById.clear(); activeGroup = null; selectedKey = '';
       const withCount = rows.filter(item => metricFor(item)).length;
-      summary.textContent = withCount.toLocaleString() + ' of ' + rows.length.toLocaleString() + ' listings in this view have published counts. Rank them within the same retailer and period.';
+      summary.textContent = !comparable ? 'Ranking needs two listings from the same retailer, metric, period and date. ' + (rows.length ? 'Showing ' + rows.length.toLocaleString() + ' matching products with ' + withCount.toLocaleString() + ' published counts.' : 'No products match the current filters.') : withCount.toLocaleString() + ' of ' + rows.length.toLocaleString() + ' listings in this view have published counts. Rank them within the same retailer and period.';
     } else if (activeGroup) {
-      const noCount = baseCount - countWithEvidence;
-      summary.textContent = rows.length.toLocaleString() + ' ranked listings · ' + activeGroup.label + '. ' + noCount.toLocaleString() + ' filtered listings have no sourced count in this catalogue and remain in Browse.' + (excludedCount ? ' ' + excludedCount + ' more have incomplete ranking evidence.' : '');
+      summary.textContent = activeGroup.label + '. ' + rows.length.toLocaleString() + ' listings ranked by displayed count. ' + groups.length + ' comparison group' + (groups.length === 1 ? '' : 's') + ' available.';
       $('retailer-coverage').textContent = 'Ranked only within the selected sales group. Latest saved snapshot per listing; source dates and periods are shown below.';
-    } else {
-      summary.textContent = 'No comparable sales counts are available for these filters. Change the retailer or category, or return to all products.';
     }
     for (const item of shown) decorateCard(item, ranking);
     const empty = $('empty');

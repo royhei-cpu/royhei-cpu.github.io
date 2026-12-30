@@ -32,11 +32,11 @@
   function photoFor(item) {
     if (!item) return '';
     const cachedPhoto = context.cached && context.cached.get(item.id)?.querySelector('img')?.getAttribute('src');
-    return safeUrl(cachedPhoto || item.image || item.originalImage || '');
+    return safeUrl(item.image || cachedPhoto || item.originalImage || '');
   }
   function itemUrl(item) {
     const metric = metricFor(item);
-    return metric?.itemUrl || safeUrl(item.salesItemSource) || safeUrl(item.listingSource) || safeUrl(item.url);
+    return metric?.itemUrl || safeUrl(item.salesItemSource) || safeUrl(item.itemPage) || safeUrl(item.url) || safeUrl(item.listingSource);
   }
   function packText(item) {
     const explicit = item.packSize || item.pack || item.size || item.packageSize;

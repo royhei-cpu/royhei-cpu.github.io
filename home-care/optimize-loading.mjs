@@ -117,14 +117,28 @@ function localPhoto(value){
  }catch{return false;}
 }
 const noPhoto=items.filter(d=>!localPhoto(d.image||images.get(d.id))).map(d=>d.id);
-const hiddenPhotos=new Set(noPhoto);
-const photoAudit={asOf:checkedAt,records:items.length,withLocalPhoto:items.length-noPhoto.length,withheld:noPhoto};
-console.log('Home Care image audit',JSON.stringify({...photoAudit,withheld:noPhoto.slice(0,8)}));
+const holds=JSON.parse(fs.readFileSync(path.join(reviewDir,'merchant-holds.json'),'utf8'));
+for(const h of holds)assert.ok(originalIds.has(h.id)&&h.reason,'Invalid merchant hold '+h.id);
+const hiddenPhotos=new Set([...noPhoto,...holds.map(h=>h.id)]);
+const globalProducts=JSON.parse(fs.readFileSync(path.join(photoRoot,'global-reference-products.json'),'utf8'));
+const matched=[...items,...globalProducts].filter(x=>x.photoMatch);
+for(const x of matched){
+ const proof=x.photoMatch;
+ assert.ok(proof.sku&&proof.source&&proof.imageUrl&&proof.evidence&&proof.reviewed,'Incomplete item photo evidence '+x.id);
+ assert.ok(localPhoto(x.image),'Missing matched item photo '+x.id);
+ const name=new URL(x.image,'https://royhei-cpu.github.io/home-care/').pathname.slice(11);
+ const hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(photoRoot,decodeURIComponent(name)))).digest('hex');
+ assert.equal(hash,proof.sha256,'Changed item photo '+x.id);
+}
+assert.ok(matched.length>=68,'Reviewed product photos missing');
+const visible=items.filter(d=>!hiddenPhotos.has(d.id)&&targetFilter.isEligible(d));
+const photoAudit={asOf:checkedAt,records:items.length,withLocalPhoto:items.length-noPhoto.length,withheld:[...hiddenPhotos],missingFiles:noPhoto,photoHolds:holds.filter(x=>x.type==='photo').length,scopeHolds:holds.filter(x=>x.type==='scope').length,verifiedPhotoFiles:matched.length,visibleUS:visible.length,international:globalProducts.filter(targetFilter.isEligible).length};
+console.log('Home Care image audit',JSON.stringify({...photoAudit,withheld:[...hiddenPhotos].slice(0,8)}));
 if(noPhoto.length)console.log('First photo check failures',items.filter(x=>hiddenPhotos.has(x.id)).slice(0,4).map(x=>[x.id,(x.image||images.get(x.id)||'').slice(0,110)]));
 assert.ok(noPhoto.length<items.length/10,'Unexpected loss of catalog photos. Check asset paths.');
 fs.writeFileSync(path.join(photoRoot,'item-photo-audit.json'),JSON.stringify(photoAudit));
 const first=items.filter(d=>!hiddenPhotos.has(d.id)&&targetFilter.isEligible(d)&&d.merchantScope==='Home Care').sort((a,b)=>(b.retailerListedDate||'').localeCompare(a.retailerListedDate||'')||(a.brand||'\uffff').localeCompare(b.brand||'\uffff')||a.name.localeCompare(b.name)).slice(0,48);
-const cards=first.map(d=>'<article class="card" data-id="'+escape(d.id)+'" data-retailer="'+escape(d.retailer)+'"><div class="photo"><img loading="lazy" decoding="async" src="'+escape(images.get(d.id)||d.image)+'" alt="'+escape(d.name)+'"></div><div class="body"><div class="card-meta">'+escape(d.retailer)+(d.brand?' · '+escape(d.brand):'')+'</div><h3>'+escape(d.name)+'</h3><p class="card-category">'+escape(d.categoryLabel)+'</p><div class="card-facts">'+(d.displayPrice?'<div class="price">'+escape(d.displayPrice)+'</div>':'')+(d.hasSales?'<div class="sales-count">'+escape(d.displaySales)+'</div>':'')+'</div><div class="actions"><a class="view" href="'+escape(d.url)+'" target="_blank" rel="noopener noreferrer">View item</a><button type="button" disabled>Select</button><button type="button" disabled>Details</button></div></div></article>').join('');
+const cards=first.map(d=>'<article class="card" data-id="'+escape(d.id)+'" data-retailer="'+escape(d.retailer)+'"><div class="photo"><img loading="lazy" decoding="async" src="'+escape(d.image||images.get(d.id))+'" alt="'+escape(d.name)+'"></div><div class="body"><div class="card-meta">'+escape(d.retailer)+(d.brand?' · '+escape(d.brand):'')+'</div><h3>'+escape(d.name)+'</h3><p class="card-category">'+escape(d.categoryLabel)+'</p><div class="card-facts">'+(d.displayPrice?'<div class="price">'+escape(d.displayPrice)+'</div>':'')+(d.hasSales?'<div class="sales-count">'+escape(d.displaySales)+'</div>':'')+'</div><div class="actions"><a class="view" href="'+escape(d.url)+'" target="_blank" rel="noopener noreferrer">View item</a><button type="button" disabled>Select</button><button type="button" disabled>Details</button></div></div></article>').join('');
 const loading='<p id="catalog-loading" role="status" style="padding:12px 16px;background:#fff7e6;border-radius:10px">Loading filters for all products… You can browse the products below while they load.</p><noscript><p>Enable JavaScript to filter all products and export selections.</p></noscript>';
 html=html.replace('<div class="grid" id="product-grid"></div>',loading+'<div class="grid" id="product-grid">'+cards+'</div>');
 html=html.replace("brandOptions('all');categoryOptions();draw();","brandOptions('all');categoryOptions();draw();$('catalog-loading').hidden=true;");
@@ -132,9 +146,9 @@ const catchErrors='<script>window.addEventListener("error",function(){var n=docu
 html=html.replace('<script>const ITEMS=',catchErrors+'<script>const ITEMS=');
 assert.equal((html.match(/id="catalog-loading"/g)||[]).length,1);
 html=html.replace('</head>','<link rel="stylesheet" href="/home-care/weekly-dashboard.css">\n</head>').replace('</body>','<script src="/home-care/weekly-dashboard.js"></script>\n</body>');
-const counts=Object.fromEntries([...new Set(items.map(d=>d.retailer))].map(r=>[r,items.filter(d=>d.retailer===r).length]));
+const counts=Object.fromEntries([...new Set(items.map(d=>d.retailer))].map(r=>[r,visible.filter(d=>d.retailer===r).length]));
 html=html.replace('U.S. HOME CARE · 27 OCTOBER 2026','U.S. HOME CARE · UPDATED '+checkedAt);
-html=html.replace(/6,265 items/g,items.length.toLocaleString('en-US')+' records');
+html=html.replace(/6,265 items/g,visible.length.toLocaleString('en-US')+' records');
 // Dated homepage follow-ups are separate from the underlying item and price history.
 const featureChecks=[];
 for(const name of fs.readdirSync(reviewDir).filter(n=>/^feature-checks-\d{4}-\d{2}-\d{2}\.json$/.test(n)).sort()){
@@ -209,10 +223,25 @@ html=addReadableExport(html);
 const exportVersion=crypto.createHash('sha256').update(fs.readFileSync(path.join(path.dirname(file),'readable-export.js'))).digest('hex').slice(0,12);
 html=html.replace('</head>','<script defer src="/home-care/readable-export.js?v='+exportVersion+'"></script></head>');
 html=addTargetExclusions(html,path.dirname(file));
-if(noPhoto.length){
+// Keep generated cards, comparisons and exports in sync with corrected product evidence.
+assert.ok(html.includes('function cardFor(d){'));
+html=html.replace('function cardFor(d){',`for(const d of ITEMS){
+ if(d.photoMatch||d.priorPriceObservation||d.previousCategory){
+  if(!d.image)d.image=cached.get(d.id)?.querySelector('img')?.getAttribute('src');
+  cached.delete(d.id);
+ }
+ const primary=d.priorPriceObservation?d.observedPriceSource:d.photoSource;
+ if(primary)try{
+  const source=new URL(primary),original=new URL(d.url);
+  const host=u=>u.hostname.split('.').slice(-2).join('.');
+  if(host(source)===host(original)&&/^https?:$/.test(source.protocol)&&/\\/(?:ip|products?|product-detail|p|pd|pdp|dp)\\//i.test(source.pathname))d.itemPage=source.href;
+ }catch{}
+}
+function cardFor(d){`);
+if(hiddenPhotos.size){
  const marker='const ITEMS=CANONICAL_ITEMS.filter(window.HCTargetExclusions.isEligible)';
  assert.ok(html.includes(marker));
- html=html.replace(marker,'const HC_NO_PHOTO=new Set('+JSON.stringify(noPhoto)+');\n'+marker+'.filter(d=>!HC_NO_PHOTO.has(d.id))');
+ html=html.replace(marker,'const HC_NO_PHOTO=new Set('+JSON.stringify([...hiddenPhotos])+');\n'+marker+'.filter(d=>!HC_NO_PHOTO.has(d.id))');
 }
 fs.writeFileSync(file,html);
 console.log(JSON.stringify({factoryStats}));
