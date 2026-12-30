@@ -8,7 +8,7 @@ export function dailyReviews(ledger, items, targetFilter, asOf) {
   const hasText=x=>typeof x==='string' && x.trim().length>0;
   const dates=new Set();
   assert(Array.isArray(ledger.reviews),'Daily reviews must be an array');
-  return ledger.reviews.map(({date,status,scope,ideas,checks=[]})=>{
+  return ledger.reviews.map(({date,status,scope,ideas,checks=[],notPromoted=[]})=>{
     assert(validDate(date) && !dates.has(date),'Invalid or repeated review date '+date);
     dates.add(date);
     assert(hasText(scope) && Array.isArray(ideas) && Array.isArray(checks),'Missing daily scope or evidence');
@@ -21,6 +21,8 @@ export function dailyReviews(ledger, items, targetFilter, asOf) {
       assert(validDate(source.checkedAt) && source.checkedAt<=date,'Bad source check date');
     }
     checks.forEach(s=>verify(s));
+    assert(Array.isArray(notPromoted),'Rejected ideas must be an array');
+    const rejected=notPromoted.map(x=>{assert(hasText(x?.idea?.title)&&hasText(x?.reason),'Rejected idea needs title and reason');return {title:x.idea.title,reason:x.reason};});
     if(status==='no-change')assert(checks.some(s=>s.checkedAt===date),'Missing same-day checks');
     const screened=ideas.filter(idea=>{
       const {decision,title,signal,difference,test,context,limitation,references,benchmarks}=idea;
@@ -37,7 +39,7 @@ export function dailyReviews(ledger, items, targetFilter, asOf) {
           && !/out of stock|unavailable|sold out|discontinued|waitlist|broken link/i.test([x.availability,x.availabilityStatus,x.verificationStatus].join(' '));
       });
     });
-    return {date,status,scope,ideas:screened,withheld:ideas.length-screened.length,checks};
+    return {date,status,scope,ideas:screened,withheld:ideas.length-screened.length,checks,rejected};
   }).filter(x=>x.date<=asOf).sort((a,b)=>b.date.localeCompare(a.date));
 }
 

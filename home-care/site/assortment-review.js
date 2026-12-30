@@ -633,7 +633,7 @@
         <ol>${reviews.map(r=>`<li>
           <a href="${dayHref(r)}"><time datetime="${r.date}">${esc(date(r.date))}</time>
           <b>${esc(r.scope)}</b><span>View evidence →</span></a>
-          <p>${r.status==='no-change'?'No material change in the sources checked':r.ideas.map(i=>esc(i.title)).join(' · ')}
+          <p>${r.status==='no-change'?'No actionable assortment whitespace qualified in the sources checked':r.ideas.map(i=>esc(i.title)).join(' · ')}
           ${r.withheld?' · '+r.withheld+' withheld by current checks':''}</p>
         </li>`).join('')}</ol></section>`;
       const rows=[...feed.querySelectorAll('.hw-archive li')];
@@ -682,7 +682,7 @@
           </div></article>`;
       }).join('');
       const fallback=issue.status==='no-change'
-        ?`<p>No material change found in the sources reviewed. Choose an earlier date to revisit previous ideas.</p><ul>${sources(issue.checks)}</ul>`
+        ?`<div class="hw-no-qualified"><h3>No qualified assortment opportunity today</h3><p>None of the ideas in this review demonstrated meaningful assortment differentiation from Target. View earlier reviews for format opportunities.</p><details><summary>Evidence reviewed (${issue.checks.length} sources)</summary><ul>${sources(issue.checks)}</ul></details></div>`
         :'<p>No reference set from this review passes the current product checks. See the other views above.</p>';
       feed.innerHTML=`<section aria-labelledby="hw-daily-heading">
         <div class="hw-daily-head"><div><h2 id="hw-daily-heading">Daily whitespace opportunities</h2>
@@ -697,6 +697,7 @@
         ${requested && requested!==issue.date?'<p>That date has no published review. Showing the latest.</p>':''}
         ${issue.withheld?'<p>'+issue.withheld+' idea(s) withheld by current product checks.</p>':''}
         ${cards?`<div class="hw-grid hw-daily">${cards}</div>`:fallback}
+        ${issue.rejected?.length?`<details class="hw-rejected"><summary>${issue.rejected.length} idea(s) not promoted as whitespace</summary><ul>${issue.rejected.map(x=>`<li><b>${esc(x.title)}</b> — ${esc(x.reason)}</li>`).join('')}</ul></details>`:''}
         <p class="hw-note">Select competitor items to compare or export. Target links are benchmarks only. The review date records when we assessed the idea. Each source keeps its own date.</p>
         </section>`;
     }
