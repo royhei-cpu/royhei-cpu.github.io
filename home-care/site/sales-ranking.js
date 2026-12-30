@@ -111,6 +111,19 @@
     body.querySelector('.actions').before(evidence);
   }
 
+  function activeFilters() {
+    const parts = [];
+    for (const id of ['hc-focus','hc-seen-filter','retailer','category','brand','sales-only','kind','department','verification','date-kind','trend','listed-status','evidence-level']) {
+      const field = $(id);
+      if (field?.value && field.value !== 'all' && field.selectedOptions?.[0]) parts.push(field.selectedOptions[0].textContent.trim());
+    }
+    if ($('search')?.value?.trim()) parts.push('“' + $('search').value.trim() + '”');
+    for (const [id,label] of [['since','Listed since'],['catalog-since','Added since'],['launch-since','Launch evidence since']]) {
+      if ($(id)?.value) parts.push(label + ' ' + dateLabel($(id).value));
+    }
+    return parts.length ? parts.join(' · ') + '. ' : '';
+  }
+
   function afterDraw(rows, shown) {
     const ranking = $('sort').value === 'sales' && Boolean(activeGroup && rows.length);
     const explain = unavailable && !ranking;
@@ -125,9 +138,16 @@
     if (!ranking) {
       rankById.clear(); activeGroup = null; selectedKey = '';
       const withCount = rows.filter(item => metricFor(item)).length;
-      summary.textContent = !comparable ? 'Ranking needs two listings from the same retailer, metric, period and date. ' + (rows.length ? 'Showing ' + rows.length.toLocaleString() + ' matching products with ' + withCount.toLocaleString() + ' published counts.' : 'No products match the current filters.') : withCount.toLocaleString() + ' of ' + rows.length.toLocaleString() + ' listings in this view have published counts. Rank them within the same retailer and period.';
+      const count = rows.length.toLocaleString();
+      const total = withCount.toLocaleString();
+      const matching = rows.length === 1 ? '1 matching product' : count + ' matching products';
+      const note = !rows.length ? 'No products match these filters.'
+        : !withCount ? 'Showing ' + matching + '. None have a published sales count.'
+        : comparable ? total + ' of ' + count + ' listings have a published count. Rank within the same retailer and period.'
+        : 'Showing ' + matching + '. Ranking needs two listings with the same retailer, metric, period and date.';
+      summary.textContent = activeFilters() + note;
     } else if (activeGroup) {
-      summary.textContent = activeGroup.label + '. ' + rows.length.toLocaleString() + ' listings ranked by displayed count. ' + groups.length + ' comparison group' + (groups.length === 1 ? '' : 's') + ' available.';
+      summary.textContent = activeFilters() + activeGroup.label + '. ' + rows.length.toLocaleString() + ' listings ranked by displayed count. ' + groups.length + ' comparison group' + (groups.length === 1 ? '' : 's') + ' available.';
       $('retailer-coverage').textContent = 'Ranked only within the selected sales group. Latest saved snapshot per listing; source dates and periods are shown below.';
     }
     for (const item of shown) decorateCard(item, ranking);
