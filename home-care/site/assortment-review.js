@@ -87,6 +87,19 @@
   if(coverageNote&&retained!==null)coverageNote.textContent='Visible catalog: '+screened.length.toLocaleString('en-US')+' screened listings across '+screenedRetailers+' retailers. '+retained.toLocaleString('en-US')+' source records retained for audit. Confirmed Target and Target Plus overlaps are excluded; unchecked listings may still overlap. Coverage is collected evidence, not full retailer inventories.';
   const numericPrice=item=>[item.followupPrice,item.observedPrice,item.displayPrice,item.price].find(value=>value!==undefined&&value!==null&&/\d/.test(String(value))&&!/unknown|not (?:recorded|verified|available)|unverified/i.test(String(value)));
   const hasPrice=item=>numericPrice(item)!==undefined;
+  // The observedPrice field is specifically a USD observation, separate from older saved offers.
+  function priceEvidence(item){
+    const observed=item.observedPrice;
+    if(observed!==undefined&&observed!==null&&String(observed).trim()&&Number.isFinite(Number(observed))&&Number(observed)>0){
+      return {label:new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(Number(observed)),
+        kind:'Observed price',date:item.priceObservedDate,source:item.observedPriceSource,note:item.observedPriceNote};
+    }
+    const candidate=numericPrice(item);
+    if(candidate===undefined)return null;
+    const followup=item.followupPrice===candidate;
+    return {label:String(candidate),kind:followup?'Follow-up price':'Saved offer',date:followup?item.sourceCheckDate:'',source:followup?item.currentSource:'',note:item.priceBasis};
+  }
+  window.HCMerchantPriceEvidence=priceEvidence;
   const hasSales=item=>Boolean(item.hasSales&&item.displaySales)||Number(window.HomeCareSalesRanking?.exportValue?.(item,'salesCountValue')||0)>0;
   const setFreshSort=()=>{if($('sort')?.querySelector('option[value="newest"]'))$('sort').value='newest';};
   const panel = document.createElement('section');
@@ -314,12 +327,17 @@
       const card = cached.get(product.id);
       if (!card) continue;
       const facts=card.querySelector('.card-facts');
-      if(facts&&!facts.querySelector('.price')&&!facts.querySelector('.hc-merchant-price')){
-        const price=document.createElement('div');
-        price.className='hc-merchant-price';
-        const candidate=numericPrice(product);
-        price.textContent=candidate!==undefined?'Recorded price: '+String(candidate)+' · Verify source':'Price not recorded';
-        facts.prepend(price);
+      if(facts&&!facts.querySelector('.hc-merchant-price')){
+        const evidence=priceEvidence(product);
+        if(!facts.querySelector('.price')||evidence?.kind==='Observed price'||evidence?.kind==='Follow-up price'){
+          const price=document.createElement('div');
+          price.className='hc-merchant-price';
+          price.textContent=evidence?evidence.kind+': '+evidence.label+(evidence.date?' · '+date(evidence.date):' · Verify source'):'Price not recorded';
+          if(evidence?.source&&/^https:\/\//.test(evidence.source)){
+            const source=document.createElement('a');source.href=evidence.source;source.target='_blank';source.rel='noopener noreferrer';source.textContent='Price source ↗';price.append(' · ',source);
+          }
+          facts.prepend(price);
+        }
       }
       let toggle = card.querySelector('[data-seen]');
       if (!toggle) {

@@ -249,3 +249,5 @@
 #product-grid .product-details .evidence-block[aria-label="Manufacturer and factory"]{display:none}
 #hc-week :is(button,a,input,select,summary):focus-visible{outline:3px solid #b06f2e;outline-offset:3px}
 @media(max-width:740px){#hc-week .hw-merchant-search{padding:12px;margin-top:12px}#hc-week .hw-merchant-search form>div{flex-direction:column}#hc-week .hw-quick-actions button,#hc-week .hw-quick-actions a{flex:1 1 calc(50% - 9px);justify-content:center;min-height:42px}#hc-week .hw-next-test{font-size:13px}}
+
+#product-grid .hc-merchant-price a{color:#1b5243;text-decoration:underline;text-underline-offset:2px}

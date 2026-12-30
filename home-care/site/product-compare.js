@@ -45,6 +45,13 @@
     const matches = title.match(/\b\d+(?:[.,]\d+)?\s*(?:fl\.?\s*oz\b|fluid ounces?\b|oz\b|ounces?\b|counts?\b|ct\b|pk\b|packs?\b|pieces?\b|gallons?\b|gal\b|ml\b|lit(?:er|re)s?\b|kg\b|g\b|l\b|sheets?\b|rolls?\b|loads?\b|sq\.?\s*ft\b)|\b(?:pack|set)\s+of\s+\d+|\b\d+\s*[-–]\s*pack\b/gi);
     return matches && matches.length ? esc([...new Set(matches)].join(' · ')) + '<small>Wording in product title; verify the selected pack.</small>' : '<span class="hc-compare-muted">Not separately stated in the title</span>';
   }
+  function priceValue(item){
+    const evidence=window.HCMerchantPriceEvidence?.(item);
+    if(!evidence)return '<strong>'+esc(item.displayPrice||item.price||'Not recorded')+'</strong><small>'+esc(item.priceBasis||'Verify pack, seller and checkout price.')+'</small>';
+    const dated=evidence.date?'<small>'+esc(dateLabel(evidence.date))+'</small>':'';
+    const source=evidence.source?'<small>'+linked(evidence.source,'Price evidence')+'</small>':'';
+    return '<strong>'+esc(evidence.label)+'</strong><small>'+esc(evidence.kind)+'</small>'+dated+source+'<small>'+esc(evidence.note||'Verify the exact pack, seller and current checkout price.')+'</small>';
+  }
   function salesValue(item) {
     const metric = metricFor(item);
     if (!metric) return '<span class="hc-compare-muted">No sourced numeric count available</span>';
@@ -78,7 +85,7 @@
       makeRow('Brand', items, d => esc(d.coverageBrand || d.brand || 'Not recorded')),
       makeRow('Category / scope', items, d => esc(d.categoryLabel || d.category || 'Not recorded') + '<small>' + esc(d.merchantScope || 'Scope not recorded') + '</small>'),
       makeRow('Pack / size', items, packText),
-      makeRow('Saved price', items, d => '<strong>' + esc(d.displayPrice || d.price || 'Not recorded') + '</strong><small>' + esc(d.priceBasis || 'Saved offer; verify pack, seller and current checkout price.') + '</small>'),
+      makeRow('Recorded price', items, priceValue),
       makeRow('Published sales signal', items, salesValue),
       makeRow('Sales reporting period', items, d => esc(metricFor(d)?.period || 'Not available')),
       makeRow('Sales snapshot date', items, d => esc(metricFor(d) ? dateLabel(metricFor(d).observedAt) : 'Not available')),
