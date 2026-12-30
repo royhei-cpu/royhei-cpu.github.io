@@ -8,7 +8,7 @@
       "url": "https://www.kikagoods.com",
       "status": "complete",
       "checked": "2026-12-30",
-      "raw_products_read": 968,
+      "raw_products_read": 966,
       "currency": "USD"
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://toybeta.com",
       "status": "complete",
       "checked": "2026-12-30",
-      "raw_products_read": 1289,
+      "raw_products_read": 1288,
       "currency": "USD"
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://didapop.com",
       "status": "complete",
       "checked": "2026-12-30",
-      "raw_products_read": 1978,
+      "raw_products_read": 1979,
       "currency": "USD"
     },
     {
@@ -1176,6 +1176,12 @@
     },
     {
       "id": "7f2f356d670b6850",
+      "from": "DidaPop",
+      "to": "Brand not disclosed",
+      "type": "brand label"
+    },
+    {
+      "id": "34dc47411e44ccc4",
       "from": "DidaPop",
       "to": "Brand not disclosed",
       "type": "brand label"
@@ -2860,12 +2866,6 @@
       "id": "a04ed60d49f660c6",
       "name": "Make a Magic Wish Series Special 1/6 Action Figure MJD Blind Box",
       "source": "https://www.kikagoods.com/products/make-a-magical-wish-series-special-1-6-action-figure-mjd-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "2633389e38a36275",
-      "name": "Gululu Deer in the Mist Series Plush Blind Box",
-      "source": "https://www.kikagoods.com/products/gululu-deer-in-the-mist-series-plush-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -6928,12 +6928,6 @@
       "id": "227e63cdd09590e6",
       "name": "Bikini Bottom Buddies-Whimsical Plush Series 3 Blind Box",
       "source": "https://toybeta.com/products/bikini-bottom-buddies-whimsical-plush-series-3-blind-box",
-      "reason": "Store supplies an image for the selected price variant"
-    },
-    {
-      "id": "69824f3e955f72a2",
-      "name": "Nyota Like A Cat Series Figures Blind Box",
-      "source": "https://toybeta.com/products/nyota-like-a-cat-series-figures-blind-box",
       "reason": "Store supplies an image for the selected price variant"
     },
     {
@@ -12818,24 +12812,24 @@
     }
   ],
   "image_failures": [],
-  "before_products": 5033,
-  "after_products": 5004,
+  "before_products": 5034,
+  "after_products": 5005,
   "stats": {
-    "products": 5002,
+    "products": 5003,
     "brands": 816,
     "squishy": 554,
-    "with_images": 5002,
+    "with_images": 5003,
     "with_launch_dates": 38,
     "with_mainland_launch_dates": 13,
     "with_china_prices": 12,
     "with_sales": 0,
-    "with_source_prices": 4977,
+    "with_source_prices": 4978,
     "image_research_queue": 0,
     "with_trend_signals": 3,
     "with_specifications": 2700,
     "with_dimensions": 1438,
-    "with_variant_options": 4657,
-    "source_linked_images": 4664,
+    "with_variant_options": 4658,
+    "source_linked_images": 4665,
     "source_leads_excluded": 24,
     "visually_reviewed_sample": 7,
     "with_shop_descriptions": 4164
