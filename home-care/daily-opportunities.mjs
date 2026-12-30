@@ -37,7 +37,7 @@ export function dailyReviews(ledger, items, targetFilter, asOf) {
           && !/out of stock|unavailable|sold out|discontinued|waitlist|broken link/i.test([x.availability,x.availabilityStatus,x.verificationStatus].join(' '));
       });
     });
-    return {date,status,scope,ideas:screened,checks};
-  }).filter(x=>x.date<=asOf).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,31);
+    return {date,status,scope,ideas:screened,withheld:ideas.length-screened.length,checks};
+  }).filter(x=>x.date<=asOf).sort((a,b)=>b.date.localeCompare(a.date));
 }
 

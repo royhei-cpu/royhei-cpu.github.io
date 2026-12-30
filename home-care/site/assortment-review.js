@@ -565,14 +565,40 @@
       for(const b of desk.querySelectorAll('[data-go="watch"] span'))b.textContent=model.watches.size?'Watching '+model.watches.size+' · Manage':'Watch categories';
     }
     const reviews=weeklyUpdates.opportunityReviews||[];
+    const dayHref=r=>'/home-care/?edit=daily&issue='+r.date+'#hw-feed';
+    const historyHref='/home-care/?edit=daily&history=1#hw-feed';
+    function showHistory(){
+      feed.innerHTML=`<section class="hw-archive" aria-labelledby="hw-history-title">
+        <div class="hw-record-nav"><h2 id="hw-history-title">Whitespace history</h2>
+        <a href="/home-care/?edit=daily#hw-feed">Latest review</a></div>
+        <p>Open a date for the original findings, retailer links, Target comparisons and decision tests. Live offers can change. Current exclusions apply throughout.</p>
+        <label>Find a review <input id="hw-find" type="search" placeholder="Topic, retailer or date" autocomplete="off"></label>
+        <p role="status" id="hw-found"></p>
+        <ol>${reviews.map(r=>`<li>
+          <a href="${dayHref(r)}"><time datetime="${r.date}">${esc(date(r.date))}</time>
+          <b>${esc(r.scope)}</b><span>View evidence →</span></a>
+          <p>${r.status==='no-change'?'No material change in the sources checked':r.ideas.map(i=>esc(i.title)).join(' · ')}
+          ${r.withheld?' · '+r.withheld+' withheld by current checks':''}</p>
+        </li>`).join('')}</ol></section>`;
+      const rows=[...feed.querySelectorAll('.hw-archive li')];
+      const terms=reviews.map((r,i)=>[rows[i].textContent,r.date,...r.ideas.flatMap(x=>[x.signal,x.difference,...x.references.map(y=>byId.get(y.id)?.retailer),...x.references.map(y=>y.label),...x.benchmarks.map(y=>y.label)]),...r.checks.map(y=>y.label)].join(' ').toLowerCase());
+      function find(){
+        const words=$('hw-find').value.trim().toLowerCase().split(/\s+/);
+        rows.forEach((row,i)=>row.hidden=!words.every(w=>terms[i].includes(w)));
+        const total=rows.filter(row=>!row.hidden).length;
+        $('hw-found').textContent=total?total+' review'+(total===1?'':'s'):'No matching reviews. Try another search.';
+      }
+      $('hw-find').oninput=find;find();
+    }
     function showDaily(requested){
+      if(new URLSearchParams(location.search).get('history')==='1')return showHistory();
       const issue=reviews.find(r=>r.date===requested)||reviews[0];
       if(!issue){
         feed.innerHTML='<p class="hw-note">No dated opportunity review is available. Browse features or pack comparisons above.</p>';
         return;
       }
       const history=reviews.length>1?`<label>Review date <select id="hw-review-day">${reviews.map(r=>`<option value="${esc(r.date)}" ${r===issue?'selected':''}>${esc(date(r.date))}</option>`).join('')}</select></label>`:'';
-      const sources=rows=>rows.map(s=>`<li>${ext(s.url,s.label)} <small>Checked ${esc(date(s.checkedAt))}</small></li>`).join('');
+      const sources=rows=>rows.map(s=>`<li>${ext(s.url,s.label)} <small>Checked ${esc(date(s.checkedAt))}</small>${s.observation?'<div>'+esc(s.observation)+'</div>':''}</li>`).join('');
       const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date());
       const tag=issue!==reviews[0]?'Past review':issue.date<today?'Last published review':'Reviewed';
       const cards=issue.ideas.map(idea=>{
@@ -588,7 +614,7 @@
             <h2>${esc(idea.title)}</h2>
             <p>${esc(idea.signal)}</p>
             <div class="hw-proposal"><b>Own-brand idea</b> ${esc(idea.difference)}</div>
-            <details><summary>Test &amp; sources</summary><div class="hw-proof">
+            <details ${requested===issue.date?'open':''}><summary>Test &amp; sources</summary><div class="hw-proof">
               <p><b>How to decide</b> ${esc(idea.test)}</p>
               <p>${esc(idea.context)}</p><p>${esc(idea.limitation)}</p>
               <b>Retailer evidence</b><ul>${sources(idea.references)}</ul>
@@ -606,6 +632,13 @@
           <p>${esc(tag)} ${esc(date(issue.date))} &nbsp;·&nbsp; ${esc(issue.scope)}</p></div>${history}
           <span>Ideas to validate. Target and Target Plus checks are partial.</span>
         </div>
+        <nav class="hw-record-nav" aria-label="Whitespace reviews">
+          <a class="hw-history-link" href="${historyHref}">Whitespace history (${reviews.length})</a>
+          <a href="${dayHref(issue)}">Link to this review</a>
+          ${issue===reviews[0]?'':'<a href="/home-care/?edit=daily#hw-feed">Latest review</a>'}
+        </nav>
+        ${requested && requested!==issue.date?'<p>That date has no published review. Showing the latest.</p>':''}
+        ${issue.withheld?'<p>'+issue.withheld+' idea(s) withheld by current product checks.</p>':''}
         ${cards?`<div class="hw-grid hw-daily">${cards}</div>`:fallback}
         <p class="hw-note">Select competitor items to compare or export. Target links are benchmarks only. The review date records when we assessed the idea. Each source keeps its own date.</p>
         </section>`;
@@ -615,7 +648,7 @@
       const url=new URL(location.href);
       url.searchParams.set('edit','daily');
       url.searchParams.set('issue',event.target.value);
-      history.replaceState(history.state,'',url);
+      history.pushState(history.state,'',url);
       showDaily(event.target.value);sync();$('hw-review-day')?.focus({preventScroll:true});
     });
 
@@ -661,6 +694,7 @@
     // Let native navigation finish before reading the destination and restoring its filters.
     window.addEventListener('popstate',()=>queueMicrotask(()=>{
       const params=new URLSearchParams(location.search);
+      if(!params.has('view') && params.get('edit')==='daily')display('daily');
       if(params.get('view')==='catalog'){
         const action=params.get('review');
         applyReview(action,params);
@@ -680,7 +714,7 @@
       const btn=e.target.closest('button');if(!btn)return;
       if(btn.dataset.edit){
         const url=new URL(location.href);
-        url.searchParams.set('edit',btn.dataset.edit);url.searchParams.delete('issue');
+        url.searchParams.set('edit',btn.dataset.edit);url.searchParams.delete('issue');url.searchParams.delete('history');
         history.replaceState(history.state,'',url);
         display(btn.dataset.edit);return;
       }
@@ -691,7 +725,7 @@
       }
       if(action==='compare'){$('compare-selected').click();return;}
       if(action==='export'){$('export').click();return;}
-      if(actions.includes(action)){browse(action);return;}
+      if(!btn.closest('[data-item]')&&actions.includes(action)){browse(action);return;}
       const row=btn.closest('[data-item]');
       if(!row)return;
       const ids=(row.dataset.group||row.dataset.item).split(',');
@@ -728,6 +762,7 @@
     document.addEventListener('hc-selection-change',sync);
     document.addEventListener('homecare:viewchange',sync);
     display(validEdit(intent.get('edit')));
+    if(location.hash==='#hw-feed')requestAnimationFrame(()=>feed.scrollIntoView({block:'start'}));
     if(intent.get('view')==='catalog' && actions.includes(intent.get('review'))){
       const open=()=>queueMicrotask(()=>browse(intent.get('review'),true));
       if(window.HCHomecareUpgradeController)open();

@@ -86,5 +86,11 @@ test('daily decisions have dated sources, respect the cutoff and never restore e
  assert.throws(()=>render([{...review,ideas:[],status:'no-change'}]));
  const quiet={...review,ideas:[],status:'no-change',checks:[reference(row)]};
  assert.equal(render([quiet])[0].status,'no-change');
+ const past=Array.from({length:35},(_,i)=>{
+   const day=new Date(Date.UTC(2026,8,i+1)).toISOString().slice(0,10);
+   return {...quiet,date:day,checks:[{...reference(row),checkedAt:day}]};
+ });
+ assert.equal(render(past).length,35);
+ assert.equal(render([review],[row,other],'b')[0].withheld,1);
 });
 
