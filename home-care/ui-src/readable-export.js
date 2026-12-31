@@ -8,7 +8,7 @@ window.HCReadableExport={open({selected,fields,headers,value,photo}){
  dialog.innerHTML='<h2 id="hc-export-title" style="margin-top:0">Export '+selected.length+' selected item'+(selected.length===1?'':'s')+'</h2><p>Choose a format. Every option includes your full selection.</p><div style="display:grid;gap:12px"><button id="hc-export-excel" type="button">Formatted Excel — recommended</button><button id="hc-export-simple" type="button">Simple CSV — key product details</button><button id="hc-export-full" type="button">Full evidence CSV — all columns</button></div><p style="font-size:13px">Excel includes a shortlist with one photo per item and a separate evidence sheet. CSV includes links to the photos. If a photo fails to load, retry the Excel download.</p><p id="hc-export-status" role="status"></p><button id="hc-export-close" type="button">Close</button>';
  document.body.append(dialog);dialog.showModal();dialog.querySelector('#hc-export-close').onclick=()=>dialog.close();dialog.addEventListener('close',()=>dialog.remove());
  const summary=(item,key)=>summaryValue(item,key,value,photo);
- const allFields=[...new Set([...summaryColumns.map(c=>c[0]),...fields,'photoUrl'])];const evidence=allFields.map(key=>[key,headers[key]||summaryColumns.find(c=>c[0]===key)?.[1]||key,32]);
+ const allFields=[...new Set([...summaryColumns.map(c=>c[0]),...fields,'photoUrl'])];const evidence=allFields.map(key=>[key,key==='size'?'Original size field':headers[key]||summaryColumns.find(c=>c[0]===key)?.[1]||key,32]);
  const fullValue=(item,key)=>key==='image'?summary(item,'photoUrl'):summaryColumns.some(c=>c[0]===key)?summary(item,key):value(item,key);
  const status=dialog.querySelector('#hc-export-status');
  const csv=(label,fields,getValue,name)=>{

@@ -169,3 +169,21 @@ test('international selection and alternate offers keep the same photo path thro
   assert.equal(item.retailer,row.retailer);
  }
 });
+
+test('a broken retailer link stays scoped to its original offer and date',()=>{
+ const rows=catalogRows([],()=>'',refs.filter(r=>r.id==='asia-lohaco-x625886'));
+ assert.equal(rows.length,3);
+ const original=rows.find(r=>r.retailer==='LOHACO');
+ assert.equal(original.linkCheck.status,404);
+ assert.equal(original.sourceDate,'2026-09-11');
+ assert.equal(original.linkCheck.url,original.link);
+ assert.match(asNativeReference(original).sourceScope,/Link unavailable/);
+ assert.ok(rows.filter(r=>r.alternateOffer).every(r=>!r.linkCheck&&!r.sourceScope.includes('unavailable')));
+});
+test('only a dated price observation supplies the export price date',()=>{
+ const record={packLabel:'3 refills',evidence:{checkedAt:'2026-12-31'},referencePrice:{reviewedAt:'2026-11-04'}};
+ assert.equal(asNativeReference(record).priceObservedDate,'');
+ record.referencePrice.observedAt='2026-11-03';
+ assert.equal(asNativeReference(record).priceObservedDate,'2026-11-03');
+ assert.equal(asNativeReference(record).pack,'3 refills');
+});

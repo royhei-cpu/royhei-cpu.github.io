@@ -46,12 +46,12 @@ export function buildRetailListings(catalog) {
       if(!regions.length&&product.region)regions.push(product.region);
       const isPrimary=retailer===product.retailer&&market===product.market&&link===product.link;
       const sourceDate=offer.evidence?.checkedAt||(isPrimary?(product.evidence?.checkedAt||product.sourceDiscoveredAt):null)||null;
-      rows.push({...product,product,listingKey,retailer,market,link,countries,regions,alternateOffer:!isPrimary,evidence:offer.evidence||product.evidence,
+      rows.push({...product,product,listingKey,retailer,market,link,countries,regions,alternateOffer:!isPrimary,linkCheck:offer.linkCheck,evidence:offer.evidence||product.evidence,
         region:regions[0]||'Market not recorded',
         priceLabel:offer.priceLabel||(isPrimary?product.priceLabel:null)||'Price not recorded',
         referencePrice:offer.referencePrice||(isPrimary?product.referencePrice:undefined),
         packLabel:product.packLabel||product.pack?.detail||'Pack details at source',
-        sourceScope:product.sourceScope||offer.evidence?.method||product.evidence?.method||'Recorded source',
+        sourceScope:offer.linkCheck?.status===404 ? 'Link unavailable on '+offer.linkCheck.checkedAt+'. '+offer.linkCheck.note : product.sourceScope||offer.evidence?.method||product.evidence?.method||'Recorded source',
         sourceDate,
         sourceDateKind:!offer.evidence?.checkedAt&&isPrimary&&!product.evidence?.checkedAt&&product.sourceDiscoveredAt?'Discovered':'Recorded',
       });

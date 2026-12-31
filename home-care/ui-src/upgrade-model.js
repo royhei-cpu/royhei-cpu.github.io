@@ -10,7 +10,7 @@ export function asNativeReference(p){return {
  id:p.id,name:p.name,brand:p.brand||'',retailer:p.retailer,market:p.market,category:p.category,categoryLabel:p.category,
  merchantScope:'Home Care',type:'International reference',url:p.link,image:referenceImage(p.image),
  displayPrice:p.priceLabel||'Price not recorded',price:p.priceLabel||'Price not recorded',hasSales:false,displaySales:'',
- checkedDate:p.evidence?.checkedAt||'',datePosted:'',verificationStatus:'Recorded international reference; current offer unverified',
+ priceObservedDate:p.referencePrice?.observedAt||'',checkedDate:p.evidence?.checkedAt||'',datePosted:'',verificationStatus:'Recorded international reference; current offer unverified',
  verificationNote:p.watchout||'',pack:p.packLabel||'',photoVerificationDate:p.photoMatch?.reviewed||'',photoImageSource:p.photoMatch?.imageUrl||'',
  photoSource:photoPending(p.image)?'':p.photoMatch?.source||p.link,photoVerification:photoPending(p.image)?'Photo pending':p.photoMatch?.evidence||'Recorded reference image. Confirm exact pack.',
  referenceCurrency:p.referencePrice?.currency||'',sourceScope:p.sourceScope||p.evidence?.method||'Recorded reference',
