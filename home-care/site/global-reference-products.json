@@ -116,7 +116,12 @@
         "priceNote": "UK starter plan observed price",
         "link": "https://gethomethings.com/products/aluminium-cleaning-spray-starter-kit"
       }
-    ]
+    ],
+    "evidence": {
+      "sourceUrl": "https://gethomethings.com/products/aluminium-cleaning-spray-starter-kit",
+      "checkedAt": "2026-12-31",
+      "method": "UK starter plan at £19. Listing snapshot only."
+    }
   },
   {
     "id": "global-oneblue-tabs",
@@ -155,7 +160,12 @@
         "priceNote": "Poland DTC observed price",
         "link": "https://oneblue.pl/products/multi-surface-cleaning-tablet-refills-3-pcs"
       }
-    ]
+    ],
+    "evidence": {
+      "sourceUrl": "https://oneblue.pl/products/multi-surface-cleaning-tablet-refills-3-pcs",
+      "checkedAt": "2026-12-31",
+      "method": "Poland · 3 refills at 27.97 zł. Listing snapshot only."
+    }
   },
   {
     "id": "global-koh-starter-kit",
@@ -364,9 +374,9 @@
     "category": "Dish Care",
     "image": "/catalog-images/bd01c05171519c922810.jpg",
     "description": "Unwrapped two-phase dishwasher tablets in recycled paper packaging, formulated without the usual individual plastic film.",
-    "priceLabel": "€19.99",
-    "priceUsd": 23.39,
-    "priceNote": "everdrop observed 72-wash price",
+    "priceLabel": "€9.99",
+    "priceUsd": null,
+    "priceNote": "Germany · 2 × 36 classic tablets. One-time price. Subscription €8.49.",
     "link": "https://www.everdrop.life/products/dishwasher-tabs-72",
     "salesSignal": "Brand reports 1M+ customers",
     "signalType": "Published demand",
@@ -386,9 +396,23 @@
         "retailer": "everdrop DTC",
         "channel": "Global",
         "market": "Germany",
+        "priceLabel": "€9.99",
+        "priceUsd": null,
+        "priceNote": "Germany · 2 × 36 classic tablets. One-time price. Subscription €8.49.",
+        "link": "https://www.everdrop.life/products/dishwasher-tabs-72"
+      }
+    ],
+    "evidence": {
+      "sourceUrl": "https://www.everdrop.life/products/dishwasher-tabs-72",
+      "checkedAt": "2026-12-31",
+      "method": "Germany · 2 × 36 classic tablets. One-time price. Subscription €8.49.. Listing snapshot only."
+    },
+    "priceHistory": [
+      {
+        "checkedAt": null,
         "priceLabel": "€19.99",
-        "priceUsd": 23.39,
         "priceNote": "everdrop observed 72-wash price",
+        "priceUsd": 23.39,
         "link": "https://www.everdrop.life/products/dishwasher-tabs-72"
       }
     ]
@@ -432,7 +456,12 @@
         "priceNote": "Tesco observed price",
         "link": "https://www.tesco.com/shop/en-GB/products/310660547"
       }
-    ]
+    ],
+    "evidence": {
+      "sourceUrl": "https://www.tesco.com/shop/en-GB/products/310660547",
+      "checkedAt": "2026-12-31",
+      "method": "Tesco UK · Mango & Fig starter £6, out of stock when checked. Listing snapshot only."
+    }
   },
   {
     "id": "global-spruce-multipurpose",
@@ -592,7 +621,12 @@
         "priceNote": "Tesco Marketplace · Tesco Marketplace observed price",
         "link": "https://www.tesco.com/shop/en-GB/products/326816206"
       }
-    ]
+    ],
+    "evidence": {
+      "sourceUrl": "https://www.tesco.com/shop/en-GB/products/326816206",
+      "checkedAt": "2026-12-31",
+      "method": "Tesco Marketplace UK · Spring Blossom 70 washes at £9.99. Listing snapshot only."
+    }
   },
   {
     "id": "global-sonicscrubber-household",

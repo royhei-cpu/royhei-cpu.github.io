@@ -22,7 +22,7 @@ export function dailyReviews(ledger, items, targetFilter, asOf) {
     }
     checks.forEach(s=>verify(s));
     assert(Array.isArray(notPromoted),'Rejected ideas must be an array');
-    const rejected=notPromoted.map(x=>{assert(hasText(x?.idea?.title)&&hasText(x?.reason),'Rejected idea needs title and reason');return {title:x.idea.title,reason:x.reason};});
+    const rejected=notPromoted.map(x=>{assert(hasText(x?.idea?.title)&&hasText(x?.reason),'Rejected idea needs title and reason');return {title:x.idea.title,reason:x.reason,signal:x.idea.signal||''};});
     if(status==='no-change')assert(checks.some(s=>s.checkedAt===date),'Missing same-day checks');
     const signalIds=new Set();
     assert(Array.isArray(signals));

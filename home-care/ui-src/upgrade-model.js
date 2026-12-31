@@ -3,7 +3,7 @@ import {photoPending} from './export-model.js';
 export const primaryNavigation=['nav-catalog','nav-global','nav-analysis','nav-workshop','video-guide','nav-target','nav-opportunities'];
 export function referenceImage(value){
  if(!value)return '/home-care/global-photo-pending.svg';
- if(/^https?:\/\//.test(value)||value.startsWith('/home-care/'))return value;
+ if(/^https?:\/\//.test(value)||value.startsWith('/home-care/')||value.startsWith('/cleantrend-opportunity-hub/'))return value;
  return '/cleantrend-opportunity-hub/'+value.replace(/^\//,'');
 }
 export function asNativeReference(p){return {

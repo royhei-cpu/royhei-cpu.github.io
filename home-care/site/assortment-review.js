@@ -654,7 +654,7 @@
       const rows=[...feed.querySelectorAll('.hw-archive li')];
       const log=[...feed.querySelectorAll('.hw-past-day')];
       const logTerms=log.map((x,i)=>(news[i][0]+' '+x.textContent).toLowerCase());
-      const terms=reviews.map((r,i)=>[rows[i].textContent,r.date,...(r.signals||[]).flatMap(x=>[x.title,x.brand,x.event,x.stage,x.signal,x.difference,x.rationale,x.test,...x.benchmarks.map(y=>y.label)]),...(r.rejected||[]).map(x=>x.title),...r.ideas.flatMap(x=>[x.signal,x.difference,...x.references.map(y=>byId.get(y.id)?.retailer),...x.references.map(y=>y.label),...x.benchmarks.map(y=>y.label)]),...r.checks.map(y=>y.label)].join(' ').toLowerCase());
+      const terms=reviews.map((r,i)=>[rows[i].textContent,r.date,...(r.signals||[]).flatMap(x=>[x.title,x.brand,x.event,x.stage,x.signal,x.difference,x.rationale,x.test,...x.benchmarks.map(y=>y.label)]),...(r.rejected||[]).flatMap(x=>[x.title,x.reason,x.signal]),...r.ideas.flatMap(x=>[x.signal,x.difference,...x.references.map(y=>byId.get(y.id)?.retailer),...x.references.map(y=>y.label),...x.benchmarks.map(y=>y.label)]),...r.checks.flatMap(y=>[y.label,y.observation])].join(' ').toLowerCase());
       function find(){
         const words=$('hw-find').value.trim().toLowerCase().split(/\s+/);
         rows.forEach((row,i)=>row.hidden=!words.every(w=>terms[i].includes(w)));
@@ -714,7 +714,7 @@
           <details><summary>Evidence &amp; Target comparisons</summary><div class="hw-proof"><p>${esc(x.limitation)}</p><b>Market sources</b><ul>${sources(x.sources)}</ul><b>Target comparisons</b><ul>${sources(x.benchmarks)}</ul>${ext(x.photoSource,'Original photo · '+x.brand)}</div></details>
         </div></article>`).join('');
       const fallback=issue.status==='no-change'
-        ?`<div class="hw-no-qualified"><h3>No confirmed assortment gap in this review</h3><p>Keep potential opportunities under review until the guest need and the difference from existing Target products are clear.</p><details><summary>Evidence reviewed (${issue.checks.length} sources)</summary><ul>${sources(issue.checks)}</ul></details></div>`
+        ?`<div class="hw-no-qualified"><h3>No confirmed assortment gap in this review</h3>${issue.rejected?.length?issue.rejected.map(x=>`<p><b>${esc(x.title)}</b> — ${esc(x.reason)}</p>`).join(''):'<p>Check the guest need and compare with current Target offers before pursuing a new item.</p>'}<details ${requested===issue.date?'open':''}><summary>Evidence reviewed (${issue.checks.length} sources)</summary><ul>${sources(issue.checks)}</ul></details></div>`
         :'<p>No reference set from this review passes the current product checks. See the other views above.</p>';
       feed.innerHTML=`<section aria-labelledby="hw-daily-heading">
         <div class="hw-daily-head"><div><h2 id="hw-daily-heading">Daily white space</h2>
@@ -733,7 +733,7 @@
         ${cards?`<div class="hw-grid hw-daily">${cards}</div>`:''}
         ${market?`<div class="hw-market-heading"><h3>New in the market</h3><p>Launches and announcements to investigate. Demand and assortment gaps still need validation.</p></div><div class="hw-market-grid">${market}</div>`:''}
         ${!cards?fallback:''}
-        ${issue.rejected?.length?`<details class="hw-rejected"><summary>${issue.rejected.length} ideas ruled out</summary><ul>${issue.rejected.map(x=>`<li><b>${esc(x.title)}</b> — ${esc(x.reason)}</li>`).join('')}</ul></details>`:''}
+        ${cards && issue.rejected?.length?`<details class="hw-rejected"><summary>${issue.rejected.length} ideas ruled out</summary><ul>${issue.rejected.map(x=>`<li><b>${esc(x.title)}</b> — ${esc(x.reason)}</li>`).join('')}</ul></details>`:''}
         <p class="hw-note">Select catalog items to compare or export. Market updates are research only. Target links are benchmarks. The review date records when we assessed the idea. Each source keeps its own date.</p>
         </section>`;
     }

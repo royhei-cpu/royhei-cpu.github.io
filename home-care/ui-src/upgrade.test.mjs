@@ -10,7 +10,7 @@ import {build} from 'esbuild';
 import {mkdtemp,rm,readFile} from 'node:fs/promises';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import path from 'node:path';
-import {catalogRows} from './upgrade-model.js';
+import {catalogRows,asNativeReference} from './upgrade-model.js';
 const dir=path.dirname(fileURLToPath(import.meta.url)),temp=await mkdtemp(path.join(dir,'.ui-test-'));
 await build({entryPoints:[path.join(dir,'upgrade.jsx')],bundle:true,packages:'external',platform:'node',format:'esm',outfile:path.join(temp,'app.mjs'),logLevel:'silent'});
 const {GlobalListings}=await import(pathToFileURL(path.join(temp,'app.mjs')));
@@ -155,4 +155,17 @@ test('global listings keep product links distinct from category observations',()
  assert.equal(product.sourceScope,item.verificationStatus);
  assert.equal(verified.link,item.url);
  assert.equal(fallback.link,item.currentSource);
+});
+
+test('international selection and alternate offers keep the same photo path through export',()=>{
+ const product={id:'international',name:'Example',image:'catalog-images/item.jpg',market:'Japan',retailer:'A',link:'https://example.org/a'};
+ product.availability=[{...product},{...product,retailer:'B',link:'https://example.org/b'}];
+ const rows=catalogRows([],()=>'', [product]);
+ assert.equal(rows.length,2);
+ for(const row of rows){
+  const item=asNativeReference({...row,id:row.pickId});
+  assert.equal(item.image,'/cleantrend-opportunity-hub/catalog-images/item.jpg');
+  assert.equal(item.url,row.link);
+  assert.equal(item.retailer,row.retailer);
+ }
 });
