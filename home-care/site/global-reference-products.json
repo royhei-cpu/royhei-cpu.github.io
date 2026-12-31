@@ -216,12 +216,12 @@
     "channel": "Global",
     "market": "Canada / US",
     "category": "Refill Systems",
-    "image": "/product-photos/global-ecokind-tabs.jpg",
+    "image": "/home-care/international-photos/global-ecokind-tabs-20261231.jpg",
     "description": "Plant-based plastic-free tablets for a reusable 500 ml spray bottle, offered in citrus or fragrance-free.",
-    "priceLabel": "$7.00",
+    "priceLabel": "US$7.00",
     "priceUsd": 7,
-    "priceNote": "Observed refill-tablet price",
-    "link": "https://ecokindcleaning.com/en-us/products/multi-surface-refill-tablets",
+    "priceNote": "US price for three citrus refills. No bottle included. Canadian price unverified.",
+    "link": "https://ecokindcleaning.com/en-us/products/multi-surface-refill-tablets?variant=43434074079483",
     "salesSignal": "North American refill scout",
     "signalType": "Scout signal",
     "trend": "Growing",
@@ -240,12 +240,79 @@
         "retailer": "ECOKIND DTC",
         "channel": "Global",
         "market": "Canada / US",
-        "priceLabel": "$7.00",
+        "priceLabel": "US$7.00",
         "priceUsd": 7,
-        "priceNote": "Observed refill-tablet price",
-        "link": "https://ecokindcleaning.com/en-us/products/multi-surface-refill-tablets"
+        "priceNote": "US price for three citrus refills. No bottle included. Canadian price unverified.",
+        "link": "https://ecokindcleaning.com/en-us/products/multi-surface-refill-tablets?variant=43434074079483"
       }
-    ]
+    ],
+    "observationHistory": [
+      {
+        "checkedAt": null,
+        "record": {
+          "id": "global-ecokind-tabs",
+          "name": "Multi-Surface Refill Tablets",
+          "brand": "ECOKIND",
+          "retailer": "ECOKIND DTC",
+          "channel": "Global",
+          "market": "Canada / US",
+          "category": "Refill Systems",
+          "image": "/product-photos/global-ecokind-tabs.jpg",
+          "description": "Plant-based plastic-free tablets for a reusable 500 ml spray bottle, offered in citrus or fragrance-free.",
+          "priceLabel": "$7.00",
+          "priceUsd": 7,
+          "priceNote": "Observed refill-tablet price",
+          "link": "https://ecokindcleaning.com/en-us/products/multi-surface-refill-tablets",
+          "salesSignal": "North American refill scout",
+          "signalType": "Scout signal",
+          "trend": "Growing",
+          "trendDetail": "Choice of citrus or fragrance-free widens the audience for low-waste formats.",
+          "score": 84,
+          "confidence": "Medium",
+          "whyTest": "A simple scent choice and accessible refill price are well suited to a small market test.",
+          "watchout": "Validate efficacy on stone, wood and greasy kitchen soils.",
+          "tags": [
+            "Plant-based",
+            "Plastic-free",
+            "Scent choice"
+          ],
+          "availability": [
+            {
+              "retailer": "ECOKIND DTC",
+              "channel": "Global",
+              "market": "Canada / US",
+              "priceLabel": "$7.00",
+              "priceUsd": 7,
+              "priceNote": "Observed refill-tablet price",
+              "link": "https://ecokindcleaning.com/en-us/products/multi-surface-refill-tablets"
+            }
+          ]
+        }
+      }
+    ],
+    "packLabel": "Citrus · 3 tablets, 500 ml per tablet",
+    "sourceScope": "US price for three citrus refills. No bottle included. Canadian price unverified.",
+    "evidence": {
+      "sourceUrl": "https://ecokindcleaning.com/en-us/products/multi-surface-refill-tablets?variant=43434074079483",
+      "checkedAt": "2026-12-31",
+      "method": "US price for three citrus refills. No bottle included. Canadian price unverified."
+    },
+    "referencePrice": {
+      "amount": 7,
+      "currency": "USD",
+      "pack": "Citrus · 3 tablets, 500 ml per tablet",
+      "reviewedAt": "2026-12-31",
+      "freshness": "Observed offer. Checkout price and local stock may vary."
+    },
+    "photoMatch": {
+      "title": "ECOKIND Multi-Surface Refill Tablets · Citrus",
+      "sku": "EK-MSRT-C3",
+      "source": "https://ecokindcleaning.com/en-us/products/multi-surface-refill-tablets?variant=43434074079483",
+      "imageUrl": "https://ecokindcleaning.com/cdn/shop/products/image_69cb5a60-643f-4c8e-bcae-af8ac85ea6f4.jpg?v=1662248349",
+      "sha256": "238acfe3afdb52f0c2af104b66781b1e475e09dbe34164b306dfa664cb21025d",
+      "reviewed": "2026-12-31",
+      "evidence": "The seller lists EK-MSRT-C3 at US$7. The refill photo shows individual tablets and packaging, not a pack count."
+    }
   },
   {
     "id": "global-smol-multipurpose",
@@ -471,11 +538,11 @@
     "channel": "Global",
     "market": "United Kingdom",
     "category": "Refill Systems",
-    "image": "/catalog-images/699cca6530d7ce567163.jpg",
+    "image": "/home-care/international-photos/global-spruce-multipurpose-20261231.png",
     "description": "A peach aluminium eternity bottle and compostable 4g powder refill using plant-derived ingredients and geranium oil.",
     "priceLabel": "£7.99",
-    "priceUsd": 10.79,
-    "priceNote": "UK retail observed price",
+    "priceUsd": null,
+    "priceNote": "UK starter kit, including the bottle.",
     "link": "https://www.dennisthechemist.com/products/spruce-multipurpose-cleaner-starter-kit-1-reusable-bottle-4g-refill-500ml",
     "salesSignal": "Unit sales not public · award-led DTC signal",
     "signalType": "Scout signal",
@@ -496,11 +563,78 @@
         "channel": "Global",
         "market": "United Kingdom",
         "priceLabel": "£7.99",
-        "priceUsd": 10.79,
-        "priceNote": "UK retail observed price",
+        "priceUsd": null,
+        "priceNote": "UK starter kit, including the bottle.",
         "link": "https://www.dennisthechemist.com/products/spruce-multipurpose-cleaner-starter-kit-1-reusable-bottle-4g-refill-500ml"
       }
-    ]
+    ],
+    "observationHistory": [
+      {
+        "checkedAt": null,
+        "record": {
+          "id": "global-spruce-multipurpose",
+          "name": "Multi-Purpose Cleaner Starter Kit 500ml",
+          "brand": "Spruce",
+          "retailer": "Spruce DTC",
+          "channel": "Global",
+          "market": "United Kingdom",
+          "category": "Refill Systems",
+          "image": "/catalog-images/699cca6530d7ce567163.jpg",
+          "description": "A peach aluminium eternity bottle and compostable 4g powder refill using plant-derived ingredients and geranium oil.",
+          "priceLabel": "£7.99",
+          "priceUsd": 10.79,
+          "priceNote": "UK retail observed price",
+          "link": "https://www.dennisthechemist.com/products/spruce-multipurpose-cleaner-starter-kit-1-reusable-bottle-4g-refill-500ml",
+          "salesSignal": "Unit sales not public · award-led DTC signal",
+          "signalType": "Scout signal",
+          "trend": "Growing",
+          "score": 85,
+          "confidence": "Medium",
+          "trendDetail": "The format is gaining relevance as shoppers trade into convenience, efficacy or lower-waste routines.",
+          "whyTest": "Use this refill systems offer to benchmark price, pack design and shopper response before developing an own-brand test.",
+          "watchout": "Validate current availability, claims, landed cost and live local pricing before committing inventory.",
+          "tags": [
+            "Powder refill",
+            "Compostable sachet",
+            "Aluminium"
+          ],
+          "availability": [
+            {
+              "retailer": "Spruce DTC",
+              "channel": "Global",
+              "market": "United Kingdom",
+              "priceLabel": "£7.99",
+              "priceUsd": 10.79,
+              "priceNote": "UK retail observed price",
+              "link": "https://www.dennisthechemist.com/products/spruce-multipurpose-cleaner-starter-kit-1-reusable-bottle-4g-refill-500ml"
+            }
+          ]
+        }
+      }
+    ],
+    "packLabel": "1 reusable 500 ml bottle and 1 × 4 g refill",
+    "sourceScope": "UK starter kit, including the bottle.",
+    "evidence": {
+      "sourceUrl": "https://www.dennisthechemist.com/products/spruce-multipurpose-cleaner-starter-kit-1-reusable-bottle-4g-refill-500ml",
+      "checkedAt": "2026-12-31",
+      "method": "UK starter kit, including the bottle."
+    },
+    "referencePrice": {
+      "amount": 7.99,
+      "currency": "GBP",
+      "pack": "1 reusable 500 ml bottle and 1 × 4 g refill",
+      "reviewedAt": "2026-12-31",
+      "freshness": "Observed offer. Checkout price and local stock may vary."
+    },
+    "photoMatch": {
+      "title": "Spruce Multi-Purpose Cleaner Starter Kit",
+      "sku": "SPRC-426",
+      "source": "https://www.dennisthechemist.com/products/spruce-multipurpose-cleaner-starter-kit-1-reusable-bottle-4g-refill-500ml",
+      "imageUrl": "https://www.dennisthechemist.com/cdn/shop/files/multi-purpose-cleaner-starter-kit-1-reusable-bottle-4g-refill-500ml_Product_1-30538_1200x1200.png?v=1794378830",
+      "sha256": "c5392a083d17da2085b4de78c58eb470f7c64952cf89db5a4f50424bcb012f80",
+      "reviewed": "2026-12-31",
+      "evidence": "Dennis the Chemist identifies the kit as SPRC-426, barcode 5060772030006. Photo shows the bottle and one refill."
+    }
   },
   {
     "id": "global-purdy-figg-counter",
@@ -636,11 +770,11 @@
     "channel": "Global",
     "market": "United Kingdom",
     "category": "Powered Tools",
-    "image": "/catalog-images/162a6cfde0b9017c6c93.jpg",
+    "image": "/home-care/international-photos/global-sonicscrubber-household-20261231.jpg",
     "description": "A watertight handheld powered brush with four task heads and 10,000 oscillations per minute for grout, taps and tight spaces.",
-    "priceLabel": "£15.95",
-    "priceUsd": 21.53,
-    "priceNote": "Official DTC observed price",
+    "priceLabel": "£16.95",
+    "priceUsd": null,
+    "priceNote": "UK standard kit. Stand and extra pads cost more.",
     "link": "https://sonicscrubber.com/products/sonicscrubber-tool",
     "reviews": 200,
     "salesSignal": "200+ positive reviews cited",
@@ -661,12 +795,80 @@
         "retailer": "SonicScrubber DTC",
         "channel": "Global",
         "market": "United Kingdom",
-        "priceLabel": "£15.95",
-        "priceUsd": 21.53,
-        "priceNote": "Official DTC observed price",
+        "priceLabel": "£16.95",
+        "priceUsd": null,
+        "priceNote": "UK standard kit. Stand and extra pads cost more.",
         "link": "https://sonicscrubber.com/products/sonicscrubber-tool"
       }
-    ]
+    ],
+    "observationHistory": [
+      {
+        "checkedAt": null,
+        "record": {
+          "id": "global-sonicscrubber-household",
+          "name": "Household SonicScrubber + 4 Heads",
+          "brand": "SonicScrubber",
+          "retailer": "SonicScrubber DTC",
+          "channel": "Global",
+          "market": "United Kingdom",
+          "category": "Powered Tools",
+          "image": "/catalog-images/162a6cfde0b9017c6c93.jpg",
+          "description": "A watertight handheld powered brush with four task heads and 10,000 oscillations per minute for grout, taps and tight spaces.",
+          "priceLabel": "£15.95",
+          "priceUsd": 21.53,
+          "priceNote": "Official DTC observed price",
+          "link": "https://sonicscrubber.com/products/sonicscrubber-tool",
+          "reviews": 200,
+          "salesSignal": "200+ positive reviews cited",
+          "signalType": "Review proxy",
+          "trend": "Accelerating",
+          "score": 91,
+          "confidence": "High",
+          "trendDetail": "Recent assortment and engagement signals point to increasing shopper interest in this format.",
+          "whyTest": "Use this powered tools offer to benchmark price, pack design and shopper response before developing an own-brand test.",
+          "watchout": "Validate current availability, claims, landed cost and live local pricing before committing inventory.",
+          "tags": [
+            "Powered detail",
+            "Four heads",
+            "Creator favorite"
+          ],
+          "availability": [
+            {
+              "retailer": "SonicScrubber DTC",
+              "channel": "Global",
+              "market": "United Kingdom",
+              "priceLabel": "£15.95",
+              "priceUsd": 21.53,
+              "priceNote": "Official DTC observed price",
+              "link": "https://sonicscrubber.com/products/sonicscrubber-tool"
+            }
+          ]
+        }
+      }
+    ],
+    "packLabel": "1 handheld tool, 4 brush heads and 4 AA batteries",
+    "sourceScope": "UK standard kit. Stand and extra pads cost more.",
+    "evidence": {
+      "sourceUrl": "https://sonicscrubber.com/products/sonicscrubber-tool",
+      "checkedAt": "2026-12-31",
+      "method": "UK standard kit. Stand and extra pads cost more."
+    },
+    "referencePrice": {
+      "amount": 16.95,
+      "currency": "GBP",
+      "pack": "1 handheld tool, 4 brush heads and 4 AA batteries",
+      "reviewedAt": "2026-12-31",
+      "freshness": "Observed offer. Checkout price and local stock may vary."
+    },
+    "photoMatch": {
+      "title": "SonicScrubber Household System",
+      "sku": "SSH3",
+      "source": "https://sonicscrubber.com/products/sonicscrubber-tool",
+      "imageUrl": "https://sonicscrubber.com/cdn/shop/files/SSH3_19ef779f-62a8-4db2-9b02-0cfdc51ad0b3.jpg?v=1692195427",
+      "sha256": "eab10405b3650136b23754b04816cfde7cdaac59699d99e81f95d1c5d845fd39",
+      "reviewed": "2026-12-31",
+      "evidence": "The maker lists model SSH3 with four heads. The photo shows the tool with one fitted head and three spares."
+    }
   },
   {
     "id": "global-natulim-strips",
@@ -676,11 +878,11 @@
     "channel": "Global",
     "market": "Spain",
     "category": "Laundry Care",
-    "image": "/catalog-images/d80a0a72334ddaa8a919.jpg",
+    "image": "/home-care/international-photos/global-natulim-strips-20261231.jpg",
     "description": "Biodegradable, premeasured laundry detergent sheets made in Spain and packed in a compact plastic-free carton.",
     "priceLabel": "€12.50",
-    "priceUsd": 14.63,
-    "priceNote": "Natulim one-time DTC price",
+    "priceUsd": null,
+    "priceNote": "Spain, one-time purchase. Subscription pricing is separate.",
     "link": "https://natulim.com/en/products/tiras-de-detergente-para-lavadora-ecologicas-fragancia-natural",
     "reviews": 11301,
     "salesSignal": "11.3K Natulim reviews",
@@ -702,11 +904,79 @@
         "channel": "Global",
         "market": "Spain",
         "priceLabel": "€12.50",
-        "priceUsd": 14.63,
-        "priceNote": "Natulim one-time DTC price",
+        "priceUsd": null,
+        "priceNote": "Spain, one-time purchase. Subscription pricing is separate.",
         "link": "https://natulim.com/en/products/tiras-de-detergente-para-lavadora-ecologicas-fragancia-natural"
       }
-    ]
+    ],
+    "observationHistory": [
+      {
+        "checkedAt": null,
+        "record": {
+          "id": "global-natulim-strips",
+          "name": "Eco-Laundry Strips 40 Washes",
+          "brand": "Natulim",
+          "retailer": "Natulim DTC",
+          "channel": "Global",
+          "market": "Spain",
+          "category": "Laundry Care",
+          "image": "/catalog-images/d80a0a72334ddaa8a919.jpg",
+          "description": "Biodegradable, premeasured laundry detergent sheets made in Spain and packed in a compact plastic-free carton.",
+          "priceLabel": "€12.50",
+          "priceUsd": 14.63,
+          "priceNote": "Natulim one-time DTC price",
+          "link": "https://natulim.com/en/products/tiras-de-detergente-para-lavadora-ecologicas-fragancia-natural",
+          "reviews": 11301,
+          "salesSignal": "11.3K Natulim reviews",
+          "signalType": "Review proxy",
+          "trend": "Accelerating",
+          "score": 92,
+          "confidence": "High",
+          "trendDetail": "Recent assortment and engagement signals point to increasing shopper interest in this format.",
+          "whyTest": "Use this laundry care offer to benchmark price, pack design and shopper response before developing an own-brand test.",
+          "watchout": "Validate current availability, claims, landed cost and live local pricing before committing inventory.",
+          "tags": [
+            "11K reviews",
+            "Laundry sheets",
+            "Made in Spain"
+          ],
+          "availability": [
+            {
+              "retailer": "Natulim DTC",
+              "channel": "Global",
+              "market": "Spain",
+              "priceLabel": "€12.50",
+              "priceUsd": 14.63,
+              "priceNote": "Natulim one-time DTC price",
+              "link": "https://natulim.com/en/products/tiras-de-detergente-para-lavadora-ecologicas-fragancia-natural"
+            }
+          ]
+        }
+      }
+    ],
+    "packLabel": "Floral · 40 washes",
+    "sourceScope": "Spain, one-time purchase. Subscription pricing is separate.",
+    "evidence": {
+      "sourceUrl": "https://natulim.com/en/products/tiras-de-detergente-para-lavadora-ecologicas-fragancia-natural",
+      "checkedAt": "2026-12-31",
+      "method": "Spain, one-time purchase. Subscription pricing is separate."
+    },
+    "referencePrice": {
+      "amount": 12.5,
+      "currency": "EUR",
+      "pack": "Floral · 40 washes",
+      "reviewedAt": "2026-12-31",
+      "freshness": "Observed offer. Checkout price and local stock may vary."
+    },
+    "photoMatch": {
+      "title": "Natulim Eco-Laundry Strips · Floral",
+      "sku": "200028",
+      "source": "https://natulim.com/en/products/tiras-de-detergente-para-lavadora-ecologicas-fragancia-natural",
+      "imageUrl": "https://natulim.com/cdn/shop/files/DET_-_PRODUCTOFOTO_40_-_FLORAL_-_ESP-ok-convertido-de-png_1_37e58e4e-cc18-4964-99e1-e8299dbf8d6f.webp?v=1764631494",
+      "sha256": "ff41bfe4b5f79cd5316d3e3357721510213c5fe0fb3d14753e7259bd7e6c3308",
+      "reviewed": "2026-12-31",
+      "evidence": "The Floral variant links to this 40-wash carton. Other fragrances have separate codes."
+    }
   },
   {
     "id": "intl-taobao-david-p12-flat-mop",
@@ -1210,20 +1480,18 @@
     "channel": "Global",
     "market": "United Kingdom",
     "category": "Floor Care",
-    "image": "/international-expansion/tesco-flash-power-mop.jpeg",
+    "image": "/home-care/international-photos/intl-tesco-flash-power-spray-mop-20261231.jpg",
     "description": "A powered spray-mop starter kit with reusable and disposable pads, floor solution and batteries in one box.",
     "priceLabel": "£34.00",
-    "priceUsd": 45,
-    "priceNote": "Tesco listed price",
-    "link": "https://www.tesco.ie/groceries/en-IE/products/317196334",
-    "rating": 4.7,
-    "reviews": 1930,
-    "salesSignal": "1.9K+ Tesco ratings",
-    "signalType": "Review proxy",
-    "trend": "Established",
-    "trendDetail": "Deep review volume confirms a scaled starter-kit and replenishment platform in UK grocery.",
+    "priceUsd": null,
+    "priceNote": "UK regular price. Clubcard £29 for delivery 18 Nov 2026 to 19 Jan 2027.",
+    "link": "https://www.tesco.com/shop/en-GB/products/317196334",
+    "salesSignal": "No units verified",
+    "signalType": "Unverified",
+    "trend": "Unverified",
+    "trendDetail": "Ratings do not establish sales or refill demand.",
     "score": 85,
-    "confidence": "High",
+    "confidence": "Unverified",
     "whyTest": "A complete system demonstrates how device, chemistry and pad replenishment can be communicated in one starter pack.",
     "watchout": "Battery use, proprietary refill perception and total system price need clear value communication.",
     "tags": [
@@ -1238,11 +1506,81 @@
         "channel": "Global",
         "market": "United Kingdom",
         "priceLabel": "£34.00",
-        "priceUsd": 45,
-        "priceNote": "Tesco listed price",
-        "link": "https://www.tesco.ie/groceries/en-IE/products/317196334"
+        "priceUsd": null,
+        "priceNote": "UK regular price. Clubcard £29 for delivery 18 Nov 2026 to 19 Jan 2027.",
+        "link": "https://www.tesco.com/shop/en-GB/products/317196334"
       }
-    ]
+    ],
+    "observationHistory": [
+      {
+        "checkedAt": null,
+        "record": {
+          "id": "intl-tesco-flash-power-spray-mop",
+          "name": "Power Spray Mop Starter Kit",
+          "brand": "Flash",
+          "retailer": "Tesco",
+          "channel": "Global",
+          "market": "United Kingdom",
+          "category": "Floor Care",
+          "image": "/international-expansion/tesco-flash-power-mop.jpeg",
+          "description": "A powered spray-mop starter kit with reusable and disposable pads, floor solution and batteries in one box.",
+          "priceLabel": "£34.00",
+          "priceUsd": 45,
+          "priceNote": "Tesco listed price",
+          "link": "https://www.tesco.ie/groceries/en-IE/products/317196334",
+          "rating": 4.7,
+          "reviews": 1930,
+          "salesSignal": "1.9K+ Tesco ratings",
+          "signalType": "Review proxy",
+          "trend": "Established",
+          "trendDetail": "Deep review volume confirms a scaled starter-kit and replenishment platform in UK grocery.",
+          "score": 85,
+          "confidence": "High",
+          "whyTest": "A complete system demonstrates how device, chemistry and pad replenishment can be communicated in one starter pack.",
+          "watchout": "Battery use, proprietary refill perception and total system price need clear value communication.",
+          "tags": [
+            "United Kingdom",
+            "Starter kit",
+            "Powered spray",
+            "Refill ecosystem"
+          ],
+          "availability": [
+            {
+              "retailer": "Tesco",
+              "channel": "Global",
+              "market": "United Kingdom",
+              "priceLabel": "£34.00",
+              "priceUsd": 45,
+              "priceNote": "Tesco listed price",
+              "link": "https://www.tesco.ie/groceries/en-IE/products/317196334"
+            }
+          ]
+        }
+      }
+    ],
+    "packLabel": "1 mop, 1 washable pad, 2 disposable pads, 1 solution and 2 batteries",
+    "sourceScope": "UK regular price. Clubcard £29 for delivery 18 Nov 2026 to 19 Jan 2027.",
+    "evidence": {
+      "sourceUrl": "https://www.tesco.com/shop/en-GB/products/317196334",
+      "checkedAt": "2026-12-31",
+      "method": "UK regular price. Clubcard £29 for delivery 18 Nov 2026 to 19 Jan 2027."
+    },
+    "referencePrice": {
+      "amount": 34,
+      "currency": "GBP",
+      "pack": "1 mop, 1 washable pad, 2 disposable pads, 1 solution and 2 batteries",
+      "reviewedAt": "2026-12-31",
+      "freshness": "Observed offer. Checkout price and local stock may vary."
+    },
+    "photoMatch": {
+      "title": "Flash Power Spray Mop Starter Kit",
+      "sku": "317196334",
+      "source": "https://www.tesco.com/shop/en-GB/products/317196334",
+      "imageUrl": "https://digitalcontent.api.tesco.com/v2/media/ghs/46aa59cd-c131-4e16-943d-96aba8745964/f05d1dae-01fe-49a5-a2dc-d80167706bfa_1045831023.jpeg",
+      "sha256": "e5791508cc6953c81840173dc857f18ac77273986439b5a59427e8064bd62fe7",
+      "reviewed": "2026-12-31",
+      "evidence": "The original photograph matches the Tesco UK pack image byte for byte. The earlier Ireland link cannot support a UK price."
+    }
   },
   {
     "id": "intl-woolworths-oates-toilet-brush",
