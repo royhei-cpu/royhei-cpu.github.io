@@ -1,6 +1,142 @@
 {
   "reviews": [
     {
+      "date": "2027-01-01",
+      "status": "no-change",
+      "scope": "US bedding and pet hair rollers with a UK specialty comparison",
+      "ideas": [],
+      "signals": [
+        {
+          "id": "sandbar-roller-starter",
+          "name": "SandBar Roller Starter Kit",
+          "brand": "SandBar",
+          "stage": "Launched",
+          "event": "U.S. launch · Jun 30, 2026",
+          "launchDate": "2026-06-30",
+          "url": "https://sandbarroller.com/products/sandbar-starter-kit",
+          "image": "market-photos/sandbar-roller.jpg",
+          "photoSource": "https://cdn.shopify.com/s/files/1/0831/6348/0338/files/p1.png?v=1780034025",
+          "decision": "Test performance",
+          "title": "Remove grit between sheets without remaking the bed",
+          "signal": "First reviewed January 1. SandBar says its dual-axis head rolls between loose sheets without pulling them out of place. The $29.99 starter kit includes two adhesive rolls.",
+          "difference": "Target’s $11.39 Evercare roller cleans comforters. On Target Plus, SpaceAid lists an extendable Albatross Health bedding roller at $27.98. The question is whether SandBar keeps both layers in place.",
+          "rationale": "For households that regularly find sand or pet hair in bed, avoiding the need to retuck sheets could justify paying $18.60 more than Evercare.",
+          "test": "Spread equal amounts of sand between identical cotton sheets. Give each roller three passes. Continue only if SandBar removes at least as much grit as both alternatives with fewer stops to straighten the sheets.",
+          "limitation": "No independent pickup test or willingness-to-pay data. Sheet counts for the starter rolls and full Target assortment coverage remain unverified.",
+          "sources": [
+            {
+              "label": "SandBar · Starter Kit",
+              "url": "https://sandbarroller.com/products/sandbar-starter-kit",
+              "checkedAt": "2027-01-01",
+              "observation": "One roller and two adhesive starter rolls for $29.99 (SB-STARTER). Checkout availability unverified."
+            },
+            {
+              "label": "SandBar · June 30, 2026 release",
+              "url": "https://www.prnewswire.com/news-releases/sandbar-launches-first-dual-axis-roller-designed-to-clean-between-bed-sheets-302814042.html",
+              "checkedAt": "2027-01-01",
+              "observation": "The maker announced the launch and described the dual-axis head. This is a company claim, not an independent test."
+            }
+          ],
+          "benchmarks": [
+            {
+              "label": "Target · Evercare Easy Store Mega",
+              "url": "https://www.target.com/p/-/A-89743175",
+              "checkedAt": "2027-01-01",
+              "observation": "$11.39 for a 10-inch handheld roller with 50 sheets. The rotating handle folds for storage. Evercare lists comforters as a use."
+            },
+            {
+              "label": "Target Plus · Albatross Health",
+              "url": "https://www.target.com/p/-/A-1011609851",
+              "checkedAt": "2027-01-01",
+              "observation": "SpaceAid lists the 9.45-inch extendable roller for bedding and furniture with 360 sheets at $27.98, regular $69.95. Sale dates unverified."
+            },
+            {
+              "label": "Target · up&up",
+              "url": "https://www.target.com/p/-/A-92558752",
+              "checkedAt": "2027-01-01",
+              "observation": "$5.29 for 120 adhesive sheets for clothing and furniture. A low-cost benchmark for surface pickup."
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "label": "SandBar · Starter Kit",
+          "url": "https://sandbarroller.com/products/sandbar-starter-kit",
+          "checkedAt": "2027-01-01",
+          "observation": "One roller and two adhesive starter rolls for $29.99 (SB-STARTER). Checkout availability unverified."
+        },
+        {
+          "label": "SandBar · June 30, 2026 release",
+          "url": "https://www.prnewswire.com/news-releases/sandbar-launches-first-dual-axis-roller-designed-to-clean-between-bed-sheets-302814042.html",
+          "checkedAt": "2027-01-01",
+          "observation": "The maker announced the launch and described the dual-axis head. This is a company claim, not an independent test."
+        },
+        {
+          "label": "Target · Evercare Easy Store Mega",
+          "url": "https://www.target.com/p/-/A-89743175",
+          "checkedAt": "2027-01-01",
+          "observation": "$11.39 for a 10-inch handheld roller with 50 sheets. The rotating handle folds for storage. Evercare lists comforters as a use."
+        },
+        {
+          "label": "Target Plus · Albatross Health",
+          "url": "https://www.target.com/p/-/A-1011609851",
+          "checkedAt": "2027-01-01",
+          "observation": "SpaceAid lists the 9.45-inch extendable roller for bedding and furniture with 360 sheets at $27.98, regular $69.95. Sale dates unverified."
+        },
+        {
+          "label": "Target · up&up",
+          "url": "https://www.target.com/p/-/A-92558752",
+          "checkedAt": "2027-01-01",
+          "observation": "$5.29 for 120 adhesive sheets for clothing and furniture. A low-cost benchmark for surface pickup."
+        },
+        {
+          "label": "ChomChom · reusable pet hair roller",
+          "url": "https://chomchomforpets.com/products/chomchom-roller-pet-hair-remover-and-reusable-lint-roller?variant=46877025501425",
+          "checkedAt": "2027-01-01",
+          "observation": "The brand displays $24.99 for a roller that traps hair in a chamber. Color availability and checkout price unverified."
+        },
+        {
+          "label": "Target Plus · BOSHEL",
+          "url": "https://www.target.com/p/-/A-1007808300",
+          "checkedAt": "2027-01-01",
+          "observation": "Amabus Corp lists a reusable roller with a collection chamber at $25.87, regular $28.99. Sale dates unverified."
+        },
+        {
+          "label": "Lakeland · UK",
+          "url": "https://www.lakeland.co.uk/products/oxo-good-grips-reusable-lint-roller",
+          "checkedAt": "2027-01-01",
+          "observation": "OXO Good Grips uses a pivoting head and hair chamber. UK specialty listing, price unverified."
+        },
+        {
+          "label": "International Housewares Association · 2026 gia",
+          "url": "https://housewares.org/show-press-releases/2026-winners-gia-product-design/",
+          "checkedAt": "2027-01-01",
+          "observation": "The March 11 announcement names Gleener Swift Plus as the cleaning winner. The award alone gives no evidence of performance between sheets."
+        },
+        {
+          "label": "Walmart · Scotch-Brite Everyday Clean",
+          "url": "https://www.walmart.com/ip/2-pack-Scotch-Brite-Lint-Roller-1-Roller-100-Sheets/5310333081",
+          "checkedAt": "2027-01-01",
+          "observation": "The pack selector shows $5.53 for one 100-sheet roller and $11.66 for two. Two singles cost $11.06 before fees."
+        }
+      ],
+      "notPromoted": [
+        {
+          "idea": {
+            "title": "A reusable roller with a hair chamber"
+          },
+          "reason": "ChomChom costs only $0.88 less than the BOSHEL sale price on Target Plus. Both collect hair without tape. Revisit if a controlled upholstery test shows materially better pickup."
+        },
+        {
+          "idea": {
+            "title": "A twin pack of adhesive lint rollers"
+          },
+          "reason": "Walmart’s two-pack costs 60¢ more than two singles for the same 200 sheets. It offers no volume discount or new cleaning function."
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "status": "no-change",
       "scope": "US shower tools and German dishwasher tablets",

@@ -362,11 +362,11 @@
     "channel": "Global",
     "market": "United Kingdom",
     "category": "Refill Systems",
-    "image": "/catalog-images/06cb5ed74e6078983a95.jpg",
+    "image": "/home-care/international-photos/global-oceansaver-apple-20270101.jpg",
     "description": "A concentrated water-soluble pod that makes 750ml of plant-based multipurpose cleaner in a reused spray bottle.",
     "priceLabel": "£2.75",
-    "priceUsd": 3.71,
-    "priceNote": "B&Q observed price",
+    "priceUsd": null,
+    "priceNote": "B&Q lists £2.75 and marks the offer sold out in its structured data. The image shows the bottle and green drop.",
     "link": "https://www.diy.com/departments/oceansaver-ecodrops-concentrated-apple-breeze-multi-surface-cleaning-spray-10ml/5060727260267_BQ.prd",
     "salesSignal": "Unit sales not public · national UK listing",
     "signalType": "Scout signal",
@@ -387,11 +387,79 @@
         "channel": "Global",
         "market": "United Kingdom",
         "priceLabel": "£2.75",
-        "priceUsd": 3.71,
-        "priceNote": "B&Q observed price",
+        "priceUsd": null,
+        "priceNote": "B&Q lists £2.75 and marks the offer sold out in its structured data. The image shows the bottle and green drop.",
         "link": "https://www.diy.com/departments/oceansaver-ecodrops-concentrated-apple-breeze-multi-surface-cleaning-spray-10ml/5060727260267_BQ.prd"
       }
-    ]
+    ],
+    "observationHistory": [
+      {
+        "checkedAt": null,
+        "record": {
+          "id": "global-oceansaver-apple",
+          "name": "Multi-Purpose Apple Breeze EcoDrop",
+          "brand": "OceanSaver",
+          "retailer": "B&Q",
+          "channel": "Global",
+          "market": "United Kingdom",
+          "category": "Refill Systems",
+          "image": "/catalog-images/06cb5ed74e6078983a95.jpg",
+          "description": "A concentrated water-soluble pod that makes 750ml of plant-based multipurpose cleaner in a reused spray bottle.",
+          "priceLabel": "£2.75",
+          "priceUsd": 3.71,
+          "priceNote": "B&Q observed price",
+          "link": "https://www.diy.com/departments/oceansaver-ecodrops-concentrated-apple-breeze-multi-surface-cleaning-spray-10ml/5060727260267_BQ.prd",
+          "salesSignal": "Unit sales not public · national UK listing",
+          "signalType": "Scout signal",
+          "trend": "Accelerating",
+          "score": 87,
+          "confidence": "Medium",
+          "trendDetail": "Recent assortment and engagement signals point to increasing shopper interest in this format.",
+          "whyTest": "Use this refill systems offer to benchmark price, pack design and shopper response before developing an own-brand test.",
+          "watchout": "Validate current availability, claims, landed cost and live local pricing before committing inventory.",
+          "tags": [
+            "Water-soluble pod",
+            "Plant-based",
+            "750ml yield"
+          ],
+          "availability": [
+            {
+              "retailer": "B&Q",
+              "channel": "Global",
+              "market": "United Kingdom",
+              "priceLabel": "£2.75",
+              "priceUsd": 3.71,
+              "priceNote": "B&Q observed price",
+              "link": "https://www.diy.com/departments/oceansaver-ecodrops-concentrated-apple-breeze-multi-surface-cleaning-spray-10ml/5060727260267_BQ.prd"
+            }
+          ]
+        }
+      }
+    ],
+    "packLabel": "Apple Breeze starter kit · 10 ml concentrate and spray bottle",
+    "sourceScope": "B&Q lists £2.75 and marks the offer sold out in its structured data. The image shows the bottle and green drop.",
+    "evidence": {
+      "sourceUrl": "https://www.diy.com/departments/oceansaver-ecodrops-concentrated-apple-breeze-multi-surface-cleaning-spray-10ml/5060727260267_BQ.prd",
+      "checkedAt": "2027-01-01",
+      "method": "B&Q lists £2.75 and marks the offer sold out in its structured data. The image shows the bottle and green drop."
+    },
+    "referencePrice": {
+      "amount": 2.75,
+      "currency": "GBP",
+      "pack": "Apple Breeze starter kit · 10 ml concentrate and spray bottle",
+      "reviewedAt": "2027-01-01",
+      "observedAt": "2027-01-01",
+      "freshness": "Recorded offer. Local stock and checkout terms may vary."
+    },
+    "photoMatch": {
+      "title": "Multi-Purpose Apple Breeze EcoDrop",
+      "sku": "5060727260267",
+      "source": "https://www.diy.com/departments/oceansaver-ecodrops-concentrated-apple-breeze-multi-surface-cleaning-spray-10ml/5060727260267_BQ.prd",
+      "imageUrl": "https://media.diy.com/is/image/Kingfisher/oceansaver-ecodrops-concentrated-apple-breeze-multi-surface-cleaning-spray-10ml~5060727260267_02c_bq?$MOB_PREV$&$width=1200&$height=1200",
+      "sha256": "70f2c89a7b9944b6b933aa94471302a93d1eaf63d495755f1806c12eac3e501d",
+      "reviewed": "2027-01-01",
+      "evidence": "B&Q lists £2.75 and marks the offer sold out in its structured data. The image shows the bottle and green drop."
+    }
   },
   {
     "id": "global-splosh-kitchen",
@@ -401,11 +469,11 @@
     "channel": "Global",
     "market": "United Kingdom",
     "category": "Refill Systems",
-    "image": "/catalog-images/d7825690c042f53caa6a.jpg",
+    "image": "/home-care/international-photos/global-splosh-kitchen-20270101.jpg",
     "description": "A refillable kitchen spray whose concentrate pouch makes four additional bottles and can be returned for recycling.",
     "priceLabel": "£6.58",
-    "priceUsd": 8.88,
-    "priceNote": "Splosh DTC observed starter price",
+    "priceUsd": null,
+    "priceNote": "Splosh lists the pomegranate bottle under GTIN 5060485350538. The product image shows the pink spray bottle. The four-fill pouch is separate.",
     "link": "https://splosh.com/products/kitchen-cleaner",
     "salesSignal": "Unit sales not public · established DTC refill system",
     "signalType": "Scout signal",
@@ -426,11 +494,79 @@
         "channel": "Global",
         "market": "United Kingdom",
         "priceLabel": "£6.58",
-        "priceUsd": 8.88,
-        "priceNote": "Splosh DTC observed starter price",
+        "priceUsd": null,
+        "priceNote": "Splosh lists the pomegranate bottle under GTIN 5060485350538. The product image shows the pink spray bottle. The four-fill pouch is separate.",
         "link": "https://splosh.com/products/kitchen-cleaner"
       }
-    ]
+    ],
+    "observationHistory": [
+      {
+        "checkedAt": null,
+        "record": {
+          "id": "global-splosh-kitchen",
+          "name": "Pomegranate Kitchen Cleaner 500ml",
+          "brand": "Splosh",
+          "retailer": "Splosh DTC",
+          "channel": "Global",
+          "market": "United Kingdom",
+          "category": "Refill Systems",
+          "image": "/catalog-images/d7825690c042f53caa6a.jpg",
+          "description": "A refillable kitchen spray whose concentrate pouch makes four additional bottles and can be returned for recycling.",
+          "priceLabel": "£6.58",
+          "priceUsd": 8.88,
+          "priceNote": "Splosh DTC observed starter price",
+          "link": "https://splosh.com/products/kitchen-cleaner",
+          "salesSignal": "Unit sales not public · established DTC refill system",
+          "signalType": "Scout signal",
+          "trend": "Growing",
+          "score": 86,
+          "confidence": "Medium",
+          "trendDetail": "The format is gaining relevance as shoppers trade into convenience, efficacy or lower-waste routines.",
+          "whyTest": "Use this refill systems offer to benchmark price, pack design and shopper response before developing an own-brand test.",
+          "watchout": "Validate current availability, claims, landed cost and live local pricing before committing inventory.",
+          "tags": [
+            "Four refills",
+            "Pomegranate",
+            "Return pouch"
+          ],
+          "availability": [
+            {
+              "retailer": "Splosh DTC",
+              "channel": "Global",
+              "market": "United Kingdom",
+              "priceLabel": "£6.58",
+              "priceUsd": 8.88,
+              "priceNote": "Splosh DTC observed starter price",
+              "link": "https://splosh.com/products/kitchen-cleaner"
+            }
+          ]
+        }
+      }
+    ],
+    "packLabel": "1 × 500 ml kitchen cleaner",
+    "sourceScope": "Splosh lists the pomegranate bottle under GTIN 5060485350538. The product image shows the pink spray bottle. The four-fill pouch is separate.",
+    "evidence": {
+      "sourceUrl": "https://splosh.com/products/kitchen-cleaner",
+      "checkedAt": "2027-01-01",
+      "method": "Splosh lists the pomegranate bottle under GTIN 5060485350538. The product image shows the pink spray bottle. The four-fill pouch is separate."
+    },
+    "referencePrice": {
+      "amount": 6.58,
+      "currency": "GBP",
+      "pack": "1 × 500 ml kitchen cleaner",
+      "reviewedAt": "2027-01-01",
+      "observedAt": "2027-01-01",
+      "freshness": "Recorded offer. Local stock and checkout terms may vary."
+    },
+    "photoMatch": {
+      "title": "Pomegranate Kitchen Cleaner 500ml",
+      "sku": "K-SK2",
+      "source": "https://splosh.com/products/kitchen-cleaner",
+      "imageUrl": "https://splosh.com/cdn/shop/files/Untitleddesign-2024-04-05T135836.689.png?v=1712321933",
+      "sha256": "a3e25e2b99bd570bb972f38dc27469d13dbe1e0676edca71ccd1929b4cfb9e91",
+      "reviewed": "2027-01-01",
+      "evidence": "Splosh lists the pomegranate bottle under GTIN 5060485350538. The product image shows the pink spray bottle. The four-fill pouch is separate."
+    }
   },
   {
     "id": "global-everdrop-dish-tabs",
@@ -646,11 +782,11 @@
     "channel": "Global",
     "market": "United Kingdom",
     "category": "Refill Systems",
-    "image": "/catalog-images/ae3d54c5898c54f11034.jpg",
+    "image": "/home-care/international-photos/global-purdy-figg-counter-20270101.jpg",
     "description": "A glass bottle, microfiber cloth and three essential-oil concentrate refills designed for wood, stone, quartz and counters.",
     "priceLabel": "£15.00",
-    "priceUsd": 20.25,
-    "priceNote": "Subscription starter; £43 stated value",
+    "priceUsd": null,
+    "priceNote": "The Signature subscription starts at £15. Three refills follow every 90 days. The kit photo shows all three concentrates, the cloth and bottle.",
     "link": "https://purdyandfigg.com/products/signature-counter-clean-starter-kit",
     "rating": 5,
     "reviews": 65600,
@@ -673,11 +809,81 @@
         "channel": "Global",
         "market": "United Kingdom",
         "priceLabel": "£15.00",
-        "priceUsd": 20.25,
-        "priceNote": "Subscription starter; £43 stated value",
+        "priceUsd": null,
+        "priceNote": "The Signature subscription starts at £15. Three refills follow every 90 days. The kit photo shows all three concentrates, the cloth and bottle.",
         "link": "https://purdyandfigg.com/products/signature-counter-clean-starter-kit"
       }
-    ]
+    ],
+    "observationHistory": [
+      {
+        "checkedAt": null,
+        "record": {
+          "id": "global-purdy-figg-counter",
+          "name": "Signature Counter Clean Starter Kit",
+          "brand": "Purdy & Figg",
+          "retailer": "Purdy & Figg DTC",
+          "channel": "Global",
+          "market": "United Kingdom",
+          "category": "Refill Systems",
+          "image": "/catalog-images/ae3d54c5898c54f11034.jpg",
+          "description": "A glass bottle, microfiber cloth and three essential-oil concentrate refills designed for wood, stone, quartz and counters.",
+          "priceLabel": "£15.00",
+          "priceUsd": 20.25,
+          "priceNote": "Subscription starter; £43 stated value",
+          "link": "https://purdyandfigg.com/products/signature-counter-clean-starter-kit",
+          "rating": 5,
+          "reviews": 65600,
+          "salesSignal": "65.6K five-star reviews displayed",
+          "signalType": "Review proxy",
+          "trend": "Viral",
+          "score": 94,
+          "confidence": "High",
+          "trendDetail": "Strong marketplace or social proof makes this format especially suited to visual merchant testing.",
+          "whyTest": "Use this refill systems offer to benchmark price, pack design and shopper response before developing an own-brand test.",
+          "watchout": "Validate current availability, claims, landed cost and live local pricing before committing inventory.",
+          "tags": [
+            "65K reviews",
+            "Essential oils",
+            "Subscription"
+          ],
+          "availability": [
+            {
+              "retailer": "Purdy & Figg DTC",
+              "channel": "Global",
+              "market": "United Kingdom",
+              "priceLabel": "£15.00",
+              "priceUsd": 20.25,
+              "priceNote": "Subscription starter; £43 stated value",
+              "link": "https://purdyandfigg.com/products/signature-counter-clean-starter-kit"
+            }
+          ]
+        }
+      }
+    ],
+    "packLabel": "Glass spray bottle, cloth and 3 × 20 ml refills",
+    "sourceScope": "The Signature subscription starts at £15. Three refills follow every 90 days. The kit photo shows all three concentrates, the cloth and bottle.",
+    "evidence": {
+      "sourceUrl": "https://purdyandfigg.com/products/signature-counter-clean-starter-kit",
+      "checkedAt": "2027-01-01",
+      "method": "The Signature subscription starts at £15. Three refills follow every 90 days. The kit photo shows all three concentrates, the cloth and bottle."
+    },
+    "referencePrice": {
+      "amount": 15,
+      "currency": "GBP",
+      "pack": "Glass spray bottle, cloth and 3 × 20 ml refills",
+      "reviewedAt": "2027-01-01",
+      "observedAt": "2027-01-01",
+      "freshness": "Recorded offer. Local stock and checkout terms may vary."
+    },
+    "photoMatch": {
+      "title": "Signature Counter Clean Starter Kit",
+      "sku": "FG1096x_V3",
+      "source": "https://purdyandfigg.com/products/signature-counter-clean-starter-kit",
+      "imageUrl": "https://purdyandfigg.com/cdn/shop/files/PC-CounterCleanStarterKit.jpg?v=1756711267",
+      "sha256": "cec24af89009129919e387d0f8c6d37276957b20054f15f7a78ac0d781292562",
+      "reviewed": "2027-01-01",
+      "evidence": "The Signature subscription starts at £15. Three refills follow every 90 days. The kit photo shows all three concentrates, the cloth and bottle."
+    }
   },
   {
     "id": "global-tru-earth-strips",
@@ -1193,11 +1399,11 @@
     "channel": "Global",
     "market": "Japan",
     "category": "Toilet Brushes & Plungers",
-    "image": "/international-expansion/rakuten-marna-2in1.jpg",
+    "image": "/home-care/international-photos/intl-rakuten-marna-2in1-toilet-brush-20270101.jpg",
     "description": "A Japanese dual-brush system with a full bowl brush and slim nozzle-detail brush stored separately in one ventilated holder.",
-    "priceLabel": "¥1,958",
-    "priceUsd": 13.2,
-    "priceNote": "Rakuten observed price",
+    "priceLabel": "¥2,200",
+    "priceUsd": null,
+    "priceNote": "Marna’s Rakuten shop identifies W078W in the product title and photo path. The listing shows both brushes and the holder. The page metadata gives the price in JPY.",
     "link": "https://item.rakuten.co.jp/shopmarna/w078w/",
     "reviews": 405,
     "salesSignal": "150K+ units sold claim on listing",
@@ -1219,12 +1425,82 @@
         "retailer": "Rakuten Ichiba",
         "channel": "Global",
         "market": "Japan",
-        "priceLabel": "¥1,958",
-        "priceUsd": 13.2,
-        "priceNote": "Rakuten observed price",
+        "priceLabel": "¥2,200",
+        "priceUsd": null,
+        "priceNote": "Marna’s Rakuten shop identifies W078W in the product title and photo path. The listing shows both brushes and the holder. The page metadata gives the price in JPY.",
         "link": "https://item.rakuten.co.jp/shopmarna/w078w/"
       }
-    ]
+    ],
+    "observationHistory": [
+      {
+        "checkedAt": null,
+        "record": {
+          "id": "intl-rakuten-marna-2in1-toilet-brush",
+          "name": "2in1 Toilet Brush W078W",
+          "brand": "MARNA",
+          "retailer": "Rakuten Ichiba",
+          "channel": "Global",
+          "market": "Japan",
+          "category": "Toilet Brushes & Plungers",
+          "image": "/international-expansion/rakuten-marna-2in1.jpg",
+          "description": "A Japanese dual-brush system with a full bowl brush and slim nozzle-detail brush stored separately in one ventilated holder.",
+          "priceLabel": "¥1,958",
+          "priceUsd": 13.2,
+          "priceNote": "Rakuten observed price",
+          "link": "https://item.rakuten.co.jp/shopmarna/w078w/",
+          "reviews": 405,
+          "salesSignal": "150K+ units sold claim on listing",
+          "signalType": "Published demand",
+          "trend": "Accelerating",
+          "trendDetail": "Dedicated detail cleaning and hygienic tool separation have scaled within Japanese bathroom care.",
+          "score": 90,
+          "confidence": "High",
+          "whyTest": "Solves under-rim and nozzle cleaning with a clearly differentiated second tool and compact storage.",
+          "watchout": "Translate Japanese toilet-use cases carefully and validate U.S. bowl compatibility.",
+          "tags": [
+            "Japan",
+            "Dual brush",
+            "Nozzle care",
+            "Hygienic storage"
+          ],
+          "availability": [
+            {
+              "retailer": "Rakuten Ichiba",
+              "channel": "Global",
+              "market": "Japan",
+              "priceLabel": "¥1,958",
+              "priceUsd": 13.2,
+              "priceNote": "Rakuten observed price",
+              "link": "https://item.rakuten.co.jp/shopmarna/w078w/"
+            }
+          ]
+        }
+      }
+    ],
+    "packLabel": "1 white stand with two toilet brushes",
+    "sourceScope": "Marna’s Rakuten shop identifies W078W in the product title and photo path. The listing shows both brushes and the holder. The page metadata gives the price in JPY.",
+    "evidence": {
+      "sourceUrl": "https://item.rakuten.co.jp/shopmarna/w078w/",
+      "checkedAt": "2027-01-01",
+      "method": "Marna’s Rakuten shop identifies W078W in the product title and photo path. The listing shows both brushes and the holder. The page metadata gives the price in JPY."
+    },
+    "referencePrice": {
+      "amount": 2200,
+      "currency": "JPY",
+      "pack": "1 white stand with two toilet brushes",
+      "reviewedAt": "2027-01-01",
+      "observedAt": "2027-01-01",
+      "freshness": "Recorded offer. Local stock and checkout terms may vary."
+    },
+    "photoMatch": {
+      "title": "2in1 Toilet Brush W078W",
+      "sku": "W078W",
+      "source": "https://item.rakuten.co.jp/shopmarna/w078w/",
+      "imageUrl": "https://shop.r10s.jp/shopmarna/cabinet/item_top/w2/w078w.jpg",
+      "sha256": "0851c1a1930b361185fea051a87d4a1562941240cd4ba2f4f9e22e76b7df4a5b",
+      "reviewed": "2027-01-01",
+      "evidence": "Marna’s Rakuten shop identifies W078W in the product title and photo path. The listing shows both brushes and the holder. The page metadata gives the price in JPY."
+    }
   },
   {
     "id": "intl-rakuten-scrubbing-bubbles-refills",
